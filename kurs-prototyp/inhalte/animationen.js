@@ -1434,6 +1434,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-upper-lobe": {
+      ton: "inhalte/ton/upper-lobe/",
       titel: { de: "Animation: Upper Lobe – drei in einer Reihe", en: "Animation: upper lobe – three in a row", es: "Animación: upper lobe – tres en fila" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1442,6 +1443,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-helix": {
+      ton: "inhalte/ton/helix/",
       titel: { de: "Animation: Helix mit Klemmkugelring (BCR)", en: "Animation: helix with a ball closure ring (BCR)", es: "Animación: helix con aro de bola cautiva (BCR)" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1450,6 +1452,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-kanuele": {
+      ton: "inhalte/ton/kanuele/",
       titel: { de: "Animation: Die Kanüle sicher handhaben", en: "Animation: handling the cannula safely", es: "Animación: manejar la cánula con seguridad" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1458,6 +1461,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-schmuck": {
+      ton: "inhalte/ton/schmuck/",
       titel: { de: "Animation: Schmuck sichern und wechseln", en: "Animation: securing and changing jewelry", es: "Animación: asegurar y cambiar la joya" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1466,6 +1470,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-ablauf": {
+      ton: "inhalte/ton/ablauf/",
       titel: { de: "Animation: Der ganze Ablauf im Überblick", en: "Animation: the whole procedure at a glance", es: "Animación: todo el procedimiento de un vistazo" },
       hinweis: { de: "Schematische Übersicht der 25 Schritte aus Modul 9. Den echten Clip in Echtzeit aus dem Studio gibt es bald.",
         en: "Schematic overview of the 25 steps from module 9. The real-time clip from the studio is coming soon.",
@@ -1474,6 +1479,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-tragus": {
+      ton: "inhalte/ton/tragus/",
       titel: { de: "Animation: Tragus mit Labret", en: "Animation: tragus with a labret", es: "Animación: trago con labret" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1482,6 +1488,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-rook": {
+      ton: "inhalte/ton/rook/",
       titel: { de: "Animation: Rook mit Banane", en: "Animation: rook with a curved barbell", es: "Animación: rook con banana" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1490,6 +1497,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-nostril": {
+      ton: "inhalte/ton/nostril/",
       titel: { de: "Animation: Nostril mit Labret", en: "Animation: nostril with a labret", es: "Animación: nostril con labret" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1498,6 +1506,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-septum": {
+      ton: "inhalte/ton/septum/",
       titel: { de: "Animation: Septum mit Hufeisen", en: "Animation: septum with a horseshoe", es: "Animación: septum con herradura" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1506,6 +1515,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-labret": {
+      ton: "inhalte/ton/labret/",
       titel: { de: "Animation: Labret in der Unterlippe", en: "Animation: labret in the lower lip", es: "Animación: labret en el labio inferior" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
