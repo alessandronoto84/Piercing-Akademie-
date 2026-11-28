@@ -1532,6 +1532,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-bauchnabel": {
+      ton: "inhalte/ton/bauchnabel/",
       titel: { de: "Animation: Bauchnabel mit Banane", en: "Animation: navel with a curved barbell", es: "Animación: ombligo con banana" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1540,6 +1541,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-brustwarze": {
+      ton: "inhalte/ton/brustwarze/",
       titel: { de: "Animation: Brustwarze mit Barbell", en: "Animation: nipple with a barbell", es: "Animación: pezón con barbell" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
@@ -1548,6 +1550,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-christina": {
+      ton: "inhalte/ton/christina/",
       titel: { de: "Animation: Christina mit Banane", en: "Animation: Christina with a curved barbell", es: "Animación: Christina con banana" },
       hinweis: { de: "Schematische Darstellung ohne Körperabbildung, nicht maßstabsgetreu.",
         en: "Schematic illustration without depicting the body, not to scale.",
@@ -1556,6 +1559,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-industrial": {
+      ton: "inhalte/ton/industrial/",
       titel: { de: "Animation: Industrial – zwei Stichkanäle auf einer Linie", en: "Animation: industrial – two channels on one line", es: "Animación: industrial – dos canales en una línea" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
