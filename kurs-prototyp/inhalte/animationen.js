@@ -1338,9 +1338,9 @@ window.KURS = window.KURS || { module: [] };
     return '<g class="a-wischen" filter="url(#aSchatten)"><rect x="' + (x - 22) + '" y="' + (y - 18) + '" width="44" height="36" rx="6" fill="#FFFFFF" stroke="#D8D2C6"/>' +
       '<path d="M' + (x - 14) + " " + (y - 6) + " L" + (x + 14) + " " + (y - 6) + " M" + (x - 14) + " " + (y + 4) + " L" + (x + 14) + " " + (y + 4) + '" stroke="#EAE4D8" stroke-width="2"/></g>';
   }
-  var TUPFER_TEXT = { de: "Zuerst die Stelle mit einem Alkoholtupfer reinigen. Erst danach wird angezeichnet und gestochen.",
-    en: "First clean the spot with an alcohol swab. Only then mark and pierce.",
-    es: "Primero limpia la zona con una toallita de alcohol. Solo después se marca y se perfora." };
+  var TUPFER_TEXT = { de: "Zuerst die Stelle von beiden Seiten mit einem Alkoholtupfer reinigen, also Ein- und Ausstichstelle. Erst danach wird angezeichnet und gestochen.",
+    en: "First clean the spot on both sides with an alcohol swab, the entry and the exit point. Only then mark and pierce.",
+    es: "Primero limpia la zona por ambos lados con una toallita de alcohol: el punto de entrada y el de salida. Solo después se marca y se perfora." };
   var AUFKLAER_TEXT = { de: "Zum Schluss den Kunden aufklären: Reinigung, Pflege und Abheilung. Die Pflegehinweise mündlich erklären und schriftlich mitgeben.",
     en: "Finally, inform the client: cleaning, aftercare and healing. Explain the aftercare instructions verbally and hand them over in writing.",
     es: "Por último, informa al cliente: limpieza, cuidados y cicatrización. Explica los cuidados de palabra y entrégalos por escrito." };
