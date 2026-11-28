@@ -1524,6 +1524,7 @@ window.KURS = window.KURS || { module: [] };
       woerter: T
     },
     "labor-zunge": {
+      ton: "inhalte/ton/zunge/",
       titel: { de: "Animation: Zunge mit Barbell", en: "Animation: tongue with a barbell", es: "Animación: lengua con barbell" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
