@@ -194,6 +194,19 @@ window.KURS = window.KURS || { module: [] };
     fertig1: { de: "1: fertig", en: "1: done", es: "1: listo" },
     dran2: { de: "2: Röhrchen steckt", en: "2: tube in place", es: "2: tubo colocado" },
     knorpel: { de: "Knorpel", en: "cartilage", es: "cartílago" },
+    schleimhaut: { de: "Schleimhaut", en: "mucosa", es: "mucosa" },
+    haut: { de: "Haut", en: "skin", es: "piel" },
+    fettgewebe: { de: "Fettgewebe", en: "fatty tissue", es: "tejido graso" },
+    nabelgrube: { de: "Nabelgrube", en: "navel cavity", es: "cavidad del ombligo" },
+    milchgaenge: { de: "Milchgänge", en: "milk ducts", es: "conductos galactóforos" },
+    warzenhof: { de: "Warzenhof", en: "areola", es: "areola" },
+    oberlippe: { de: "Oberlippe", en: "upper lip", es: "labio superior" },
+    lippenrot: { de: "Lippenrot", en: "red of the lip", es: "bermellón" },
+    muskel: { de: "Muskel", en: "muscle", es: "músculo" },
+    zahn: { de: "Zahn", en: "tooth", es: "diente" },
+    papillen: { de: "Papillen", en: "papillae", es: "papilas" },
+    venen: { de: "Venen", en: "veins", es: "venas" },
+    spalt: { de: "Spalt", en: "cleft", es: "hendidura" },
     ringOeffnen: { de: "Ring öffnen, Kugel heraus", en: "open ring, take out ball", es: "abrir el aro, sacar la bola" },
     kugelRastet: { de: "Kugel rastet fest ein", en: "ball snaps into place", es: "la bola encaja firme" },
     stichrichtung: { de: "Strich = Stichrichtung", en: "line = direction", es: "línea = dirección" },
@@ -394,9 +407,15 @@ window.KURS = window.KURS || { module: [] };
   // ---------- Helix: Ohrkante im Querschnitt, Klemmkugelring (BCR) ----------
   var RC = [320, 138], RR = 52; // Ring um die Ohrkante
   function rand() {
-    return '<g mask="url(#aFadeUnten)"><g filter="url(#aSchatten)"><path d="M287 340 L287 142 C287 112 302 96 320 96 C338 96 354 112 354 142 L354 340 Z" fill="url(#aHaut)" stroke="' + F.hautRand + '" stroke-width="2"/></g>' +
-      '<path d="M300 340 L300 144 C300 122 309 110 320 110 C331 110 341 122 341 144 L341 340 Z" fill="#EEF3F4" opacity=".8"/></g>' +
-      '<text x="320" y="125" text-anchor="middle" class="a-klein" fill="#7C8A90">{knorpel}</text>';
+    // Helixrand im Querschnitt: der Knorpel rollt sich am Rand nach vorn ein, Haut liegt eng darüber
+    var um = "M287 340 L287 150 C287 112 296 90 318 86 C342 82 358 102 356 132 C355 150 354 170 354 190 L354 340 Z";
+    var knorpel = "M334 340 L334 150 C334 116 318 102 304 110 C292 117 294 138 308 146";
+    return '<g mask="url(#aFadeUnten)"><defs><clipPath id="aKlipHelix"><path d="' + um + '"/></clipPath></defs><g filter="url(#aSchatten)"><path d="' + um + '" fill="url(#aHaut)"/></g>' +
+      '<g clip-path="url(#aKlipHelix)"><path d="' + um + '" fill="#F7DCCB" transform="translate(320 200) scale(.9) translate(-320 -200)"/>' +
+      '<path d="' + knorpel + '" fill="none" stroke="#A9BCC2" stroke-width="19" stroke-linecap="round"/><path d="' + knorpel + '" fill="none" stroke="#EAF1F3" stroke-width="16" stroke-linecap="round"/>' +
+      knorpelZellen(26, 91, 328, 120, 340, 330) + "</g>" +
+      '<path d="' + um + '" fill="none" stroke="' + F.hautRand + '" stroke-width="2"/></g>' +
+      '<text x="370" y="130" class="a-klein" fill="#7C8A90">{knorpel}</text><text x="276" y="120" text-anchor="end" class="a-klein" fill="#9A6B5B">{haut}</text>';
   }
   function randKanal() { return '<line x1="288" y1="' + Y + '" x2="353" y2="' + Y + '" stroke="#B9735E" stroke-width="2.5" stroke-dasharray="4 3" opacity=".7"/>'; }
   function ringBogen(klasse, luecke) {
@@ -728,7 +747,162 @@ window.KURS = window.KURS || { module: [] };
 
   // ---------- Baukasten für die Piercings aus Modul 8 (gleicher Stil, gleicher Grundablauf) ----------
   // Querschnitt: Gewebe mit Dicke d, Stichkanal waagerecht auf Höhe Y; links Eintritt, rechts Austritt.
+  // ---------- Eigene Querschnitte je Körperstelle (Gewebeschichten statt einheitlichem Streifen) ----------
+  function zufall(s) { return function () { s = (s * 9301 + 49297) % 233280; return s / 233280; }; }
+  function klein(x, y, wort, farbe, anker) { return '<text x="' + x + '" y="' + y + '" class="a-klein"' + (anker ? ' text-anchor="' + anker + '"' : "") + ' fill="' + (farbe || "#7C8A90") + '">{' + wort + "}</text>"; }
+  function streuung(n, seed, x0, y0, x1, y1, fn) {
+    var r = zufall(seed), g = "";
+    for (var k = 0; k < n; k++) g += fn(x0 + r() * (x1 - x0), y0 + r() * (y1 - y0), r());
+    return g;
+  }
+  function fettLappen(n, seed, x0, y0, x1, y1) {
+    return streuung(n, seed, x0, y0, x1, y1, function (x, y, q) {
+      return '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="' + (5 + q * 4).toFixed(1) + '" ry="' + (4 + q * 3).toFixed(1) + '" fill="#F8E2A6" stroke="#E2BE6A" stroke-width=".8" opacity=".9"/>';
+    });
+  }
+  function knorpelZellen(n, seed, x0, y0, x1, y1) {
+    return streuung(n, seed, x0, y0, x1, y1, function (x, y) {
+      return '<ellipse cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" rx="2.2" ry="1.5" fill="none" stroke="#9FB4BC" stroke-width=".8"/><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r=".8" fill="#9FB4BC"/>';
+    });
+  }
+  function formRahmen(id, umriss, innen) {
+    return '<g mask="url(#aFade)"><defs><clipPath id="' + id + '"><path d="' + umriss + '"/></clipPath></defs>' +
+      '<g filter="url(#aSchatten)"><path d="' + umriss + '" fill="url(#aHaut)"/></g><g clip-path="url(#' + id + ')">' + innen + "</g>" +
+      '<path d="' + umriss + '" fill="none" stroke="' + F.hautRand + '" stroke-width="2"/></g>';
+  }
+  var FORMEN = {
+    // Nasenflügel: außen Haut, innen Schleimhaut, dazwischen Bindegewebe; unten der verdickte Rand, rechts das Nasenloch
+    nostril: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
+      var um = "M" + x1 + " 40 C" + x1 + " 110 " + x1 + " 150 " + x1 + " " + Y + " C" + x1 + " 212 " + (x1 - 10) + " 236 " + (x1 - 12) + " 262 C" + (x1 - 14) + " 292 " + (x1 + 4) + " 304 322 304 C" + (x2 + 12) + " 304 " + (x2 + 18) + " 284 " + (x2 + 12) + " 258 C" + (x2 + 6) + " 234 " + x2 + " 214 " + x2 + " " + Y + " C" + x2 + " 150 " + x2 + " 110 " + x2 + " 40 Z";
+      var hoehle = '<defs><radialGradient id="aNasenloch" cx="30%" cy="55%" r="70%"><stop offset="0" stop-color="#4A2522" stop-opacity=".75"/><stop offset=".6" stop-color="#7A4A42" stop-opacity=".35"/><stop offset="1" stop-color="#C89C8C" stop-opacity="0"/></radialGradient></defs>' +
+        '<path d="M' + (x2 + 2) + " 112 C" + (x2 + 70) + " 100 470 130 476 190 C482 252 430 300 " + (x2 + 16) + " 292 C" + (x2 + 10) + " 250 " + (x2 + 2) + " 220 " + (x2 + 2) + ' 112 Z" fill="url(#aNasenloch)"/>' +
+        '<path d="M492 110 C486 160 486 230 494 300" stroke="#E8B7A6" stroke-width="16" stroke-linecap="round" fill="none" opacity=".45"/>' +
+        streuung(7, 3, x2 + 8, 250, x2 + 26, 286, function (x, y, q) { return '<path d="M' + (x2 + 6) + " " + y.toFixed(1) + " q" + (8 + q * 6).toFixed(1) + " " + (-4 - q * 4).toFixed(1) + " " + (16 + q * 8).toFixed(1) + " " + (-2 - q * 6).toFixed(1) + '" stroke="#5B3A33" stroke-width="1.1" fill="none" opacity=".55"/>'; });
+      var innen = '<path d="M' + (x1 + 6) + " 40 L" + (x1 + 6) + " 330 L" + (x2 - 6) + " 330 L" + (x2 - 6) + ' 40 Z" fill="#F7DCCB"/>' +
+        streuung(26, 11, x1 + 4, 50, x2 - 4, 296, function (x, y) { return '<path d="M' + x.toFixed(1) + " " + y.toFixed(1) + " q4 -6 9 -2" + '" stroke="#E7B9A3" stroke-width="1" fill="none"/>'; }) +
+        fettLappen(9, 5, x1 + 2, 210, x2 - 2, 292) +
+        '<path d="' + um + '" fill="none" stroke="#E07C78" stroke-width="13" clip-path="url(#aKlipNostrilR)"/>';
+      var klipR = '<defs><clipPath id="aKlipNostrilR"><rect x="322" y="0" width="200" height="290"/></clipPath></defs>';
+      return hoehle + klipR + formRahmen("aKlipNostril", um, innen) +
+        '<path d="M' + (x2 + 2) + " 120 L" + (x2 + 2) + ' 250" stroke="#FFFFFF" stroke-width="1.5" opacity=".55"/>' +
+        klein(x2 + 14, 96, o.gewebeWort) + klein(x2 + 26, 322, "schleimhaut", "#B65A55") + klein(x1 - 22, 322, "haut", "#9A6B5B", "end");
+    },
+    // Bauchnabel: obere Nabelfalte mit Unterhautfett, rechts die Nabelgrube
+    bauchnabel: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
+      var um = "M" + (x1 - 30) + " 40 C" + (x1 - 6) + " 70 " + x1 + " 120 " + x1 + " " + Y + " C" + x1 + " 236 " + (x1 + 8) + " 286 326 292 C" + (x2 + 14) + " 294 " + (x2 + 14) + " 250 " + x2 + " 222 C" + x2 + " 210 " + x2 + " 196 " + x2 + " " + Y + " C" + x2 + " 130 " + (x2 + 6) + " 80 " + (x2 + 30) + " 40 Z";
+      var inn = "M" + (x1 - 20) + " 40 C" + (x1 + 2) + " 76 " + (x1 + 8) + " 124 " + (x1 + 8) + " " + Y + " C" + (x1 + 8) + " 230 " + (x1 + 14) + " 276 326 282 C" + (x2 + 4) + " 282 " + (x2 + 2) + " 248 " + (x2 - 8) + " 222 C" + (x2 - 8) + " 200 " + (x2 - 8) + " 190 " + (x2 - 8) + " " + Y + " C" + (x2 - 8) + " 130 " + (x2 - 2) + " 84 " + (x2 + 20) + " 40 Z";
+      var grube = '<defs><radialGradient id="aNabel" cx="35%" cy="60%" r="70%"><stop offset="0" stop-color="#8E5646" stop-opacity=".85"/><stop offset=".55" stop-color="#C08470" stop-opacity=".6"/><stop offset="1" stop-color="#E8B9A2" stop-opacity="0"/></radialGradient></defs>' +
+        '<path d="M' + (x2 + 4) + " 150 C" + (x2 + 60) + " 140 460 180 462 236 C464 290 420 322 360 318 C" + (x2 + 30) + " 316 " + (x2 + 14) + " 300 " + (x2 + 10) + ' 280 Z" fill="url(#aNabel)"/>' +
+        '<path d="M380 336 C420 300 470 284 540 282 L640 282 L640 360 L360 360 Z" fill="url(#aHaut)" opacity=".8"/>';
+      var innen = '<path d="' + inn + '" fill="#F6DE9C"/>' + fettLappen(46, 21, x1 - 10, 40, x2 + 10, 290) +
+        streuung(6, 8, x1 + 10, 70, x2 - 10, 260, function (x, y) { return '<path d="M' + x.toFixed(1) + " " + y.toFixed(1) + " l" + "14 18" + '" stroke="#E9B6A0" stroke-width="1.2"/>'; }) +
+        '<path d="' + inn + '" fill="none" stroke="#F1C6B0" stroke-width="2"/>';
+      return grube + formRahmen("aKlipNabel", um, innen) + klein(x1 - 40, 96, "fettgewebe", "#A88533", "end") + klein(420, 250, "nabelgrube", "#6E3F33", "middle") + klein(x2 + 30, 96, o.gewebeWort);
+    },
+    // Brustwarze im Profil: Warzenhof oben, Warze mit Milchgängen
+    brustwarze: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2, b = 116;
+      var hof = "M-10 58 L-10 " + (b - 40) + " C120 " + (b - 34) + " 150 " + (b - 26) + " 190 " + (b - 20) + " C220 " + (b - 14) + " 262 " + (b - 4) + " " + (x1 - 8) + " " + b + " L" + (x2 + 8) + " " + b + " C378 " + (b - 4) + " 420 " + (b - 14) + " 450 " + (b - 20) + " C490 " + (b - 26) + " 520 " + (b - 34) + " 650 " + (b - 40) + " L650 58 Z";
+      var warze = "M" + (x1 - 8) + " " + (b - 2) + " C" + (x1 + 1) + " " + (b + 18) + " " + x1 + " 150 " + x1 + " " + Y + " C" + x1 + " 228 " + (x1 + 4) + " 252 320 254 C" + (x2 - 4) + " 252 " + x2 + " 228 " + x2 + " " + Y + " C" + x2 + " 150 " + (x2 - 1) + " " + (b + 18) + " " + (x2 + 8) + " " + (b - 2) + " Z";
+      var defs = '<defs><linearGradient id="aWarze" x1="0" x2="1"><stop offset="0" stop-color="#B9705F"/><stop offset=".3" stop-color="#D99583"/><stop offset=".7" stop-color="#CF8876"/><stop offset="1" stop-color="#A9604F"/></linearGradient>' +
+        '<linearGradient id="aBrustV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D6C4" stop-opacity="0"/><stop offset=".75" stop-color="#F6D6C4"/><stop offset="1" stop-color="#EDBFA8"/></linearGradient><clipPath id="aKlipHof"><path d="' + hof + '"/></clipPath><clipPath id="aKlipWarze"><path d="' + warze + '"/></clipPath></defs>';
+      var gaenge = [-14, -7, 0, 7, 14].map(function (dx, k) {
+        return '<path d="M' + (320 + dx * 1.3) + " " + (b + 4) + " C" + (320 + dx * 1.1) + " 160 " + (320 + dx * 0.8) + " 210 " + (320 + dx * 0.25) + ' 250" stroke="#9E5A4C" stroke-width="1.4" fill="none" opacity=".55"/>' +
+          '<ellipse cx="' + (320 + dx * 1.05) + '" cy="' + (150 + (k % 2) * 14) + '" rx="2.6" ry="5" fill="#B86E5E" opacity=".45"/>';
+      }).join("");
+      var huegel = streuung(4, 4, 200, b - 14, 280, b - 8, function (x, y) { return '<circle cx="' + x.toFixed(1) + '" cy="' + (y + 5).toFixed(1) + '" r="3" fill="#C88470" opacity=".8"/>'; }) +
+        streuung(4, 9, 362, b - 14, 440, b - 8, function (x, y) { return '<circle cx="' + x.toFixed(1) + '" cy="' + (y + 5).toFixed(1) + '" r="3" fill="#C88470" opacity=".8"/>'; });
+      return defs + '<g><path d="' + hof + '" fill="url(#aBrustV)"/>' +
+        '<g clip-path="url(#aKlipHof)"><ellipse cx="320" cy="' + (b - 4) + '" rx="150" ry="16" fill="#C98B76" opacity=".6"/></g>' + huegel +
+        '<path d="M-10 ' + (b - 40) + " C120 " + (b - 34) + " 150 " + (b - 26) + " 190 " + (b - 20) + " C220 " + (b - 14) + " 262 " + (b - 4) + " " + (x1 - 8) + " " + b + " M" + (x2 + 8) + " " + b + " C378 " + (b - 4) + " 420 " + (b - 14) + " 450 " + (b - 20) + " C490 " + (b - 26) + " 520 " + (b - 34) + " 650 " + (b - 40) + '" fill="none" stroke="' + F.hautRand + '" stroke-width="2"/>' +
+        '<g filter="url(#aSchatten)"><path d="' + warze + '" fill="url(#aWarze)"/></g><g clip-path="url(#aKlipWarze)">' + gaenge + "</g>" +
+        '<path d="' + warze + '" fill="none" stroke="#A05E50" stroke-width="1.8"/>' +
+        [-6, 0, 6].map(function (dx) { return '<circle cx="' + (320 + dx) + '" cy="251" r="1.4" fill="#7E4338"/>'; }).join("") + "</g>" +
+        klein(x2 + 24, 160, o.gewebeWort, null, "start") + klein(x2 + 24, 236, "milchgaenge", "#8E5246") + klein(214, 82, "warzenhof", "#9A6B5B");
+    },
+    // Septum: oben Knorpel, darunter der weiche Sweet Spot; beidseits Nasenloch, unten Übergang in die Oberlippe
+    septum: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
+      var um = "M" + x1 + " 40 L" + x1 + " " + Y + " C" + x1 + " 222 " + (x1 - 6) + " 240 " + (x1 - 30) + " 254 C" + (x1 - 70) + " 268 200 262 160 280 C130 294 128 330 140 360 L500 360 C512 330 510 294 480 280 C440 262 " + (x2 + 70) + " 268 " + (x2 + 30) + " 254 C" + (x2 + 6) + " 240 " + x2 + " 222 " + x2 + " " + Y + " L" + x2 + " 40 Z";
+      var kn = "M" + (x1 + 5) + " 30 L" + (x1 + 5) + " 128 C" + (x1 + 5) + " 146 " + (x2 - 5) + " 146 " + (x2 - 5) + " 128 L" + (x2 - 5) + " 30 Z";
+      var loch = function (cx, id) { return '<defs><radialGradient id="' + id + '" cx="50%" cy="55%" r="60%"><stop offset="0" stop-color="#4A2522" stop-opacity=".7"/><stop offset=".6" stop-color="#7A4A42" stop-opacity=".3"/><stop offset="1" stop-color="#C89C8C" stop-opacity="0"/></radialGradient></defs><ellipse cx="' + cx + '" cy="' + (Y + 4) + '" rx="86" ry="78" fill="url(#' + id + ')"/>'; };
+      var innen = '<path d="M' + (x1 + 4) + " 40 L" + (x1 + 4) + " 360 L" + (x2 - 4) + " 360 L" + (x2 - 4) + ' 40 Z" fill="#F2B8AE" opacity=".55"/>' +
+        '<path d="' + kn + '" fill="#EAF1F3" stroke="#A9BCC2" stroke-width="1.2"/>' + knorpelZellen(14, 31, x1 + 7, 44, x2 - 7, 132) +
+        "";
+      return loch(x1 - 80, "aLochL") + loch(x2 + 80, "aLochR") + '<defs><linearGradient id="aSeptF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="aSeptMask"><rect width="640" height="360" fill="#FFF"/><rect x="0" y="292" width="640" height="70" fill="url(#aSeptF)"/></mask></defs><g mask="url(#aSeptMask)">' + formRahmen("aKlipSeptum", um, innen) + "</g>" +
+        klein(x1 - 14, 112, "knorpel", null, "end") + klein(x2 + 14, Y + 40, o.gewebeWort) + klein(320, 316, "oberlippe", "#9A6B5B", "middle");
+    },
+    // Unterlippe im Längsschnitt: oben das Lippenrot, innen der Ringmuskel, rechts Schleimhaut, dahinter Zahn und Zahnfleisch
+    labret: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2, wd = o.wand || 480;
+      var um = "M" + x1 + " 360 L" + x1 + " 140 C" + x1 + " 96 " + (x1 + 10) + " 66 322 62 C" + (x2 + 14) + " 62 " + (x2 + 20) + " 92 " + (x2 + 12) + " 130 C" + (x2 + 4) + " 150 " + x2 + " 165 " + x2 + " " + Y + " L" + x2 + " 360 Z";
+      var defs = '<defs><linearGradient id="aLipFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF"/><stop offset="1" stop-color="#000"/></linearGradient>' +
+        '<mask id="aLipMask"><rect width="640" height="360" fill="#FFF"/><rect x="0" y="282" width="640" height="78" fill="url(#aLipFade)"/></mask>' +
+        '<clipPath id="aKlipLippe"><path d="' + um + '"/></clipPath></defs>';
+      var muskel = '<path d="M' + (x1 + 12) + " 118 C" + (x1 + 12) + " 104 " + (x2 - 6) + " 100 " + (x2 - 8) + " 120 L" + (x2 - 10) + " 360 L" + (x1 + 12) + ' 360 Z" fill="#C8665B" opacity=".85"/>' +
+        streuung(22, 41, x1 + 14, 112, x2 - 12, 300, function (x, y) { return '<path d="M' + (x - 9).toFixed(1) + " " + y.toFixed(1) + " q9 -3 18 0" + '" stroke="#E79A8E" stroke-width="1.1" fill="none" opacity=".8"/>'; });
+      var lippenrot = '<path d="M' + (x1 - 2) + " 128 C" + (x1 - 2) + " 92 " + (x1 + 10) + " 64 322 60 C" + (x2 + 16) + " 60 " + (x2 + 22) + ' 92 ' + (x2 + 14) + ' 128 Z" fill="#D9766D"/>' +
+        '<path d="M' + (x1 + 10) + " 84 C" + (x1 + 20) + " 70 " + (x2 - 10) + ' 68 ' + (x2 - 2) + ' 80" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".35" stroke-linecap="round"/>';
+      var schleim = '<path d="' + um + '" fill="none" stroke="#E8908A" stroke-width="14" clip-path="url(#aKlipLipR)"/>' +
+        streuung(6, 13, x2 - 14, 200, x2 - 6, 300, function (x, y) { return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="3.2" fill="#F6CFC6" stroke="#E7A79C" stroke-width=".7"/>'; });
+      var zahn = '<path d="M' + (wd + 6) + " 330 L" + (wd + 6) + " 150 C" + (wd + 6) + " 118 " + (wd + 30) + " 108 " + (wd + 44) + " 120 C" + (wd + 52) + " 140 " + (wd + 50) + " 230 " + (wd + 48) + ' 330 Z" fill="#FFFDF7" stroke="#B9AE98" stroke-width="2" filter="url(#aSchatten)"/>' +
+        '<path d="M' + (wd - 6) + " 360 L" + (wd - 6) + " 238 C" + (wd + 10) + " 222 " + (wd + 40) + " 222 " + (wd + 62) + ' 236 L640 250 L640 360 Z" fill="#E7A098" stroke="#C9786E" stroke-width="1.5"/>';
+      return defs + '<defs><clipPath id="aKlipLipR"><rect x="' + (x2 - 20) + '" y="128" width="80" height="240"/></clipPath></defs>' +
+        '<g mask="url(#aLipMask)">' + zahn + '<g filter="url(#aSchatten)"><path d="' + um + '" fill="url(#aHaut)"/></g><g clip-path="url(#aKlipLippe)">' + muskel + lippenrot + schleim + "</g>" +
+        '<path d="' + um + '" fill="none" stroke="' + F.hautRand + '" stroke-width="2"/></g>' +
+        klein(x1 - 14, 96, "lippenrot", "#B65A55", "end") + klein(x1 - 14, 250, "muskel", "#A84E44", "end") + klein(wd + 24, 316, o.wandWort || "zahnfleisch") + klein(wd + 60, 160, "zahn", "#8A8170");
+    },
+    // Zunge: dicker Muskelkörper mit sich kreuzenden Fasern, oben Papillen, unten glatte Haut mit Venen
+    zunge: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
+      var um = "M" + x1 + " 40 L" + x1 + " " + Y + " C" + x1 + " 250 " + (x1 + 20) + " 300 320 302 C" + (x2 - 20) + " 300 " + x2 + " 250 " + x2 + " " + Y + " L" + x2 + " 40 Z";
+      var innen = '<path d="' + um + '" fill="#DE8C84"/>' +
+        streuung(30, 51, x1 + 10, 46, x2 - 10, 290, function (x, y) { return '<path d="M' + (x - 10).toFixed(1) + " " + y.toFixed(1) + " l20 0" + '" stroke="#C86E66" stroke-width="1.2" opacity=".7"/>'; }) +
+        streuung(22, 57, x1 + 14, 46, x2 - 14, 270, function (x, y) { return '<path d="M' + x.toFixed(1) + " " + (y - 10).toFixed(1) + " l0 20" + '" stroke="#F0AAA2" stroke-width="1.1" opacity=".7"/>'; }) +
+        '<path d="' + um + '" fill="none" stroke="#F2B9B0" stroke-width="10" clip-path="url(#aKlipZL)"/>' +
+        '<path d="M' + (x1 + 9) + " 50 C" + (x1 + 13) + " 120 " + (x1 + 7) + " 200 " + (x1 + 16) + ' 268" stroke="#6E7FB8" stroke-width="3" fill="none" opacity=".65"/>';
+      var papillen = streuung(26, 61, x2 - 2, 46, x2 + 2, Y + 70, function (x, y) { return '<circle cx="' + (x2 + 1) + '" cy="' + y.toFixed(1) + '" r="3.3" fill="#E9A39A" stroke="#C97A70" stroke-width=".7"/>'; });
+      return '<defs><clipPath id="aKlipZL"><rect x="0" y="0" width="' + (x1 + 30) + '" height="360"/></clipPath></defs>' + formRahmen("aKlipZunge", um, innen) + '<g mask="url(#aFade)">' + papillen + "</g>" +
+        klein(x2 + 16, 96, o.gewebeWort) + klein(x2 + 18, Y + 92, "papillen", "#A84E44") + klein(x1 - 14, 270, "venen", "#5E6E9E", "end") + klein(320, 230, "muskel", "#FCE3DE", "middle");
+    },
+    // Rook: Knorpelfalte des Anthelix-Schenkels; Haut umschließt den gefalteten Knorpel
+    rook: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
+      var um = "M" + (x1 - 26) + " 40 C" + (x1 - 6) + " 80 " + x1 + " 130 " + x1 + " " + Y + " C" + x1 + " 240 " + (x1 + 6) + " 272 320 274 C" + (x2 - 6) + " 272 " + x2 + " 240 " + x2 + " " + Y + " C" + x2 + " 130 " + (x2 + 6) + " 80 " + (x2 + 26) + " 40 Z";
+      var falte = "M" + (x1 - 14) + " 40 C" + (x1 + 4) + " 86 " + (x1 + 10) + " 140 " + (x1 + 10) + " " + Y + " C" + (x1 + 10) + " 236 " + (x1 + 14) + " 260 320 260 C" + (x2 - 14) + " 260 " + (x2 - 10) + " 236 " + (x2 - 10) + " " + Y + " C" + (x2 - 10) + " 140 " + (x2 - 4) + " 86 " + (x2 + 14) + " 40";
+      var innen = '<path d="' + um + '" fill="#F7DCCB"/>' + '<path d="' + falte + '" fill="none" stroke="#A9BCC2" stroke-width="15" stroke-linecap="round"/>' +
+        '<path d="' + falte + '" fill="none" stroke="#EAF1F3" stroke-width="12" stroke-linecap="round"/>' +
+        streuung(30, 71, x1 + 4, 46, x2 - 4, 262, function (x, y) { return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r=".9" fill="#B9CBD1"/>'; }) +
+        '<path d="M' + (x1 + 22) + " 60 C" + (x1 + 24) + " 120 " + (x1 + 24) + " 180 320 236 C" + (x2 - 24) + " 180 " + (x2 - 24) + " 120 " + (x2 - 22) + ' 60" stroke="#EDC4B0" stroke-width="1.4" fill="none" stroke-dasharray="3 4"/>';
+      return formRahmen("aKlipRook", um, innen) + klein(x2 + 24, 96, o.gewebeWort) + klein(x1 - 30, 300, "haut", "#9A6B5B", "end");
+    },
+    // Christina (schematisch): Hautfalte mit dickem Fettpolster, rechts der Spalt
+    christina: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
+      var um = "M" + (x1 - 60) + " 40 C" + (x1 - 20) + " 60 " + x1 + " 110 " + x1 + " " + Y + " C" + x1 + " 236 " + (x1 + 10) + " 284 320 290 C" + (x2 - 8) + " 286 " + x2 + " 240 " + x2 + " " + Y + " C" + x2 + " 120 " + (x2 + 4) + " 70 " + (x2 + 10) + " 40 Z";
+      var inn = "M" + (x1 - 44) + " 40 C" + (x1 - 10) + " 64 " + (x1 + 8) + " 112 " + (x1 + 8) + " " + Y + " C" + (x1 + 8) + " 232 " + (x1 + 16) + " 274 320 280 C" + (x2 - 14) + " 276 " + (x2 - 8) + " 236 " + (x2 - 8) + " " + Y + " C" + (x2 - 8) + " 124 " + (x2 - 4) + " 74 " + x2 + " 40 Z";
+      var spalt = '<defs><radialGradient id="aSpalt" cx="35%" cy="50%" r="60%"><stop offset="0" stop-color="#6A3530" stop-opacity=".8"/><stop offset="1" stop-color="#D9A493" stop-opacity="0"/></radialGradient></defs>' +
+        '<ellipse cx="' + (x2 + 26) + '" cy="' + (Y + 20) + '" rx="34" ry="120" fill="url(#aSpalt)"/>';
+      var innen = '<path d="' + inn + '" fill="#F6DE9C"/>' + fettLappen(40, 81, x1 - 40, 44, x2, 286) + '<path d="' + inn + '" fill="none" stroke="#EBB9A2" stroke-width="2.4"/>';
+      return spalt + formRahmen("aKlipChristina", um, innen) + klein(x1 - 64, 120, "fettgewebe", "#A88533", "end") + klein(x2 + 14, 96, o.gewebeWort) + klein(x2 + 60, 316, "spalt", "#7A3F3A", "middle");
+    },
+    // Tragus: Knorpelplatte mit Knorpelhaut, beidseits dünne Haut, dahinter der Gehörgang
+    tragus: function (o) {
+      var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2, wd = o.wand || 470;
+      var um = "M" + (x1 - 14) + " 40 C" + (x1 - 12) + " 100 " + x1 + " 140 " + x1 + " " + Y + " C" + x1 + " 232 " + (x1 + 8) + " 272 322 276 C" + (x2 - 2) + " 272 " + (x2 + 2) + " 236 " + x2 + " " + Y + " C" + (x2 - 2) + " 130 " + (x2 + 6) + " 86 " + (x2 + 22) + " 40 Z";
+      var kn = "M" + (x1 - 2) + " 40 C" + x1 + " 100 " + (x1 + 10) + " 140 " + (x1 + 10) + " " + Y + " C" + (x1 + 10) + " 226 " + (x1 + 16) + " 258 322 262 C" + (x2 - 10) + " 258 " + (x2 - 8) + " 232 " + (x2 - 9) + " " + Y + " C" + (x2 - 10) + " 132 " + (x2 - 4) + " 90 " + (x2 + 10) + " 40 Z";
+      var kanalD = '<defs><radialGradient id="aGang" cx="45%" cy="50%" r="55%"><stop offset="0" stop-color="#2E1614" stop-opacity=".85"/><stop offset=".55" stop-color="#6A3A32" stop-opacity=".5"/><stop offset="1" stop-color="#C89C8C" stop-opacity="0"/></radialGradient></defs>' +
+        '<ellipse cx="' + (x2 + 70) + '" cy="' + (Y + 6) + '" rx="95" ry="70" fill="url(#aGang)"/>';
+      var innen = '<path d="' + kn + '" fill="#EAF1F3" stroke="#A9BCC2" stroke-width="1.4"/>' + knorpelZellen(40, 17, x1 + 8, 46, x2 - 8, 256) +
+        '<path d="' + kn + '" fill="none" stroke="#C7D5DA" stroke-width="5" opacity=".6"/>';
+      return kanalD + formRahmen("aKlipTragus", um, innen) +
+        (o.wand ? '<g filter="url(#aSchatten)"><path d="M' + wd + " 40 C" + (wd - 14) + " 120 " + (wd - 14) + " 240 " + wd + ' 330 L640 330 L640 40 Z" fill="url(#aHaut)" stroke="' + F.hautRand + '" stroke-width="2" opacity=".9"/></g>' + klein(wd + 24, 300, o.wandWort) : "") + klein(x1 - 26, 96, o.gewebeWort, null, "end") + klein(x1 - 26, 300, "haut", "#9A6B5B", "end") + klein(x2 + 84, Y + 40, "gehoergang", "#F3E3DA", "middle");
+    }
+  };
   function gewebe(o) {
+    if (o.form && FORMEN[o.form]) return FORMEN[o.form](o);
     var x1 = 320 - o.d / 2, x2 = 320 + o.d / 2, u = o.unten, rr = o.d / 2;
     var pfad = "M" + x1 + " 40 L" + x1 + " " + (u - rr) + " A" + rr + " " + rr + " 0 0 0 " + x2 + " " + (u - rr) + " L" + x2 + " 40 Z";
     var i1 = x1 + 9, i2 = x2 - 9, ir = rr - 9;
@@ -837,7 +1011,7 @@ window.KURS = window.KURS || { module: [] };
       '<ellipse cx="' + RK2[0] + '" cy="' + (RK2[1] + 2) + '" rx="5" ry="3" fill="#5F666D"/></g>';
   }
   var rookO = {
-    d: 52, unten: Y + 92, knorpel: true, gewebeWort: "knorpelRook", links: "obenEinstich", rechts: "unten",
+    d: 52, unten: Y + 92, knorpel: true, gewebeWort: "knorpelRook", form: "rook", links: "obenEinstich", rechts: "unten",
     werkzeug: "rohr", rohrBleibt: true, gauge: "kan18", schmuck: "barbell", schmuckWort: "banane", ueberVorn: 22,
     vorn: "",
     texte: {
@@ -910,7 +1084,7 @@ window.KURS = window.KURS || { module: [] };
       '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="#FFFFFF" fill-opacity=".15" stroke="#6F7984" stroke-width="7"/><circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="none" stroke="url(#aStahl)" stroke-width="4.5"/></g>';
   }
   var nostrilO = {
-    d: 40, unten: Y + 80, knorpel: false, gewebeWort: "nasenfluegel", links: "aussenSichtbar", rechts: "nasenloch",
+    d: 40, unten: Y + 80, knorpel: false, gewebeWort: "nasenfluegel", form: "nostril", links: "aussenSichtbar", rechts: "nasenloch",
     werkzeug: "snaptile", werkzeugWort: "snaptile", gauge: "kan18", schmuck: "labret", ueberVorn: 24, vorn: "",
     texte: {
       lage: { de: "Ansicht von vorn: Die Stelle am Nasenflügel anzeichnen. Der Kunde schaut im Spiegel, ob Höhe und Seite passen.",
@@ -957,7 +1131,7 @@ window.KURS = window.KURS || { module: [] };
   // Septum: Septumzange gerade in den Sweet Spot, 18G von rechts nach links, Hufeisen mit einer Kugel schon drauf
   var SP = [320, 249];
   var septumO = {
-    d: 30, unten: Y + 44, knorpel: false, gewebeWort: "septumSweetSpot", links: "einstichseite", rechts: "austrittsseite",
+    d: 30, unten: Y + 44, knorpel: false, gewebeWort: "septumSweetSpot", form: "septum", links: "einstichseite", rechts: "austrittsseite",
     werkzeug: "zange", werkzeugWort: "septumzange", gauge: "kan18", schmuck: "hufeisen", schmuckWort: "hufeisen", ringR: 50, ueberVorn: 20, vorn: "",
     texte: {
       lage: { de: "Ansicht von vorn: Den Sweet Spot ertasten und anzeichnen, die dünne Stelle zwischen dem Knorpel der Nasenscheidewand und der Nasenspitze. Dort sitzt das Septum. Mit dem Kunden im Spiegel abstimmen, ob es passt.",
@@ -1014,7 +1188,7 @@ window.KURS = window.KURS || { module: [] };
   }
   function bildMund(inhalt) { return '<svg viewBox="0 0 ' + W + " " + H + '" role="img">' + DEFS + buehne() + etikett(530, "ansichtVorn", 170) + mund() + inhalt + "</svg>"; }
   var labretO = {
-    d: 64, unten: Y + 110, knorpel: false, gewebeWort: "unterlippe", links: "aussenSichtbar", rechts: "innenMund",
+    d: 64, unten: Y + 110, knorpel: false, gewebeWort: "unterlippe", form: "labret", links: "aussenSichtbar", rechts: "innenMund",
     werkzeug: "snaptile", werkzeugWort: "snaptile", gauge: "kan18", schmuck: "labret", ueberVorn: 36, wand: 480, wandWort: "zahnfleisch", vorn: "",
     texte: {
       lage: { de: "Ansicht von vorn: Die Stelle mittig unter der Unterlippe anzeichnen, mit mehr als 3 mm Abstand zum Lippenrot. Der Kunde schaut im Spiegel.",
@@ -1082,7 +1256,7 @@ window.KURS = window.KURS || { module: [] };
     return '<svg viewBox="0 0 ' + W + " " + H + '" role="img">' + DEFS + buehne() + etikett(530, unten ? "unterseite" : "ansichtVorn", 170) + (unten ? zungeUnten() : zungeVorn()) + inhalt + "</svg>";
   }
   var zungeO = {
-    d: 100, unten: Y + 120, knorpel: false, gewebeWort: "zunge", links: "untenEinstich", rechts: "obenPunkt",
+    d: 100, unten: Y + 120, knorpel: false, gewebeWort: "zunge", form: "zunge", links: "untenEinstich", rechts: "obenPunkt",
     werkzeug: "snaptile", werkzeugWort: "snaptile", gauge: "kan16", schmuck: "barbell", schmuckWort: "barbellMin19", kugelWort: "kugelObenAuf",
     ueberVorn: 22, vonEintritt: true, vorn: "",
     texte: {
@@ -1158,7 +1332,7 @@ window.KURS = window.KURS || { module: [] };
       '<text x="380" y="' + ((BN1[1] + BN2[1]) / 2 + 4) + '" class="a-klein" fill="#5A4632">1 cm</text>';
   }
   var nabelO = {
-    d: 60, unten: Y + 100, knorpel: false, gewebeWort: "nabelrand", links: "obenEinstich", rechts: "untenNabel",
+    d: 60, unten: Y + 100, knorpel: false, gewebeWort: "nabelrand", form: "bauchnabel", links: "obenEinstich", rechts: "untenNabel",
     werkzeug: "gaze", werkzeugWort: "gazeklemme", gauge: "kan16", schmuck: "barbell", schmuckWort: "banane", ueberVorn: 22, vorn: "",
     texte: {
       lage: { de: "", en: "", es: "" }, halt: { de: "", en: "", es: "" },
@@ -1224,7 +1398,7 @@ window.KURS = window.KURS || { module: [] };
       '<rect x="' + x1 + '" y="' + y1 + '" width="' + w + '" height="' + h + '" rx="16" fill="none" stroke="#6F7984" stroke-width="7"/><rect x="' + x1 + '" y="' + y1 + '" width="' + w + '" height="' + h + '" rx="16" fill="none" stroke="url(#aStahl)" stroke-width="4.5"/></g>';
   }
   var brustO = {
-    d: 44, unten: Y + 70, knorpel: false, gewebeWort: "brustwarze", links: "einstichseite", rechts: "austrittsseite",
+    d: 44, unten: Y + 70, knorpel: false, gewebeWort: "brustwarze", form: "brustwarze", links: "einstichseite", rechts: "austrittsseite",
     werkzeug: "gaze", werkzeugWort: "gazeklemme", gauge: "kan16", schmuck: "barbell", schmuckWort: "barbell", ueberVorn: 22, vorn: "",
     texte: {
       lage: { de: "", en: "", es: "" }, halt: { de: "", en: "", es: "" },
@@ -1290,7 +1464,7 @@ window.KURS = window.KURS || { module: [] };
       '<text x="' + (p1[0] + 60) + '" y="' + ((p1[1] + p2[1]) / 2 + 4) + '" class="a-klein" fill="#5A4632">1 cm</text>';
   }
   var christinaO = {
-    d: 60, unten: Y + 100, knorpel: false, gewebeWort: "gewebeSchema", links: "obenEinstich", rechts: "untenSpalt",
+    d: 60, unten: Y + 100, knorpel: false, gewebeWort: "gewebeSchema", form: "christina", links: "obenEinstich", rechts: "untenSpalt",
     werkzeug: "gaze", werkzeugWort: "gazeklemme", gauge: "kan16oder18", schmuck: "barbell", schmuckWort: "banane", ueberVorn: 22, vorn: "",
     texte: {
       lage: { de: "", en: "", es: "" }, halt: { de: "", en: "", es: "" },
@@ -1367,7 +1541,7 @@ window.KURS = window.KURS || { module: [] };
     return '<g transform="translate(' + (TP[0] - 7) + " " + TP[1] + ') rotate(32) scale(.46 .62) translate(-390 -180)">' + inner + "</g>";
   }
   var tragusO = {
-    d: 56, unten: Y + 96, knorpel: true, gewebeWort: "knorpelTragus", links: "vorneTragus", rechts: "gehoergang",
+    d: 56, unten: Y + 96, knorpel: true, gewebeWort: "knorpelTragus", form: "tragus", links: "vorneTragus", rechts: "gehoergang",
     werkzeug: "snaptile", werkzeugWort: "snaptile", gauge: "kan16", schmuck: "labret", ueberVorn: 26,
     vorn: vornOhr([TP], hinweis(150, 290, TP[0] - 2, TP[1] + 4, "tragusStelle", 200)),
     texte: {
