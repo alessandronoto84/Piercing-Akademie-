@@ -25,14 +25,14 @@ KURS.module.push({
       inhalt: [
         { typ: "tabelle", kopf: ["Producto de cuidado", "Uso"], zeilen: [
           ["Prontolind (polihexanida)", "Adecuado para todos los piercings, también para cartílago"],
-          ["Octenisept (octenidina)", "No aplicar en cartílago: en estudios de laboratorio, la octenidina daña las células del cartílago"],
+          ["Octenisept (octenidina)", "No aplicar en cartílago: puede dañar las células del cartílago"],
           ["Solución salina simple", "Adecuada para todos los piercings"],
           ["Chlorhexamed (clorhexidina)", "Para la zona de la boca; solo unos pocos días hasta unas 2 semanas, un uso más prolongado puede manchar los dientes y la lengua"]
         ] },
         { typ: "praxis", text: "Antes de recomendar algo, pregunta siempre dónde está el piercing. En el cartílago, la solución salina y Prontolind son la opción correcta; Octenisept, nunca." }
       ],
       fragen: [
-        ["¿Qué principio activo de Octenisept daña las células del cartílago en estudios de laboratorio?", ["La octenidina", "El cloruro de sodio", "La polihexanida", "La clorhexidina"], "No aplicar en cartílago.", "S. 48"],
+        ["¿Qué producto de cuidado no recomiendas nunca para un piercing de cartílago?", ["Octenisept", "Prontolind", "Solución salina", "Ninguno, todos están permitidos en el cartílago"], "Octenisept puede dañar las células del cartílago. En el cartílago usas solución salina o Prontolind.", "S. 48"],
         ["¿Qué producto de cuidado recomiendas para la zona de la boca?", ["Chlorhexamed", "Octenisept", "Aceite de árbol de té puro", "Gel Tyrosur"], "Chlorhexamed es un enjuague bucal con clorhexidina y está pensado para la mucosa oral.", "S. 48"],
         ["Caso: un cliente con un piercing conch recién hecho pregunta por Prontolind. ¿Qué le respondes?", ["Sí, Prontolind también puede usarse en el cartílago", "No, en el cartílago solo Octenisept", "No, en el cartílago ningún producto de cuidado", "Solo diluido con agua del grifo"], "Prontolind (polihexanida) está permitido en el cartílago; Octenisept, no.", "S. 48"]
       ]
@@ -47,7 +47,7 @@ KURS.module.push({
         ] },
         { typ: "diagramm", titel: "Comparación de tiempos de cicatrización", einheit: "Meses, valores orientativos con cicatrización sin complicaciones", max: 12, schritt: 1,
           alt: "Gráfico de barras de los tiempos de cicatrización en meses: lengua, frenillo labial y ceja aprox. 1, labret 1 a 2, lobe aprox. 2, genital 2 a 3, cartílago al menos 3, ombligo 4 a 6, pezón 3 a 12 meses.",
-          text: "Oscuro: valor orientativo o límite inferior; claro: rango. Según el libro del curso, la lengua, el frenillo labial y la ceja cicatrizan más rápido; el cartílago, el ombligo y el pezón son los que más tardan.",
+          text: "Oscuro: valor orientativo o límite inferior; claro: rango. La lengua, el frenillo labial y la ceja cicatrizan más rápido; el cartílago, el ombligo y el pezón son los que más tardan.",
           zeilen: [["Lengua", 1, null, false, "aprox. 1"], ["Frenillo labial", 1, null, false, "aprox. 1"], ["Ceja", 1, null, false, "aprox. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "aprox. 2"], ["Genital", 2, 3, false, "2–3"], ["Cartílago", 3, null, true, "al menos 3"], ["Ombligo", 4, 6, false, "4–6"], ["Pezón", 3, 12, false, "3–12"]] },
         { typ: "ergaenzung", text: "Otras fuentes indican a veces tiempos bastante más largos, por ejemplo cartílago 3 a 12 meses, ombligo 6 a 12 meses, ceja 6 a 8 semanas. Es mejor informar a tus clientes con prudencia: mejor esperar demasiado que cambiar demasiado pronto." },
         { typ: "achtung", text: "La joya solo puede cambiarse cuando el piercing haya cicatrizado por completo; de lo contrario, existe riesgo de complicaciones como una infección. Las excepciones son acortar la joya inicial (por ejemplo, en la lengua) y un cambio por complicaciones: solo lo hace el piercer, en condiciones estériles y con material apto como joya inicial." }
@@ -64,13 +64,13 @@ KURS.module.push({
       seite: "S. 50",
       inhalt: [
         { typ: "tabelle", kopf: ["Trastorno", "Qué hacer"], zeilen: [
-          ["Falta de epitelización", "Acudir a un médico pasados entre 10 y 14 días. En la epitelización, las células epiteliales migran desde el borde de la herida y la cubren; debajo, el tejido de granulación madura hasta convertirse en tejido cicatricial firme. La herida se hace más pequeña."],
-          ["Sangrado posterior", "Si el sangrado no para, acudir a un médico. Posibles causas según el libro del curso: diabetes, debilidad del tejido conjuntivo, trastorno de la coagulación (hemofilia); además, medicamentos anticoagulantes."]
+          ["Falta de epitelización", "Epitelización significa: desde el borde de la herida crece piel nueva sobre ella y la herida se hace más pequeña. Si no ocurre, acudir a un médico pasados entre 10 y 14 días."],
+          ["Sangrado posterior", "Si el sangrado no para, acudir a un médico. Posibles causas: diabetes, debilidad del tejido conjuntivo, un trastorno de la coagulación (hemofilia) o medicamentos anticoagulantes."]
         ] }
       ],
       fragen: [
         ["¿Qué puede causar un sangrado posterior persistente?", ["Diabetes, debilidad del tejido conjuntivo o un trastorno de la coagulación", "Una alergia al níquel o de contacto", "El cuidado diario con solución salina", "Demasiada longitud extra en la joya inicial"], "En ese caso, acudir a un médico.", "S. 50"],
-        ["¿Qué ocurre en la epitelización?", ["Las células migran desde el borde de la herida y la herida se hace más pequeña", "El tejido de granulación prolifera fuera del canal", "El cartílago se regenera", "Comienza la fase inflamatoria"], "Fase de regeneración.", "S. 50"]
+        ["¿Qué ocurre en la epitelización?", ["Desde el borde de la herida crece piel nueva y la herida se hace más pequeña", "El tejido de granulación prolifera fuera del canal", "El cartílago se regenera", "Comienza la fase inflamatoria"], "Si no ocurre en 10 a 14 días, envías al cliente al médico.", "S. 50"]
       ]
     },
     {
@@ -78,11 +78,11 @@ KURS.module.push({
       seite: "S. 50",
       inhalt: [
         { typ: "text", text: "Si un piercing se inflama y supura, hay que actuar. Normalmente han entrado en la herida gérmenes o sustancias extrañas, por ejemplo del pelo." },
-        { typ: "foto", id: "frei-staph", text: "Staphylococcus aureus (aquí la cepa resistente MRSA) al microscopio electrónico de barrido, un causante frecuente de infecciones de la piel y de heridas." },
+        { typ: "foto", id: "frei-staph", text: "Staphylococcus aureus, muy ampliado: un causante frecuente de infecciones de la piel y de heridas." },
         { typ: "liste", punkte: [
           "El pus debe poder drenar; de lo contrario, existe riesgo de septicemia.",
           "Limpiar a diario.",
-          "Según el libro del curso, la manzanilla, el aceite de árbol de té o la miel de manuka pueden ayudar (el aceite de árbol de té, solo diluido: puede provocar alergias de contacto).",
+          "Los remedios caseros como la manzanilla, el aceite de árbol de té o la miel de manuka no están demostrados con seguridad. El aceite de árbol de té, solo diluido: puede provocar alergias de contacto.",
           "La pomada «Tyrosur» de la farmacia puede ayudar mucho; recomiéndale al cliente que la compre. Si en unos días no mejora, envíalo al médico."
         ] },
         { typ: "ergaenzung", text: "Si hay fiebre, enrojecimiento que se extiende o dolor intenso o creciente, envía al cliente de inmediato al médico." },
@@ -91,8 +91,8 @@ KURS.module.push({
       fragen: [
         ["¿Cuál suele ser la causa de una inflamación?", ["Gérmenes o sustancias extrañas en la herida", "Demasiada longitud extra", "La solución salina", "Una joya inicial de PTFE"], "Por ejemplo, del pelo.", "S. 50"],
         ["¿Qué riesgo hay si el pus no puede drenar?", ["Una septicemia", "Una alergia al níquel", "Hipergranulación", "Una cicatrización más rápida"], "El pus debe poder drenar.", "S. 50"],
-        ["¿Qué pomada de farmacia menciona el libro del curso?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Recomiéndale al cliente que la compre; si no mejora, al médico.", "S. 50"],
-        ["¿Qué remedios caseros menciona el libro del curso para inflamaciones leves?", ["Manzanilla, aceite de árbol de té diluido o miel de manuka", "Pasta de dientes y zumo de limón", "Aceite de árbol de té sin diluir y alcohol", "Lavavajillas y agua caliente"], "Remedios caseros según el libro del curso, sin pruebas independientes. Lo importante es limpiar a diario. Si hay fiebre o enrojecimiento que se extiende, el cliente va al médico.", "S. 50"],
+        ["¿Qué pomada de farmacia recomiendas ante una inflamación leve?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Recomiéndale al cliente que la compre; si no mejora, al médico.", "S. 50"],
+        ["¿Qué se puede decir de remedios caseros como la manzanilla, el aceite de árbol de té o la miel de manuka?", ["Su efecto no está demostrado con seguridad; lo importante es limpiar a diario", "Funcionan mejor que cualquier producto de farmacia", "El aceite de árbol de té funciona mejor sin diluir", "Si hay fiebre, sustituyen la visita al médico"], "El aceite de árbol de té, solo diluido: puede provocar alergias de contacto. Si hay fiebre o enrojecimiento que se extiende, el cliente va al médico.", "S. 50"],
         ["Caso: un cliente llama; el piercing está muy enrojecido y tiene fiebre. ¿Qué haces?", ["Lo envío de inmediato al médico", "Le recomiendo aceite de árbol de té y esperar 3 días", "Cambio la joya por una de PTFE", "Le recomiendo Tyrosur y reposo"], "La fiebre indica que la inflamación se está extendiendo por el cuerpo. Esto debe ponerse de inmediato en manos de un médico, no tratarse con el botiquín de casa.", "Ergänzung"]
       ]
     },
@@ -108,11 +108,9 @@ KURS.module.push({
           "El lóbulo suele quedar respetado porque no contiene cartílago. Esto distingue la pericondritis de una simple inflamación de la piel.",
           "Más tarde pueden aparecer fiebre, pus o una acumulación de pus bajo el pericondrio."
         ] },
-        { typ: "achtung", text: "Ante la sospecha, envía al cliente de inmediato al médico, preferiblemente al otorrinolaringólogo. La pericondritis requiere por lo general un antibiótico que también actúe contra Pseudomonas. El médico decide si se retira la joya. Sin tratamiento, puede quedar una deformación permanente, la llamada oreja en coliflor." },
-        { typ: "liste", titel: "Contexto", punkte: [
-          "El patógeno más frecuente es la bacteria Pseudomonas aeruginosa. Vive en entornos húmedos, por ejemplo en tuberías de agua, lavabos y duchas.",
-          "Los casos son más frecuentes en los meses cálidos.",
-          "En Inglaterra, en 2023 se atribuyó un brote tras piercings en la oreja a agua contaminada (lavabos, calentador de agua instantáneo) en un estudio; en 2016, un espray de cuidado contaminado provocó más de 100 casos sospechosos en todo el país.",
+        { typ: "achtung", text: "Ante la sospecha, envía al cliente de inmediato al médico, preferiblemente al otorrinolaringólogo. La pericondritis requiere por lo general un antibiótico recetado por el médico. El médico decide si se retira la joya. Sin tratamiento, puede quedar una deformación permanente, la llamada oreja en coliflor." },
+        { typ: "liste", titel: "Causa y prevención", punkte: [
+          "El patógeno más frecuente es la bacteria Pseudomonas. Vive en entornos húmedos, por ejemplo en tuberías de agua, lavabos y duchas.",
           "Prevención: trabajar de forma estéril, recomendar solución salina estéril en lugar de agua del grifo para el cuidado, nada de octenidina en el cartílago, evitar presión y roce sobre el piercing recién hecho (por ejemplo, no dormir sobre él)."
         ] },
         { typ: "ergaenzung", text: "Fuente: literatura médica especializada sobre inflamaciones del cartílago tras piercings en la oreja." }
@@ -120,7 +118,6 @@ KURS.module.push({
       fragen: [
         ["¿Qué es la pericondritis?", ["Una inflamación del pericondrio, normalmente en el pabellón auricular", "Una alergia al níquel en el cartílago", "Hipergranulación en un piercing de cartílago", "Una inflamación del lóbulo de la oreja"], "La complicación más peligrosa de los piercings de cartílago.", "Ergänzung"],
         ["¿Qué parte de la oreja suele quedar respetada en una pericondritis?", ["El lóbulo, porque no contiene cartílago", "El helix, porque está bien irrigado", "El tragus, porque está delante del conducto auditivo", "El conch, porque está protegido en el centro"], "Signo típico para reconocerla.", "Ergänzung"],
-        ["¿Qué patógeno causa con más frecuencia una pericondritis tras un piercing en la oreja?", ["Pseudomonas aeruginosa", "Staphylococcus epidermidis de la flora cutánea", "Candida albicans", "Virus del herpes"], "Vive en entornos húmedos.", "Ergänzung"],
         ["¿Qué haces ante la sospecha de una pericondritis?", ["Enviar al cliente de inmediato al médico", "Tratarla con Tyrosur y esperar una semana", "Quitar la joya tú mismo", "Recomendar frío y solución salina"], "Preferiblemente al otorrinolaringólogo.", "Ergänzung"],
         ["¿Qué riesgo hay si una pericondritis no se trata?", ["Una deformación permanente (oreja en coliflor)", "Solo una cicatriz en el canal de la perforación", "Que la joya sea expulsada", "Una alergia al níquel"], "El cartílago puede destruirse.", "Ergänzung"],
         ["¿Por qué recomiendas solución salina estéril en lugar de agua del grifo para el cuidado?", ["Porque Pseudomonas vive en entornos húmedos como las tuberías", "Porque el agua del grifo tiene demasiada cal", "Porque la solución salina regenera el cartílago", "Porque el agua del grifo decolora la joya"], "Prevención de la pericondritis.", "Ergänzung"]
@@ -130,10 +127,10 @@ KURS.module.push({
       titel: "Hipergranulación («carne salvaje»)",
       seite: "S. 51",
       inhalt: [
-        { typ: "text", text: "La hipergranulación («carne salvaje») se produce por una irritación continua de la herida, por ejemplo por presión, roce o movimiento de la joya: el tejido de granulación crece más allá del borde de la herida y forma una masa roja con aspecto de carne, de modo que la herida ya no puede cerrarse con piel. (El libro del curso habla de una irritación del tejido subcutáneo.)" },
+        { typ: "text", text: "La hipergranulación («carne salvaje») se produce por una irritación continua de la herida, por ejemplo por presión, roce o movimiento de la joya: el tejido de granulación crece más allá del borde de la herida y forma una masa roja con aspecto de carne, de modo que la herida ya no puede cerrarse con piel." },
         { typ: "schritte", titel: "Cómo puedes proceder", punkte: [
           "No hacer nada: puede desaparecer por sí sola; normalmente el cuerpo la elimina.",
-          "Deshidratarla: la solución salina, la infusión de manzanilla, el agua oxigenada, el aceite de árbol de té o el aceite de eucalipto ayudan a hacerla retroceder (según el libro del curso; el agua oxigenada también daña el tejido sano y hoy apenas se recomienda para heridas).",
+          "Deshidratarla: la solución salina, la infusión de manzanilla, el aceite de árbol de té o el aceite de eucalipto ayudan a hacerla retroceder. Nada de agua oxigenada: también daña el tejido sano.",
           "Disco para hipergranulación: un disco de plástico que se coloca sobre la joya.",
           "Cambiar la forma o el material de la joya, por ejemplo sustituir un labret de titanio por un barbell de PTFE. Solo lo hace el piercer, en condiciones estériles y con material de joya inicial.",
           "Si nada de esto ayuda: el cliente acude a un médico o dermatólogo, que extirpa la hipergranulación quirúrgicamente."

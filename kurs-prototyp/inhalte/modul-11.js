@@ -15,13 +15,13 @@ KURS.module.push({
         { typ: "text", text: "In Deutschland gibt es für Piercer keine geregelte Ausbildung und kein offiziell anerkanntes Gütesiegel. Ob und unter welchen Auflagen du Piercings anbieten darfst, entscheiden die Behörden vor Ort. Dieser Kurs zeigt dir, worauf es ankommt; die Klärung vor Ort ersetzt er nicht." },
         { typ: "schritte", punkte: [
           "Gewerbe beim zuständigen Gewerbeamt anmelden.",
-          "Das örtliche Gesundheitsamt kontaktieren: Anforderungen an Räume und Hygiene erfragen und nach dem Rahmenhygieneplan für Piercingstudios fragen (Kursbuch S. 36).",
+          "Das örtliche Gesundheitsamt kontaktieren: Anforderungen an Räume und Hygiene erfragen und nach dem Rahmenhygieneplan für Piercingstudios fragen.",
           "In Niedersachsen gilt für Piercing eine eigene Hygieneverordnung; das Gesundheitsamt überwacht die Studios auf dieser Grundlage. Lies die aktuelle Fassung und lass dir die Anforderungen bestätigen."
         ] }
       ],
       fragen: [
         ["Wo meldest du dein Gewerbe an?", ["Beim zuständigen Gewerbeamt", "Beim Gesundheitsamt", "Bei der Handwerkskammer", "Beim Finanzamt"], "Erster Schritt vor dem Start.", "Entwurf"],
-        ["Wen fragst du nach dem Rahmenhygieneplan für dein Studio?", ["Das örtliche Gesundheitsamt", "Das Gewerbeamt", "Die Berufsgenossenschaft", "Die IHK"], "Empfehlung des Kursbuchs.", "S. 36"],
+        ["Wen fragst du nach dem Rahmenhygieneplan für dein Studio?", ["Das örtliche Gesundheitsamt", "Das Gewerbeamt", "Die Berufsgenossenschaft", "Die IHK"], "Das Gesundheitsamt kennt die Anforderungen vor Ort.", "S. 36"],
         ["Gibt es in Deutschland eine staatlich geregelte Piercer-Ausbildung?", ["Nein", "Ja, als dreijährige Ausbildung", "Ja, über die Handwerkskammer", "Nur in Niedersachsen"], "Das Zertifikat der Akademie ist ein Teilnahme- und Trainingsnachweis.", "Entwurf"],
         ["Wer überwacht Piercingstudios in Niedersachsen auf Grundlage der Hygieneverordnung?", ["Das Gesundheitsamt", "Das Gewerbeamt", "Die Berufsgenossenschaft", "Die Handwerkskammer"], "Die Hygieneverordnung wird vom Gesundheitsamt überwacht. Das Gewerbeamt ist nur für die Anmeldung zuständig.", "Entwurf"]
       ]
@@ -41,8 +41,10 @@ KURS.module.push({
         { typ: "praxis", text: "Plane Wege: Vom Aufbereitungsplatz (unrein) zum Sterilgutlager (rein) sollen sich saubere und benutzte Instrumente nicht kreuzen." }
       ],
       fragen: [
-        ["Wie wird der Arbeitsplatz vom Wartebereich getrennt?", ["Baulich oder mindestens durch eine Trennwand", "Durch einen Vorhang", "Durch eine Markierung am Boden", "Durch einen Paravent mit Stoffbespannung"], "Laut Merkblättern und Kursbuch.", "S. 26"],
-        ["Was gehört an den Handwaschplatz?", ["Spender für Desinfektion, Waschlotion und Einmalhandtücher", "Ein Stück Seife und ein Stoffhandtuch", "Nur ein Desinfektionsspender", "Eine Nagelbürste und ein Handtuch"], "Ohne Handkontakt bedienbar.", "S. 25"]
+        ["Wie wird der Arbeitsplatz vom Wartebereich getrennt?", ["Baulich oder mindestens durch eine Trennwand", "Durch einen Vorhang", "Durch eine Markierung am Boden", "Durch einen Paravent mit Stoffbespannung"], "Laut den Merkblättern der Gesundheitsämter.", "S. 26"],
+        ["Was gehört an den Handwaschplatz?", ["Spender für Desinfektion, Waschlotion und Einmalhandtücher", "Ein Stück Seife und ein Stoffhandtuch", "Nur ein Desinfektionsspender", "Eine Nagelbürste und ein Handtuch"], "Ohne Handkontakt bedienbar.", "S. 25"],
+        ["Welche Oberfläche brauchen Liege und Möbel?", ["Glatt und abwaschbar", "Weich gepolstert mit Stoffbezug", "Unbehandeltes Holz", "Egal, solange sie sauber aussehen"], "Nur so lassen sie sich gründlich reinigen.", "S. 25–26, 38"],
+        ["Warum planst du die Wege zwischen Aufbereitungsplatz und Sterilgutlager?", ["Damit sich saubere und benutzte Instrumente nicht kreuzen", "Damit der Kunde bei der Aufbereitung zusehen kann", "Damit der Autoklav nah am Wartebereich steht", "Damit du schneller am Empfang bist"], "Unrein und rein bleiben getrennt.", "S. 25–26, 38"]
       ]
     },
     {
@@ -51,7 +53,7 @@ KURS.module.push({
       entwurf: true,
       inhalt: [
         { typ: "liste", titel: "Das führst du schriftlich", punkte: [
-          "Rahmenhygieneplan mit Reinigungs- und Desinfektionsplan (Beispiele im Kursbuch S. 37–39, mit dem Gesundheitsamt abstimmen)",
+          "Rahmenhygieneplan mit Reinigungs- und Desinfektionsplan (mit dem Gesundheitsamt abstimmen)",
           "Sterilgut: jede Charge mit Sterilisierdatum und Chargennummer",
           "Prüfprotokolle des Autoklaven: tägliche Tests, halbjährliche Sporenproben, jährliche Geräteprüfung",
           "Einverständniserklärungen jedes Kunden, sicher aufbewahrt",
@@ -78,7 +80,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Was solltest du vor dem ersten Kunden klären?", ["Eine Betriebs- bzw. Berufshaftpflicht", "Eine Rechtsschutzversicherung genügt", "Eine Hausratversicherung", "Nichts, die Einverständniserklärung reicht"], "Lass dich beraten.", "Entwurf"],
-        ["Was gehört in die Preiskalkulation?", ["Material, Arbeitszeit mit Beratung und Aufbereitung, laufende Kosten", "Nur Schmuck und Kanüle, der Rest ist Gewinn", "Nur die reine Arbeitszeit am Kunden", "Nur Miete und Versicherung des Studios"], "Nur so deckt dein Preis auch Beratung, Aufbereitung und laufende Kosten.", "Entwurf"]
+        ["Was gehört in die Preiskalkulation?", ["Material, Arbeitszeit mit Beratung und Aufbereitung, laufende Kosten", "Nur Schmuck und Kanüle, der Rest ist Gewinn", "Nur die reine Arbeitszeit am Kunden", "Nur Miete und Versicherung des Studios"], "Nur so deckt dein Preis auch Beratung, Aufbereitung und laufende Kosten.", "Entwurf"],
+        ["Fall: Du kalkulierst den Preis für ein Helix-Piercing und rechnest nur Schmuck und Kanüle. Was fehlt?", ["Einmalmaterial, Pflegemittel, deine Arbeitszeit und die laufenden Kosten", "Nichts, Schmuck und Kanüle decken den Preis", "Nur die Miete", "Nur die Zeit für den Stich selbst"], "Raum, Geräte, Prüfungen und Versicherung gehören auch in den Preis.", "Entwurf"]
       ]
     },
     {
@@ -86,7 +89,7 @@ KURS.module.push({
       seite: "S. 34, 56",
       inhalt: [
         { typ: "liste", punkte: [
-          "Ersteinsätze nur aus G23-Titan oder PTFE, mit Materialnachweis des Herstellers. Nach EU-Recht darf Schmuck für frische Piercings höchstens 0,2 µg Nickel pro cm² und Woche abgeben.",
+          "Ersteinsätze nur aus G23-Titan oder PTFE, mit Materialnachweis des Herstellers. Der Schmuck muss die EU-Grenzwerte für Nickel einhalten.",
           "Desinfektionsmittel aus der VAH-Liste mit nachgewiesener Wirksamkeit.",
           "Kanülen, Klemmen und Verbrauchsmaterial aus dem Fachhandel für medizinischen bzw. Studiobedarf."
         ] },
@@ -94,7 +97,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Welche Ersteinsätze kaufst du ein?", ["G23-Titan oder PTFE mit Materialnachweis", "316L, weil er günstiger ist", "Zirkon-Gold-Titan", "303er Stahl"], "Siehe Modul 6.", "S. 56"],
-        ["Welche Desinfektionsmittel kaufst du?", ["Produkte aus der VAH-Liste mit nachgewiesener Wirksamkeit", "Produkte mit möglichst hohem Alkoholgehalt", "Haushaltsreiniger mit Chlor", "Beliebige Mittel aus dem Drogeriemarkt"], "Siehe Modul 5.", "S. 34"]
+        ["Welche Desinfektionsmittel kaufst du?", ["Produkte aus der VAH-Liste mit nachgewiesener Wirksamkeit", "Produkte mit möglichst hohem Alkoholgehalt", "Haushaltsreiniger mit Chlor", "Beliebige Mittel aus dem Drogeriemarkt"], "Siehe Modul 5.", "S. 34"],
+        ["Wo kaufst du Kanülen, Klemmen und Verbrauchsmaterial?", ["Im Fachhandel für medizinischen bzw. Studiobedarf", "Im Baumarkt", "Auf einem beliebigen Online-Marktplatz ohne Nachweise", "Im Drogeriemarkt"], "Dort bekommst du die nötigen Nachweise, zum Beispiel die sterile Einzelverpackung der Kanülen.", "S. 34, 56"]
       ]
     },
     {
@@ -113,7 +117,8 @@ KURS.module.push({
         ["Was tust du mit einem Piercing, das du nicht sicher beherrschst?", ["Ich lehne es ab", "Ich steche es mit Nadelauffangrohr", "Ich steche es nach einem Video", "Ich steche es freihand"], "Sicherheit des Kunden geht vor.", "S. 91–93"],
         ["Was machst du mit Piercings, die mit „Nicht durchführen“ markiert sind?", ["Ich steche sie nie", "Ich steche sie nur bei Stammkunden", "Ich steche sie mit Betäubung", "Ich steche sie nach schriftlicher Einwilligung"], "Gefahr einer ernsthaften Schädigung.", "S. 103–110"],
         ["Ersetzt das Zertifikat der Akademie eine behördliche Erlaubnis?", ["Nein, es ist ein Teilnahme- und Trainingsnachweis", "Ja, in Niedersachsen", "Ja, zusammen mit der Gewerbeanmeldung", "Ja, es ist staatlich anerkannt"], "Gewerbeamt und Gesundheitsamt entscheiden.", "Akademie"],
-        ["Wann veröffentlichst du Fotos von Kundenpiercings?", ["Erst nach schriftlicher Einwilligung", "Sofort, wenn das Gesicht nicht zu sehen ist", "Nach mündlicher Zustimmung", "Nach Ablauf der Widerrufsfrist"], "Siehe Modul 2.", "S. 1"]
+        ["Wann veröffentlichst du Fotos von Kundenpiercings?", ["Erst nach schriftlicher Einwilligung", "Sofort, wenn das Gesicht nicht zu sehen ist", "Nach mündlicher Zustimmung", "Nach Ablauf der Widerrufsfrist"], "Siehe Modul 2.", "S. 1"],
+        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Ohne Einverständnis der Erziehungsberechtigten stichst du nicht; besser gar nicht", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit Einverständnis der Erziehungsberechtigten, besser gar nicht.", "Modul 2 und 8"]
       ]
     }
   ],

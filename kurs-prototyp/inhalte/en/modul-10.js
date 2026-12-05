@@ -25,14 +25,14 @@ KURS.module.push({
       inhalt: [
         { typ: "tabelle", kopf: ["Aftercare product", "Use"], zeilen: [
           ["Prontolind (polihexanide)", "Suitable for all piercings, including cartilage"],
-          ["Octenisept (octenidine)", "Do not use on cartilage: in laboratory studies, octenidine damages cartilage cells"],
+          ["Octenisept (octenidine)", "Do not use on cartilage: it can damage cartilage cells"],
           ["Plain saline solution", "Suitable for all piercings"],
           ["Chlorhexamed (chlorhexidine)", "For the mouth area; only for a few days up to about 2 weeks, longer use can stain teeth and tongue"]
         ] },
         { typ: "praxis", text: "Before recommending anything, always ask where the piercing is. For cartilage, saline solution and Prontolind are the right choice, Octenisept never." }
       ],
       fragen: [
-        ["Which active ingredient in Octenisept damages cartilage cells in laboratory studies?", ["Octenidine", "Sodium chloride", "Polihexanide", "Chlorhexidine"], "Do not use on cartilage.", "S. 48"],
+        ["Which aftercare product do you never recommend for a cartilage piercing?", ["Octenisept", "Prontolind", "Saline solution", "None of them, all are allowed on cartilage"], "Octenisept can damage cartilage cells. On cartilage, use saline solution or Prontolind.", "S. 48"],
         ["Which aftercare product do you recommend for the mouth area?", ["Chlorhexamed", "Octenisept", "Undiluted tea tree oil", "Tyrosur gel"], "Chlorhexamed is a mouthwash containing chlorhexidine and is intended for the oral mucosa.", "S. 48"],
         ["Case: A client with a fresh conch piercing asks about Prontolind. What do you say?", ["Yes, Prontolind can also be used on cartilage", "No, on cartilage only Octenisept", "No, no aftercare product at all on cartilage", "Only diluted with tap water"], "Prontolind (polihexanide) is allowed on cartilage, Octenisept is not.", "S. 48"]
       ]
@@ -47,7 +47,7 @@ KURS.module.push({
         ] },
         { typ: "diagramm", titel: "Healing times compared", einheit: "Months, guide values for complication-free healing", max: 12, schritt: 1,
           alt: "Bar chart of healing times in months: tongue, lip frenulum and eyebrow about 1, labret 1 to 2, lobe about 2, genital 2 to 3, cartilage at least 3, navel 4 to 6, nipple 3 to 12 months.",
-          text: "Dark: guide value or lower limit, light: range. According to the course book, tongue, lip frenulum and eyebrow heal fastest; cartilage, navel and nipple take the longest.",
+          text: "Dark: guide value or lower limit, light: range. Tongue, lip frenulum and eyebrow heal fastest; cartilage, navel and nipple take the longest.",
           zeilen: [["Tongue", 1, null, false, "approx. 1"], ["Lip frenulum", 1, null, false, "approx. 1"], ["Eyebrow", 1, null, false, "approx. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "approx. 2"], ["Genital", 2, 3, false, "2–3"], ["Cartilage", 3, null, true, "at least 3"], ["Navel", 4, 6, false, "4–6"], ["Nipple", 3, 12, false, "3–12"]] },
         { typ: "ergaenzung", text: "Other sources sometimes give considerably longer times, for example cartilage 3 to 12 months, navel 6 to 12 months, eyebrow 6 to 8 weeks. When advising clients, err on the side of caution: better to wait too long than to change too early." },
         { typ: "achtung", text: "The jewelry may only be changed once the piercing has fully healed; otherwise there is a risk of complications such as an infection. Exceptions are shortening the initial jewelry (for example in the tongue) and a change because of complications: only the piercer does this, under sterile conditions and with material suitable as initial jewelry." }
@@ -64,13 +64,13 @@ KURS.module.push({
       seite: "S. 50",
       inhalt: [
         { typ: "tabelle", kopf: ["Problem", "What to do"], zeilen: [
-          ["Lack of epithelialization", "See a doctor after 10 to 14 days. During epithelialization, epithelial cells migrate in from the wound edge and cover the wound; underneath, the granulation tissue matures into firm scar tissue. The wound gets smaller."],
-          ["Rebleeding", "If bleeding keeps recurring, see a doctor. Possible causes according to the course book: diabetes, connective tissue weakness, bleeding disorder; also blood-thinning medication."]
+          ["Lack of epithelialization", "Epithelialization means: new skin grows over the wound from the wound edge, and the wound gets smaller. If this does not happen, see a doctor after 10 to 14 days."],
+          ["Rebleeding", "If bleeding keeps recurring, see a doctor. Possible causes: diabetes, connective tissue weakness, a bleeding disorder or blood-thinning medication."]
         ] }
       ],
       fragen: [
         ["What can cause persistent rebleeding?", ["Diabetes, connective tissue weakness or a bleeding disorder", "A nickel allergy or contact allergy", "Daily aftercare with saline solution", "Too much extra length on the initial jewelry"], "In that case, see a doctor.", "S. 50"],
-        ["What happens during epithelialization?", ["Cells migrate in from the wound edge, the wound gets smaller", "Granulation tissue grows out of the channel", "The cartilage regenerates", "The inflammatory phase begins"], "Regeneration phase.", "S. 50"]
+        ["What happens during epithelialization?", ["New skin grows in from the wound edge, the wound gets smaller", "Granulation tissue grows out of the channel", "The cartilage regenerates", "The inflammatory phase begins"], "If this does not happen within 10 to 14 days, you send the client to a doctor.", "S. 50"]
       ]
     },
     {
@@ -78,11 +78,11 @@ KURS.module.push({
       seite: "S. 50",
       inhalt: [
         { typ: "text", text: "If a piercing becomes inflamed and produces pus, action must be taken. Usually germs or foreign substances, for example from hair, have got into the wound." },
-        { typ: "foto", id: "frei-staph", text: "Staphylococcus aureus (here the resistant strain MRSA) under the scanning electron microscope, a common cause of skin and wound infections." },
+        { typ: "foto", id: "frei-staph", text: "Staphylococcus aureus, highly magnified: a common cause of skin and wound infections." },
         { typ: "liste", punkte: [
           "Pus must be able to drain, otherwise there is a risk of blood poisoning.",
           "Clean daily.",
-          "According to the course book, chamomile, tea tree oil or manuka honey can help (tea tree oil only diluted: it can trigger contact allergies).",
+          "Home remedies such as chamomile, tea tree oil or manuka honey are not reliably proven. Tea tree oil only diluted: it can trigger contact allergies.",
           "The ointment “Tyrosur” from the pharmacy can help a lot; encourage the client to buy it. If it does not improve within a few days, send the client to a doctor."
         ] },
         { typ: "ergaenzung", text: "If there is fever, spreading redness, or severe or increasing pain, send the client to a doctor immediately." },
@@ -91,8 +91,8 @@ KURS.module.push({
       fragen: [
         ["What is usually the cause of inflammation?", ["Germs or foreign substances in the wound", "Too much extra length", "The saline solution", "Initial jewelry made of PTFE"], "For example from hair.", "S. 50"],
         ["What is the risk if pus cannot drain?", ["Blood poisoning", "A nickel allergy", "Hypergranulation", "Faster healing"], "Pus must be able to drain.", "S. 50"],
-        ["Which pharmacy ointment does the course book mention?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Encourage the client to buy it; if it does not improve, they should see a doctor.", "S. 50"],
-        ["Which home remedies does the course book mention for mild inflammation?", ["Chamomile, diluted tea tree oil or manuka honey", "Toothpaste and lemon juice", "Undiluted tea tree oil and alcohol", "Dish soap and hot water"], "Home remedies according to the course book, not independently proven. Daily cleaning is what matters. If there is fever or spreading redness, the client goes to a doctor.", "S. 50"],
+        ["Which pharmacy ointment do you recommend for mild inflammation?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Encourage the client to buy it; if it does not improve, they should see a doctor.", "S. 50"],
+        ["What is true of home remedies such as chamomile, tea tree oil or manuka honey?", ["Their effect is not reliably proven; daily cleaning is what matters", "They work better than any pharmacy product", "Tea tree oil works best undiluted", "If there is fever, they replace a visit to the doctor"], "Tea tree oil only diluted, it can trigger contact allergies. If there is fever or spreading redness, the client goes to a doctor.", "S. 50"],
         ["Case: A client calls; the piercing is very red and he has a fever. What do you do?", ["I send him to a doctor immediately", "I recommend tea tree oil and waiting 3 days", "I change the jewelry to PTFE", "I recommend Tyrosur and rest"], "Fever shows that the inflammation is spreading in the body. This belongs in a doctor’s hands immediately, not in the home medicine cabinet.", "Ergänzung"]
       ]
     },
@@ -108,11 +108,9 @@ KURS.module.push({
           "The earlobe is usually spared because it contains no cartilage. This distinguishes perichondritis from a simple skin inflammation.",
           "Later, fever, pus or a collection of pus under the perichondrium may follow."
         ] },
-        { typ: "achtung", text: "If you suspect it, send the client to a doctor immediately, ideally an ENT specialist. Perichondritis usually requires an antibiotic that is also effective against Pseudomonas. The doctor decides whether the jewelry is removed. Untreated, it can lead to permanent deformity, known as cauliflower ear." },
-        { typ: "liste", titel: "Background", punkte: [
-          "The most common pathogen is the bacterium Pseudomonas aeruginosa. It lives in moist environments, for example in water pipes, sinks and showers.",
-          "Cases occur more often in the warmer months.",
-          "In England in 2023, a cluster of cases after ear piercings was traced to contaminated water (sinks, instantaneous water heater) in a studio; in 2016, a contaminated aftercare spray triggered over 100 suspected cases nationwide.",
+        { typ: "achtung", text: "If you suspect it, send the client to a doctor immediately, ideally an ENT specialist. Perichondritis usually requires an antibiotic prescribed by a doctor. The doctor decides whether the jewelry is removed. Untreated, it can lead to permanent deformity, known as cauliflower ear." },
+        { typ: "liste", titel: "Cause and prevention", punkte: [
+          "The most common pathogen is the bacterium Pseudomonas. It lives in moist environments, for example in water pipes, sinks and showers.",
           "Prevention: work under sterile conditions, recommend sterile saline solution instead of tap water for aftercare, no octenidine on cartilage, avoid pressure and friction on the fresh piercing (for example, don’t sleep on it)."
         ] },
         { typ: "ergaenzung", text: "Based on: medical literature on cartilage inflammation after ear piercings." }
@@ -120,7 +118,6 @@ KURS.module.push({
       fragen: [
         ["What is perichondritis?", ["An inflammation of the perichondrium, usually on the auricle", "A nickel allergy on cartilage", "Hypergranulation on a cartilage piercing", "An inflammation of the earlobe"], "The most dangerous complication of cartilage piercings.", "Ergänzung"],
         ["Which part of the ear is usually spared in perichondritis?", ["The earlobe, because it contains no cartilage", "The helix, because it has a good blood supply", "The tragus, because it sits in front of the ear canal", "The conch, because it is protected in the middle"], "A typical identifying sign.", "Ergänzung"],
-        ["Which pathogen most often causes perichondritis after an ear piercing?", ["Pseudomonas aeruginosa", "Staphylococcus epidermidis from the skin flora", "Candida albicans", "Herpes viruses"], "It lives in moist environments.", "Ergänzung"],
         ["What do you do if you suspect perichondritis?", ["Send the client to a doctor immediately", "Treat it with Tyrosur and wait a week", "Remove the jewelry yourself", "Recommend cooling and saline solution"], "Ideally to an ENT specialist.", "Ergänzung"],
         ["What is the risk if perichondritis is not treated?", ["Permanent deformity (cauliflower ear)", "Just a scar at the piercing channel", "The jewelry growing out", "A nickel allergy"], "The cartilage can be destroyed.", "Ergänzung"],
         ["Why do you recommend sterile saline solution instead of tap water for aftercare?", ["Because Pseudomonas lives in moist environments such as water pipes", "Because tap water contains too much limescale", "Because saline solution rebuilds cartilage", "Because tap water discolors the jewelry"], "Prevention of perichondritis.", "Ergänzung"]
@@ -130,10 +127,10 @@ KURS.module.push({
       titel: "Hypergranulation (“proud flesh”)",
       seite: "S. 51",
       inhalt: [
-        { typ: "text", text: "Hypergranulation (“proud flesh”) is caused by persistent irritation of the wound, for example through pressure, friction or movement of the jewelry: the granulation tissue grows beyond the wound edge and forms a red, flesh-like mass, so the wound can no longer close over with skin. (The course book speaks of irritation of the subcutaneous tissue.)" },
+        { typ: "text", text: "Hypergranulation (“proud flesh”) is caused by persistent irritation of the wound, for example through pressure, friction or movement of the jewelry: the granulation tissue grows beyond the wound edge and forms a red, flesh-like mass, so the wound can no longer close over with skin." },
         { typ: "schritte", titel: "How you can proceed", punkte: [
           "Do nothing: it may disappear on its own; the body usually rejects it.",
-          "Dehydrate it: saline solution, chamomile tea, hydrogen peroxide, tea tree oil or eucalyptus oil help to push it back (according to the course book; hydrogen peroxide also damages healthy tissue and is hardly recommended for wounds today).",
+          "Dehydrate it: saline solution, chamomile tea, tea tree oil or eucalyptus oil help to push it back. No hydrogen peroxide: it also damages healthy tissue.",
           "Hypergranulation disc: a plastic disc that is slipped over the jewelry.",
           "Change the shape or material of the jewelry, for example swap a titanium labret for a PTFE barbell. Only the piercer does this, under sterile conditions and with initial-jewelry material.",
           "If none of this helps: the client goes to a doctor or dermatologist, who removes the hypergranulation surgically."

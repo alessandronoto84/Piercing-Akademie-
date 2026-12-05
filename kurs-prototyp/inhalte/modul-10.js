@@ -25,14 +25,14 @@ KURS.module.push({
       inhalt: [
         { typ: "tabelle", kopf: ["Pflegemittel", "Einsatz"], zeilen: [
           ["Prontolind (Polihexanid)", "Für alle Piercings geeignet, auch für Knorpel"],
-          ["Octenisept (Octenidin)", "Nicht auf Knorpel anwenden: Octenidin schädigt in Laborstudien Knorpelzellen"],
+          ["Octenisept (Octenidin)", "Nicht auf Knorpel anwenden: Es kann Knorpelzellen schädigen"],
           ["Einfache Kochsalzlösung", "Für alle Piercings geeignet"],
           ["Chlorhexamed (Chlorhexidin)", "Für den Mundbereich; nur wenige Tage bis etwa 2 Wochen, längere Anwendung kann Zähne und Zunge verfärben"]
         ] },
         { typ: "praxis", text: "Frag vor der Empfehlung immer, wo das Piercing sitzt. Beim Knorpel sind Kochsalzlösung und Prontolind die richtige Wahl, Octenisept nie." }
       ],
       fragen: [
-        ["Welcher Wirkstoff in Octenisept schädigt in Laborstudien Knorpelzellen?", ["Octenidin", "Natriumchlorid", "Polihexanid", "Chlorhexidin"], "Nicht auf Knorpel anwenden.", "S. 48"],
+        ["Welches Pflegemittel empfiehlst du bei einem Knorpelpiercing nie?", ["Octenisept", "Prontolind", "Kochsalzlösung", "Keins davon, alle sind am Knorpel erlaubt"], "Octenisept kann Knorpelzellen schädigen. Am Knorpel nimmst du Kochsalzlösung oder Prontolind.", "S. 48"],
         ["Welches Pflegemittel empfiehlst du für den Mundbereich?", ["Chlorhexamed", "Octenisept", "Teebaumöl pur", "Tyrosur-Gel"], "Chlorhexamed ist eine Mundspüllösung mit Chlorhexidin und für die Mundschleimhaut gedacht.", "S. 48"],
         ["Fall: Ein Kunde mit frischem Conch-Piercing fragt nach Prontolind. Was antwortest du?", ["Ja, Prontolind darf er auch am Knorpel nehmen", "Nein, am Knorpel nur Octenisept", "Nein, am Knorpel gar kein Pflegemittel", "Nur verdünnt mit Leitungswasser"], "Prontolind (Polihexanid) ist am Knorpel erlaubt, Octenisept nicht.", "S. 48"]
       ]
@@ -47,7 +47,7 @@ KURS.module.push({
         ] },
         { typ: "diagramm", titel: "Abheilzeiten im Vergleich", einheit: "Monate, Richtwerte bei komplikationsfreier Heilung", max: 12, schritt: 1,
           alt: "Balkendiagramm der Abheilzeiten in Monaten: Zunge, Lippenbändchen und Augenbraue etwa 1, Labret 1 bis 2, Lobe etwa 2, Intim 2 bis 3, Knorpel mindestens 3, Bauchnabel 4 bis 6, Brustwarze 3 bis 12 Monate.",
-          text: "Dunkel: Richtwert bzw. Untergrenze, hell: Spanne. Zunge, Lippenbändchen und Augenbraue heilen laut Kursbuch am schnellsten; Knorpel, Bauchnabel und Brustwarze brauchen am längsten.",
+          text: "Dunkel: Richtwert bzw. Untergrenze, hell: Spanne. Zunge, Lippenbändchen und Augenbraue heilen am schnellsten; Knorpel, Bauchnabel und Brustwarze brauchen am längsten.",
           zeilen: [["Zunge", 1, null, false, "ca. 1"], ["Lippenbändchen", 1, null, false, "ca. 1"], ["Augenbraue", 1, null, false, "ca. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "ca. 2"], ["Intim", 2, 3, false, "2–3"], ["Knorpel", 3, null, true, "mindestens 3"], ["Bauchnabel", 4, 6, false, "4–6"], ["Brustwarze", 3, 12, false, "3–12"]] },
         { typ: "ergaenzung", text: "Andere Quellen nennen teils deutlich längere Zeiten, zum Beispiel Knorpel 3 bis 12 Monate, Bauchnabel 6 bis 12 Monate, Augenbraue 6 bis 8 Wochen. Kläre deine Kunden lieber vorsichtig auf: Lieber zu lange warten als zu früh wechseln." },
         { typ: "achtung", text: "Erst nach vollständiger Ausheilung darf der Schmuck gewechselt werden, sonst besteht die Gefahr von Komplikationen wie einer Infektion. Ausnahmen sind das Kürzen des Ersteinsatzes (zum Beispiel bei der Zunge) und ein Wechsel wegen Komplikationen: Das macht nur der Piercer, steril und mit Material, das als Ersteinsatz geeignet ist." }
@@ -64,13 +64,13 @@ KURS.module.push({
       seite: "S. 50",
       inhalt: [
         { typ: "tabelle", kopf: ["Störung", "Was tun"], zeilen: [
-          ["Fehlende Epithelisierung", "Nach 10 bis 14 Tagen einen Arzt aufsuchen. Bei der Epithelisierung wandern Epithelzellen vom Wundrand ein und decken die Wunde ab; darunter reift das Granulationsgewebe zu festem Narbengewebe. Die Wunde wird kleiner."],
-          ["Nachbluten", "Bei ständigem Nachbluten einen Arzt aufsuchen. Mögliche Ursachen laut Kursbuch: Diabetes, Bindegewebsschwäche, Bluterkrankheit; außerdem blutverdünnende Medikamente."]
+          ["Fehlende Epithelisierung", "Epithelisierung heißt: Vom Wundrand wächst neue Haut über die Wunde, die Wunde wird kleiner. Passiert das nicht, nach 10 bis 14 Tagen einen Arzt aufsuchen."],
+          ["Nachbluten", "Bei ständigem Nachbluten einen Arzt aufsuchen. Mögliche Ursachen: Diabetes, Bindegewebsschwäche, eine Bluterkrankheit oder blutverdünnende Medikamente."]
         ] }
       ],
       fragen: [
         ["Was kann ständiges Nachbluten verursachen?", ["Diabetes, Bindegewebsschwäche oder eine Bluterkrankheit", "Eine Nickelallergie oder Kontaktallergie", "Die tägliche Pflege mit Kochsalzlösung", "Zu viel Überlänge beim Ersteinsatz"], "Dann einen Arzt aufsuchen.", "S. 50"],
-        ["Was passiert bei der Epithelisierung?", ["Zellen wandern vom Wundrand ein, die Wunde wird kleiner", "Granulationsgewebe wuchert aus dem Kanal", "Der Knorpel bildet sich neu", "Die Entzündungsphase beginnt"], "Regenerationsphase.", "S. 50"]
+        ["Was passiert bei der Epithelisierung?", ["Vom Wundrand wächst neue Haut ein, die Wunde wird kleiner", "Granulationsgewebe wuchert aus dem Kanal", "Der Knorpel bildet sich neu", "Die Entzündungsphase beginnt"], "Bleibt das nach 10 bis 14 Tagen aus, schickst du den Kunden zum Arzt.", "S. 50"]
       ]
     },
     {
@@ -78,11 +78,11 @@ KURS.module.push({
       seite: "S. 50",
       inhalt: [
         { typ: "text", text: "Entzündet sich ein Piercing und eitert, muss gehandelt werden. Meist sind Keime oder Fremdstoffe, zum Beispiel von den Haaren, in die Wunde gelangt." },
-        { typ: "foto", id: "frei-staph", text: "Staphylococcus aureus (hier der resistente Stamm MRSA) im Rasterelektronenmikroskop, ein häufiger Erreger von Haut- und Wundinfektionen." },
+        { typ: "foto", id: "frei-staph", text: "Staphylococcus aureus, stark vergrößert: ein häufiger Erreger von Haut- und Wundinfektionen." },
         { typ: "liste", punkte: [
           "Eiter muss abfließen können, sonst besteht die Gefahr einer Blutvergiftung.",
           "Täglich reinigen.",
-          "Laut Kursbuch können Kamille, Teebaumöl oder Manukahonig helfen (Teebaumöl nur verdünnt: Es kann Kontaktallergien auslösen).",
+          "Hausmittel wie Kamille, Teebaumöl oder Manukahonig sind nicht sicher belegt. Teebaumöl nur verdünnt: Es kann Kontaktallergien auslösen.",
           "Die Salbe „Tyrosur“ aus der Apotheke kann sehr helfen; lege dem Kunden nahe, sie zu kaufen. Wird es nach einigen Tagen nicht besser, schickst du ihn zum Arzt."
         ] },
         { typ: "ergaenzung", text: "Bei Fieber, sich ausbreitender Rötung, starken oder zunehmenden Schmerzen schickst du den Kunden sofort zum Arzt." },
@@ -91,8 +91,8 @@ KURS.module.push({
       fragen: [
         ["Was ist meist die Ursache einer Entzündung?", ["Keime oder Fremdstoffe in der Wunde", "Zu viel Überlänge", "Die Kochsalzlösung", "Ein Ersteinsatz aus PTFE"], "Zum Beispiel von den Haaren.", "S. 50"],
         ["Was droht, wenn Eiter nicht abfließen kann?", ["Eine Blutvergiftung", "Eine Nickelallergie", "Wildes Fleisch", "Eine schnellere Heilung"], "Eiter muss abfließen können.", "S. 50"],
-        ["Welche Salbe aus der Apotheke nennt das Kursbuch?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Lege dem Kunden nahe, sie zu kaufen; wird es nicht besser, ab zum Arzt.", "S. 50"],
-        ["Welche Hausmittel nennt das Kursbuch bei leichten Entzündungen?", ["Kamille, verdünntes Teebaumöl oder Manukahonig", "Zahnpasta und Zitronensaft", "Unverdünntes Teebaumöl und Alkohol", "Spülmittel und heißes Wasser"], "Hausmittel laut Kursbuch, nicht unabhängig belegt. Wichtig ist das tägliche Reinigen. Bei Fieber oder sich ausbreitender Rötung geht der Kunde zum Arzt.", "S. 50"],
+        ["Welche Salbe aus der Apotheke empfiehlst du bei einer leichten Entzündung?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Lege dem Kunden nahe, sie zu kaufen; wird es nicht besser, ab zum Arzt.", "S. 50"],
+        ["Was gilt für Hausmittel wie Kamille, Teebaumöl oder Manukahonig?", ["Ihre Wirkung ist nicht sicher belegt; wichtig ist das tägliche Reinigen", "Sie wirken besser als jedes Mittel aus der Apotheke", "Teebaumöl wirkt am besten unverdünnt", "Bei Fieber ersetzen sie den Arztbesuch"], "Teebaumöl nur verdünnt, es kann Kontaktallergien auslösen. Bei Fieber oder sich ausbreitender Rötung geht der Kunde zum Arzt.", "S. 50"],
         ["Fall: Ein Kunde ruft an, das Piercing ist stark gerötet, und er hat Fieber. Was tust du?", ["Ich schicke ihn sofort zum Arzt", "Ich empfehle Teebaumöl und 3 Tage abwarten", "Ich wechsle den Schmuck auf PTFE", "Ich empfehle Tyrosur und Ruhe"], "Fieber zeigt, dass sich die Entzündung im Körper ausbreitet. Das gehört sofort in ärztliche Hände, nicht in die Hausapotheke.", "Ergänzung"]
       ]
     },
@@ -108,11 +108,9 @@ KURS.module.push({
           "Das Ohrläppchen bleibt meist ausgespart, weil es keinen Knorpel enthält. Das unterscheidet die Perichondritis von einer einfachen Hautentzündung.",
           "Später können Fieber, Eiter oder eine Eiteransammlung unter der Knorpelhaut dazukommen."
         ] },
-        { typ: "achtung", text: "Bei Verdacht schickst du den Kunden sofort zum Arzt, am besten zum HNO-Arzt. Eine Perichondritis braucht in der Regel ein Antibiotikum, das auch gegen Pseudomonas wirkt. Ob der Schmuck entfernt wird, entscheidet der Arzt. Unbehandelt droht eine bleibende Verformung, das sogenannte Blumenkohlohr." },
-        { typ: "liste", titel: "Hintergrund", punkte: [
-          "Häufigster Erreger ist das Bakterium Pseudomonas aeruginosa. Es lebt in feuchter Umgebung, zum Beispiel in Wasserleitungen, Waschbecken und Duschen.",
-          "Fälle treten in den warmen Monaten häufiger auf.",
-          "In England wurde 2023 eine Häufung nach Ohrpiercings auf verunreinigtes Wasser (Waschbecken, Durchlauferhitzer) in einem Studio zurückgeführt; 2016 löste ein verunreinigtes Pflegespray landesweit über 100 Verdachtsfälle aus.",
+        { typ: "achtung", text: "Bei Verdacht schickst du den Kunden sofort zum Arzt, am besten zum HNO-Arzt. Eine Perichondritis braucht in der Regel ein Antibiotikum vom Arzt. Ob der Schmuck entfernt wird, entscheidet der Arzt. Unbehandelt droht eine bleibende Verformung, das sogenannte Blumenkohlohr." },
+        { typ: "liste", titel: "Ursache und Vorbeugen", punkte: [
+          "Häufigster Erreger ist das Bakterium Pseudomonas. Es lebt in feuchter Umgebung, zum Beispiel in Wasserleitungen, Waschbecken und Duschen.",
           "Vorbeugen: steril arbeiten, zur Pflege sterile Kochsalzlösung statt Leitungswasser empfehlen, kein Octenidin auf Knorpel, Druck und Reibung auf das frische Piercing vermeiden (zum Beispiel nicht darauf schlafen)."
         ] },
         { typ: "ergaenzung", text: "Grundlage: medizinische Fachliteratur zu Knorpelentzündungen nach Ohrpiercings." }
@@ -120,7 +118,6 @@ KURS.module.push({
       fragen: [
         ["Was ist eine Perichondritis?", ["Eine Entzündung der Knorpelhaut, meist an der Ohrmuschel", "Eine Nickelallergie am Knorpel", "Wildes Fleisch am Knorpelpiercing", "Eine Entzündung des Ohrläppchens"], "Gefährlichste Komplikation von Knorpelpiercings.", "Ergänzung"],
         ["Welcher Teil des Ohrs bleibt bei einer Perichondritis meist ausgespart?", ["Das Ohrläppchen, weil es keinen Knorpel enthält", "Der Helix, weil er gut durchblutet ist", "Der Tragus, weil er vor dem Gehörgang liegt", "Die Conch, weil sie geschützt in der Mitte liegt"], "Typisches Erkennungszeichen.", "Ergänzung"],
-        ["Welcher Erreger verursacht eine Perichondritis nach Ohrpiercing am häufigsten?", ["Pseudomonas aeruginosa", "Staphylococcus epidermidis aus der Hautflora", "Candida albicans", "Herpesviren"], "Er lebt in feuchter Umgebung.", "Ergänzung"],
         ["Was tust du bei Verdacht auf eine Perichondritis?", ["Den Kunden sofort zum Arzt schicken", "Mit Tyrosur behandeln und eine Woche warten", "Den Schmuck selbst entfernen", "Kühlen und Kochsalzlösung empfehlen"], "Am besten zum HNO-Arzt.", "Ergänzung"],
         ["Was droht, wenn eine Perichondritis nicht behandelt wird?", ["Eine bleibende Verformung (Blumenkohlohr)", "Nur eine Narbe am Stichkanal", "Ein Herauswachsen des Schmucks", "Eine Nickelallergie"], "Der Knorpel kann zerstört werden.", "Ergänzung"],
         ["Warum empfiehlst du zur Pflege sterile Kochsalzlösung statt Leitungswasser?", ["Weil Pseudomonas in feuchter Umgebung wie Wasserleitungen lebt", "Weil Leitungswasser zu viel Kalk enthält", "Weil Kochsalzlösung Knorpel aufbaut", "Weil Leitungswasser den Schmuck verfärbt"], "Vorbeugung gegen Perichondritis.", "Ergänzung"]
@@ -130,10 +127,10 @@ KURS.module.push({
       titel: "Wildes Fleisch",
       seite: "S. 51",
       inhalt: [
-        { typ: "text", text: "Wildes Fleisch (Fachbegriff: Hypergranulation) entsteht durch dauerhafte Reizung der Wunde, zum Beispiel durch Druck, Reibung oder Bewegung des Schmucks: Das Granulationsgewebe wächst über den Wundrand hinaus und bildet eine rote, fleischähnliche Masse, sodass sich die Wunde nicht mehr mit Haut schließen kann. (Das Kursbuch spricht von einer Reizung der Unterhaut.)" },
+        { typ: "text", text: "Wildes Fleisch (Fachbegriff: Hypergranulation) entsteht durch dauerhafte Reizung der Wunde, zum Beispiel durch Druck, Reibung oder Bewegung des Schmucks: Das Granulationsgewebe wächst über den Wundrand hinaus und bildet eine rote, fleischähnliche Masse, sodass sich die Wunde nicht mehr mit Haut schließen kann." },
         { typ: "schritte", titel: "So kannst du vorgehen", punkte: [
           "Nichts tun: Es kann von selbst verschwinden; meist stößt der Körper es ab.",
-          "Dehydrieren: Kochsalzlösung, Kamillentee, Wasserstoffperoxid, Teebaumöl oder Eukalyptusöl helfen, es zurückzudrängen (laut Kursbuch; Wasserstoffperoxid schädigt auch gesundes Gewebe, heute wird es für Wunden kaum noch empfohlen).",
+          "Dehydrieren: Kochsalzlösung, Kamillentee, Teebaumöl oder Eukalyptusöl helfen, es zurückzudrängen. Kein Wasserstoffperoxid: Es schädigt auch gesundes Gewebe.",
           "Wildfleischdisk: eine Kunststoffscheibe, die auf den Schmuck gestülpt wird.",
           "Schmuckform oder Material ändern, zum Beispiel ein Titan-Labret gegen einen PTFE-Barbell tauschen. Das macht nur der Piercer, steril und mit Ersteinsatz-Material.",
           "Hilft nichts davon: Der Kunde geht zum Arzt oder Dermatologen, der das wilde Fleisch chirurgisch entfernt."

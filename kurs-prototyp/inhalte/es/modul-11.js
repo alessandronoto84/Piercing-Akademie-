@@ -15,13 +15,13 @@ KURS.module.push({
         { typ: "text", text: "En Alemania no existe una formación regulada para piercers ni un sello de calidad reconocido oficialmente. Si puedes ofrecer piercings, y con qué requisitos, lo deciden las autoridades locales. Este curso te muestra lo que importa; no sustituye la consulta con las autoridades de tu localidad." },
         { typ: "schritte", punkte: [
           "Registrar la actividad comercial en la oficina de comercio (Gewerbeamt) competente.",
-          "Contactar con la oficina local de salud pública (Gesundheitsamt): preguntar por los requisitos de los locales y de higiene, y pedir el plan marco de higiene para estudios de piercing (libro del curso pág. 36).",
+          "Contactar con la oficina local de salud pública (Gesundheitsamt): preguntar por los requisitos de los locales y de higiene, y pedir el plan marco de higiene para estudios de piercing.",
           "En Niedersachsen (Baja Sajonia) rige un reglamento de higiene propio para el piercing (Hygieneverordnung); la oficina local de salud pública supervisa los estudios sobre esta base. Lee la versión vigente y pide que te confirmen los requisitos."
         ] }
       ],
       fragen: [
         ["¿Dónde registras tu actividad comercial?", ["En la oficina de comercio (Gewerbeamt) competente", "En la oficina local de salud pública (Gesundheitsamt)", "En la cámara de artesanía (Handwerkskammer)", "En la oficina de Hacienda (Finanzamt)"], "Primer paso antes de empezar.", "Entwurf"],
-        ["¿A quién le pides el plan marco de higiene para tu estudio?", ["A la oficina local de salud pública", "A la oficina de comercio", "A la mutua de accidentes laborales (Berufsgenossenschaft)", "A la cámara de comercio e industria (IHK)"], "Recomendación del libro del curso.", "S. 36"],
+        ["¿A quién le pides el plan marco de higiene para tu estudio?", ["A la oficina local de salud pública", "A la oficina de comercio", "A la mutua de accidentes laborales (Berufsgenossenschaft)", "A la cámara de comercio e industria (IHK)"], "La oficina local de salud pública conoce los requisitos de la zona.", "S. 36"],
         ["¿Existe en Alemania una formación de piercer regulada por el Estado?", ["No", "Sí, como formación profesional de tres años", "Sí, a través de la cámara de artesanía", "Solo en Niedersachsen"], "El certificado de la Academia es un justificante de participación y formación práctica.", "Entwurf"],
         ["¿Quién supervisa los estudios de piercing en Niedersachsen según el reglamento de higiene?", ["La oficina local de salud pública", "La oficina de comercio", "La mutua de accidentes laborales", "La cámara de artesanía"], "El cumplimiento del reglamento de higiene lo supervisa la oficina local de salud pública. La oficina de comercio solo es competente para el registro.", "Entwurf"]
       ]
@@ -41,8 +41,10 @@ KURS.module.push({
         { typ: "praxis", text: "Planifica los recorridos: desde la zona de reprocesamiento (sucia) hasta el almacén de material estéril (limpio), los instrumentos limpios y los usados no deben cruzarse." }
       ],
       fragen: [
-        ["¿Cómo se separa el puesto de trabajo de la sala de espera?", ["Mediante obra o, como mínimo, con un tabique", "Con una cortina", "Con una marca en el suelo", "Con un biombo forrado de tela"], "Según las hojas informativas y el libro del curso.", "S. 26"],
-        ["¿Qué debe haber en el lavamanos?", ["Dispensadores de desinfectante, jabón líquido y toallas desechables", "Una pastilla de jabón y una toalla de tela", "Solo un dispensador de desinfectante", "Un cepillo de uñas y una toalla"], "Que se pueda usar sin contacto de las manos.", "S. 25"]
+        ["¿Cómo se separa el puesto de trabajo de la sala de espera?", ["Mediante obra o, como mínimo, con un tabique", "Con una cortina", "Con una marca en el suelo", "Con un biombo forrado de tela"], "Según las hojas informativas de las oficinas locales de salud pública.", "S. 26"],
+        ["¿Qué debe haber en el lavamanos?", ["Dispensadores de desinfectante, jabón líquido y toallas desechables", "Una pastilla de jabón y una toalla de tela", "Solo un dispensador de desinfectante", "Un cepillo de uñas y una toalla"], "Que se pueda usar sin contacto de las manos.", "S. 25"],
+        ["¿Qué superficie necesitan la camilla y los muebles?", ["Lisa y lavable", "Acolchada con funda de tela", "Madera sin tratar", "Da igual, mientras parezcan limpios"], "Solo así se pueden limpiar a fondo.", "S. 25–26, 38"],
+        ["¿Por qué planificas los recorridos entre la zona de reprocesamiento y el almacén de material estéril?", ["Para que los instrumentos limpios y los usados no se crucen", "Para que el cliente pueda ver el reprocesamiento", "Para que el autoclave esté cerca de la sala de espera", "Para llegar antes a la recepción"], "Lo sucio y lo limpio se mantienen separados.", "S. 25–26, 38"]
       ]
     },
     {
@@ -51,7 +53,7 @@ KURS.module.push({
       entwurf: true,
       inhalt: [
         { typ: "liste", titel: "Lo que llevas por escrito", punkte: [
-          "Plan marco de higiene con plan de limpieza y desinfección (ejemplos en el libro del curso págs. 37–39; acordarlo con la oficina local de salud pública)",
+          "Plan marco de higiene con plan de limpieza y desinfección (acordarlo con la oficina local de salud pública)",
           "Material estéril: cada lote con fecha de esterilización y número de lote",
           "Registros de control del autoclave: pruebas diarias, pruebas de esporas semestrales, revisión anual del equipo",
           "Formularios de consentimiento de cada cliente, guardados de forma segura",
@@ -78,7 +80,8 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Qué deberías resolver antes del primer cliente?", ["Un seguro de responsabilidad civil empresarial o profesional", "Basta con un seguro de defensa jurídica", "Un seguro de hogar", "Nada, basta con el formulario de consentimiento"], "Pide asesoramiento.", "Entwurf"],
-        ["¿Qué se incluye en el cálculo del precio?", ["Material, tiempo de trabajo con asesoramiento y reprocesamiento, costes fijos", "Solo la joya y la cánula; el resto es beneficio", "Solo el tiempo de trabajo con el cliente", "Solo el alquiler y el seguro del estudio"], "Solo así tu precio cubre también el asesoramiento, el reprocesamiento y los costes fijos.", "Entwurf"]
+        ["¿Qué se incluye en el cálculo del precio?", ["Material, tiempo de trabajo con asesoramiento y reprocesamiento, costes fijos", "Solo la joya y la cánula; el resto es beneficio", "Solo el tiempo de trabajo con el cliente", "Solo el alquiler y el seguro del estudio"], "Solo así tu precio cubre también el asesoramiento, el reprocesamiento y los costes fijos.", "Entwurf"],
+        ["Caso: calculas el precio de un piercing helix y solo cuentas la joya y la cánula. ¿Qué falta?", ["Material desechable, producto de cuidado, tu tiempo de trabajo y los costes fijos", "Nada, la joya y la cánula cubren el precio", "Solo el alquiler", "Solo el tiempo de la perforación en sí"], "El local, los aparatos, las revisiones y el seguro también entran en el precio.", "Entwurf"]
       ]
     },
     {
@@ -86,7 +89,7 @@ KURS.module.push({
       seite: "S. 34, 56",
       inhalt: [
         { typ: "liste", punkte: [
-          "Joyas iniciales solo de titanio G23 o PTFE, con certificado de material del fabricante. Según la normativa de la UE, las joyas para piercings recién hechos pueden liberar como máximo 0,2 µg de níquel por cm² y semana.",
+          "Joyas iniciales solo de titanio G23 o PTFE, con certificado de material del fabricante. La joya debe cumplir los límites de la UE para el níquel.",
           "Desinfectantes de la lista VAH (Asociación alemana de Higiene Aplicada) con eficacia demostrada.",
           "Cánulas, pinzas y material fungible de proveedores especializados en material médico o para estudios."
         ] },
@@ -94,7 +97,8 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Qué joyas iniciales compras?", ["Titanio G23 o PTFE con certificado de material", "316L, porque es más barato", "Titanio oro circonio", "Acero 303"], "Ver módulo 6.", "S. 56"],
-        ["¿Qué desinfectantes compras?", ["Productos de la lista VAH con eficacia demostrada", "Productos con el mayor contenido de alcohol posible", "Limpiadores domésticos con cloro", "Cualquier producto de droguería"], "Ver módulo 5.", "S. 34"]
+        ["¿Qué desinfectantes compras?", ["Productos de la lista VAH con eficacia demostrada", "Productos con el mayor contenido de alcohol posible", "Limpiadores domésticos con cloro", "Cualquier producto de droguería"], "Ver módulo 5.", "S. 34"],
+        ["¿Dónde compras cánulas, pinzas y material fungible?", ["En proveedores especializados en material médico o para estudios", "En una tienda de bricolaje", "En cualquier plataforma online sin certificados", "En una droguería"], "Allí obtienes los justificantes necesarios, por ejemplo el envase estéril individual de las cánulas.", "S. 34, 56"]
       ]
     },
     {
@@ -113,7 +117,8 @@ KURS.module.push({
         ["¿Qué haces con un piercing que no dominas con seguridad?", ["Lo rechazo", "Lo perforo con tubo receptor", "Lo perforo siguiendo un vídeo", "Lo perforo a mano alzada"], "La seguridad del cliente es lo primero.", "S. 91–93"],
         ["¿Qué haces con los piercings marcados con «No realizar»?", ["No los realizo nunca", "Solo los realizo a clientes habituales", "Los realizo con anestesia", "Los realizo tras un consentimiento por escrito"], "Riesgo de daño grave.", "S. 103–110"],
         ["¿El certificado de la Academia sustituye a una autorización oficial?", ["No, es un justificante de participación y formación práctica", "Sí, en Niedersachsen", "Sí, junto con el registro comercial", "Sí, está reconocido por el Estado"], "Deciden la oficina de comercio y la oficina local de salud pública.", "Akademie"],
-        ["¿Cuándo publicas fotos de piercings de clientes?", ["Solo tras un consentimiento por escrito", "Enseguida, si no se ve la cara", "Tras un consentimiento verbal", "Al terminar el plazo de desistimiento"], "Ver módulo 2.", "S. 1"]
+        ["¿Cuándo publicas fotos de piercings de clientes?", ["Solo tras un consentimiento por escrito", "Enseguida, si no se ve la cara", "Tras un consentimiento verbal", "Al terminar el plazo de desistimiento"], "Ver módulo 2.", "S. 1"],
+        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["Sin el consentimiento de los padres o tutores legales no perforas; mejor, nunca", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento de los padres o tutores legales; mejor, nunca.", "Modul 2 und 8"]
       ]
     }
   ],

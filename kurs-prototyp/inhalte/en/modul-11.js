@@ -15,13 +15,13 @@ KURS.module.push({
         { typ: "text", text: "In Germany there is no regulated training for piercers and no officially recognized quality seal. Whether, and under which conditions, you may offer piercings is decided by the local authorities. This course shows you what matters; it does not replace clarifying things with the authorities locally." },
         { typ: "schritte", punkte: [
           "Register your business with the responsible trade office (Gewerbeamt).",
-          "Contact the local public health office (Gesundheitsamt): ask about the requirements for premises and hygiene, and ask for the framework hygiene plan for piercing studios (course book p. 36).",
+          "Contact the local public health office (Gesundheitsamt): ask about the requirements for premises and hygiene, and ask for the framework hygiene plan for piercing studios.",
           "In Niedersachsen (Lower Saxony), piercing is covered by its own hygiene regulation (Hygieneverordnung); the local public health office monitors studios on this basis. Read the current version and have the requirements confirmed to you."
         ] }
       ],
       fragen: [
         ["Where do you register your business?", ["At the responsible trade office (Gewerbeamt)", "At the local public health office (Gesundheitsamt)", "At the chamber of crafts (Handwerkskammer)", "At the tax office (Finanzamt)"], "The first step before you start.", "Entwurf"],
-        ["Whom do you ask about the framework hygiene plan for your studio?", ["The local public health office", "The trade office", "The statutory accident insurance (Berufsgenossenschaft)", "The chamber of commerce and industry (IHK)"], "Recommendation of the course book.", "S. 36"],
+        ["Whom do you ask about the framework hygiene plan for your studio?", ["The local public health office", "The trade office", "The statutory accident insurance (Berufsgenossenschaft)", "The chamber of commerce and industry (IHK)"], "The local public health office knows the local requirements.", "S. 36"],
         ["Is there state-regulated training for piercers in Germany?", ["No", "Yes, as three-year vocational training", "Yes, through the chamber of crafts", "Only in Niedersachsen"], "The Academy’s certificate is proof of participation and training.", "Entwurf"],
         ["Who monitors piercing studios in Niedersachsen on the basis of the hygiene regulation?", ["The local public health office", "The trade office", "The statutory accident insurance", "The chamber of crafts"], "The hygiene regulation is monitored by the local public health office. The trade office is only responsible for registration.", "Entwurf"]
       ]
@@ -41,8 +41,10 @@ KURS.module.push({
         { typ: "praxis", text: "Plan the routes: from the reprocessing area (unclean) to the sterile goods storage (clean), clean and used instruments should never cross paths." }
       ],
       fragen: [
-        ["How is the workstation separated from the waiting area?", ["Structurally or at least by a partition wall", "By a curtain", "By a marking on the floor", "By a fabric-covered folding screen"], "According to the information sheets and the course book.", "S. 26"],
-        ["What belongs at the hand-washing station?", ["Dispensers for disinfectant, liquid soap and disposable towels", "A bar of soap and a cloth towel", "Only a disinfectant dispenser", "A nail brush and a towel"], "Operable without hand contact.", "S. 25"]
+        ["How is the workstation separated from the waiting area?", ["Structurally or at least by a partition wall", "By a curtain", "By a marking on the floor", "By a fabric-covered folding screen"], "According to the information sheets of the local public health offices.", "S. 26"],
+        ["What belongs at the hand-washing station?", ["Dispensers for disinfectant, liquid soap and disposable towels", "A bar of soap and a cloth towel", "Only a disinfectant dispenser", "A nail brush and a towel"], "Operable without hand contact.", "S. 25"],
+        ["What kind of surface do the couch and furniture need?", ["Smooth and wipeable", "Soft padding with a fabric cover", "Untreated wood", "It doesn’t matter as long as they look clean"], "Only then can they be cleaned thoroughly.", "S. 25–26, 38"],
+        ["Why do you plan the routes between the reprocessing area and the sterile goods storage?", ["So that clean and used instruments never cross paths", "So the client can watch the reprocessing", "So the autoclave is close to the waiting area", "So you can get to reception faster"], "Unclean and clean stay separate.", "S. 25–26, 38"]
       ]
     },
     {
@@ -51,7 +53,7 @@ KURS.module.push({
       entwurf: true,
       inhalt: [
         { typ: "liste", titel: "What you keep in writing", punkte: [
-          "Framework hygiene plan with cleaning and disinfection plan (examples in the course book pp. 37–39; agree it with the local public health office)",
+          "Framework hygiene plan with cleaning and disinfection plan (agree it with the local public health office)",
           "Sterile goods: every batch with sterilization date and batch number",
           "Autoclave test records: daily tests, six-monthly spore tests, annual device inspection",
           "Every client’s consent form, stored securely",
@@ -78,7 +80,8 @@ KURS.module.push({
       ],
       fragen: [
         ["What should you sort out before your first client?", ["Business or professional liability insurance", "Legal expenses insurance is enough", "Home contents insurance", "Nothing, the consent form is enough"], "Get advice.", "Entwurf"],
-        ["What belongs in the price calculation?", ["Materials, working time with consultation and reprocessing, running costs", "Only jewelry and cannula; the rest is profit", "Only the pure working time with the client", "Only the studio’s rent and insurance"], "Only then does your price also cover consultation, reprocessing and running costs.", "Entwurf"]
+        ["What belongs in the price calculation?", ["Materials, working time with consultation and reprocessing, running costs", "Only jewelry and cannula; the rest is profit", "Only the pure working time with the client", "Only the studio’s rent and insurance"], "Only then does your price also cover consultation, reprocessing and running costs.", "Entwurf"],
+        ["Case: You calculate the price for a helix piercing and only include the jewelry and cannula. What is missing?", ["Disposables, aftercare product, your working time and running costs", "Nothing, jewelry and cannula cover the price", "Only the rent", "Only the time for the piercing itself"], "Premises, equipment, inspections and insurance also belong in the price.", "Entwurf"]
       ]
     },
     {
@@ -86,7 +89,7 @@ KURS.module.push({
       seite: "S. 34, 56",
       inhalt: [
         { typ: "liste", punkte: [
-          "Initial jewelry only made of G23 titanium or PTFE, with the manufacturer’s material certificate. Under EU law, jewelry for fresh piercings may release no more than 0.2 µg of nickel per cm² per week.",
+          "Initial jewelry only made of G23 titanium or PTFE, with the manufacturer’s material certificate. The jewelry must comply with the EU limits for nickel.",
           "Disinfectants from the VAH list (German Association for Applied Hygiene) with proven efficacy.",
           "Cannulas, clamps and consumables from specialist suppliers of medical or studio supplies."
         ] },
@@ -94,7 +97,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],
-        ["Which disinfectants do you buy?", ["Products from the VAH list with proven efficacy", "Products with the highest possible alcohol content", "Household cleaners with chlorine", "Any products from the drugstore"], "See module 5.", "S. 34"]
+        ["Which disinfectants do you buy?", ["Products from the VAH list with proven efficacy", "Products with the highest possible alcohol content", "Household cleaners with chlorine", "Any products from the drugstore"], "See module 5.", "S. 34"],
+        ["Where do you buy cannulas, clamps and consumables?", ["From specialist suppliers of medical or studio supplies", "At a DIY store", "On any online marketplace without certificates", "At a drugstore"], "That is where you get the necessary proof, for example sterile individual packaging of the cannulas.", "S. 34, 56"]
       ]
     },
     {
@@ -113,7 +117,8 @@ KURS.module.push({
         ["What do you do with a piercing you have not safely mastered?", ["I turn it down", "I pierce it with a receiving tube", "I pierce it following a video", "I pierce it freehand"], "The client’s safety comes first.", "S. 91–93"],
         ["What do you do with piercings marked “Do not perform”?", ["I never perform them", "I perform them only for regular clients", "I perform them with anesthesia", "I perform them after written consent"], "Risk of serious harm.", "S. 103–110"],
         ["Does the Academy’s certificate replace an official permit?", ["No, it is proof of participation and training", "Yes, in Niedersachsen", "Yes, together with the business registration", "Yes, it is state-recognized"], "The trade office and the local public health office decide.", "Akademie"],
-        ["When do you publish photos of clients’ piercings?", ["Only after written consent", "Immediately, if the face can’t be seen", "After verbal agreement", "After the withdrawal period has expired"], "See module 2.", "S. 1"]
+        ["When do you publish photos of clients’ piercings?", ["Only after written consent", "Immediately, if the face can’t be seen", "After verbal agreement", "After the withdrawal period has expired"], "See module 2.", "S. 1"],
+        ["Case: A 16-year-old comes in alone and wants a piercing. What do you do?", ["Without the consent of the parents or legal guardians you don’t pierce; better not at all", "You pierce if he shows his ID", "You pierce a lobe, that is always allowed", "You pierce if he signs the consent form himself"], "Under 18 only with the consent of the parents or legal guardians, better not at all.", "Modul 2 und 8"]
       ]
     }
   ],
