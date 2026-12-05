@@ -4,105 +4,60 @@ KURS.module.push({
   nr: 4,
   titel: "Dolor y anestesia",
   quelle: "Libro del curso cap. 3 y 4, págs. 7–15",
-  ziel: "Entiendes cómo se origina y se transmite el dolor, qué anestesia puedes usar como piercer y qué debes tener en cuenta al hacerlo.",
+  ziel: "Sabes explicar al cliente qué ocurre durante la perforación, qué anestesia puedes usar como piercer y qué debes tener en cuenta al hacerlo.",
   lektionen: [
     {
       titel: "«¿Duele?»",
       seite: "S. 7",
       inhalt: [
         { typ: "text", text: "Esta pregunta te la harán muchas veces en el futuro. No tiene una respuesta clara: cada persona percibe el dolor de forma distinta, y no se sabe con exactitud cómo discurren las vías y terminaciones nerviosas. La experiencia muestra que algunos piercings son más dolorosos que otros, pero no existe una regla general." },
-        { typ: "text", text: "El dolor es una percepción sensorial compleja, a menudo con un fuerte componente psicológico. El término técnico es algesia." },
+        { typ: "text", text: "El dolor es una percepción sensorial compleja, a menudo con un fuerte componente psicológico." },
         { typ: "praxis", text: "Responde con sinceridad y calma: «Es un momento breve e intenso, y cada persona lo siente de forma distinta». Quien no escucha falsas promesas confía más en ti." }
       ],
       fragen: [
         ["¿Existe una regla general sobre cuánto duele cada piercing?", ["No, cada persona lo percibe de forma distinta", "Sí: el cartílago siempre duele más", "Sí: cuanto más gruesa la cánula, más duele", "Sí: la mucosa nunca duele"], "La experiencia muestra que algunos son más dolorosos, pero no hay una regla.", "S. 7"],
-        ["¿Qué es el dolor según el libro del curso?", ["Una percepción sensorial compleja, a menudo con un fuerte componente psicológico", "Una reacción puramente refleja de la médula espinal", "Una reacción inflamatoria de la piel", "La consecuencia de un trastorno circulatorio"], "Así lo define el cap. 3.", "S. 7"],
-        ["¿Cómo se llama el dolor en lenguaje técnico?", ["Algesia", "Anestesia", "Analgesia", "Asepsia"], "La anestesia es la insensibilización.", "S. 7"],
+        ["¿Qué es el dolor?", ["Una percepción sensorial compleja, a menudo con un fuerte componente psicológico", "Una reacción puramente refleja de la médula espinal", "Una reacción inflamatoria de la piel", "La consecuencia de un trastorno circulatorio"], "Por eso también influyen el miedo y el estado de ánimo del cliente.", "S. 7"],
         ["Caso: Un cliente pregunta si le dolerá su piercing de tragus. ¿Qué respuesta es adecuada?", ["Con sinceridad: cada persona lo siente de forma distinta, es un momento breve", "«No vas a sentir nada».", "«El cartílago siempre es lo que más duele».", "«Con lidocaína seguro que no duele»."], "No hay una regla general; nada de falsas promesas.", "S. 7"]
       ]
     },
     {
-      titel: "Receptores del dolor y estímulos",
-      seite: "S. 7–8",
+      titel: "Qué ocurre en el cuerpo durante la perforación",
+      seite: "S. 7–10",
       inhalt: [
-        { typ: "text", text: "Para percibir el dolor se necesitan receptores del dolor (nociceptores) y una transmisión sin alteraciones hacia el cerebro (sistema nervioso central). Los receptores del dolor son, en su mayoría, terminaciones nerviosas libres." },
-        { typ: "tabelle", kopf: ["Estímulo", "Ejemplos"], zeilen: [["Térmico", "Calor, frío"], ["Mecánico", "Golpes, cortes, pinchazos, presión intensa"], ["Químico", "Ácidos, álcalis"]] },
-        { typ: "merke", text: "Desde 2020, la International Association for the Study of Pain (IASP) define el dolor como «una experiencia sensorial y emocional desagradable asociada o similar a la asociada con un daño tisular real o potencial». El libro del curso cita la versión anterior, según la cual también cuenta como dolor aquel que la persona afectada describe como si su causa fuera un daño tisular." },
-        { typ: "text", text: "En casos poco frecuentes, los clientes sienten dolor incluso antes de la perforación propiamente dicha, solo con que se les toque la piel. Por tanto, el dolor también puede sentirse sin daño físico, por ejemplo como dolor anticipatorio causado por el miedo." }
-      ],
-      fragen: [
-        ["¿Cómo se llaman los receptores del dolor?", ["Nociceptores", "Mecanorreceptores", "Termorreceptores", "Mastocitos"], "En su mayoría, terminaciones nerviosas libres.", "S. 7–8"],
-        ["¿Qué se necesita para percibir el dolor?", ["Receptores del dolor y una transmisión sin alteraciones al cerebro", "Solo una herida abierta con sangrado visible", "Una inflamación ya existente en el tejido", "Endorfinas liberadas por el cuerpo"], "Nociceptores y sistema nervioso central.", "S. 7"],
-        ["¿Qué tipo de estímulo es un pinchazo?", ["Mecánico", "Térmico", "Químico", "Eléctrico"], "Como los golpes, los cortes y la presión intensa.", "S. 8"],
-        ["¿Qué organización aporta la definición de dolor citada?", ["International Association for the Study of Pain (IASP)", "Organización Mundial de la Salud (OMS)", "Instituto Robert Koch (RKI)", "Sociedad Alemana del Dolor"], "La definición de la IASP.", "S. 7"],
-        ["¿Puede sentirse dolor sin daño físico?", ["Sí, algunos clientes sienten dolor solo con el contacto", "No, el dolor siempre requiere un daño tisular", "Solo en niños", "Solo después de una anestesia"], "Por ejemplo, como dolor anticipatorio causado por el miedo.", "S. 7"]
-      ]
-    },
-    {
-      titel: "Cómo se origina el dolor en el tejido",
-      seite: "S. 8–9",
-      inhalt: [
-        { typ: "schritte", punkte: [
-          "La lesión del tejido libera ATP, protones, radicales de oxígeno, potasio y ácido araquidónico.",
-          "La enzima ciclooxigenasa (COX-1 en las células endoteliales, COX-2 en los leucocitos que migran al tejido) transforma el ácido araquidónico en prostaglandina E2. Las cininas del endotelio lesionado se convierten en bradicinina.",
-          "Los mastocitos liberan sus gránulos (desgranulación), entre ellos histamina.",
-          "La bradicinina y la serotonina dilatan los vasos sanguíneos. Se forma un edema local que facilita la llegada de los leucocitos al tejido dañado.",
-          "Todos los mediadores del dolor excitan los nociceptores. En el reflejo neurógeno, estos liberan factor de crecimiento nervioso (NGF) y péptido relacionado con el gen de la calcitonina (CGRP)."
-        ] },
-        { typ: "text", text: "Esto tiene dos consecuencias: los nociceptores se vuelven más sensibles y despiertan receptores del dolor «dormidos» de la zona circundante, lo que produce una inflamación neurógena. Además, el NGF hace que crezcan fibras nerviosas hacia el tejido circundante. Así, también el tejido alrededor de la lesión se vuelve sensible al dolor." },
+        { typ: "text", text: "El dolor se origina en los receptores del dolor de la piel, en su mayoría terminaciones nerviosas libres. Estos transmiten un estímulo, como el pinchazo, a través de los nervios y la médula espinal hasta el cerebro. Solo allí el dolor se vuelve consciente." },
+        { typ: "text", text: "En casos poco frecuentes, los clientes sienten dolor incluso antes de la perforación propiamente dicha, solo con que se les toque la piel. Por tanto, el dolor también puede sentirse sin daño físico, por ejemplo como dolor anticipatorio causado por el miedo." },
+        { typ: "text", text: "Después del pinchazo, el tejido lesionado libera sustancias mensajeras. Los vasos sanguíneos se dilatan, se forma una ligera hinchazón y también el tejido alrededor del punto de perforación se vuelve sensible al dolor durante un tiempo." },
+        { typ: "grafik", id: "schmerzleitung" },
+        { typ: "text", text: "En la médula espinal, los reflejos desencadenan un movimiento de huida antes de que el dolor se perciba de forma consciente, por ejemplo retirar la mano antes de reconocer que la placa de la cocina está caliente." },
+        { typ: "praxis", text: "Si un cliente se sobresalta durante la perforación, a menudo se trata de ese reflejo. Es más rápido que cualquier intención. Por eso la pinza sujeta la zona (más sobre la pinza en el módulo 7) y tú perforas de forma limpia y controlada." },
         { typ: "merke", text: "Los receptores del dolor necesitan un estímulo comparativamente fuerte para excitarse." }
       ],
       fragen: [
-        ["¿Qué se libera, entre otras cosas, cuando se lesiona un tejido?", ["ATP, protones, potasio y ácido araquidónico", "Insulina y glucosa", "Endorfinas y adrenalina", "Lidocaína e histamina"], "Además, radicales de oxígeno.", "S. 8"],
-        ["¿Qué enzima transforma el ácido araquidónico en prostaglandina E2?", ["Ciclooxigenasa (COX)", "Amilasa", "Lipasa", "Acetilcolinesterasa"], "COX-1 y COX-2.", "S. 8"],
-        ["¿Qué liberan los mastocitos, entre otras cosas?", ["Histamina", "Insulina", "Adrenalina", "Endorfinas"], "Desgranulación.", "S. 8"],
-        ["¿Qué provocan la bradicinina y la serotonina?", ["Una dilatación de los vasos sanguíneos con edema local", "Un estrechamiento de los vasos sanguíneos", "La insensibilización de las terminaciones nerviosas", "La liberación de endorfinas"], "Se forma un edema local.", "S. 8"],
-        ["¿Qué sustancias liberan los nociceptores excitados?", ["NGF y CGRP", "Endorfinas y encefalinas", "Histamina y potasio", "Prostaglandina E2 y ATP"], "Reflejo neurógeno.", "S. 9"],
-        ["¿Qué provoca la sensibilización de los nociceptores?", ["También el tejido circundante se vuelve sensible al dolor", "El dolor disminuye más rápido", "Se bloquea la transmisión al cerebro", "La herida se cierra más rápido"], "Se despiertan receptores «dormidos».", "S. 9"]
-      ]
-    },
-    {
-      titel: "Cómo llega el dolor al cerebro",
-      seite: "S. 10",
-      inhalt: [
-        { typ: "tabelle", kopf: ["Fibras nerviosas", "Velocidad", "Característica"], zeilen: [
-          ["Fibras A-delta", "unos 20 m/s", "rápidas, fáciles de localizar"],
-          ["Fibras C", "hasta 2,5 m/s", "más antiguas en la evolución, lentas, localización imprecisa («en algún lugar del muslo»)"]
-        ] },
-        { typ: "grafik", id: "schmerzleitung" },
-        { typ: "text", text: "En la médula espinal, los reflejos desencadenan un movimiento de huida antes de que el dolor se perciba de forma consciente, por ejemplo retirar la mano antes de reconocer que la placa de la cocina está caliente." },
-        { typ: "text", text: "La información llega al cerebro a través del cordón anterolateral (tracto espinotalámico). En la corteza cerebral el dolor se vuelve consciente; en el sistema límbico se valora emocionalmente. Para cada zona de la piel existe un área correspondiente en la corteza sensitiva (homúnculo sensitivo). La localización precisa es un proceso de aprendizaje." },
-        { typ: "praxis", text: "Si un cliente se sobresalta durante la perforación, a menudo se trata del reflejo medular, que es más rápido que cualquier intención. Por eso la pinza sujeta la zona y tú perforas de forma limpia y controlada." }
-      ],
-      fragen: [
-        ["¿Qué fibras nerviosas conducen el dolor rápidamente (unos 20 m/s)?", ["Fibras A-delta", "Fibras C", "Fibras motoras", "Fibras vegetativas"], "Las fibras C conducen hasta unos 2,5 m/s.", "S. 10"],
-        ["¿Qué fibras son responsables de la localización imprecisa?", ["Fibras C", "Fibras A-delta", "Fibras motoras", "Las fibras del cordón anterolateral"], "Son lentas y más antiguas.", "S. 10"],
+        ["¿Qué hace falta para que se sienta dolor?", ["Receptores del dolor y una transmisión sin alteraciones hacia el cerebro", "Solo una herida abierta con sangrado visible", "Una inflamación ya existente en el tejido", "Endorfinas liberadas por el cuerpo"], "Solo en el cerebro el dolor se vuelve consciente.", "S. 7"],
+        ["¿Puede sentirse dolor sin daño físico?", ["Sí, algunos clientes sienten dolor solo con el contacto", "No, el dolor siempre requiere un daño tisular", "Solo en niños", "Solo después de una anestesia"], "Por ejemplo, como dolor anticipatorio causado por el miedo.", "S. 7"],
+        ["¿Qué ocurre en el tejido justo después del pinchazo?", ["Los vasos sanguíneos se dilatan y se forma una ligera hinchazón", "Los vasos sanguíneos se estrechan y la zona se pone pálida", "Las terminaciones nerviosas quedan insensibles durante horas", "La herida se cierra por completo de inmediato"], "El tejido lesionado libera sustancias mensajeras.", "S. 8"],
+        ["¿Por qué después del pinchazo también está sensible el tejido alrededor del punto de perforación?", ["Las sustancias mensajeras vuelven sensible al dolor también la zona de alrededor", "Porque la cánula ha quemado el tejido", "Porque la joya está demasiado apretada", "Porque la zona se ha inflamado de inmediato"], "Forma parte de la reacción normal del tejido a la lesión.", "S. 9"],
         ["¿Qué desencadena el reflejo en la médula espinal?", ["Un movimiento de huida antes de que el dolor sea consciente", "La valoración consciente del dolor", "Una anestesia local", "La liberación de histamina"], "Como con la placa de cocina caliente.", "S. 10"],
-        ["¿Por qué vía llega la información del dolor al cerebro?", ["Por el cordón anterolateral (tracto espinotalámico)", "Por la vía piramidal (tracto corticoespinal)", "Por la sangre, como mensajero químico", "Por el nervio óptico (N. opticus)"], "Ver cap. 3.2.", "S. 10"],
-        ["¿Dónde se valora emocionalmente el dolor?", ["En el sistema límbico", "En la médula espinal", "Solo en el tálamo", "En el cerebelo"], "Se vuelve consciente en la corteza cerebral.", "S. 10"],
-        ["¿Qué es el homúnculo sensitivo?", ["La representación de cada zona de la piel en la corteza sensitiva", "Un arco reflejo de la médula espinal", "Un receptor del dolor de la piel", "Una parte del sistema límbico"], "La localización es un proceso de aprendizaje.", "S. 10"],
-        ["¿Dónde se retransmite la información del dolor en su camino a la corteza cerebral?", ["En el tálamo", "En el cerebelo", "En el nociceptor", "En la hipófisis"], "Complemento al libro del curso, ver gráfico.", "Ergänzung"]
+        ["Caso: Una clienta se sobresalta un instante en el momento del pinchazo. ¿Qué suele haber detrás?", ["Un reflejo de la médula espinal, más rápido que cualquier intención", "Quiere interrumpir el piercing", "Una reacción alérgica", "Una cánula sin filo"], "Por eso la pinza sujeta la zona y tú perforas de forma controlada.", "S. 10"]
       ]
     },
     {
       titel: "La anestesia local y sus límites",
       seite: "S. 11–12",
       inhalt: [
-        { typ: "text", text: "Durante la transmisión en la médula espinal, el cuerpo puede atenuar la percepción del dolor con sustancias propias (endorfinas). Algunos analgésicos, por ejemplo los opiáceos, actúan en este punto." },
         { typ: "achtung", text: "En el piercing es poco habitual, y en Alemania está prohibido, usar anestésicos y analgésicos que requieren receta médica, por ejemplo opiáceos. La anestesia regional de la médula espinal, de plexos nerviosos o de nervios individuales solo puede realizarla un médico. Están permitidos los preparados sin receta de uso externo de la farmacia, por ejemplo cremas con lidocaína como EMLA. Cualquier inyección está reservada a los médicos." },
-        { typ: "tabelle", kopf: ["Procedimiento", "Efecto", "Quién"], zeilen: [
-          ["Anestesia general", "Actúa sobre el cerebro", "Solo un médico especialista (anestesiólogo)"],
-          ["Anestesia regional", "Inhibe durante un tiempo limitado partes de la médula espinal, plexos nerviosos o nervios individuales", "Solo un médico"],
-          ["Anestesia local en sentido amplio", "Bloquea la transmisión de una pequeña superficie directamente en las terminaciones nerviosas, es decir, en el sistema nervioso periférico (los nervios fuera del cerebro y la médula espinal)", "Piercer, con productos permitidos"]
-        ] },
+        { typ: "tabelle", kopf: [
+          "Procedimiento",
+          "Efecto",
+          "Quién"
+        ], zeilen: [["Anestesia general", "Actúa sobre el cerebro", "Solo un médico especialista (anestesiólogo)"], ["Anestesia regional", "Inhibe durante un tiempo limitado partes de la médula espinal, plexos nerviosos o nervios individuales", "Solo un médico"], ["Anestesia local en sentido amplio", "Bloquea la transmisión de una pequeña superficie directamente en las terminaciones nerviosas", "Piercer, con productos permitidos"]] },
         { typ: "text", text: "Además de aliviar el dolor, un anestesiólogo se asegura de que se mantengan las funciones vitales y de que el organismo esté protegido de factores de estrés, como el ir y venir de personas, el teléfono o el timbre." },
         { typ: "merke", text: "También por eso, y no solo por la higiene, trabajas exclusivamente en una sala separada y tranquila a la que solo tienen acceso el cliente y tú. En ese momento, nada es tan importante como para interrumpir esa calma." }
       ],
       fragen: [
-        ["¿Qué sustancias propias del cuerpo atenúan el dolor en la médula espinal?", ["Endorfinas", "Histaminas", "Prostaglandinas", "Bradicininas"], "Aquí actúan los opiáceos.", "S. 11"],
         ["¿Pueden los piercers usar anestésicos o analgésicos con receta, como los opiáceos?", ["No", "Sí, con consentimiento por escrito", "Solo en piercings íntimos", "Sí, si un médico los ha recetado"], "Poco habitual y prohibido en Alemania.", "S. 11"],
-        ["¿Qué anestesia solo puede realizar un médico?", ["La anestesia regional de nervios, plexos nerviosos o médula espinal", "El enfriamiento con espray de frío", "La aplicación de una pomada sin receta", "El enfriamiento con cubitos de hielo"], "Ver cap. 4.", "S. 11"],
-        ["¿En qué se basa la anestesia local?", ["En actuar sobre el sistema nervioso periférico", "En actuar sobre el cerebro", "En bloquear la médula espinal", "En estrechar los vasos sanguíneos"], "Bloquea la transmisión en las terminaciones nerviosas, es decir, en el sistema nervioso periférico: los nervios fuera del cerebro y la médula espinal.", "S. 11–12"],
+        ["¿Qué anestesia solo puede realizar un médico?", ["La anestesia regional de nervios, plexos nerviosos o médula espinal", "El enfriamiento con espray de frío", "La aplicación de una pomada sin receta", "El enfriamiento con cubitos de hielo"], "Está reservada a los médicos.", "S. 11"],
+        ["¿Qué anestesia puedes usar tú mismo como piercer?", ["Productos sin receta de uso externo de la farmacia", "Una inyección con un anestésico", "Opiáceos, si el cliente da su consentimiento por escrito", "La anestesia regional de un solo nervio"], "Cualquier inyección está reservada a los médicos.", "S. 11"],
         ["¿Por qué trabajas en una sala separada y tranquila?", ["Por la higiene y para protegerte de factores de estrés", "Porque lo exige la oficina de comercio", "Para poder trabajar más rápido", "Solo por el ruido del autoclave"], "El teléfono, el timbre y el ir y venir de personas molestan.", "S. 12"],
         ["Caso: Durante la perforación suena el teléfono del estudio. ¿Qué haces?", ["Lo dejo sonar y me quedo con el cliente", "Contesto un momento y después me desinfecto las manos", "Le pido al cliente que espere un momento", "Contesto con los guantes puestos"], "Nada puede interrumpir la calma en ese momento.", "S. 12"]
       ]
@@ -112,58 +67,44 @@ KURS.module.push({
       seite: "S. 13",
       inhalt: [
         { typ: "text", text: "Ante todo, el piercer con experiencia intenta quitarle el miedo al cliente y crear un ambiente tranquilo y armonioso. En el caso ideal, el cliente pierde el miedo y se le puede perforar sin anestesia." },
-        { typ: "tabelle", kopf: ["Producto", "Efecto", "Observación"], zeilen: [
-          ["Espray de frío (p. ej., cloruro de etilo)", "El frío intenso y breve insensibiliza las terminaciones nerviosas durante poco tiempo", "Actúa de inmediato"],
-          ["Pomada de lidocaína (Xylocaína)", "Sin receta en la farmacia, por ejemplo como crema EMLA; se absorbe bien a través de la mucosa (boca, zona íntima), también disponible en espray", "Permitida (sin receta, uso externo), aunque la Academia no la recomienda"]
-        ] },
+        { typ: "tabelle", kopf: [
+          "Producto",
+          "Efecto",
+          "Observación"
+        ], zeilen: [["Espray de frío", "El frío intenso y breve insensibiliza las terminaciones nerviosas durante poco tiempo", "Actúa de inmediato"], ["Pomada de lidocaína (Xylocaína)", "Sin receta en la farmacia, por ejemplo como crema EMLA; se absorbe bien a través de la mucosa (boca, zona íntima), también disponible en espray", "Permitida (sin receta, uso externo), aunque la Academia no la recomienda"]] },
         { typ: "achtung", text: "Al usar lidocaína, respeta siempre el tiempo de actuación, informa sobre los efectos secundarios y descarta interacciones con otros medicamentos (por ejemplo, betabloqueantes), sobre todo en la boca. Pregunta obligatoriamente al cliente antes sobre la tolerancia: por escrito y de nuevo de forma oral." }
       ],
       fragen: [
-        ["¿Cuál es el caso ideal según el libro del curso?", ["Quitarle el miedo al cliente y perforar sin anestesia", "Enfriar a cada cliente con espray de frío", "Pomada de lidocaína en cada piercing de mucosa", "Perforar lo más despacio posible"], "Ambiente tranquilo y armonioso.", "S. 13"],
+        ["¿Cuál es el caso ideal?", ["Quitarle el miedo al cliente y perforar sin anestesia", "Enfriar a cada cliente con espray de frío", "Pomada de lidocaína en cada piercing de mucosa", "Perforar lo más despacio posible"], "Ambiente tranquilo y armonioso.", "S. 13"],
         ["¿Cómo actúa el espray de frío?", ["El frío intenso y breve insensibiliza las terminaciones nerviosas", "Insensibiliza la zona durante una hora aproximadamente", "Desinfecta e insensibiliza a la vez", "Estrecha los vasos para que la zona no sangre"], "Actúa de inmediato y durante poco tiempo.", "S. 13"],
-        ["¿Qué espray de frío menciona el libro del curso como ejemplo?", ["Cloruro de etilo", "Lidocaína", "Benzocaína", "Mentol"], "Hoy muchos espráis de frío deportivos contienen otros propelentes; el principio es el mismo frío intenso.", "S. 13"],
         ["¿Dónde se consigue la pomada de lidocaína (Xylocaína)?", ["En la farmacia", "Solo en mayoristas para médicos", "En la droguería", "En tiendas especializadas en piercing"], "La pomada de lidocaína es un medicamento y solo se vende en farmacias.", "S. 13"],
         ["¿Qué postura tiene la Piercing Akademie sobre la pomada de lidocaína?", ["Permitida, pero no recomendada", "Recomendada en todos los piercings de cartílago", "Prohibida", "Obligatoria en piercings íntimos"], "La Academia apuesta por un ambiente tranquilo en lugar de anestesia, porque la lidocaína conlleva efectos secundarios e interacciones.", "Akademie"],
         ["¿Qué debes hacer antes de usar lidocaína?", ["Preguntar al cliente por escrito y oralmente sobre la tolerancia", "Solo esperar el tiempo de actuación; no hace falta más", "Enfriar además la zona antes con espray de frío", "Llamar antes al médico de cabecera del cliente"], "Además, ten en cuenta efectos secundarios e interacciones.", "S. 13"]
       ]
     },
     {
-      titel: "Efectos secundarios de la lidocaína",
+      titel: "Efectos secundarios e interacciones de la lidocaína",
       seite: "S. 14",
       inhalt: [
-        { typ: "tabelle", kopf: ["Situación", "Posibles efectos secundarios"], zeilen: [
-          ["Si se ingiere", "Mareo, inquietud, trastornos gastrointestinales, reacciones alérgicas, aumento de la temperatura"],
-          ["Sobre la piel", "en casos poco frecuentes, reacciones de hipersensibilidad"],
-          ["En las mucosas", "ocasionalmente hinchazón en la zona de la faringe y la laringe, muy rara vez ronquera"],
-          ["Sobredosis moderada", "Hormigueo y entumecimiento, sabor metálico, mareo, ligero aturdimiento, mayor sensibilidad al ruido, zumbido en los oídos"],
-          ["Sobredosis grave", "Efectos sobre la actividad cerebral y la circulación"]
-        ] }
+        { typ: "tabelle", kopf: [
+          "Situación",
+          "Posibles efectos secundarios"
+        ], zeilen: [["Si se ingiere", "Mareo, inquietud, trastornos gastrointestinales, reacciones alérgicas, aumento de la temperatura"], ["Sobre la piel", "en casos poco frecuentes, reacciones de hipersensibilidad"], ["En las mucosas", "ocasionalmente hinchazón en la zona de la faringe y la laringe, muy rara vez ronquera"], ["Sobredosis moderada", "Hormigueo y entumecimiento, sabor metálico, mareo, ligero aturdimiento, mayor sensibilidad al ruido, zumbido en los oídos"], ["Sobredosis grave", "Efectos sobre la actividad cerebral y la circulación"]] },
+        { typ: "liste", titel: "Interacciones", punkte: [
+          "Los medicamentos que influyen en el ritmo o la frecuencia cardíaca (por ejemplo, los betabloqueantes) pueden aumentar o disminuir el efecto de la lidocaína sobre el corazón.",
+          "Otros anestésicos, algunos medicamentos para el corazón y la tensión arterial y las sustancias vasoconstrictoras como la adrenalina potencian el efecto. Con ello aumenta el riesgo de efectos secundarios.",
+          "Los sedantes potencian los efectos secundarios.",
+          "Los medicamentos para la epilepsia reducen el efecto.",
+          "Los detalles figuran en el prospecto del preparado."
+        ] },
+        { typ: "praxis", text: "No tienes que saberte de memoria una lista de medicamentos. Lo importante es esto: si un cliente indica que toma medicamentos y no puedes aclarar con seguridad la tolerancia, renuncias a la lidocaína." }
       ],
       fragen: [
         ["¿Qué efectos secundarios aparecen con una sobredosis moderada?", ["Hormigueo, entumecimiento, sabor metálico, mareo", "Erupción cutánea con picor en todo el cuerpo", "Tensión alta, taquicardia y dolor de cabeza", "Cansancio intenso durante varios días"], "Además, zumbido en los oídos. Con una sobredosis grave, efectos sobre el cerebro y la circulación.", "S. 14"],
         ["¿Qué puede provocar ocasionalmente la lidocaína en las mucosas?", ["Hinchazón en la zona de la faringe y la laringe", "Una decoloración de la mucosa", "Un sangrado", "Una alergia al níquel"], "Muy rara vez, ronquera.", "S. 14"],
         ["¿Qué provoca una sobredosis grave?", ["Efectos sobre la actividad cerebral y la circulación", "Solo un ligero hormigueo", "Una anestesia más larga sin riesgo", "Una cicatrización más rápida"], "Por eso hay que dosificar con exactitud.", "S. 14"],
-        ["¿Qué reacción es posible, aunque rara, al aplicarla sobre la piel?", ["Reacciones de hipersensibilidad", "Zumbido en los oídos", "Hinchazón de la laringe", "Aumento de la temperatura"], "En casos poco frecuentes.", "S. 14"]
-      ]
-    },
-    {
-      titel: "Interacciones de la lidocaína",
-      seite: "S. 14",
-      inhalt: [
-        { typ: "liste", punkte: [
-          "Con principios activos que influyen en el ritmo o la frecuencia cardíaca (antiarrítmicos, betabloqueantes, bloqueantes de los canales de calcio), el efecto de la lidocaína sobre el corazón puede aumentar o disminuir.",
-          "Otros anestésicos, los betabloqueantes antihipertensivos (propranolol, metoprolol, nadolol), diltiazem, verapamilo, cimetidina, amiodarona, fluvoxamina y sustancias vasoconstrictoras como la adrenalina (epinefrina) o la noradrenalina potencian el efecto. Con ello aumenta el riesgo de efectos secundarios.",
-          "Según el libro del curso, junto con alcaloides del cornezuelo o epinefrina la tensión arterial puede bajar de forma peligrosa. Epinefrina es otro nombre de la adrenalina (ver el punto anterior): lo peligroso es la combinación con lidocaína. Los detalles figuran en el prospecto del preparado.",
-          "Los sedantes (benzodiacepinas) y la aprindina potencian los efectos secundarios.",
-          "Los antiepilépticos reducen el efecto; la lidocaína potencia los relajantes musculares."
-        ] },
-        { typ: "praxis", text: "No tienes que saberte de memoria cada medicamento de esta lista, pero sí los ejemplos principales. Sobre todo tienes que saber que existe y, con cada cliente que indique que toma medicamentos, renunciar a la lidocaína si no puedes aclarar con seguridad la tolerancia." }
-      ],
-      fragen: [
         ["¿Con qué medicamentos puede interactuar peligrosamente la lidocaína?", ["Con fármacos para el ritmo cardíaco, p. ej. betabloqueantes", "Con antibióticos como la penicilina o la amoxicilina", "Con suplementos de vitaminas y minerales", "Con la píldora anticonceptiva y otras hormonas"], "Sobre todo al aplicarla en la boca.", "S. 14"],
-        ["¿Qué puede provocar la lidocaína junto con alcaloides del cornezuelo o epinefrina?", ["Una bajada peligrosa de la tensión arterial", "Una anestesia más intensa sin riesgo", "Una reacción alérgica en la piel", "Una alergia al níquel"], "Así lo advierte el libro del curso. La epinefrina es lo mismo que la adrenalina.", "S. 14"],
-        ["¿Qué efecto tienen los antiepilépticos sobre la lidocaína?", ["Reducen el efecto", "Potencian mucho el efecto", "Solo potencian los efectos secundarios", "No influyen"], "En cambio, los relajantes musculares se potencian.", "S. 14"],
-        ["¿Qué provocan los sedantes (benzodiacepinas) junto con la lidocaína?", ["Potencian los efectos secundarios", "Reducen el efecto", "Anulan la anestesia", "No influyen"], "Igual que la aprindina.", "S. 14"],
+        ["¿Qué provocan los sedantes junto con la lidocaína?", ["Potencian los efectos secundarios", "Reducen el efecto", "Anulan la anestesia", "No influyen"], "También por eso preguntas antes por todos los medicamentos.", "S. 14"],
         ["Caso: Una clienta toma betabloqueantes y quiere pomada de lidocaína para un piercing de lengua. ¿Qué es correcto?", ["Renuncio a la lidocaína porque es posible una interacción", "Uso solo la mitad de la cantidad", "La aplico, porque la pomada no se absorbe en la boca", "Los betabloqueantes no importan con las pomadas"], "Hay que descartar interacciones, sobre todo en la boca.", "S. 13–14"]
       ]
     },
@@ -190,6 +131,6 @@ KURS.module.push({
   uebung: [
     "Formula tres frases con las que transmitir calma a un cliente con miedo antes de la perforación.",
     "Escribe las preguntas con las que compruebas la tolerancia antes de usar lidocaína.",
-    "Explica con tus propias palabras la diferencia entre las fibras A-delta y las fibras C."
+    "Explica a un cliente en dos frases por qué puede que se sobresalte un instante durante la perforación y por qué la pinza sujeta la zona."
   ]
 });
