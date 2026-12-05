@@ -5,7 +5,7 @@ KURS.module.push({
   nr: 9,
   titel: "Ablauf, Kundengespräch, Notfälle",
   quelle: "Kursbuch Kap. 11, S. 111–113",
-  ziel: "Du kennst den Ablauf vom Betreten des Studios bis zur Nachsorge in 26 Schritten und weißt, was du bei Kreislaufproblemen tust.",
+  ziel: "Du kennst den Ablauf vom Betreten des Studios bis zur Nachsorge Schritt für Schritt und weißt, was du bei Kreislaufproblemen tust.",
   lektionen: [
     {
       titel: "Empfang und Kundengespräch",
@@ -20,7 +20,7 @@ KURS.module.push({
         { typ: "praxis", text: "Das Gespräch ist mehr als Höflichkeit. Hier erfährst du, was der Kunde wirklich will, und du erkennst Unsicherheit, Angst oder Risiken wie Medikamente, bevor jemand auf der Liege liegt." }
       ],
       fragen: [
-        ["Was passiert in Schritt 2 des Ablaufs?", ["Begrüßung und Small Talk", "Einverständniserklärung ausfüllen", "Arbeitsplatz vorbereiten", "Gewünschtes Piercing klären"], "Ablauf Kap. 11.", "S. 111"],
+        ["Womit beginnt das Gespräch, wenn der Kunde das Studio betritt?", ["Begrüßung und Small Talk", "Einverständniserklärung ausfüllen", "Arbeitsplatz vorbereiten", "Gewünschtes Piercing klären"], "Ablauf Kap. 11.", "S. 111"],
         ["Was klärst du in Schritt 3?", ["Welche Piercings gewünscht sind, eventuell Angst nehmen", "Welche Kanüle du nimmst", "Wie viel Zeit er mitgebracht hat", "Welches Pflegemittel er hat"], "Ablauf Kap. 11.", "S. 111"],
         ["Wann lässt du die Einverständniserklärung ausfüllen?", ["Vor dem Stich, in Schritt 4", "Nach dem Anzeichnen, kurz vor dem Stich", "Nach dem Stich, zusammen mit den Pflegehinweisen", "Bei der Terminvereinbarung am Telefon"], "Parallel bereitest du den Arbeitsplatz vor.", "S. 111"]
       ]
@@ -41,7 +41,7 @@ KURS.module.push({
           "Den Kunden schauen lassen, ob es so passt."
         ] },
         { typ: "merke", text: "Schritt 10 ist dein Sicherheitsnetz: Der Kunde sieht die Markierung, bevor gestochen wird. Was jetzt nicht passt, lässt sich noch ändern." },
-        { typ: "achtung", text: "Die 26 Schritte im Kursbuch nennen weder Händedesinfektion und Handschuhe noch Rasur, Hautantiseptik nach dem Anzeichnen oder den sofortigen Nadelabwurf. Diese Schritte (7a, 8a, 9a und 13a) hat die Akademie ergänzt. Sie sind Pflicht, auch wenn sie nicht nummeriert im Buch stehen." }
+        { typ: "achtung", text: "Händedesinfektion und Handschuhe (7a), Rasur bei Bedarf (8a), Hautantiseptik nach dem Anzeichnen (9a) und der sofortige Nadelabwurf (13a) sind Pflicht. Lass keinen dieser Schritte aus." }
       ],
       fragen: [
         ["Wann bereitest du Arbeitsplatz und Instrumente vor?", ["Während der Kunde die Einverständniserklärung ausfüllt", "Bevor der Kunde das Studio betritt, für den ganzen Tag", "Nach dem Anzeichnen", "Wenn der Kunde schon auf der Liege liegt"], "Schritt 5.", "S. 111"],
@@ -49,15 +49,15 @@ KURS.module.push({
         ["Womit desinfizierst du die Stelle in Schritt 8?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Kodan erst nach dem Stich", "Mit Chlorhexamed"], "Ablauf Schritt 8.", "S. 111"],
         ["Womit markierst du Ein- und Austrittsstelle?", ["Mit dem Einmalstift", "Mit einem desinfizierten Kugelschreiber", "Mit der Kanülenspitze", "Mit einem Kajalstift"], "Schritt 9.", "S. 111"],
         ["Warum lässt du den Kunden nach dem Anzeichnen schauen?", ["Damit er prüft, ob es so passt", "Damit er sich an die Nadel gewöhnt", "Damit die Desinfektion einwirkt", "Damit er die Pflegehinweise sieht"], "Schritt 10.", "S. 111"],
-        ["Was tust du, bevor du die Stelle desinfizierst und anzeichnest?", ["Hände desinfizieren und Handschuhe anziehen", "Den Kunden die Pflegehinweise unterschreiben lassen", "Die Kanüle schon aus der Verpackung nehmen", "Die Stelle mit Kochsalzlösung abwaschen"], "Schritt 7a, Ergänzung der Akademie.", "Ergänzung"],
-        ["Was tust du nach dem Anzeichnen, bevor gestochen wird?", ["Mit Hautantiseptikum desinfizieren, ohne die Markierung abzuwischen", "Die Markierung mit Alkohol nachziehen, damit sie hält", "Sofort stechen, solange die Markierung frisch ist", "Die Stelle mit einem Pflaster abdecken"], "Schritt 9a, Ergänzung der Akademie: Einwirkzeit abwarten.", "Ergänzung"]
+        ["Was tust du, bevor du die Stelle desinfizierst und anzeichnest?", ["Hände desinfizieren und Handschuhe anziehen", "Den Kunden die Pflegehinweise unterschreiben lassen", "Die Kanüle schon aus der Verpackung nehmen", "Die Stelle mit Kochsalzlösung abwaschen"], "Schritt 7a.", "Ergänzung"],
+        ["Was tust du nach dem Anzeichnen, bevor gestochen wird?", ["Mit Hautantiseptikum desinfizieren, ohne die Markierung abzuwischen", "Die Markierung mit Alkohol nachziehen, damit sie hält", "Sofort stechen, solange die Markierung frisch ist", "Die Stelle mit einem Pflaster abdecken"], "Schritt 9a: Einwirkzeit abwarten.", "Ergänzung"]
       ]
     },
     {
       titel: "Der Stich",
       seite: "S. 112",
       inhalt: [
-        { typ: "foto", id: "stechen", text: "Arbeit mit Handschuhen und Klemme am Ohr. Kursbuch S. 111." },
+        { typ: "foto", id: "stechen", text: "Arbeit mit Handschuhen und Klemme am Ohr." },
         { typ: "schritte", start: 11, punkte: [
           "Klemme bzw. Nadelauffangrohr anlegen.",
           "Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Sauber und kontrolliert stechen.",
@@ -67,11 +67,12 @@ KURS.module.push({
           "Ersteinsatz nur 2–3 mm in den Kunststoffüberzug stecken. Der Schmuck schiebt das Röhrchen dann vor sich her durch den Stichkanal. Von welcher Seite der Schmuck eingesetzt wird, hängt vom Schmuck ab.",
           "Durch den Stichkanal drücken, nicht ziehen, sonst kann der Schmuck abrutschen. Das ist schmerzhaft: den Kunden dabei ausatmen lassen."
         ] },
+        { typ: "merke", text: "Gut zu wissen: Wo hinter der Stichstelle nichts liegt, in das man aus Versehen stechen könnte (zum Beispiel Lobe, Helix oder Conch), stechen erfahrene Piercer zügig. Je zügiger, desto weniger spürt der Kunde. Als Anfänger stichst du aber immer sauber und kontrolliert." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
         ["Wohin stichst du im Idealfall?", ["In die sichtbare Seite, beim Labret dort, wo die Kugel sitzt", "Immer von der Innenseite nach außen", "Immer von hinten nach vorn", "Dorthin, wo die Platte sitzt"], "Schritt 12.", "S. 112"],
-        ["Was gilt für die Geschwindigkeit des Stichs?", ["Sauber und kontrolliert stechen", "So schnell wie möglich, dann tut es weniger weh", "Langsam stechen, damit das Gewebe nachgibt", "Schnell nur bei Knorpel, sonst langsam"], "Schritt 12: Es kommt nicht auf das Tempo an. Du stichst immer sauber und kontrolliert.", "S. 112"],
+        ["Was gilt für die Geschwindigkeit des Stichs?", ["Sauber und kontrolliert stechen", "So schnell wie möglich, dann tut es weniger weh", "Langsam stechen, damit das Gewebe nachgibt", "Schnell nur bei Knorpel, sonst langsam"], "Schritt 12: Als Anfänger stichst du immer sauber und kontrolliert.", "S. 112"],
         ["Was schneidest du in Schritt 14 mit der Schere ab?", ["Den grünen Ansatz der Kanüle, sodass nur das transparente Röhrchen im Stichkanal bleibt", "Das transparente Röhrchen direkt an der Haut", "Die Spitze der Stahlnadel", "Ein Stück vom Ersteinsatz"], "Schritt 14: Danach wird der Schmuck in das Röhrchen gesteckt.", "S. 112"],
         ["Was lässt du den Kunden beim Durchdrücken des Schmucks tun?", ["Ausatmen", "Einatmen und die Luft anhalten", "Laut zählen", "Die Augen schließen und schlucken"], "Schritt 16.", "S. 112"]
       ]
@@ -91,7 +92,7 @@ KURS.module.push({
       fragen: [
         ["Womit hältst du den Schmuck fest, während du die Kugel aufdrehst?", ["Mit der Klemmzange", "Mit dem Kugelgreifer", "Mit der Piercing-Zange mit Fenster", "Mit dem Messschieber"], "Schritt 19.", "S. 112"],
         ["Womit wird nach dem Einsetzen nochmals eingesprüht?", ["Mit Kodan", "Mit Octenisept", "Mit Eisspray", "Mit Kochsalzlösung"], "Schritt 20.", "S. 112"],
-        ["Was passiert in Schritt 21?", ["Dem Kunden das Piercing im Spiegel zeigen", "Mit Kodan einsprühen", "Die Kugel fest aufdrehen", "Mit Pflaster abkleben"], "Ablauf Kap. 11.", "S. 112"]
+        ["Was tust du, wenn die Kugel fest sitzt und du nochmals mit Kodan eingesprüht hast?", ["Dem Kunden das Piercing im Spiegel zeigen", "Mit Kodan einsprühen", "Die Kugel fest aufdrehen", "Mit Pflaster abkleben"], "Ablauf Kap. 11.", "S. 112"]
       ]
     },
     {
@@ -117,13 +118,12 @@ KURS.module.push({
       titel: "Kreislaufprobleme und Notfälle",
       seite: "S. 26, 50, 113",
       inhalt: [
-        { typ: "achtung", text: "Bekommt der Kunde während des Vorgangs einen Kreislaufabfall (immer nachfragen!): sofort abbrechen, flach hinlegen und die Beine hochlagern. Erst wenn der Kunde wieder klar ist und sicher schlucken kann, gibst du ihm Traubenzucker (zum Beispiel Dextro Energy) und etwas zu trinken. Bei Bewusstlosigkeit sofort 112." },
-        { typ: "ergaenzung", text: "Laut Kursbuch gibst du bei einem Kreislaufabfall zuerst Traubenzucker und etwas zu trinken und legst den Kunden gegebenenfalls hin. Die Reihenfolge oben ist sicherer: Wer ohnmächtig zu werden droht, kann stürzen oder sich verschlucken. Flach liegend mit hochgelagerten Beinen fließt das Blut zum Kopf zurück." },
+        { typ: "achtung", text: "Bekommt der Kunde während des Vorgangs einen Kreislaufabfall (immer nachfragen!): sofort abbrechen, flach hinlegen und die Beine hochlagern. Erst wenn der Kunde wieder klar ist und sicher schlucken kann, gibst du ihm Traubenzucker (zum Beispiel Dextro Energy) und etwas zu trinken. Bei Bewusstlosigkeit sofort 112. Warum zuerst hinlegen: Wer ohnmächtig zu werden droht, kann stürzen oder sich verschlucken. Flach liegend mit hochgelagerten Beinen fließt das Blut zum Kopf zurück." },
         { typ: "liste", titel: "Vorbereitet sein", punkte: [
           "Ein aktueller Erste-Hilfe-Kasten hängt gut sichtbar und schnell erreichbar im Studio.",
           "Notfallnummern (Notarzt, Hausarzt, Feuerwehr) sind ausgehängt.",
           "Bauchnabelpiercings werden im Liegen gestochen, auch um Kreislaufproblemen vorzubeugen.",
-          "Bei ständigem Nachbluten soll ein Arzt aufgesucht werden. Als mögliche Ursachen nennt das Kursbuch Diabetes, Bindegewebsschwäche oder eine Bluterkrankheit; häufig stecken auch blutverdünnende Medikamente dahinter (siehe Modul 3)."
+          "Bei ständigem Nachbluten soll ein Arzt aufgesucht werden. Mögliche Ursachen sind Diabetes, Bindegewebsschwäche, eine Bluterkrankheit oder, häufig, blutverdünnende Medikamente (siehe Modul 3)."
         ] },
         { typ: "ergaenzung", text: "Bei Bewusstlosigkeit, Atemnot oder einer starken allergischen Reaktion sofort den Notruf 112 wählen. Ein Erste-Hilfe-Kurs, regelmäßig aufgefrischt, gehört zur Grundausstattung jedes Piercers." }
       ],

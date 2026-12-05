@@ -5,7 +5,7 @@ KURS.module.push({
   nr: 9,
   titel: "Procedimiento, conversación con el cliente, emergencias",
   quelle: "Libro del curso cap. 11, págs. 111–113",
-  ziel: "Conoces el procedimiento en 26 pasos, desde que el cliente entra al estudio hasta los cuidados posteriores, y sabes qué hacer si tiene problemas circulatorios.",
+  ziel: "Conoces el procedimiento paso a paso, desde que el cliente entra al estudio hasta los cuidados posteriores, y sabes qué hacer si tiene problemas circulatorios.",
   lektionen: [
     {
       titel: "Recepción y conversación con el cliente",
@@ -20,7 +20,7 @@ KURS.module.push({
         { typ: "praxis", text: "La conversación es más que cortesía. Aquí descubres lo que el cliente realmente quiere y detectas inseguridad, miedo o riesgos como medicamentos antes de que alguien esté tumbado en la camilla." }
       ],
       fragen: [
-        ["¿Qué ocurre en el paso 2 del procedimiento?", ["Saludo y conversación informal", "Rellenar el formulario de consentimiento", "Preparar el puesto de trabajo", "Aclarar el piercing deseado"], "Procedimiento, cap. 11.", "S. 111"],
+        ["¿Cómo empieza la conversación cuando el cliente entra al estudio?", ["Saludo y conversación informal", "Rellenar el formulario de consentimiento", "Preparar el puesto de trabajo", "Aclarar el piercing deseado"], "Procedimiento, cap. 11.", "S. 111"],
         ["¿Qué aclaras en el paso 3?", ["Qué piercings desea y, si hace falta, quitarle el miedo", "Qué cánula vas a usar", "Cuánto tiempo tiene disponible", "Qué producto de cuidado tiene"], "Procedimiento, cap. 11.", "S. 111"],
         ["¿Cuándo pides que rellene el formulario de consentimiento?", ["Antes de perforar, en el paso 4", "Después de marcar, justo antes de perforar", "Después de perforar, junto con las instrucciones de cuidado", "Al reservar la cita por teléfono"], "Al mismo tiempo preparas el puesto de trabajo.", "S. 111"]
       ]
@@ -41,7 +41,7 @@ KURS.module.push({
           "Dejar que el cliente compruebe si le parece bien."
         ] },
         { typ: "merke", text: "El paso 10 es tu red de seguridad: el cliente ve la marca antes de que se perfore. Lo que ahora no encaje todavía se puede cambiar." },
-        { typ: "achtung", text: "Los 26 pasos del libro del curso no mencionan ni la desinfección de manos y los guantes, ni el rasurado, la antisepsia de la piel después de marcar o la eliminación inmediata de la aguja. La Academia ha añadido estos pasos (7a, 8a, 9a y 13a). Son obligatorios, aunque en el libro no tengan número." }
+        { typ: "achtung", text: "La desinfección de manos y los guantes (7a), el rasurado si hace falta (8a), la antisepsia de la piel después de marcar (9a) y la eliminación inmediata de la aguja (13a) son obligatorios. No te saltes ninguno de estos pasos." }
       ],
       fragen: [
         ["¿Cuándo preparas el puesto de trabajo y los instrumentos?", ["Mientras el cliente rellena el formulario de consentimiento", "Antes de que el cliente entre al estudio, para todo el día", "Después de marcar", "Cuando el cliente ya está tumbado en la camilla"], "Paso 5.", "S. 111"],
@@ -49,15 +49,15 @@ KURS.module.push({
         ["¿Con qué desinfectas la zona en el paso 8?", ["Con una toallita con alcohol", "Con solución salina", "Con Kodan, solo después de perforar", "Con Chlorhexamed"], "Procedimiento, paso 8.", "S. 111"],
         ["¿Con qué marcas los puntos de entrada y de salida?", ["Con el marcador desechable", "Con un bolígrafo desinfectado", "Con la punta de la cánula", "Con un lápiz kohl"], "Paso 9.", "S. 111"],
         ["¿Por qué dejas que el cliente mire después de marcar?", ["Para que compruebe si le parece bien", "Para que se acostumbre a la aguja", "Para que el desinfectante haga efecto", "Para que vea las instrucciones de cuidado"], "Paso 10.", "S. 111"],
-        ["¿Qué haces antes de desinfectar y marcar la zona?", ["Desinfectarme las manos y ponerme los guantes", "Hacer que el cliente firme las instrucciones de cuidado", "Sacar ya la cánula de su envase", "Lavar la zona con solución salina"], "Paso 7a, añadido por la Academia.", "Ergänzung"],
-        ["¿Qué haces después de marcar y antes de perforar?", ["Desinfectar con antiséptico cutáneo sin borrar la marca", "Repasar la marca con alcohol para que dure", "Perforar enseguida, mientras la marca está fresca", "Tapar la zona con una tirita"], "Paso 9a, añadido por la Academia: esperar el tiempo de actuación.", "Ergänzung"]
+        ["¿Qué haces antes de desinfectar y marcar la zona?", ["Desinfectarme las manos y ponerme los guantes", "Hacer que el cliente firme las instrucciones de cuidado", "Sacar ya la cánula de su envase", "Lavar la zona con solución salina"], "Paso 7a.", "Ergänzung"],
+        ["¿Qué haces después de marcar y antes de perforar?", ["Desinfectar con antiséptico cutáneo sin borrar la marca", "Repasar la marca con alcohol para que dure", "Perforar enseguida, mientras la marca está fresca", "Tapar la zona con una tirita"], "Paso 9a: esperar el tiempo de actuación.", "Ergänzung"]
       ]
     },
     {
       titel: "La perforación",
       seite: "S. 112",
       inhalt: [
-        { typ: "foto", id: "stechen", text: "Trabajo en la oreja con guantes y pinza. Libro del curso pág. 111." },
+        { typ: "foto", id: "stechen", text: "Trabajo en la oreja con guantes y pinza." },
         { typ: "schritte", start: 11, punkte: [
           "Colocar la pinza o el tubo receptor.",
           "Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Perforar de forma limpia y controlada.",
@@ -67,11 +67,12 @@ KURS.module.push({
           "Introducir la joya inicial solo 2–3 mm en la vaina de plástico. Después la joya empuja el tubo por delante a través del canal. Por qué lado se introduce la joya depende de la joya.",
           "Empujarla a través del canal de la perforación, no tirar de ella; si no, la joya puede salirse. Es doloroso: pide al cliente que exhale mientras tanto."
         ] },
+        { typ: "merke", text: "Bueno saber: donde detrás del punto de perforación no hay nada que puedas perforar sin querer (por ejemplo, lobe, helix o conch), los piercers con experiencia perforan con rapidez. Cuanto más rápido, menos lo nota el cliente. Pero como principiante, perforas siempre de forma limpia y controlada." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
         ["¿Hacia dónde perforas idealmente?", ["Hacia el lado visible; en el labret, donde va la bola", "Siempre de dentro hacia fuera", "Siempre de atrás hacia delante", "Hacia donde va la placa"], "Paso 12.", "S. 112"],
-        ["¿Qué es cierto sobre la velocidad de la perforación?", ["Perforar de forma limpia y controlada", "Lo más rápido posible, así duele menos", "Perforar despacio para que el tejido ceda", "Rápido solo en cartílago, si no, despacio"], "Paso 12: Lo importante no es la velocidad. Siempre perforas de forma limpia y controlada.", "S. 112"],
+        ["¿Qué es cierto sobre la velocidad de la perforación?", ["Perforar de forma limpia y controlada", "Lo más rápido posible, así duele menos", "Perforar despacio para que el tejido ceda", "Rápido solo en cartílago, si no, despacio"], "Paso 12: Como principiante, perforas siempre de forma limpia y controlada.", "S. 112"],
         ["¿Qué cortas con las tijeras en el paso 14?", ["El cono verde de la cánula, de modo que solo el tubito transparente quede en el canal", "El tubito transparente justo a ras de la piel", "La punta de la aguja de acero", "Un trozo de la joya inicial"], "Paso 14: Después se introduce la joya en el tubito.", "S. 112"],
         ["¿Qué le pides al cliente mientras empujas la joya?", ["Que exhale", "Que inhale y aguante la respiración", "Que cuente en voz alta", "Que cierre los ojos y trague"], "Paso 16.", "S. 112"]
       ]
@@ -91,7 +92,7 @@ KURS.module.push({
       fragen: [
         ["¿Con qué sujetas la joya mientras enroscas la bola?", ["Con la pinza de sujeción", "Con la pinza para bolas", "Con la pinza con ventana", "Con el calibre"], "Paso 19.", "S. 112"],
         ["¿Con qué se rocía de nuevo después de colocar la joya?", ["Con Kodan", "Con Octenisept", "Con espray de frío", "Con solución salina"], "Paso 20.", "S. 112"],
-        ["¿Qué ocurre en el paso 21?", ["Mostrar al cliente el piercing en el espejo", "Rociar con Kodan", "Enroscar la bola firmemente", "Cubrir con un apósito"], "Procedimiento, cap. 11.", "S. 112"]
+        ["¿Qué haces cuando la bola ya está bien enroscada y has vuelto a rociar con Kodan?", ["Mostrar al cliente el piercing en el espejo", "Rociar con Kodan", "Enroscar la bola firmemente", "Cubrir con un apósito"], "Procedimiento, cap. 11.", "S. 112"]
       ]
     },
     {
@@ -117,13 +118,12 @@ KURS.module.push({
       titel: "Problemas circulatorios y emergencias",
       seite: "S. 26, 50, 113",
       inhalt: [
-        { typ: "achtung", text: "Si al cliente le baja la tensión durante el procedimiento (¡pregunta siempre!): interrumpe de inmediato, túmbalo en horizontal y elévale las piernas. Solo cuando vuelva a estar despejado y pueda tragar con seguridad, dale glucosa (por ejemplo, Dextro Energy) y algo de beber. Si pierde el conocimiento, llama de inmediato al 112." },
-        { typ: "ergaenzung", text: "Según el libro del curso, ante una bajada de tensión primero das glucosa y algo de beber y, si es necesario, tumbas al cliente. El orden de arriba es más seguro: quien está a punto de desmayarse puede caerse o atragantarse. Tumbado en horizontal con las piernas elevadas, la sangre vuelve a la cabeza." },
+        { typ: "achtung", text: "Si al cliente le baja la tensión durante el procedimiento (¡pregunta siempre!): interrumpe de inmediato, túmbalo en horizontal y elévale las piernas. Solo cuando vuelva a estar despejado y pueda tragar con seguridad, dale glucosa (por ejemplo, Dextro Energy) y algo de beber. Si pierde el conocimiento, llama de inmediato al 112. Por qué tumbarlo primero: quien está a punto de desmayarse puede caerse o atragantarse. Tumbado en horizontal con las piernas elevadas, la sangre vuelve a la cabeza." },
         { typ: "liste", titel: "Estar preparado", punkte: [
           "En el estudio hay un botiquín de primeros auxilios actualizado, bien visible y de acceso rápido.",
           "Los números de emergencia (médico de urgencias, médico de cabecera, bomberos) están expuestos.",
           "Los piercings de ombligo se realizan con el cliente tumbado, también para prevenir problemas circulatorios.",
-          "Si el sangrado no para, el cliente debe acudir a un médico. Como posibles causas, el libro del curso menciona diabetes, debilidad del tejido conjuntivo o un trastorno de la coagulación (hemofilia); con frecuencia también hay detrás medicamentos anticoagulantes (ver módulo 3)."
+          "Si el sangrado no para, el cliente debe acudir a un médico. Las posibles causas son diabetes, debilidad del tejido conjuntivo, un trastorno de la coagulación (hemofilia) o, con frecuencia, medicamentos anticoagulantes (ver módulo 3)."
         ] },
         { typ: "ergaenzung", text: "En caso de pérdida de conciencia, dificultad para respirar o una reacción alérgica grave, llama de inmediato al número de emergencias 112. Un curso de primeros auxilios, renovado con regularidad, forma parte del equipo básico de todo piercer." }
       ],

@@ -5,7 +5,7 @@ KURS.module.push({
   nr: 9,
   titel: "Procedure, client consultation, emergencies",
   quelle: "Course book ch. 11, pp. 111–113",
-  ziel: "You know the procedure in 26 steps, from the client entering the studio to aftercare, and you know what to do if a client has circulatory problems.",
+  ziel: "You know the procedure step by step, from the client entering the studio to aftercare, and you know what to do if a client has circulatory problems.",
   lektionen: [
     {
       titel: "Reception and client consultation",
@@ -20,7 +20,7 @@ KURS.module.push({
         { typ: "praxis", text: "The conversation is more than politeness. This is where you find out what the client really wants, and where you notice uncertainty, anxiety or risks such as medication before anyone is lying on the couch." }
       ],
       fragen: [
-        ["What happens in step 2 of the procedure?", ["Greeting and small talk", "Filling in the consent form", "Preparing the workstation", "Clarifying the desired piercing"], "Procedure, ch. 11.", "S. 111"],
+        ["How does the conversation begin when the client enters the studio?", ["Greeting and small talk", "Filling in the consent form", "Preparing the workstation", "Clarifying the desired piercing"], "Procedure, ch. 11.", "S. 111"],
         ["What do you clarify in step 3?", ["Which piercings are wanted; easing any anxiety", "Which cannula you will use", "How much time the client has", "Which aftercare product the client has"], "Procedure, ch. 11.", "S. 111"],
         ["When do you have the consent form filled in?", ["Before piercing, in step 4", "After marking, just before piercing", "After piercing, together with the aftercare instructions", "When booking the appointment by phone"], "At the same time, you prepare the workstation.", "S. 111"]
       ]
@@ -41,7 +41,7 @@ KURS.module.push({
           "Let the client check whether it looks right."
         ] },
         { typ: "merke", text: "Step 10 is your safety net: the client sees the marking before the piercing is done. Anything that isn’t right can still be changed now." },
-        { typ: "achtung", text: "The 26 steps in the course book mention neither hand disinfection and gloves nor shaving, skin antisepsis after marking or disposing of the needle immediately. The Academy has added these steps (7a, 8a, 9a and 13a). They are mandatory, even though they are not numbered in the book." }
+        { typ: "achtung", text: "Hand disinfection and gloves (7a), shaving if necessary (8a), skin antisepsis after marking (9a) and disposing of the needle immediately (13a) are mandatory. Never skip any of these steps." }
       ],
       fragen: [
         ["When do you prepare the workstation and instruments?", ["While the client fills in the consent form", "Before the client enters the studio, for the whole day", "After marking", "When the client is already lying on the couch"], "Step 5.", "S. 111"],
@@ -49,15 +49,15 @@ KURS.module.push({
         ["What do you use to disinfect the area in step 8?", ["An alcohol swab", "Saline solution", "Kodan, only after piercing", "Chlorhexamed"], "Procedure, step 8.", "S. 111"],
         ["What do you use to mark the entry and exit points?", ["The single-use marker", "A disinfected ballpoint pen", "The tip of the cannula", "A kohl pencil"], "Step 9.", "S. 111"],
         ["Why do you let the client look after marking?", ["So the client can check whether it looks right", "So the client gets used to the needle", "So the disinfectant can take effect", "So the client sees the aftercare instructions"], "Step 10.", "S. 111"],
-        ["What do you do before disinfecting and marking the area?", ["Disinfect your hands and put on gloves", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 7a, an Academy addition.", "Ergänzung"],
-        ["What do you do after marking, before piercing?", ["Disinfect with skin antiseptic without wiping off the marking", "Trace the marking again with alcohol so it lasts", "Pierce right away while the marking is fresh", "Cover the area with a plaster"], "Step 9a, an Academy addition: wait for the contact time.", "Ergänzung"]
+        ["What do you do before disinfecting and marking the area?", ["Disinfect your hands and put on gloves", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 7a.", "Ergänzung"],
+        ["What do you do after marking, before piercing?", ["Disinfect with skin antiseptic without wiping off the marking", "Trace the marking again with alcohol so it lasts", "Pierce right away while the marking is fresh", "Cover the area with a plaster"], "Step 9a: wait for the contact time.", "Ergänzung"]
       ]
     },
     {
       titel: "The piercing",
       seite: "S. 112",
       inhalt: [
-        { typ: "foto", id: "stechen", text: "Working on the ear with gloves and a clamp. Course book p. 111." },
+        { typ: "foto", id: "stechen", text: "Working on the ear with gloves and a clamp." },
         { typ: "schritte", start: 11, punkte: [
           "Apply the clamp or receiving tube.",
           "Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Pierce cleanly and in a controlled way.",
@@ -67,11 +67,12 @@ KURS.module.push({
           "Insert the initial jewelry only 2–3 mm into the plastic sheath. The jewelry then pushes the tube ahead of it through the channel. Which side the jewelry is inserted from depends on the jewelry.",
           "Push it through the piercing channel, don’t pull, or the jewelry may slip off. This is painful: have the client breathe out while you do it."
         ] },
+        { typ: "merke", text: "Good to know: where there is nothing behind the piercing site that you could accidentally pierce (for example lobe, helix or conch), experienced piercers pierce briskly. The more briskly, the less the client feels. As a beginner, however, you always pierce cleanly and in a controlled way." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
         ["Which side do you ideally pierce into?", ["The visible side – with a labret, where the ball sits", "Always from the inside out", "Always from back to front", "Where the disc sits"], "Step 12.", "S. 112"],
-        ["What is true of the speed of the piercing?", ["Pierce cleanly and in a controlled way", "As fast as possible, then it hurts less", "Pierce slowly so the tissue gives way", "Fast only for cartilage, otherwise slowly"], "Step 12: Speed is not what matters. You always pierce cleanly and in a controlled way.", "S. 112"],
+        ["What is true of the speed of the piercing?", ["Pierce cleanly and in a controlled way", "As fast as possible, then it hurts less", "Pierce slowly so the tissue gives way", "Fast only for cartilage, otherwise slowly"], "Step 12: As a beginner, you always pierce cleanly and in a controlled way.", "S. 112"],
         ["What do you cut off with the scissors in step 14?", ["The green hub of the cannula, so that only the transparent tube stays in the piercing channel", "The transparent tube right at the skin", "The tip of the steel needle", "A piece of the initial jewelry"], "Step 14: The jewelry is then inserted into the tube.", "S. 112"],
         ["What do you have the client do while you push the jewelry through?", ["Breathe out", "Breathe in and hold their breath", "Count out loud", "Close their eyes and swallow"], "Step 16.", "S. 112"]
       ]
@@ -91,7 +92,7 @@ KURS.module.push({
       fragen: [
         ["What do you hold the jewelry with while screwing on the ball?", ["The holding pliers", "The ball grabber", "The clamp with a window", "The caliper"], "Step 19.", "S. 112"],
         ["What is sprayed on again after inserting the jewelry?", ["Kodan", "Octenisept", "Ice spray", "Saline solution"], "Step 20.", "S. 112"],
-        ["What happens in step 21?", ["Showing the client the piercing in the mirror", "Spraying with Kodan", "Screwing the ball on firmly", "Covering with a bandage"], "Procedure, ch. 11.", "S. 112"]
+        ["What do you do once the ball is secure and you have sprayed with Kodan again?", ["Showing the client the piercing in the mirror", "Spraying with Kodan", "Screwing the ball on firmly", "Covering with a bandage"], "Procedure, ch. 11.", "S. 112"]
       ]
     },
     {
@@ -117,13 +118,12 @@ KURS.module.push({
       titel: "Circulatory problems and emergencies",
       seite: "S. 26, 50, 113",
       inhalt: [
-        { typ: "achtung", text: "If the client’s circulation drops during the procedure (always ask!): stop immediately, lay them flat and raise their legs. Only once the client is clear-headed again and can swallow safely, give them glucose (for example Dextro Energy) and something to drink. If they lose consciousness, call 112 immediately." },
-        { typ: "ergaenzung", text: "According to the course book, you first give glucose and something to drink when circulation drops and have the client lie down if necessary. The order above is safer: someone who is about to faint can fall or choke. Lying flat with the legs raised, the blood flows back to the head." },
+        { typ: "achtung", text: "If the client’s circulation drops during the procedure (always ask!): stop immediately, lay them flat and raise their legs. Only once the client is clear-headed again and can swallow safely, give them glucose (for example Dextro Energy) and something to drink. If they lose consciousness, call 112 immediately. Why lie them down first: someone who is about to faint can fall or choke. Lying flat with the legs raised, the blood flows back to the head." },
         { typ: "liste", titel: "Be prepared", punkte: [
           "An up-to-date first aid kit hangs in the studio, clearly visible and quickly accessible.",
           "Emergency numbers (emergency doctor, family doctor, fire brigade) are posted.",
           "Navel piercings are done with the client lying down, partly to prevent circulatory problems.",
-          "If bleeding keeps recurring, the client should see a doctor. The course book lists diabetes, connective tissue weakness or a bleeding disorder as possible causes; blood-thinning medication is also often behind it (see module 3)."
+          "If bleeding keeps recurring, the client should see a doctor. Possible causes are diabetes, connective tissue weakness, a bleeding disorder or, often, blood-thinning medication (see module 3)."
         ] },
         { typ: "ergaenzung", text: "In case of unconsciousness, shortness of breath or a severe allergic reaction, call the emergency number 112 immediately. A first aid course, refreshed regularly, is part of every piercer’s basic equipment." }
       ],
