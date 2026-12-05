@@ -19,18 +19,14 @@ KURS.module.push({
         ["Was fügt der Piercer dem Kunden rechtlich gesehen zu?", ["Eine gewollte Körperverletzung", "Eine Sachbeschädigung", "Eine Ordnungswidrigkeit", "Einen ärztlichen Eingriff"], "Das Öffnen der Haut ist eine Körperverletzung.", "S. 1"],
         ["Warum ist ein Piercing trotzdem nicht rechtswidrig?", ["Weil der Kunde wirksam eingewilligt hat", "Weil der Kunde bezahlt", "Weil Piercer ein angemeldetes Gewerbe haben", "Weil Piercen ein angemeldetes Handwerk ist"], "Wie bei ärztlichen Eingriffen.", "S. 1"],
         ["Wann brauchst du ein Einverständnis?", ["Vor jedem Piercing, auch bei Freunden und Stammkunden", "Einmal pro Kunde, dann gilt es für alle weiteren Piercings", "Nur bei neuen Kunden und bei Intimpiercings", "Nur wenn der Kunde unter 21 ist"], "Ausnahmen gibt es nicht.", "S. 1"],
-        ["Fall: Deine beste Freundin will spontan ein Helix-Piercing. Was gilt?", ["Auch sie unterschreibt vorher die Einverständniserklärung", "Eine mündliche Zusage reicht unter Freunden", "Sie unterschreibt nachträglich, wenn alles gut verheilt", "Bei Knorpelpiercings ist keine Erklärung nötig"], "Das Kursbuch nennt Freunde und Bekannte ausdrücklich.", "S. 1"]
+        ["Fall: Deine beste Freundin will spontan ein Helix-Piercing. Was gilt?", ["Auch sie unterschreibt vorher die Einverständniserklärung", "Eine mündliche Zusage reicht unter Freunden", "Sie unterschreibt nachträglich, wenn alles gut verheilt", "Bei Knorpelpiercings ist keine Erklärung nötig"], "Die Regel gilt ausdrücklich auch für Freunde und Bekannte.", "S. 1"]
       ]
     },
     {
-      titel: "Was das Strafgesetzbuch sagt",
+      titel: "Was als Körperverletzung gilt",
       seite: "S. 1–2",
       inhalt: [
-        { typ: "text", text: "Im deutschen Strafrecht ist die Körperverletzung im 17. Abschnitt des StGB (§§ 223 bis 231) geregelt. Den Grundtatbestand beschreibt § 223 StGB." },
-        { typ: "liste", titel: "§ 223 StGB, wie im Kursbuch zitiert", punkte: [
-          "Wer eine andere Person körperlich misshandelt oder an der Gesundheit schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.",
-          "Der Versuch ist strafbar."
-        ] },
+        { typ: "text", text: "Körperverletzung ist eine Straftat. Wer eine andere Person körperlich misshandelt oder an der Gesundheit schädigt, wird mit Freiheitsstrafe oder Geldstrafe bestraft. Schon der Versuch ist strafbar." },
         { typ: "tabelle", kopf: ["Begriff", "Bedeutung"], zeilen: [
           ["Körperliche Misshandlung", "Jede üble, unangemessene Behandlung, die das körperliche Wohlbefinden oder die körperliche Unversehrtheit mehr als nur unerheblich beeinträchtigt"],
           ["Gesundheitsschädigung", "Das Hervorrufen oder Steigern eines krankhaften Zustands, auch wenn er nur vorübergehend ist"]
@@ -38,12 +34,11 @@ KURS.module.push({
         { typ: "merke", text: "Ob das Opfer dabei Schmerzen hat, ist unerheblich." }
       ],
       fragen: [
-        ["Wo ist die Körperverletzung im deutschen Strafrecht geregelt?", ["Im 17. Abschnitt des StGB, §§ 223 bis 231", "Im Bürgerlichen Gesetzbuch, §§ 823 ff.", "Im Infektionsschutzgesetz", "Im Heilpraktikergesetz"], "Grundtatbestand ist § 223 StGB.", "S. 1"],
-        ["Welche Strafe sieht § 223 StGB höchstens vor?", ["Freiheitsstrafe bis zu 5 Jahren oder Geldstrafe", "Freiheitsstrafe bis zu 10 Jahren", "Freiheitsstrafe bis zu 2 Jahren oder Geldstrafe", "Nur eine Geldstrafe"], "So zitiert das Kursbuch.", "S. 2"],
-        ["Ist schon der Versuch einer Körperverletzung strafbar?", ["Ja", "Nein, nur die vollendete Tat", "Nur bei gefährlicher Körperverletzung", "Nur wenn ein bleibender Schaden droht"], "§ 223 Abs. 2 StGB.", "S. 2"],
-        ["Was ist eine körperliche Misshandlung?", ["Eine üble, unangemessene Behandlung, die das Wohlbefinden mehr als unerheblich beeinträchtigt", "Nur eine Verletzung, die sichtbare Spuren wie Blutergüsse oder Narben hinterlässt", "Jede Berührung ohne Einwilligung, auch wenn sie nicht beeinträchtigt", "Nur eine Verletzung, die anschließend ärztlich behandelt werden muss"], "Definition laut Kursbuch.", "S. 2"],
+        ["Womit kann eine Körperverletzung bestraft werden?", ["Mit Freiheitsstrafe oder Geldstrafe", "Nur mit einer Verwarnung", "Nur mit einem Bußgeld wie eine Ordnungswidrigkeit", "Gar nicht, solange kein bleibender Schaden entsteht"], "Körperverletzung ist eine Straftat.", "S. 2"],
+        ["Ist schon der Versuch einer Körperverletzung strafbar?", ["Ja", "Nein, nur die vollendete Tat", "Nur bei gefährlicher Körperverletzung", "Nur wenn ein bleibender Schaden droht"], "Schon der Versuch ist strafbar.", "S. 2"],
+        ["Was ist eine körperliche Misshandlung?", ["Eine üble, unangemessene Behandlung, die das Wohlbefinden mehr als unerheblich beeinträchtigt", "Nur eine Verletzung, die sichtbare Spuren wie Blutergüsse oder Narben hinterlässt", "Jede Berührung ohne Einwilligung, auch wenn sie nicht beeinträchtigt", "Nur eine Verletzung, die anschließend ärztlich behandelt werden muss"], "Es kommt auf die Beeinträchtigung an, nicht auf sichtbare Spuren.", "S. 2"],
         ["Was gilt als Gesundheitsschädigung?", ["Das Hervorrufen oder Steigern eines krankhaften Zustands, auch vorübergehend", "Nur ein dauerhafter Schaden", "Nur eine Schädigung mit Krankenhausaufenthalt", "Nur ein Zustand, der Schmerzen verursacht"], "Auch ein vorübergehender Zustand genügt.", "S. 2"],
-        ["Spielt es eine Rolle, ob das Opfer Schmerzen hat?", ["Nein, das ist unerheblich", "Ja, ohne Schmerzen keine Körperverletzung", "Nur bei der Gesundheitsschädigung", "Nur bei Minderjährigen"], "So steht es im Kursbuch.", "S. 2"]
+        ["Spielt es eine Rolle, ob das Opfer Schmerzen hat?", ["Nein, das ist unerheblich", "Ja, ohne Schmerzen keine Körperverletzung", "Nur bei der Gesundheitsschädigung", "Nur bei Minderjährigen"], "Es kommt nur auf Misshandlung oder Gesundheitsschädigung an.", "S. 2"]
       ]
     },
     {
@@ -51,8 +46,8 @@ KURS.module.push({
       seite: "S. 2",
       inhalt: [
         { typ: "text", text: "Auch das rechtswidrige Abschneiden von Haaren erfüllt den Tatbestand der Körperverletzung. Deshalb gehört in die Einwilligungserklärung der Hinweis, dass gegebenenfalls eine Rasur an der zu piercenden Körperstelle durchgeführt wird." },
-        { typ: "text", text: "Fehlt die schriftliche Einverständniserklärung, kann der Kunde (bei Minderjährigen die Eltern) Schadensersatz vom Piercer fordern, oft über einen Anwalt. Ohne Schriftstück kannst du die Einwilligung kaum beweisen. Das Kursbuch nennt hier „Kunden, deren Angehörige oder Dritte (zum Beispiel Anwälte)“; Anwälte vertreten aber nur, eigene Ansprüche haben sie nicht." },
-        { typ: "ergaenzung", text: "Rechtlich genau: Eine Einwilligung ist auch mündlich wirksam. Die Schriftform ist dein Beweis. Kannst du Einwilligung und Aufklärung im Streit nicht nachweisen, drohen Schadensersatz und Schmerzensgeld (§§ 823, 253 BGB). Geltend macht sie der Kunde selbst, meist über einen Anwalt, bei Minderjährigen die Eltern; auch die Krankenkasse kann sich Behandlungskosten zurückholen." },
+        { typ: "text", text: "Fehlt die schriftliche Einverständniserklärung, kann der Kunde (bei Minderjährigen die Eltern) Schadensersatz und Schmerzensgeld vom Piercer fordern, meist über einen Anwalt. Auch die Krankenkasse kann sich Behandlungskosten zurückholen." },
+        { typ: "merke", text: "Gut zu wissen: Eine Einwilligung ist auch mündlich wirksam. Die Schriftform ist aber dein Beweis; ohne Schriftstück kannst du Einwilligung und Aufklärung kaum nachweisen." },
         { typ: "praxis", text: "Bewahre die unterschriebenen Erklärungen geordnet auf. Im Streitfall ist das Papier dein wichtigster Nachweis." }
       ],
       fragen: [
@@ -67,15 +62,14 @@ KURS.module.push({
       seite: "S. 2, 114",
       inhalt: [
         { typ: "text", text: "Achte dringend darauf, dass der Kunde das 18. Lebensjahr vollendet hat. Ist der Kunde unter 18, muss das Einverständnis der Eltern bzw. der Erziehungsberechtigten eingeholt werden." },
-        { typ: "text", text: "Die Beispiel-Einverständniserklärung im Kursbuch fragt deshalb Geburtsdatum und Ausweisnummer ab. Bei Minderjährigen und bei Volljährigen unter gesetzlicher Betreuung unterschreibt zusätzlich die erziehungsberechtigte Person bzw. der rechtliche Betreuer." },
+        { typ: "text", text: "Die Einverständniserklärung fragt deshalb Geburtsdatum und Ausweisnummer ab. Bei Minderjährigen und bei Volljährigen unter gesetzlicher Betreuung unterschreibt zusätzlich die erziehungsberechtigte Person bzw. der rechtliche Betreuer." },
         { typ: "ergaenzung", text: "In der Piercing Akademie gilt: Teilnehmende sind mindestens 18 Jahre alt, und alle Modelle am Praxistag sind volljährig." }
       ],
       fragen: [
         ["Ab welchem Alter dürfen Kunden ohne Einverständnis der Eltern gepierct werden?", ["Ab vollendetem 18. Lebensjahr", "Ab 16 Jahren", "Ab 16 Jahren bei Ohrpiercings", "Ab 14 Jahren mit Ausweis"], "Darauf ist dringend zu achten.", "S. 2"],
-        ["Was gilt laut Kursbuch bei Kunden unter 18?", ["Das Einverständnis der Eltern bzw. Erziehungsberechtigten wird eingeholt", "Ab 16 Jahren genügt die eigene Unterschrift des Kunden", "Eine Kopie des Schülerausweises reicht als Nachweis", "Es gilt dasselbe wie bei volljährigen Kunden"], "Siehe Kap. 1.", "S. 2"],
+        ["Was gilt bei Kunden unter 18?", ["Das Einverständnis der Eltern bzw. Erziehungsberechtigten wird eingeholt", "Ab 16 Jahren genügt die eigene Unterschrift des Kunden", "Eine Kopie des Schülerausweises reicht als Nachweis", "Es gilt dasselbe wie bei volljährigen Kunden"], "Die Eltern unterschreiben zusätzlich.", "S. 2"],
         ["Wer unterschreibt bei Volljährigen unter gesetzlicher Betreuung zusätzlich?", ["Der rechtliche Betreuer", "Ein volljähriges Familienmitglied", "Der Hausarzt", "Niemand, Volljährige unterschreiben allein"], "So sieht es die Beispiel-Erklärung vor.", "S. 114"],
         ["Warum fragt die Erklärung die Ausweisnummer ab?", ["Zur Identifikation und zum Nachweis des Alters", "Für die Abrechnung mit der Krankenkasse", "Weil das Gewerbeamt sie verlangt", "Um den Kunden später anzuschreiben"], "Personalien mit Geburtsdatum und Ausweisnummer.", "S. 114"],
-        ["Wie alt müssen Modelle am Praxistag der Akademie sein?", ["Volljährig", "Mindestens 16 mit Unterschrift der Eltern", "Mindestens 21", "Mindestens 14 bei Ohrläppchen"], "Regel der Akademie.", "Akademie"],
         ["Fall: Ein Kunde sagt, er sei 18, hat aber keinen Ausweis dabei. Was tust du?", ["Ich steche nicht, bis das Alter nachgewiesen ist", "Er kreuzt „mindestens 18“ an, das genügt", "Ich steche und lasse den Ausweis später nachreichen", "Ich steche nur ein Ohrläppchen"], "Das Alter muss feststehen.", "S. 114"]
       ]
     },
@@ -83,7 +77,7 @@ KURS.module.push({
       titel: "Die Einverständniserklärung aufbauen",
       seite: "S. 114",
       inhalt: [
-        { typ: "text", text: "Das Kursbuch enthält auf S. 114–115 ein Beispiel für eine Einverständniserklärung. Sie ist in klare Teile gegliedert." },
+        { typ: "text", text: "Eine gute Einverständniserklärung ist in klare Teile gegliedert. Ein Muster findest du unter „Checklisten und Vorlagen“." },
         { typ: "tabelle", kopf: ["Teil", "Inhalt"], zeilen: [
           ["Personalien", "Vor- und Nachname, Straße, PLZ und Ort, Telefon, Bestätigung „mindestens 18 Jahre alt“, Geburtsdatum, Ausweisnummer"],
           ["Erziehungsberechtigte", "Bei Minderjährigen und Betreuten: Name, Anschrift, Ausweisnummer, Datum und Unterschrift"],
@@ -96,9 +90,9 @@ KURS.module.push({
       fragen: [
         ["Welche Personalien gehören in die Einverständniserklärung?", ["Name, Anschrift, Telefon, Geburtsdatum und Ausweisnummer", "Name, E-Mail-Adresse, Krankenkasse und Beruf", "Name und Unterschrift, mehr ist nicht nötig", "Name, Beruf, Familienstand und Arbeitgeber"], "Dazu die Bestätigung, mindestens 18 zu sein.", "S. 114"],
         ["Welche Gesundheitsangaben fragt die Erklärung ab?", ["Krankheiten, Allergien und Medikamente", "Nur Allergien", "Blutgruppe und Impfstatus", "Gewicht und Blutdruck"], "Dazu Essen, Trinken, Alkohol und Drogen.", "S. 114"],
-        ["Wie lange vorher soll laut Formular kein Alkohol und keine Drogen genommen worden sein?", ["Mindestens 2 Tage", "Mindestens 12 Stunden", "Mindestens 24 Stunden", "Mindestens 1 Woche"], "Das gilt überall im Kurs: zwei Tage vor dem Termin kein Alkohol und keine Drogen. Mit der Unterschrift bestätigt der Kunde das.", "S. 114"],
+        ["Wie lange vorher soll laut Formular kein Alkohol und keine Drogen genommen worden sein?", ["Mindestens 2 Tage", "Mindestens 12 Stunden", "Mindestens 24 Stunden", "Mindestens 1 Woche"], "Zwei Tage vor dem Termin kein Alkohol und keine Drogen, wie in Modul 1. Mit der Unterschrift bestätigt der Kunde das.", "S. 114"],
         ["Welcher Teil wird vom Studio ausgefüllt?", ["Die Angaben zur Behandlung: Art, Körperstelle, Datum, Aufklärung", "Die Angaben zu Krankheiten, Allergien und Medikamenten", "Die Personalien des Kunden mit Ausweisnummer", "Der Abschnitt zur freiwilligen Foto-Einwilligung"], "„Von uns auszufüllen!“", "S. 114"],
-        ["Was kann zur Ablehnung des Piercings führen?", ["Gesundheitliche Einschränkungen, chronische Erkrankungen, viele Medikamente", "Der Wunsch nach einem Knorpelpiercing statt eines Lobes", "Eine bekannte Nickelallergie bei Titan-Schmuck", "Ein früheres, gut verheiltes Piercing an derselben Stelle"], "Solche Angaben können die Heilung gefährden. Dann entscheidest du, ob du stichst, und lehnst im Zweifel ab.", "S. 114"]
+        ["Was kann zur Ablehnung des Piercings führen?", ["Gesundheitliche Einschränkungen, chronische Erkrankungen, viele Medikamente", "Der Wunsch nach einem Knorpelpiercing statt eines Ohrläppchens", "Eine bekannte Nickelallergie bei Titan-Schmuck", "Ein früheres, gut verheiltes Piercing an derselben Stelle"], "Solche Angaben können die Heilung gefährden. Dann entscheidest du, ob du stichst, und lehnst im Zweifel ab.", "S. 114"]
       ]
     },
     {
@@ -130,15 +124,14 @@ KURS.module.push({
       seite: "S. 1, 115",
       inhalt: [
         { typ: "text", text: "Wenn du Bilder vom gestochenen Piercing veröffentlichen willst, brauchst du die schriftliche Erlaubnis des Kunden. Die Beispiel-Erklärung enthält dafür einen eigenen Abschnitt für Website, Social Media und Werbebanner." },
-        { typ: "text", text: "In der Erklärung werden auch Gesundheitsdaten erhoben. Das sind besondere Daten im Sinne von Art. 9 DSGVO. Ihre Verarbeitung braucht eine ausdrückliche Einwilligung des Kunden." },
+        { typ: "text", text: "In der Erklärung werden auch Gesundheitsdaten erhoben. Sie sind nach dem Datenschutzrecht (DSGVO) besonders geschützt. Ihre Verarbeitung braucht eine ausdrückliche Einwilligung des Kunden." },
         { typ: "text", text: "Die Foto-Einwilligung kann der Kunde jederzeit mit Wirkung für die Zukunft widerrufen. Nach einem Widerruf dürfen die Bilder nicht mehr verwendet werden." },
-        { typ: "ergaenzung", text: "Für die Foto-Einwilligung ist Art. 6 Abs. 1 lit. a DSGVO (Einwilligung) die passende Rechtsgrundlage, nicht das berechtigte Interesse nach lit. f. Lass dein Formular vor dem Einsatz im Studio rechtlich prüfen." }
+        { typ: "ergaenzung", text: "Lass dein Formular vor dem Einsatz im Studio rechtlich prüfen." }
       ],
       fragen: [
         ["Was brauchst du, bevor du ein Foto eines Kundenpiercings veröffentlichst?", ["Die schriftliche Erlaubnis des Kunden", "Nichts, wenn das Gesicht nicht zu sehen ist", "Eine mündliche Zustimmung beim Termin", "Nur einen Hinweis in den AGB"], "Die Erlaubnis muss schriftlich vorliegen.", "S. 1"],
-        ["Was sind Gesundheitsdaten im Sinne der DSGVO?", ["Besondere Kategorien personenbezogener Daten (Art. 9 DSGVO)", "Normale personenbezogene Daten (Art. 6 DSGVO)", "Anonyme Daten", "Öffentlich zugängliche Daten"], "Ihre Verarbeitung braucht eine ausdrückliche Einwilligung.", "S. 115"],
+        ["Was gilt für die Gesundheitsdaten in der Einverständniserklärung?", ["Sie sind besonders geschützt; ihre Verarbeitung braucht eine ausdrückliche Einwilligung", "Sie dürfen ohne Einwilligung verarbeitet werden", "Sie dürfen nur mündlich erfragt, nie aufgeschrieben werden", "Sie müssen an das Gesundheitsamt gemeldet werden"], "Gesundheitsdaten sind besonders geschützte Daten.", "S. 115"],
         ["Kann der Kunde seine Einwilligung zu Fotos widerrufen?", ["Ja, jederzeit mit Wirkung für die Zukunft", "Nein, nach der Unterschrift nicht mehr", "Nur innerhalb von 14 Tagen", "Nur schriftlich per Einschreiben"], "Danach dürfen die Bilder nicht mehr genutzt werden.", "S. 115"],
-        ["Welche Rechtsgrundlage passt für eine Foto-Einwilligung?", ["Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)", "Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse)", "Art. 6 Abs. 1 lit. b DSGVO (Vertrag)", "Art. 9 Abs. 2 lit. h DSGVO (Gesundheitsvorsorge)"], "Für Fotos gibt es weder einen Vertragszweck noch ein überwiegendes Interesse des Studios. Es braucht die Einwilligung des Kunden.", "Ergänzung"],
         ["Fall: Eine Kundin widerruft ihre Foto-Einwilligung. Was tust du?", ["Ich verwende die Bilder ab sofort nicht mehr", "Ich lasse bereits veröffentlichte Bilder online", "Ich lösche die Bilder nach Ablauf eines Jahres", "Ich verpixele nur das Gesicht"], "Nach dem Widerruf dürfen die Bilder nicht weiter genutzt werden.", "S. 115"]
       ]
     },
@@ -146,20 +139,20 @@ KURS.module.push({
       titel: "Heilversprechen und Werbung",
       seite: "S. 81, 83",
       inhalt: [
-        { typ: "text", text: "Einigen Piercings wird eine heilende Wirkung nachgesagt: Das Daith soll bei Migräne helfen, das Allergiepiercing sitzt auf einem Akupunkturpunkt und soll Allergien mildern." },
+        { typ: "text", text: "Einigen Piercings wird eine heilende Wirkung nachgesagt: Das Daith (ein Piercing durch die Knorpelfalte direkt über dem Gehörgang) soll bei Migräne helfen, das Allergiepiercing sitzt auf einem Akupunkturpunkt und soll Allergien mildern." },
         { typ: "achtung", text: "Es ist verboten, als Piercer Heilversprechen zu geben oder damit zu werben." },
-        { typ: "ergaenzung", text: "Rechtsgrundlage ist das Heilmittelwerbegesetz: Es gilt auch für Behandlungen und Verfahren, wenn die Werbung eine Wirkung gegen Krankheiten verspricht, und verbietet irreführende Versprechen (§ 3 HWG). Eine Wirkung des Daith gegen Migräne ist wissenschaftlich nicht belegt; es gibt nur Einzelberichte." },
+        { typ: "ergaenzung", text: "Eine Wirkung des Daith gegen Migräne ist wissenschaftlich nicht belegt; es gibt nur Einzelberichte." },
         { typ: "praxis", text: "Fragt ein Kunde gezielt nach dem „Migräne-Piercing“, sagst du ehrlich: Manche berichten das, versprechen kannst du es nicht. Du stichst das Daith als Schmuckpiercing." }
       ],
       fragen: [
         ["Darfst du mit der Wirkung eines Daith-Piercings gegen Migräne werben?", ["Nein, Heilversprechen sind verboten", "Ja, mit dem Zusatz „ohne Gewähr“", "Ja, wenn Kunden es selbst berichten", "Nur auf Nachfrage des Kunden"], "Das gilt auch für das Allergiepiercing.", "S. 81"],
-        ["Was ist beim Allergiepiercing verboten?", ["Heilversprechen zu geben oder damit zu werben", "Es mit 18G zu stechen", "Es mit Nadelauffangrohr zu stechen", "Es bei Allergikern zu stechen"], "Hinweis im Datenblatt.", "S. 83"],
+        ["Was ist beim Allergiepiercing verboten?", ["Heilversprechen zu geben oder damit zu werben", "Es mit Titan-Schmuck zu stechen", "Es an beiden Ohren zu stechen", "Es bei Allergikern zu stechen"], "Wie beim Daith: keine Heilversprechen.", "S. 83"],
         ["Fall: Ein Kunde will ein Daith „gegen seine Migräne“. Wie reagierst du?", ["Ich verspreche nichts und steche es als Schmuckpiercing", "Ich sage, dass es bei den meisten wirkt", "Ich lehne jedes Daith ab", "Ich verweise ihn an einen Akupunkteur, damit er die Stelle markiert"], "Heilversprechen sind verboten.", "S. 81"]
       ]
     }
   ],
   uebung: [
-    "Lies die Beispiel-Einverständniserklärung im Kursbuch (S. 114–115) vollständig und markiere die Felder, die das Studio ausfüllt.",
+    "Lies das Muster der Einverständniserklärung unter „Checklisten und Vorlagen“ vollständig und markiere die Felder, die das Studio ausfüllt.",
     "Formuliere den Satz zur Rasur, den du in deine eigene Einverständniserklärung aufnimmst.",
     "Überlege, wie du reagierst, wenn ein Kunde sein Alter nicht nachweisen kann."
   ]
