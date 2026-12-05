@@ -55,7 +55,7 @@ KURS.module.push({
         { typ: "liste", titel: "Das führst du schriftlich", punkte: [
           "Rahmenhygieneplan mit Reinigungs- und Desinfektionsplan (mit dem Gesundheitsamt abstimmen)",
           "Sterilgut: jede Charge mit Sterilisierdatum und Chargennummer",
-          "Prüfprotokolle des Autoklaven: tägliche Tests, halbjährliche Sporenproben, jährliche Geräteprüfung",
+          "Prüfprotokolle des Autoklaven (Tests und Prüfungen nach Anleitung des Geräts und Vorgabe des Gesundheitsamts)",
           "Einverständniserklärungen jedes Kunden, sicher aufbewahrt",
           "Foto-Einwilligungen, bevor du Kundenbilder veröffentlichst"
         ] }

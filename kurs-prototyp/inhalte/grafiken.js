@@ -136,7 +136,7 @@ window.KURS = window.KURS || { module: [] };
 
   // Augenbraue: Foto 431 × 480, Ausschnitt bis y = 360. Außen links, Nase rechts außerhalb des Bildes.
   G.augenbraue = { w: 463, h: 500,
-    alt: "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: N. supraorbitalis etwa über der Pupille und N. supratrochlearis weiter innen.",
+    alt: "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: Stirnnerv (N. supraorbitalis) etwa über der Pupille und innerer Stirnnerv (N. supratrochlearis) weiter innen.",
     text: "Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.",
     svg: "" };
   Object.defineProperty(G.augenbraue, "svg", { get: function () {
@@ -155,8 +155,8 @@ window.KURS = window.KURS || { module: [] };
       nrPunkt(st[0] + 4, st[1] + 4, 1, "fok"), nrPunkt(so[0] + 16, so[1] + 12, 2), nrPunkt(sth[0] - 16, sth[1] + 14, 3),
       fotoLegende([
         ["Augenbrauenpiercing", "nur im äußeren Drittel und oberflächlich", "fok"],
-        ["N. supraorbitalis", "Gefühlsnerv der Stirn, tritt etwa über der Pupille aus"],
-        ["N. supratrochlearis", "weiter innen, über dem inneren Augenwinkel"]
+        ["Stirnnerv (N. supraorbitalis)", "Gefühlsnerv, tritt etwa über der Pupille aus"],
+        ["Innerer Stirnnerv (N. supratrochlearis)", "weiter innen, über dem inneren Augenwinkel"]
       ], X, Y + 360 + 26)
     ].join("");
   } });
@@ -183,10 +183,10 @@ window.KURS = window.KURS || { module: [] };
       nrPunkt(pt(300, 214)[0], pt(300, 214)[1], 1), nrPunkt(pt(334, 340)[0], pt(334, 340)[1], 2), nrPunkt(pt(270, 282)[0], pt(270, 282)[1], 3),
       nrPunkt(pt(271, 428)[0], pt(271, 428)[1], 4), nrPunkt(cheek[0] + 20, cheek[1] + 20, 5),
       fotoLegende([
-        ["N. facialis (Gesichtsnerv)", "tritt unter dem Ohr aus, fächert vor dem Ohr auf"],
+        ["Gesichtsnerv (N. facialis)", "tritt unter dem Ohr aus, fächert vor dem Ohr auf"],
         ["Ohrspeicheldrüse", "liegt vor und unter dem Ohr"],
-        ["Ductus parotideus", "Speichelgang, biegt am Kaumuskel nach innen"],
-        ["A. facialis (Gesichtsarterie)", "vom Unterkiefer zum Mundwinkel"],
+        ["Speichelgang (Ductus parotideus)", "biegt am Kaumuskel nach innen"],
+        ["Gesichtsarterie (A. facialis)", "vom Unterkiefer zum Mundwinkel"],
         ["Cheek-Piercing", "liegt mitten in diesem Bereich"]
       ], X, Y + 480 + 26)
     ].join("");
@@ -260,7 +260,7 @@ window.KURS = window.KURS || { module: [] };
       box(170, 44, 120, 50, "2 Ultraschall", "nach Hersteller"),
       box(170, 160, 120, 50, "3 Desinfizieren", "spülen, trocknen"),
       box(350, 160, 120, 50, "4 Verpacken", "Beutel, Indikator"),
-      box(490, 160, 130, 50, "5 Autoklav", "vier Phasen"),
+      box(490, 160, 130, 50, "5 Autoklav", "trocken entnehmen"),
       box(490, 44, 130, 50, "6 Lagern", "Datum, Charge"),
       box(350, 44, 120, 50, "7 Steril öffnen", "am Kunden"),
       pfeil(150, 69, 168, 69, "a b2"), pfeil(230, 94, 230, 158, "a b2"), pfeil(290, 185, 348, 185, "a b2"),
@@ -612,12 +612,14 @@ window.KURS = window.KURS || { module: [] };
     var klemme = zangenbacke("sx", 18, 104, 50, 11) + zangenbacke("sx", 92, 104, 50, 11) + zangenbacke("sx", 18, 155, 50, 11) + zangenbacke("sx", 92, 155, 50, 11);
     var markierung = e(80, 120, 4, 2, "fa");
     var kanuele = function (y1) { return '<rect x="76" y="62" width="8" height="' + (y1 - 62) + '" rx="2" fill="url(#sxk)" class="s1"/>' + '<rect x="78.5" y="56" width="3" height="' + (y1 - 52) + '" fill="url(#sxn)"/>' + '<polygon points="78.5,' + (y1 + 4) + ' 81.5,' + (y1 + 4) + ' 80,' + (y1 + 16) + '" fill="url(#sxn)"/>' + '<rect x="71" y="46" width="18" height="16" rx="3" fill="url(#sxg)"/>'; };
-    G.stich = { w: 640, h: 274, alt: G.stich.alt, text: G.stich.text,
+    G.stich = { w: 640, h: 306, alt: G.stich.alt, text: G.stich.text,
       svg: D + [
         feld(0, "1", "Klemme", ["Fenster über der", "Markierung"], klemme + markierung),
         feld(160, "2", "Stechen", ["sauber, kontrolliert,", "in die sichtbare Seite"], klemme + '<g class="anim-stechen">' + kanuele(168) + "</g>" + pfeil(114, 66, 114, 100, "a b2")),
         feld(320, "3", "Nadel heraus", ["Kunststoffüberzug", "bleibt im Kanal"], '<rect x="76" y="100" width="8" height="66" rx="2" fill="url(#sxk)" class="s1"/>' + '<g class="anim-raus"><rect x="78.5" y="58" width="3" height="38" fill="url(#sxn)"/><rect x="71" y="46" width="18" height="14" rx="3" fill="url(#sxg)"/></g>' + pfeil(114, 100, 114, 62, "a b2")),
-        feld(480, "4", "Schmuck rein", ["drücken, nicht ziehen;", "Kunde atmet aus"], '<rect x="76" y="126" width="8" height="54" rx="2" fill="url(#sxk)" class="s1"/>' + '<g class="anim-schieben">' + '<rect x="77" y="58" width="6" height="74" rx="3" fill="url(#sxp)"/>' + kugel3d("sx", 80, 52, 8) + "</g>" + pfeil(114, 66, 114, 106, "a b2"))
+        feld(480, "4", "Schmuck rein", ["drücken, nicht ziehen;", "Kunde atmet aus"], '<rect x="76" y="126" width="8" height="54" rx="2" fill="url(#sxk)" class="s1"/>' + '<g class="anim-schieben">' + '<rect x="77" y="58" width="6" height="74" rx="3" fill="url(#sxp)"/>' + kugel3d("sx", 80, 52, 8) + "</g>" + pfeil(114, 66, 114, 106, "a b2")),
+        // Hinweis unter Bild 4: Die Grafik ist nur ein Beispiel, die Seite hängt vom Piercing ab.
+        t(560, 288, "Beispiel – die Seite", "tm", "middle"), t(560, 301, "hängt vom Piercing ab", "tm", "middle")
       ].join("") };
   })();
 

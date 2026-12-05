@@ -2,7 +2,6 @@
 window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
-  ["Algesia", "Technical term for pain.", 4],
   ["Anodizing", "Electrochemical process that creates stable, colored oxide layers on metals such as titanium.", 6],
   ["Antisepsis", "Greek for “against putrefaction”: all measures to reduce infectious germs on surfaces, materials and wounds.", 5],
   ["ASTM F136", "Standard for implant titanium Ti6Al4V ELI (G23); corresponds to ISO 5832-3.", 6],
@@ -15,7 +14,6 @@ KURS.glossar = [
   ["Surgical steel 316L", "Steel containing 10–14% nickel; unsuitable as initial jewelry, usually unproblematic as second jewelry.", 6],
   ["Curved barbell (banana)", "Slightly curved bar with balls, e.g. for navel, eyebrow, rook.", 6],
   ["Disinfection", "Reducing germs so much that an item can no longer cause infection; bacterial spores survive.", 5],
-  ["Ductus parotideus", "Parotid duct, the salivary duct of the parotid gland; runs across the cheek about 2 cm below the cheekbone (zygomatic arch).", 3],
   ["Accident insurance doctor (Durchgangsarzt, D-Arzt)", "Doctor approved by the German statutory accident insurance institutions for work accidents, for example after a needlestick injury.", 5],
   ["Insertion taper", "Tapered rod used to carefully stretch or push open healed piercing channels.", 7],
   ["Consent form", "The client’s consent before every piercing; it makes the bodily harm lawful. The written form serves as proof.", 2],
@@ -35,12 +33,9 @@ KURS.glossar = [
   ["Bodily harm (Körperverletzung)", "Legally, every piercing is intentional bodily harm (§ 223 StGB, German Criminal Code), permitted only with consent.", 2],
   ["Labret stud", "Stud with a disc on one side and a thread for a ball on the other.", 6],
   ["Lidocaine ointment (Xylocaine)", "Local anesthetic, available over the counter at the pharmacy (e.g. EMLA cream); permitted for external use, but not recommended by the Academy.", 4],
-  ["N. facialis", "Facial nerve; exits the skull below the ear, controls facial expressions and fans out in front of the ear into branches to the forehead, cheek, mouth and chin.", 3],
-  ["N. supraorbitalis", "Supraorbital nerve, the sensory nerve of the forehead; exits the bone at about the border between the inner and middle third of the eyebrow (roughly above the pupil).", 3],
   ["Sharps container", "Sealable container into which used needles go immediately.", 5],
   ["Receiving tube", "Tube that catches the cannula where no forceps fit, e.g. for rook and daith.", 7],
   ["Nickel allergy", "Delayed-type allergy: symptoms 48–72 hours after contact with nickel.", 6],
-  ["Nociceptors", "Pain receptors, mostly free nerve endings.", 4],
   ["Octenidine", "Active ingredient in Octenisept; damages cartilage cells in laboratory studies, therefore never used for cartilage piercings.", 10],
   ["Polihexanide", "Active ingredient in Prontolind; may also be used for cartilage piercings.", 10],
   ["Perichondritis", "Inflammation of the perichondrium, usually on the auricle; a medical emergency, most common pathogen Pseudomonas aeruginosa.", 10],
@@ -81,7 +76,22 @@ KURS.glossar = [
   ["Ball grabber", "Holds piercing balls and makes screwing them on easier.", 7],
   ["Tweezers", "Insert small parts, for example the ball into the opening of a ball closure ring (BCR).", 7],
   ["Prontolind", "Aftercare product with the active ingredient polihexanide; suitable for all piercings, including cartilage.", 10],
-  ["Keloid", "Raised, overgrown scar that extends beyond the original wound; a possible complication of a piercing.", 2]
+  ["Keloid", "Raised, overgrown scar that extends beyond the original wound; a possible complication of a piercing.", 2],
+  ["Antihelix", "Cartilage ridge inside the ear that borders the bowl of the ear at the back; this is where the rook sits.", 8],
+  ["Anti-tragus", "The cartilage projection opposite the tragus, above the earlobe; also the piercing there.", 8],
+  ["Body modding", "Another word for body art; piercing is one form of it.", 1],
+  ["Batch number", "Number of the sterilization cycle (the batch). It is written on every sterile package together with the date, so that the sterile goods can be traced.", 5],
+  ["Chlorhexamed", "Mouth rinse containing chlorhexidine for the mouth area; only for a few days up to about 2 weeks, longer use can stain teeth and tongue.", 10],
+  ["Spiral stretcher", "Aid like the taper: used with lubricant to slowly stretch a healed piercing channel, for example in the lobe (1 to 2 mm per month).", 8],
+  ["Window (clamp)", "The opening in a clamp or forceps. When you apply it, the window lies over the marking.", 7],
+  ["Proud flesh", "Common name for hypergranulation.", 10],
+  ["Saline solution", "Aftercare product for cleaning the fresh piercing; suitable for all piercings.", 10],
+  ["Octenisept", "Aftercare product with the active ingredient octenidine; never recommend it for cartilage piercings because it can damage cartilage cells.", 10],
+  ["Proof of competence (Sachkundenachweis)", "Proof that you can properly reprocess and sterilize instruments; increasingly required for operating an autoclave. Ask your public health office what exactly applies.", 5],
+  ["Septum forceps", "Forceps that hold the spot during a septum piercing.", 7],
+  ["Tragus forceps", "Forceps that hold the spot during a tragus piercing; alternatively the Snaptile.", 7],
+  ["Tyrosur", "Ointment from the pharmacy that can help with a mild inflammation; if it does not improve within a few days, you send the client to a doctor.", 10],
+  ["Tongue forceps", "Clamp that holds the tongue during a tongue piercing.", 7]
 ];
 
 KURS.checklisten = [
@@ -128,7 +138,7 @@ KURS.checklisten = [
     "Disinfect and rinse thoroughly (product and contact time as specified by the manufacturer)",
     "Dry thoroughly",
     "Pack in sterilization pouches with indicator strips",
-    "Sterilize in the autoclave (heat-up time, equilibration time, sterilization phase, drying phase)",
+    "Sterilize in the autoclave (program according to the device’s manual)",
     "Remove only when completely dry",
     "Release the batch: check the indicator and process data, document the release",
     "Label with date and batch number, store protected"
@@ -141,5 +151,24 @@ KURS.checklisten = [
     "For tongue piercings: ice cubes made from chamomile tea",
     "For navel and nipple: bandage for 3 days",
     "Come back if there are problems; see a doctor if there is fever or spreading redness"
+  ] },
+  { titel: "The piercing (procedure from Module 9, to print and keep next to the couch)", modul: 9, punkte: [
+    "Disinfect your hands, put on gloves",
+    "Disinfect the area with an alcohol swab",
+    "Shave if necessary (disposable razor), then disinfect again",
+    "Mark the entry and exit points with the single-use marker",
+    "Disinfect with a skin antiseptic (for example Kodan) without wiping off the marking; wait for the contact time",
+    "Let the client check: is the marking right?",
+    "Apply the clamp or receiving tube",
+    "Pierce cleanly and in a controlled way, ideally into the visible side",
+    "Pull out the steel needle; the plastic sheath stays in the piercing channel",
+    "Drop the steel needle straight into the sharps container",
+    "Cut off the cannula hub (18G green, 16G grey) with scissors; shorten the tube slightly if needed",
+    "Insert the initial jewelry 2–3 mm into the tube (which side depends on the piercing)",
+    "Push the jewelry through the piercing channel, don’t pull; the client breathes out",
+    "Carefully pull the tube off the jewelry",
+    "Pick up the ball, hold the jewelry with the holding pliers, screw the ball on firmly",
+    "Spray again with Kodan",
+    "Show the client the piercing in the mirror"
   ] }
 ];

@@ -42,9 +42,11 @@ KURS.module.push({
       seite: "S. 5",
       inhalt: [
         { typ: "text", text: "Heute stechen wir Piercings mit einer sogenannten Venenverweilkanüle, auch Braunüle genannt. Die Nadel steckt in einem Kunststoffüberzug." },
+        { typ: "grafik", id: "kanuele" },
         { typ: "schritte", punkte: [
           "Die Nadel wird mit dem Kunststoffüberzug durch die Haut gestochen.",
           "Die Nadel wird herausgezogen und sofort fachgerecht im Nadelabwurfbehälter entsorgt, einem bruchsicheren Behälter für gebrauchte Nadeln.",
+          "Der farbige Ansatz der Kanüle wird mit der Schere abgeschnitten (mehr dazu in Modul 9).",
           "Im Stichkanal bleibt nur der Kunststoffüberzug (das Röhrchen).",
           "Der Schmuck wird nur 2–3 mm in das Röhrchen gesteckt und schiebt es dann vor sich her durch den Stichkanal."
         ] },

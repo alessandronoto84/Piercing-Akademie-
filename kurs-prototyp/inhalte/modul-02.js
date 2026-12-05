@@ -8,10 +8,11 @@ KURS.module.push({
   lektionen: [
     {
       titel: "Piercen ist eine Körperverletzung",
-      seite: "S. 1",
+      seite: "S. 1–2",
       inhalt: [
         { typ: "text", text: "Beim Piercen fügt der Piercer dem Kunden eine gewollte Körperverletzung zu: das Öffnen (Durchstechen) der Haut." },
         { typ: "text", text: "Auch bestimmte ärztliche Behandlungen sind laut Gesetz eine Körperverletzung. Sie sind nur dann nicht rechtswidrig, wenn der Kunde bzw. Patient eingewilligt hat. Für das Piercing gilt dasselbe." },
+        { typ: "text", text: "Körperverletzung ist eine Straftat: Es drohen Freiheitsstrafe oder Geldstrafe, und schon der Versuch ist strafbar. Für deine Praxis heißt das: Ohne Einwilligung ist jeder Stich strafbar." },
         { typ: "merke", text: "Deshalb muss vor jedem Piercing ein Einverständnis des Kunden eingeholt werden, auch von Freunden und Bekannten und auch von Kunden, die du schon einmal gepierct hast." },
         { typ: "praxis", text: "Mach die Einverständniserklärung zur festen Routine wie das Händedesinfizieren. Dann gibt es nie die Situation „bei dem geht das schon ohne“." }
       ],
@@ -19,26 +20,8 @@ KURS.module.push({
         ["Was fügt der Piercer dem Kunden rechtlich gesehen zu?", ["Eine gewollte Körperverletzung", "Eine Sachbeschädigung", "Eine Ordnungswidrigkeit", "Einen ärztlichen Eingriff"], "Das Öffnen der Haut ist eine Körperverletzung.", "S. 1"],
         ["Warum ist ein Piercing trotzdem nicht rechtswidrig?", ["Weil der Kunde wirksam eingewilligt hat", "Weil der Kunde bezahlt", "Weil Piercer ein angemeldetes Gewerbe haben", "Weil Piercen ein angemeldetes Handwerk ist"], "Wie bei ärztlichen Eingriffen.", "S. 1"],
         ["Wann brauchst du ein Einverständnis?", ["Vor jedem Piercing, auch bei Freunden und Stammkunden", "Einmal pro Kunde, dann gilt es für alle weiteren Piercings", "Nur bei neuen Kunden und bei Intimpiercings", "Nur wenn der Kunde unter 21 ist"], "Ausnahmen gibt es nicht.", "S. 1"],
-        ["Fall: Deine beste Freundin will spontan ein Helix-Piercing. Was gilt?", ["Auch sie unterschreibt vorher die Einverständniserklärung", "Eine mündliche Zusage reicht unter Freunden", "Sie unterschreibt nachträglich, wenn alles gut verheilt", "Bei Knorpelpiercings ist keine Erklärung nötig"], "Die Regel gilt ausdrücklich auch für Freunde und Bekannte.", "S. 1"]
-      ]
-    },
-    {
-      titel: "Was als Körperverletzung gilt",
-      seite: "S. 1–2",
-      inhalt: [
-        { typ: "text", text: "Körperverletzung ist eine Straftat. Wer eine andere Person körperlich misshandelt oder an der Gesundheit schädigt, wird mit Freiheitsstrafe oder Geldstrafe bestraft. Schon der Versuch ist strafbar." },
-        { typ: "tabelle", kopf: ["Begriff", "Bedeutung"], zeilen: [
-          ["Körperliche Misshandlung", "Jede üble, unangemessene Behandlung, die das körperliche Wohlbefinden oder die körperliche Unversehrtheit mehr als nur unerheblich beeinträchtigt"],
-          ["Gesundheitsschädigung", "Das Hervorrufen oder Steigern eines krankhaften Zustands, auch wenn er nur vorübergehend ist"]
-        ] },
-        { typ: "merke", text: "Ob das Opfer dabei Schmerzen hat, ist unerheblich." }
-      ],
-      fragen: [
-        ["Womit kann eine Körperverletzung bestraft werden?", ["Mit Freiheitsstrafe oder Geldstrafe", "Nur mit einer Verwarnung", "Nur mit einem Bußgeld wie eine Ordnungswidrigkeit", "Gar nicht, solange kein bleibender Schaden entsteht"], "Körperverletzung ist eine Straftat.", "S. 2"],
-        ["Ist schon der Versuch einer Körperverletzung strafbar?", ["Ja", "Nein, nur die vollendete Tat", "Nur bei gefährlicher Körperverletzung", "Nur wenn ein bleibender Schaden droht"], "Schon der Versuch ist strafbar.", "S. 2"],
-        ["Was ist eine körperliche Misshandlung?", ["Eine üble, unangemessene Behandlung, die das Wohlbefinden mehr als unerheblich beeinträchtigt", "Nur eine Verletzung, die sichtbare Spuren wie Blutergüsse oder Narben hinterlässt", "Jede Berührung ohne Einwilligung, auch wenn sie nicht beeinträchtigt", "Nur eine Verletzung, die anschließend ärztlich behandelt werden muss"], "Es kommt auf die Beeinträchtigung an, nicht auf sichtbare Spuren.", "S. 2"],
-        ["Was gilt als Gesundheitsschädigung?", ["Das Hervorrufen oder Steigern eines krankhaften Zustands, auch vorübergehend", "Nur ein dauerhafter Schaden", "Nur eine Schädigung mit Krankenhausaufenthalt", "Nur ein Zustand, der Schmerzen verursacht"], "Auch ein vorübergehender Zustand genügt.", "S. 2"],
-        ["Spielt es eine Rolle, ob das Opfer Schmerzen hat?", ["Nein, das ist unerheblich", "Ja, ohne Schmerzen keine Körperverletzung", "Nur bei der Gesundheitsschädigung", "Nur bei Minderjährigen"], "Es kommt nur auf Misshandlung oder Gesundheitsschädigung an.", "S. 2"]
+        ["Fall: Deine beste Freundin will spontan ein Helix-Piercing. Was gilt?", ["Auch sie unterschreibt vorher die Einverständniserklärung", "Eine mündliche Zusage reicht unter Freunden", "Sie unterschreibt nachträglich, wenn alles gut verheilt", "Bei Knorpelpiercings ist keine Erklärung nötig"], "Die Regel gilt ausdrücklich auch für Freunde und Bekannte.", "S. 1"],
+        ["Womit kann eine Körperverletzung bestraft werden?", ["Mit Freiheitsstrafe oder Geldstrafe", "Nur mit einer Verwarnung", "Nur mit einem Bußgeld wie eine Ordnungswidrigkeit", "Gar nicht, solange kein bleibender Schaden entsteht"], "Körperverletzung ist eine Straftat.", "S. 2"]
       ]
     },
     {
@@ -102,11 +85,11 @@ KURS.module.push({
         { typ: "text", text: "Auch bei sachgemäßer Ausführung besteht das Risiko unerwünschter Nebenerscheinungen. Die Beispiel-Erklärung listet sie ausführlich auf, damit der Kunde weiß, worauf er sich einlässt." },
         { typ: "liste", titel: "Auszug aus der Liste", punkte: [
           "Schmerzen, Missempfindungen, Kreislaufprobleme bis zur Bewusstlosigkeit",
-          "Entzündungen, Infektionen, Abstoßreaktion, Allergien, Blutungen",
-          "Wundheilungsstörungen, Wildfleischbildung, Keloidbildung, dauerhafte Narben",
+          "Entzündungen, Infektionen, Abstoßreaktion (der Körper drängt den Schmuck hinaus, er kann herauswachsen), Allergien, Blutungen",
+          "Wundheilungsstörungen, Wildfleischbildung (rote, fleischähnliche Wucherung am Stichkanal, siehe Modul 10), Keloidbildung, dauerhafte Narben",
           "Nervenverletzungen, dauerhaftes oder vorübergehendes Taubheitsgefühl",
           "Herauswandern des Stichkanals bis zum Herauswachsen",
-          "Bei Mundpiercings: Zahnfleischschäden, Parodontose, Zahnverschiebung, Zahnschäden, Sprachprobleme"
+          "Bei Mundpiercings: Zahnfleischschäden, Parodontose (das Zahnfleisch geht zurück), Zahnverschiebung, Zahnschäden, Sprachprobleme"
         ] },
         { typ: "foto", id: "frei-keloid", text: "Keloid am Ohrläppchen: eine wulstige, überschießende Narbe, die über die ursprüngliche Wunde hinauswächst." },
         { typ: "merke", text: "Mit der Unterschrift verpflichtet sich der Kunde, die Pflegehinweise einzuhalten. Er bestätigt, aufgeklärt worden zu sein, ausreichend Zeit für seine Entscheidung gehabt zu haben und nicht unter Einfluss von Drogen, Alkohol oder Medikamenten zu stehen." }

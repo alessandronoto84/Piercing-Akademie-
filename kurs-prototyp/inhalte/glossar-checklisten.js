@@ -2,7 +2,6 @@
 window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
-  ["Algesie", "Fachbegriff für Schmerz.", 4],
   ["Anodisieren", "Elektrochemisches Verfahren, das auf Metallen wie Titan stabile, farbige Oxidschichten erzeugt.", 6],
   ["Antisepsis", "Griechisch „gegen Fäulnis“: alle Maßnahmen zur Verminderung infektiöser Keime auf Oberflächen, Materialien und Wunden.", 5],
   ["ASTM F136", "Norm für Implantat-Titan Ti6Al4V ELI (G23); entspricht ISO 5832-3.", 6],
@@ -15,7 +14,6 @@ KURS.glossar = [
   ["Chirurgenstahl 316L", "Stahl mit 10–14 % Nickel; als Ersteinsatz ungeeignet, als Zweiteinsatz meist unbedenklich.", 6],
   ["Curved Barbell (Banane)", "Leicht gebogener Stab mit Kugeln, z. B. für Bauchnabel, Augenbraue, Rook.", 6],
   ["Desinfektion", "Keime so stark verringern, dass ein Gegenstand nicht mehr infizieren kann; Bakteriensporen überleben dabei.", 5],
-  ["Ductus parotideus", "Speichelgang der Ohrspeicheldrüse; verläuft etwa 2 cm unter dem Jochbogen quer über die Wange.", 3],
   ["Durchgangsarzt (D-Arzt)", "Von den Unfallversicherungsträgern zugelassener Arzt für Arbeitsunfälle, zum Beispiel nach einem Nadelstich.", 5],
   ["Einführhilfe", "Spitz zulaufender Stab, um abgeheilte Stichkanäle vorsichtig zu dehnen oder freizuschieben.", 7],
   ["Einverständniserklärung", "Einwilligung des Kunden vor jedem Piercing; macht die Körperverletzung rechtmäßig. Die Schriftform dient als Nachweis.", 2],
@@ -35,12 +33,9 @@ KURS.glossar = [
   ["Körperverletzung", "Rechtlich ist jedes Piercing eine gewollte Körperverletzung (§ 223 StGB), erlaubt nur mit Einwilligung.", 2],
   ["Labret Stud", "Stecker mit Platte auf einer Seite und Gewinde für eine Kugel auf der anderen.", 6],
   ["Lidocainsalbe (Xylocain)", "Örtliches Betäubungsmittel, rezeptfrei aus der Apotheke (z. B. EMLA-Creme); zur äußerlichen Anwendung erlaubt, laut Akademie aber nicht empfohlen.", 4],
-  ["N. facialis", "Gesichtsnerv; tritt unter dem Ohr aus dem Schädel, steuert die Mimik und fächert sich vor dem Ohr in Äste zu Stirn, Wange, Mund und Kinn auf.", 3],
-  ["N. supraorbitalis", "Gefühlsnerv der Stirn; tritt etwa an der Grenze vom inneren zum mittleren Drittel der Augenbraue (ungefähr über der Pupille) aus dem Knochen.", 3],
   ["Nadelabwurfbehälter", "Verschließbarer Behälter, in den benutzte Nadeln sofort kommen.", 5],
   ["Nadelauffangrohr (Receiving Tube)", "Rohr, das die Kanüle auffängt, wo keine Zange passt, z. B. bei Rook und Daith.", 7],
   ["Nickelallergie", "Spättyp-Allergie: Symptome 48–72 Stunden nach Kontakt mit Nickel.", 6],
-  ["Nozizeptoren", "Schmerzrezeptoren, meist freie Nervenenden.", 4],
   ["Octenidin", "Wirkstoff in Octenisept; schädigt in Laborstudien Knorpelzellen, deshalb nie bei Knorpelpiercings.", 10],
   ["Polihexanid", "Wirkstoff in Prontolind; darf auch bei Knorpelpiercings verwendet werden.", 10],
   ["Perichondritis", "Entzündung der Knorpelhaut, meist an der Ohrmuschel; ärztlicher Notfall, häufigster Erreger Pseudomonas aeruginosa.", 10],
@@ -81,7 +76,22 @@ KURS.glossar = [
   ["Kugelgreifer", "Hält Piercingkugeln und erleichtert das Aufschrauben.", 7],
   ["Pinzette", "Setzt kleine Teile ein, zum Beispiel die Kugel in die Öffnung eines Klemmkugelrings (BCR).", 7],
   ["Prontolind", "Pflegemittel mit dem Wirkstoff Polihexanid; für alle Piercings geeignet, auch für Knorpel.", 10],
-  ["Keloid", "Wulstige, überschießende Narbe, die über die ursprüngliche Wunde hinauswächst; mögliche Komplikation eines Piercings.", 2]
+  ["Keloid", "Wulstige, überschießende Narbe, die über die ursprüngliche Wunde hinauswächst; mögliche Komplikation eines Piercings.", 2],
+  ["Antihelix", "Knorpelsteg innen in der Ohrmuschel, der die Ohrmuschelhöhle nach hinten umrandet; dort sitzt der Rook.", 8],
+  ["Anti-Tragus", "Der Knorpelfortsatz gegenüber dem Tragus, über dem Ohrläppchen; auch das Piercing dort.", 8],
+  ["Bodymodding", "Anderes Wort für Körperkunst; Piercing ist eine Form davon.", 1],
+  ["Chargennummer", "Nummer des Sterilisationsdurchlaufs (der Charge). Sie steht mit dem Datum auf jeder Sterilgut-Verpackung, damit sich das Sterilgut nachverfolgen lässt.", 5],
+  ["Chlorhexamed", "Mundspüllösung mit Chlorhexidin für den Mundbereich; nur wenige Tage bis etwa 2 Wochen, längere Anwendung kann Zähne und Zunge verfärben.", 10],
+  ["Dehnschnecke", "Hilfsmittel wie der Dehnstab: Damit wird ein abgeheilter Stichkanal, zum Beispiel am Lobe, mit Gleitgel langsam gedehnt (1 bis 2 mm pro Monat).", 8],
+  ["Fenster (Klemme)", "Die Öffnung in Klemme oder Zange. Beim Anlegen liegt das Fenster auf der Markierung.", 7],
+  ["Hypergranulation", "Fachbegriff für wildes Fleisch.", 10],
+  ["Kochsalzlösung", "Pflegemittel zum Reinigen des frischen Piercings; für alle Piercings geeignet.", 10],
+  ["Octenisept", "Pflegemittel mit dem Wirkstoff Octenidin; nie bei Knorpelpiercings empfehlen, weil es Knorpelzellen schädigen kann.", 10],
+  ["Sachkundenachweis", "Nachweis, dass du Instrumente fachgerecht aufbereiten und sterilisieren kannst; wird für den Betrieb eines Autoklavs immer häufiger verlangt. Was genau gilt, erfragst du beim Gesundheitsamt.", 5],
+  ["Septum-Zange", "Zange, die beim Septum-Piercing die Stelle hält.", 7],
+  ["Traguszange", "Zange, die beim Tragus-Piercing die Stelle hält; alternativ das Snaptile.", 7],
+  ["Tyrosur", "Salbe aus der Apotheke, die bei einer leichten Entzündung helfen kann; wird es nach einigen Tagen nicht besser, schickst du den Kunden zum Arzt.", 10],
+  ["Zungenklemme", "Klemme, die beim Zungenpiercing die Zunge hält.", 7]
 ];
 
 KURS.checklisten = [
@@ -128,7 +138,7 @@ KURS.checklisten = [
     "Desinfizieren und gründlich spülen (Mittel und Einwirkzeit nach Herstellerangabe)",
     "Gründlich trocknen",
     "In Sterilisationsbeutel mit Indikatorstreifen verpacken",
-    "Im Autoklav sterilisieren (Steigzeit, Ausgleichszeit, Sterilisationsphase, Trockenphase)",
+    "Im Autoklav sterilisieren (Programm nach Anleitung des Geräts)",
     "Nur vollständig trocken entnehmen",
     "Charge freigeben: Indikator und Prozessdaten prüfen, Freigabe dokumentieren",
     "Mit Datum und Chargennummer beschriften, geschützt lagern"
@@ -141,5 +151,24 @@ KURS.checklisten = [
     "Bei Zungenpiercing: Eiswürfel aus Kamillentee",
     "Bei Bauchnabel und Brustwarze: Pflaster für 3 Tage",
     "Bei Problemen wiederkommen; bei Fieber oder sich ausbreitender Rötung zum Arzt"
+  ] },
+  { titel: "Der Stich (Ablauf aus Modul 9, zum Ausdrucken neben der Liege)", modul: 9, punkte: [
+    "Hände desinfizieren, Handschuhe anziehen",
+    "Stelle mit dem Alkoholtupfer desinfizieren",
+    "Bei Bedarf rasieren (Einmalrasierer), danach erneut desinfizieren",
+    "Ein- und Austrittsstelle mit dem Einmalstift markieren",
+    "Mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, Markierung nicht abwischen, Einwirkzeit abwarten",
+    "Kunden schauen lassen: Passt die Markierung?",
+    "Klemme bzw. Nadelauffangrohr anlegen",
+    "Sauber und kontrolliert stechen, im Idealfall in die sichtbare Seite",
+    "Stahlnadel herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
+    "Stahlnadel sofort in den Nadelabwurfbehälter",
+    "Kanülenansatz (18G grün, 16G grau) mit der Schere abschneiden; Röhrchen bei Bedarf leicht kürzen",
+    "Ersteinsatz 2–3 mm ins Röhrchen stecken (von welcher Seite, hängt vom Piercing ab)",
+    "Schmuck durch den Stichkanal drücken, nicht ziehen; Kunde atmet aus",
+    "Röhrchen vorsichtig vom Schmuck abziehen",
+    "Kugel greifen, Schmuck mit der Klemmzange halten, Kugel fest aufdrehen",
+    "Nochmals mit Kodan einsprühen",
+    "Dem Kunden das Piercing im Spiegel zeigen"
   ] }
 ];

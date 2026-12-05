@@ -62,21 +62,21 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "En algunas zonas de la cara hay vasos y nervios importantes justo debajo de la piel." },
         { typ: "tabelle", kopf: ["Piercing", "Riesgo", "Regla"], zeilen: [
-          ["Ceja", "En la parte interna salen nervios y vasos (entumecimiento, sangrado)", "Perforar solo en el tercio externo de la ceja"],
+          ["Ceja", "Sobre los tercios interno y medio salen nervios y vasos (entumecimiento, sangrado)", "Perforar solo en el tercio externo de la ceja"],
           ["Cheek (mejilla)", "Arterias y nervios importantes, riesgo de desfiguración; pueden quedar hoyuelos", "Solo por piercers profesionales; recházalo si eres principiante"],
           ["Bridge (en horizontal sobre el dorso de la nariz, entre los ojos)", "Demasiado profundo: presión sobre vías nerviosas; demasiado superficial: expulsión", "Recházalo si eres principiante"],
           ["Labret vertical (en vertical a través del labio inferior)", "Desgarro o hundimiento permanente del labio", "Recházalo si eres principiante; no perforar en el bermellón (la parte roja del labio)"]
         ] },
         { typ: "grafik", id: "augenbraue" },
-        { typ: "text", text: "Ceja: en el borde interno de la ceja salen del hueso nervios sensitivos y pequeños vasos. Una lesión puede causar entumecimiento, hormigueo o sensaciones anómalas permanentes en la frente y el párpado superior. En el tercio externo no hay puntos de salida importantes. Por eso solo perforas ahí." },
+        { typ: "text", text: "Ceja: sobre los tercios interno y medio de la ceja salen del hueso nervios sensitivos y pequeños vasos. Una lesión puede causar entumecimiento, hormigueo o sensaciones anómalas permanentes en la frente y el párpado superior. En el tercio externo no hay puntos de salida importantes. Por eso solo perforas ahí." },
         { typ: "grafik", id: "wange" },
         { typ: "text", text: "Mejilla: por aquí pasan el nervio facial, que controla la mímica (una lesión puede paralizar partes de la cara), el conducto salival de la glándula parótida y la arteria facial. Un piercing de cheek se sitúa justo en medio de esta zona." },
         { typ: "merke", text: "La posición de nervios y vasos varía de una persona a otra. Los dibujos muestran dónde hay peligro, no dónde hay seguridad garantizada." },
         { typ: "praxis", text: "Decir que no a una petición arriesgada es profesional. Es mejor recomendar a un cliente un colega con experiencia que perforar algo que no dominas con seguridad." }
       ],
       fragen: [
-        ["¿Dónde se puede perforar un piercing de ceja?", ["Solo en el tercio externo", "En el tercio interno, cerca de la nariz", "En el tercio medio, sobre la pupila", "En cualquier sitio, si se perfora superficialmente"], "En la parte interna salen nervios y vasos; una lesión puede causar entumecimiento en la frente y el párpado superior.", "S. 89"],
-        ["¿Qué puede causar una lesión de los nervios del borde interno de la ceja?", ["Entumecimiento o sensaciones anómalas en la frente y el párpado superior", "Trastornos de la visión", "Salida de saliva por la herida", "Un desgarro del labio"], "Ahí salen nervios sensitivos.", "Ergänzung"],
+        ["¿Dónde se puede perforar un piercing de ceja?", ["Solo en el tercio externo", "En el tercio interno, cerca de la nariz", "En el tercio medio, sobre la pupila", "En cualquier sitio, si se perfora superficialmente"], "Sobre los tercios interno y medio salen nervios y vasos; una lesión puede causar entumecimiento en la frente y el párpado superior.", "S. 89"],
+        ["¿Qué puede causar una lesión de los nervios situados sobre los tercios interno y medio de la ceja?", ["Entumecimiento o sensaciones anómalas en la frente y el párpado superior", "Trastornos de la visión", "Salida de saliva por la herida", "Un desgarro del labio"], "Ahí salen nervios sensitivos.", "Ergänzung"],
         ["¿Por qué los principiantes rechazan el piercing de cheek?", ["Por ahí pasan arterias y nervios importantes y el conducto salival", "Solo se puede hacer con punch de biopsia", "Cicatriza más rápido que otros piercings", "Siempre requiere anestesia"], "Además, hay riesgo de desfiguración.", "S. 92"],
         ["¿Qué puede causar un bridge perforado demasiado profundo?", ["Presión sobre vías nerviosas", "Expulsión", "Entumecimiento de la lengua", "Un desgarro del labio"], "Si es demasiado superficial, se expulsa.", "S. 91"],
         ["¿Qué ocurre si un bridge se perfora con demasiado poca profundidad?", ["Se expulsa", "Presiona sobre vías nerviosas", "Atraviesa el hueso nasal", "Cicatriza especialmente rápido"], "Recházalo si eres principiante.", "S. 91"],

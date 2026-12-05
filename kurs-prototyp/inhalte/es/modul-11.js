@@ -55,7 +55,7 @@ KURS.module.push({
         { typ: "liste", titel: "Lo que llevas por escrito", punkte: [
           "Plan marco de higiene con plan de limpieza y desinfección (acordarlo con la oficina local de salud pública)",
           "Material estéril: cada lote con fecha de esterilización y número de lote",
-          "Registros de control del autoclave: pruebas diarias, pruebas de esporas semestrales, revisión anual del equipo",
+          "Registros de control del autoclave (pruebas y revisiones según el manual del equipo y las indicaciones de la autoridad sanitaria)",
           "Formularios de consentimiento de cada cliente, guardados de forma segura",
           "Consentimientos para fotos, antes de publicar imágenes de clientes"
         ] }

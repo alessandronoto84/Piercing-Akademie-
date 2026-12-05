@@ -5,6 +5,9 @@
 window.KURS = window.KURS || { module: [] };
 KURS.ui = {
 en: {
+"Artikel": "Item",
+"Menge": "Quantity",
+"Starterpaket der Akademie": "The Academy's starter kit",
 // Abschluss: Materialliste und Umstieg
 "Geschafft!": "You did it!",
 "Diese Seite öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dann bekommst du hier deine Materialliste und dein Angebot für den nächsten Schritt.": "This page opens as soon as you have passed the practice exam. Then you will find your material list and your offer for the next step here.",
@@ -338,6 +341,9 @@ en: {
 "Eingerichteter Behandlungsraum mit Liege, Handwaschbecken und Autoklav": "Furnished treatment room with couch, hand basin and autoclave"
 },
 es: {
+"Artikel": "Artículo",
+"Menge": "Cantidad",
+"Starterpaket der Akademie": "Paquete inicial de la Academia",
 // Abschluss: Materialliste und Umstieg
 "Geschafft!": "¡Lo has conseguido!",
 "Diese Seite öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dann bekommst du hier deine Materialliste und dein Angebot für den nächsten Schritt.": "Esta página se abre en cuanto hayas aprobado la simulación del examen. Entonces encontrarás aquí tu lista de materiales y tu oferta para el siguiente paso.",

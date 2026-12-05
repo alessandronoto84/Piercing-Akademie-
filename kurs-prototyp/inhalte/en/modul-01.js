@@ -42,9 +42,11 @@ KURS.module.push({
       seite: "S. 5",
       inhalt: [
         { typ: "text", text: "Today we pierce with a so-called IV cannula (catheter needle, “Braunüle”). The needle sits inside a plastic sheath." },
+        { typ: "grafik", id: "kanuele" },
         { typ: "schritte", punkte: [
           "The needle is pushed through the skin together with the plastic sheath.",
           "The needle is pulled out and immediately disposed of properly in the sharps container, a puncture-proof container for used needles.",
+          "The colored hub of the cannula is cut off with scissors (more on this in Module 9).",
           "Only the plastic sheath (the tube) remains in the piercing channel.",
           "The jewelry is inserted only 2–3 mm into the tube and then pushes it ahead through the piercing channel."
         ] },

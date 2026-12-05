@@ -62,21 +62,21 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "An einigen Stellen im Gesicht liegen wichtige Gefäße und Nerven dicht unter der Haut." },
         { typ: "tabelle", kopf: ["Piercing", "Risiko", "Regel"], zeilen: [
-          ["Augenbraue", "Innen treten Nerven und Gefäße aus (Taubheit, Blutung)", "Nur im äußeren Drittel der Augenbraue stechen"],
+          ["Augenbraue", "Über dem inneren und mittleren Drittel treten Nerven und Gefäße aus (Taubheit, Blutung)", "Nur im äußeren Drittel der Augenbraue stechen"],
           ["Cheek (Wange)", "Wichtige Arterien und Nerven, Gefahr einer Verunstaltung; Grübchen können bleiben", "Nur durch professionelle Piercer; als Anfänger ablehnen"],
           ["Bridge (waagerecht auf dem Nasenrücken zwischen den Augen)", "Zu tief: Druck auf Nervenbahnen; zu oberflächlich: Herauswachsen", "Als Anfänger ablehnen"],
           ["Vertikales Labret (senkrecht durch die Unterlippe)", "Einreißen oder dauerhaftes Einfallen der Lippe", "Als Anfänger ablehnen, nicht ins Lippenrot (den roten Teil der Lippe) stechen"]
         ] },
         { typ: "grafik", id: "augenbraue" },
-        { typ: "text", text: "Augenbraue: Am inneren Rand der Augenbraue treten Gefühlsnerven und kleine Gefäße aus dem Knochen. Eine Verletzung kann Taubheit, Kribbeln oder dauerhafte Missempfindungen an Stirn und Oberlid verursachen. Im äußeren Drittel liegen keine größeren Austrittspunkte. Deshalb stichst du nur dort." },
+        { typ: "text", text: "Augenbraue: Über dem inneren und mittleren Drittel der Augenbraue treten Gefühlsnerven und kleine Gefäße aus dem Knochen. Eine Verletzung kann Taubheit, Kribbeln oder dauerhafte Missempfindungen an Stirn und Oberlid verursachen. Im äußeren Drittel liegen keine größeren Austrittspunkte. Deshalb stichst du nur dort." },
         { typ: "grafik", id: "wange" },
         { typ: "text", text: "Wange: Hier verlaufen der Gesichtsnerv, der die Mimik steuert (eine Verletzung kann Teile des Gesichts lähmen), der Speichelgang der Ohrspeicheldrüse und die Gesichtsarterie. Ein Cheek-Piercing liegt mitten in diesem Gebiet." },
         { typ: "merke", text: "Die Lage von Nerven und Gefäßen ist von Mensch zu Mensch verschieden. Die Zeichnungen zeigen, wo Gefahr liegt, nicht, wo es garantiert sicher ist." },
         { typ: "praxis", text: "Ein Nein zu einem riskanten Wunsch ist professionell. Empfiehl einem Kunden lieber einen erfahrenen Kollegen, als ein Piercing zu stechen, das du nicht sicher beherrschst." }
       ],
       fragen: [
-        ["Wo darf ein Augenbrauenpiercing gestochen werden?", ["Nur im äußeren Drittel", "Im inneren Drittel nahe der Nase", "Im mittleren Drittel über der Pupille", "Überall, wenn oberflächlich gestochen wird"], "Innen treten Nerven und Gefäße aus; eine Verletzung kann Taubheit an Stirn und Oberlid verursachen.", "S. 89"],
-        ["Was kann eine Verletzung der Nerven am inneren Augenbrauenrand verursachen?", ["Taubheit oder Missempfindungen an Stirn und Oberlid", "Sehstörungen", "Speichelfluss aus der Wunde", "Einen Einriss der Lippe"], "Dort treten Gefühlsnerven aus.", "Ergänzung"],
+        ["Wo darf ein Augenbrauenpiercing gestochen werden?", ["Nur im äußeren Drittel", "Im inneren Drittel nahe der Nase", "Im mittleren Drittel über der Pupille", "Überall, wenn oberflächlich gestochen wird"], "Über dem inneren und mittleren Drittel treten Nerven und Gefäße aus; eine Verletzung kann Taubheit an Stirn und Oberlid verursachen.", "S. 89"],
+        ["Was kann eine Verletzung der Nerven über dem inneren und mittleren Drittel der Augenbraue verursachen?", ["Taubheit oder Missempfindungen an Stirn und Oberlid", "Sehstörungen", "Speichelfluss aus der Wunde", "Einen Einriss der Lippe"], "Dort treten Gefühlsnerven aus.", "Ergänzung"],
         ["Warum lehnen Anfänger das Cheek-Piercing ab?", ["Dort verlaufen wichtige Arterien, Nerven und der Speichelgang", "Es lässt sich nur mit Biopsiestanze stechen", "Es heilt schneller als andere Piercings", "Es braucht immer eine Betäubung"], "Zudem droht eine Verunstaltung.", "S. 92"],
         ["Was kann ein zu tief gestochenes Bridge verursachen?", ["Druck auf Nervenbahnen", "Herauswachsen", "Taubheit der Zunge", "Einen Einriss der Lippe"], "Zu oberflächlich wächst es heraus.", "S. 91"],
         ["Was passiert, wenn ein Bridge zu oberflächlich gestochen wird?", ["Es wächst heraus", "Es drückt auf Nervenbahnen", "Es durchsticht das Nasenbein", "Es heilt besonders schnell"], "Als Anfänger ablehnen.", "S. 91"],

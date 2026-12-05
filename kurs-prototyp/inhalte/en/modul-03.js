@@ -62,21 +62,21 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "In some places on the face, important vessels and nerves lie just beneath the skin." },
         { typ: "tabelle", kopf: ["Piercing", "Risk", "Rule"], zeilen: [
-          ["Eyebrow", "On the inner side, nerves and vessels emerge (numbness, bleeding)", "Only pierce in the outer third of the eyebrow"],
+          ["Eyebrow", "Above the inner and middle thirds, nerves and vessels emerge (numbness, bleeding)", "Only pierce in the outer third of the eyebrow"],
           ["Cheek", "Important arteries and nerves, risk of disfigurement; dimples may remain", "Only by professional piercers; refuse as a beginner"],
           ["Bridge (horizontally on the bridge of the nose between the eyes)", "Too deep: pressure on nerve pathways; too shallow: growing out", "Refuse as a beginner"],
           ["Vertical labret (vertically through the lower lip)", "Tearing or permanent sinking-in of the lip", "Refuse as a beginner; do not pierce into the vermilion (the red part of the lip)"]
         ] },
         { typ: "grafik", id: "augenbraue" },
-        { typ: "text", text: "Eyebrow: at the inner edge of the eyebrow, sensory nerves and small vessels emerge from the bone. An injury can cause numbness, tingling or permanent abnormal sensations in the forehead and upper eyelid. In the outer third there are no major exit points. That is why you only pierce there." },
+        { typ: "text", text: "Eyebrow: above the inner and middle thirds of the eyebrow, sensory nerves and small vessels emerge from the bone. An injury can cause numbness, tingling or permanent abnormal sensations in the forehead and upper eyelid. In the outer third there are no major exit points. That is why you only pierce there." },
         { typ: "grafik", id: "wange" },
         { typ: "text", text: "Cheek: this is where the facial nerve runs, which controls facial expression (an injury can paralyze parts of the face), as well as the duct of the parotid salivary gland and the facial artery. A cheek piercing lies right in the middle of this area." },
         { typ: "merke", text: "The position of nerves and vessels varies from person to person. The drawings show where danger lies, not where it is guaranteed to be safe." },
         { typ: "praxis", text: "Saying no to a risky request is professional. It is better to recommend an experienced colleague to a client than to pierce something you have not safely mastered." }
       ],
       fragen: [
-        ["Where may an eyebrow piercing be placed?", ["Only in the outer third", "In the inner third near the nose", "In the middle third above the pupil", "Anywhere, as long as it is pierced shallowly"], "On the inner side, nerves and vessels emerge; an injury can cause numbness of the forehead and upper eyelid.", "S. 89"],
-        ["What can an injury to the nerves at the inner edge of the eyebrow cause?", ["Numbness or abnormal sensations in the forehead and upper eyelid", "Visual disturbances", "Saliva leaking from the wound", "A tear in the lip"], "Sensory nerves emerge there.", "Ergänzung"],
+        ["Where may an eyebrow piercing be placed?", ["Only in the outer third", "In the inner third near the nose", "In the middle third above the pupil", "Anywhere, as long as it is pierced shallowly"], "Above the inner and middle thirds, nerves and vessels emerge; an injury can cause numbness of the forehead and upper eyelid.", "S. 89"],
+        ["What can an injury to the nerves above the inner and middle thirds of the eyebrow cause?", ["Numbness or abnormal sensations in the forehead and upper eyelid", "Visual disturbances", "Saliva leaking from the wound", "A tear in the lip"], "Sensory nerves emerge there.", "Ergänzung"],
         ["Why should beginners turn down cheek piercings?", ["Important arteries, nerves and the salivary duct run there", "It can only be done with a biopsy punch", "It heals faster than other piercings", "It always requires anesthesia"], "In addition, there is a risk of disfigurement.", "S. 92"],
         ["What can a bridge piercing that is too deep cause?", ["Pressure on nerve pathways", "Growing out", "Numbness of the tongue", "A tear in the lip"], "If too shallow, it grows out.", "S. 91"],
         ["What happens if a bridge is pierced too shallowly?", ["It grows out", "It presses on nerve pathways", "It pierces the nasal bone", "It heals particularly quickly"], "Refuse as a beginner.", "S. 91"],

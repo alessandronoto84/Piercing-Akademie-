@@ -46,13 +46,7 @@ KURS.module.push({
       seite: "S. 11–12",
       inhalt: [
         { typ: "achtung", text: "Beim Piercen ist es unüblich und in Deutschland verboten, verschreibungspflichtige Betäubungs- und Schmerzmittel, zum Beispiel Opiate, einzusetzen. Die Teilbetäubung von Rückenmark, Nervengeflechten oder einzelnen Nerven darf nur ein Arzt durchführen. Erlaubt sind rezeptfreie Präparate zur äußerlichen Anwendung aus der Apotheke, zum Beispiel lidocainhaltige Cremes wie EMLA. Jede Spritze ist Ärzten vorbehalten." },
-        { typ: "tabelle", kopf: [
-          "Verfahren",
-          "Wirkung",
-          "Wer"
-        ], zeilen: [["Vollnarkose", "Beeinflusst das Gehirn", "Nur ein spezieller Arzt (Anästhesist)"], ["Teilbetäubung", "Hemmt für begrenzte Zeit Teile des Rückenmarks, Nervengeflechte oder einzelne Nerven", "Nur ein Arzt"], ["Lokalanästhesie im weitesten Sinne", "Blockiert die Weiterleitung einer kleinen Fläche direkt an den Nervenenden", "Piercer, mit erlaubten Mitteln"]] },
-        { typ: "text", text: "Zusätzlich zur Schmerzlinderung achtet ein Anästhesist darauf, dass die Vitalfunktionen erhalten bleiben und der Organismus vor Stressfaktoren geschützt ist, etwa Publikumsverkehr, Telefon oder Klingel." },
-        { typ: "merke", text: "Auch deshalb, nicht nur wegen der Hygiene, arbeitest du ausschließlich in einem abgegrenzten, ruhigen Raum, zu dem nur der Kunde und du Zutritt haben. In diesem Moment gibt es nichts Wichtigeres, was diese Ruhe stören darf." }
+        { typ: "merke", text: "Du arbeitest ausschließlich in einem abgegrenzten, ruhigen Raum, zu dem nur der Kunde und du Zutritt haben: wegen der Hygiene und damit keine Stressfaktoren wie Publikumsverkehr, Telefon oder Klingel stören. In diesem Moment gibt es nichts Wichtigeres, was diese Ruhe stören darf." }
       ],
       fragen: [
         ["Dürfen Piercer verschreibungspflichtige Betäubungs- oder Schmerzmittel wie Opiate einsetzen?", ["Nein", "Ja, mit schriftlicher Einwilligung", "Nur bei Intimpiercings", "Ja, wenn ein Arzt sie verschrieben hat"], "Unüblich und in Deutschland verboten.", "S. 11"],
@@ -72,39 +66,15 @@ KURS.module.push({
           "Wirkung",
           "Hinweis"
         ], zeilen: [["Eisspray", "Die starke, kurzfristige Kälte betäubt die Nervenenden für kurze Zeit", "Wirkt direkt"], ["Lidocainsalbe (Xylocain)", "Rezeptfrei aus der Apotheke, zum Beispiel als EMLA-Creme; über Schleimhaut (Mund, Intim) gut aufgenommen, auch als Spray erhältlich", "Erlaubt (rezeptfrei, äußerlich), laut Akademie aber nicht empfohlen"]] },
-        { typ: "achtung", text: "Beim Einsatz von Lidocain immer die Einwirkzeit beachten, auf Nebenwirkungen hinweisen und Wechselwirkungen mit anderen Mitteln (zum Beispiel Betablockern) ausschließen, besonders im Mund. Frag den Kunden zwingend vorher nach der Verträglichkeit: schriftlich und nochmals mündlich." }
+        { typ: "achtung", text: "Beim Einsatz von Lidocain immer die Einwirkzeit beachten, auf Nebenwirkungen hinweisen und Wechselwirkungen mit anderen Mitteln (zum Beispiel Betablockern, das sind Mittel für Herzrhythmus und Herzfrequenz) ausschließen, besonders im Mund. Frag den Kunden zwingend vorher nach der Verträglichkeit: schriftlich und nochmals mündlich." },
+        { typ: "praxis", text: "Du musst keine Medikamentenliste auswendig können. Wichtig ist: Gibt ein Kunde Medikamente an und kannst du die Verträglichkeit nicht sicher klären, verzichtest du auf Lidocain." }
       ],
       fragen: [
         ["Was ist der Idealfall?", ["Dem Kunden die Angst nehmen und ohne Betäubung piercen", "Jeden Kunden mit Eisspray kühlen", "Lidocainsalbe bei jedem Schleimhautpiercing", "Möglichst langsam stechen"], "Ruhige, harmonische Umgebung.", "S. 13"],
         ["Wie wirkt Eisspray?", ["Starke, kurzfristige Kälte betäubt die Nervenenden", "Es betäubt die Stelle für etwa eine Stunde", "Es desinfiziert und betäubt gleichzeitig", "Es verengt die Gefäße, sodass die Stelle nicht blutet"], "Wirkt direkt und kurz.", "S. 13"],
         ["Wo bekommt man Lidocainsalbe (Xylocain)?", ["In der Apotheke", "Nur im Großhandel für Ärzte", "Im Drogeriemarkt", "Im Piercing-Fachhandel"], "Lidocainsalbe ist ein Arzneimittel und nur in der Apotheke erhältlich.", "S. 13"],
         ["Wie steht die Piercing Akademie zur Lidocainsalbe?", ["Erlaubt, aber nicht empfohlen", "Empfohlen bei allen Knorpelpiercings", "Verboten", "Pflicht bei Intimpiercings"], "Die Akademie setzt auf eine ruhige Atmosphäre statt Betäubung, denn Lidocain bringt Neben- und Wechselwirkungen mit sich.", "Akademie"],
-        ["Was musst du vor dem Einsatz von Lidocain tun?", ["Den Kunden schriftlich und mündlich nach der Verträglichkeit fragen", "Nur die Einwirkzeit abwarten, mehr ist nicht nötig", "Die Stelle vorher zusätzlich mit Eisspray kühlen", "Vorher den Hausarzt des Kunden anrufen"], "Dazu Nebenwirkungen und Wechselwirkungen beachten.", "S. 13"]
-      ]
-    },
-    {
-      titel: "Nebenwirkungen und Wechselwirkungen von Lidocain",
-      seite: "S. 14",
-      inhalt: [
-        { typ: "tabelle", kopf: [
-          "Situation",
-          "Mögliche Nebenwirkungen"
-        ], zeilen: [["Bei Einnahme", "Schwindel, Unruhe, Magen-Darm-Störungen, allergische Reaktionen, Temperaturanstieg"], ["Auf der Haut", "in seltenen Fällen Überempfindlichkeitsreaktionen"], ["An Schleimhäuten", "gelegentlich Schwellung im Rachen- und Kehlkopfbereich, sehr selten Heiserkeit"], ["Mäßige Überdosierung", "Kribbeln und Taubheit, metallischer Geschmack, Schwindel, leichte Benommenheit, erhöhte Geräuschempfindlichkeit, Ohrensausen"], ["Starke Überdosierung", "Einfluss auf Hirntätigkeit und Kreislauf"]] },
-        { typ: "liste", titel: "Wechselwirkungen", punkte: [
-          "Mittel, die Herzrhythmus oder Herzfrequenz beeinflussen (zum Beispiel Betablocker), können die Wirkung von Lidocain auf das Herz verstärken oder abschwächen.",
-          "Andere Betäubungsmittel, manche Herz- und Blutdruckmittel und gefäßverengende Stoffe wie Adrenalin verstärken die Wirkung. Dabei steigt das Risiko für Nebenwirkungen.",
-          "Beruhigungsmittel verstärken die Nebenwirkungen.",
-          "Mittel gegen Epilepsie schwächen die Wirkung ab.",
-          "Einzelheiten stehen in der Gebrauchsinformation des Präparats."
-        ] },
-        { typ: "praxis", text: "Du musst keine Medikamentenliste auswendig können. Wichtig ist: Gibt ein Kunde Medikamente an und kannst du die Verträglichkeit nicht sicher klären, verzichtest du auf Lidocain." }
-      ],
-      fragen: [
-        ["Welche Nebenwirkungen zeigen sich bei mäßiger Überdosierung?", ["Kribbeln, Taubheit, metallischer Geschmack, Schwindel", "Hautausschlag am ganzen Körper mit Juckreiz", "Hoher Blutdruck, Herzrasen und Kopfschmerz", "Starke Müdigkeit über mehrere Tage"], "Dazu Ohrensausen. Bei starker Überdosierung Einfluss auf Gehirn und Kreislauf.", "S. 14"],
-        ["Was kann Lidocain an Schleimhäuten gelegentlich auslösen?", ["Eine Schwellung im Rachen- und Kehlkopfbereich", "Eine Verfärbung der Schleimhaut", "Eine Blutung", "Eine Nickelallergie"], "Sehr selten Heiserkeit.", "S. 14"],
-        ["Was bewirkt eine starke Überdosierung?", ["Einfluss auf Hirntätigkeit und Kreislauf", "Nur ein leichtes Kribbeln", "Eine längere Betäubung ohne Risiko", "Eine schnellere Wundheilung"], "Deshalb genau dosieren.", "S. 14"],
-        ["Mit welchen Medikamenten kann Lidocain gefährlich wechselwirken?", ["Mit Mitteln für den Herzrhythmus, z. B. Betablockern", "Mit Antibiotika wie Penicillin oder Amoxicillin", "Mit Vitamin- und Mineralstoffpräparaten", "Mit der Antibabypille und anderen Hormonen"], "Besonders bei Anwendung im Mund.", "S. 14"],
-        ["Was bewirken Beruhigungsmittel zusammen mit Lidocain?", ["Sie verstärken die Nebenwirkungen", "Sie schwächen die Wirkung ab", "Sie heben die Betäubung auf", "Sie haben keinen Einfluss"], "Auch deshalb fragst du vorher nach allen Medikamenten.", "S. 14"],
+        ["Was musst du vor dem Einsatz von Lidocain tun?", ["Den Kunden schriftlich und mündlich nach der Verträglichkeit fragen", "Nur die Einwirkzeit abwarten, mehr ist nicht nötig", "Die Stelle vorher zusätzlich mit Eisspray kühlen", "Vorher den Hausarzt des Kunden anrufen"], "Dazu Nebenwirkungen und Wechselwirkungen beachten.", "S. 13"],
         ["Fall: Eine Kundin nimmt Betablocker und wünscht Lidocainsalbe für ein Zungenpiercing. Was ist richtig?", ["Ich verzichte auf Lidocain, weil eine Wechselwirkung möglich ist", "Ich nehme nur die halbe Menge", "Ich trage es auf, weil Salbe im Mund nicht aufgenommen wird", "Betablocker spielen bei Salben keine Rolle"], "Wechselwirkungen müssen ausgeschlossen werden, besonders im Mund.", "S. 13–14"]
       ]
     },
@@ -112,25 +82,22 @@ KURS.module.push({
       titel: "Lidocain sicher anwenden",
       seite: "S. 15",
       inhalt: [
-        { typ: "schritte", punkte: [
-          "Das Mittel darf nicht in die Augen oder auf verletzte Haut gelangen. Falls doch: sofort mit fließendem Wasser abspülen.",
-          "Salbe vor dem Eingriff mit einem Wattestäbchen auftragen.",
-          "Einige Minuten bis zur vollen Wirkung warten.",
-          "Bei Anwendung im Mund und Rachen ist das Schlucken beeinträchtigt, und das Risiko für Bissverletzungen steigt. Zudem kann Nahrung versehentlich eingeatmet werden."
-        ] },
-        { typ: "achtung", text: "Bei Anwendung im Mund darf das Mittel nicht verschluckt werden." }
+        { typ: "liste", punkte: [
+          "Lidocain darf nicht in die Augen oder auf verletzte Haut gelangen. Falls doch: sofort mit fließendem Wasser abspülen.",
+          "Bis zur vollen Wirkung vergehen einige Minuten.",
+          "Im Mund darf es nicht verschluckt werden: Das Schlucken ist beeinträchtigt, es drohen Bissverletzungen und das versehentliche Einatmen von Nahrung."
+        ] }
       ],
       fragen: [
         ["Was tust du, wenn Lidocain ins Auge gelangt?", ["Sofort mit fließendem Wasser abspülen", "Mit Kochsalzlösung tupfen und abwarten", "Mit Desinfektionsmittel neutralisieren", "Das Auge abdecken und weiterarbeiten"], "Nicht in die Augen oder auf verletzte Haut.", "S. 15"],
-        ["Womit trägst du Lidocainsalbe auf?", ["Mit einem Wattestäbchen", "Mit dem behandschuhten Finger", "Mit einem Alkoholtupfer", "Direkt aus der Tube auf die Stelle"], "Dann einige Minuten warten.", "S. 15"],
         ["Welche Gefahr besteht bei Lidocain im Mund?", ["Bissverletzungen und versehentliches Einatmen von Nahrung", "Verfärbung der Zähne", "Ausfall des Geschmackssinns auf Dauer", "Wildes Fleisch am Zungenpiercing"], "Das Schlucken ist beeinträchtigt.", "S. 15"],
-        ["Darf Lidocain bei Anwendung im Mund verschluckt werden?", ["Nein", "Ja, in kleinen Mengen", "Ja, wenn danach Wasser getrunken wird", "Nur bei Sprays"], "So steht es im Warnhinweis.", "S. 15"]
+        ["Darf Lidocain bei Anwendung im Mund verschluckt werden?", ["Nein", "Ja, in kleinen Mengen", "Ja, wenn danach Wasser getrunken wird", "Nur bei Sprays"], "Im Mund nicht verschlucken.", "S. 15"]
       ]
     }
   ],
   uebung: [
     "Formuliere drei Sätze, mit denen du einem ängstlichen Kunden vor dem Stich Ruhe gibst.",
-    "Schreibe die Fragen auf, mit denen du vor dem Einsatz von Lidocain die Verträglichkeit abfragst.",
+    "Ein ängstlicher Kunde fragt nach einer Betäubungssalbe. Erkläre ihm in zwei Sätzen, warum die Akademie auf Lidocain verzichtet (Neben- und Wechselwirkungen), und sag ihm, was du stattdessen tust: ein ruhiger, ungestörter Raum und eine ehrliche, ruhige Antwort auf seine Fragen.",
     "Erkläre einem Kunden in zwei Sätzen, warum er beim Stich vielleicht kurz zuckt und warum die Klemme die Stelle festhält."
   ]
 });

@@ -13,11 +13,11 @@ KURS.module.push({
         { typ: "liste", titel: "Forman parte de las medidas de higiene", punkte: [
           "Guantes desechables (estériles), mascarilla desechable y gafas de protección",
           "Desinfectantes para superficies y equipos",
-          "Lavado de manos a fondo con jabón suave para la piel y secado con toallas desechables",
+          "Lavado de manos antes de empezar a trabajar y cuando estén sucias, con jabón líquido suave para la piel; secado con toallas desechables",
           "Desinfección de manos con un producto específico (al menos 30 segundos) desde un dispensador adecuado",
           "Herramientas estériles o desechables que entran en contacto con la piel (pinzas, agujas, joyas iniciales)",
           "Limpieza y desinfección de los objetos sin contacto con el campo estéril (por ejemplo, la linterna o el calibre)",
-          "Lavado del instrumental médico separado de la sala de intervención",
+          "Lavado del instrumental médico separado de la sala de piercing",
           "Lavar la ropa de trabajo con regularidad con agua muy caliente y detergente",
           "Limpiar el suelo y las superficies de trabajo con productos adecuados"
         ] },
@@ -26,7 +26,7 @@ KURS.module.push({
       fragen: [
         ["¿Durante cuánto tiempo, como mínimo, te desinfectas las manos?", ["30 segundos", "10 segundos", "90 segundos", "3 minutos"], "Al menos 30 segundos o según las indicaciones del fabricante.", "S. 16"],
         ["¿Qué herramientas deben ser estériles o desechables?", ["Todo lo que toca la piel, el canal o la joya inicial, también las tijeras", "Solo las agujas; las pinzas se desinfectan", "Solo las joyas iniciales; todo lo demás se desinfecta", "Solo los instrumentos con sangre visible"], "Es decir, también pinzas, pinzas para bolas y pinza de sujeción. Tocan la vaina, la bola o la joya inicial.", "Ergänzung"],
-        ["¿Dónde se lava el instrumental médico?", ["Separado de la sala de intervención", "En el lavamanos de la zona de trabajo", "Directamente en la bandeja de instrumental", "En el baño de ultrasonidos junto a la camilla"], "Lista de medidas de higiene.", "S. 16"],
+        ["¿Dónde se lava el instrumental médico?", ["Separado de la sala de piercing", "En el lavamanos de la zona de trabajo", "Directamente en la bandeja de instrumental", "En el baño de ultrasonidos junto a la camilla"], "Lista de medidas de higiene.", "S. 16"],
         ["¿Con qué se lava la ropa de trabajo?", ["Con agua muy caliente y detergente", "A 40 °C con desinfectante para la ropa", "A 60 °C sin detergente", "En frío con desinfectante"], "Si está manchada, al menos a 90 °C.", "S. 16, 39"],
         ["¿Con qué te secas las manos después de lavarlas?", ["Con toallas desechables", "Con una toalla de tela cambiada a diario", "Con el secador de manos", "Dejándolas secar al aire"], "Las toallas de tela se usan varias veces y propagan gérmenes; las desechables, no.", "S. 16"]
       ]
@@ -141,7 +141,7 @@ KURS.module.push({
         { typ: "liste", titel: "Cuándo lavar", punkte: [
           "antes de empezar y al terminar el trabajo",
           "cuando las manos están visiblemente sucias",
-          "cuando las manos han estado expuestas a organismos formadores de esporas",
+          "cuando las manos han estado expuestas a organismos formadores de esporas (bacterias que forman esporas resistentes; el alcohol apenas actúa contra las esporas)",
           "después de ir al baño",
           "con las manos sudadas o pegajosas"
         ] },
@@ -302,15 +302,15 @@ KURS.module.push({
         { typ: "liste", titel: "Recuerda", punkte: [
           "Los desinfectantes para superficies e instrumental también deberían ser eficaces contra los virus (virucidas).",
           "Al usarlos, presta especial atención al tiempo de actuación, la compatibilidad con los materiales y la concentración.",
-          "Los desinfectantes se quedan en su envase original y en ningún caso se trasvasan ni se rellenan.",
+          "Nunca trasvases los desinfectantes a otras botellas; se quedan en su envase original. Los dispensadores se cargan solo con botellas desechables o se vacían, desinfectan y limpian antes de rellenarlos.",
           "Los dispensadores necesitan una ventana a través de la cual se vea la etiqueta."
         ] },
-        { typ: "achtung", text: "Las cánulas y agujas son siempre material estéril de un solo uso y van al contenedor para objetos punzantes justo después de perforar; nunca se reprocesan. Los instrumentos reutilizables que tocan la piel, el canal, la vaina o la joya inicial (pinzas, portaagujas, tijeras, pinza para bolas, pinza de sujeción) se reprocesan después de cada tratamiento, se esterilizan en el autoclave y se guardan en envase estéril, salvo que uses material estéril de un solo uso. Solo el autoclave destruye también las esporas bacterianas." },
+        { typ: "achtung", text: "Las cánulas y agujas son siempre material estéril de un solo uso y van al contenedor para objetos punzantes justo después de perforar; nunca se reprocesan. Los instrumentos reutilizables que tocan la piel, el canal, la vaina o la joya inicial (pinzas, tijeras, pinza para bolas, pinza de sujeción) se reprocesan después de cada tratamiento, se esterilizan en el autoclave y se guardan en envase estéril, salvo que uses material estéril de un solo uso. Solo el autoclave destruye también las esporas bacterianas." },
         { typ: "text", text: "Lo ideal es embolsar y guardar los aparatos que se van a esterilizar por separado en bolsas de esterilización. Si se guardan sin envolver en contenedores, también hay que esterilizar el contenedor. Antes de esterilizarlos, los instrumentos se limpian en un baño de ultrasonidos y se desinfectan; no mezcles metales distintos en el proceso. Solo los objetos sin contacto con el campo estéril, como la linterna o el calibre, se limitan a limpiarse y desinfectarse." }
       ],
       fragen: [
         ["¿Qué significa «virucida»?", ["Eficaz contra los virus", "Eficaz contra los hongos", "Eficaz contra las esporas bacterianas", "Eficaz contra las bacterias"], "Los productos para superficies e instrumental deberían ser virucidas.", "S. 35"],
-        ["¿Se puede trasvasar el desinfectante?", ["No, se queda en el envase original", "Sí, a pulverizadores etiquetados", "Sí, si no se diluye", "Sí, a dispensadores sin ventana"], "Dispensadores con ventana para ver la etiqueta.", "S. 35"],
+        ["¿Se puede trasvasar el desinfectante a otras botellas?", ["No, se queda en el envase original", "Sí, a pulverizadores etiquetados", "Sí, si no se diluye", "Sí, a dispensadores sin ventana"], "Dispensadores con ventana para ver la etiqueta.", "S. 35"],
         ["¿Qué debe esterilizarse en el autoclave si no se usa material estéril desechable?", ["Los instrumentos reutilizables como pinzas, tijeras y pinzas para bolas", "También las cánulas usadas, para poder reutilizarlas", "Solo la bandeja de instrumental y las superficies de apoyo", "Solo los instrumentos con sangre visible"], "Reprocesar después de cada tratamiento y guardar en envase estéril. Las cánulas son material de un solo uso y nunca se reprocesan.", "Ergänzung"],
         ["¿Qué destruye solo la esterilización, pero no la desinfección?", ["Las esporas bacterianas", "Los virus con envoltura", "Los hongos", "Los gérmenes cutáneos transitorios"], "Solo el autoclave elimina también las esporas bacterianas.", "S. 35"],
         ["¿Cómo se reprocesan los objetos sin contacto con el campo estéril?", ["Se limpian y desinfectan, p. ej. la linterna o el calibre", "No se reprocesan, porque nunca tocan al cliente", "Se tiran después de cada cliente", "Solo se enjuagan un momento con agua corriente"], "Las tijeras, la pinza para bolas y la pinza de sujeción no son de este grupo: tocan la vaina, la bola o la joya inicial y deben ser estériles. No mezclar metales distintos.", "Ergänzung"]
@@ -340,28 +340,6 @@ KURS.module.push({
       ]
     },
     {
-      titel: "El autoclave",
-      seite: "S. 40–41",
-      inhalt: [
-        { typ: "video", id: "autoklav", text: "Autoclave de sobremesa en el estudio y, al lado, material estéril embolsado con tiras indicadoras.", schleife: true },
-        { typ: "text", text: "Un autoclave es un recipiente a presión que se puede cerrar de forma estanca al gas y al aire. En medicina es un aparato en el que se esterilizan instrumental y joyas mediante vapor de agua y sobrepresión. El principio básico se parece al de una olla a presión." },
-        { typ: "foto", id: "autoklav", text: "Autoclave en el estudio." },
-        { typ: "text", text: "Un autoclave de vapor tiene, como mínimo, un termómetro y un manómetro (medidor de presión); los aparatos modernos muestran los valores en formato digital." },
-        { typ: "tabelle", kopf: [
-          "Procedimiento",
-          "Cómo se elimina el aire"
-        ], zeilen: [["Procedimiento de vacío (prevacío fraccionado)", "Bombeo repetido alternado con entradas de vapor"], ["Procedimiento de flujo o por gravedad", "El vapor saturado desplaza el aire (principio de la olla a presión)"]] },
-        { typ: "merke", text: "Si no trabajas con instrumental desechable, necesitas un autoclave con prevacío y registrador automático: tipo S o, mejor, tipo B. Para instrumental embolsado y hueco, el tipo B es el estándar. Lo que es obligatorio lo regulan el reglamento de higiene de tu estado federado y la oficina de salud pública. Cada vez con más frecuencia se exige una acreditación de competencia técnica (Sachkundenachweis) para su manejo." }
-      ],
-      fragen: [
-        ["¿Con qué se puede comparar el principio básico del autoclave?", ["Con una olla a presión", "Con un horno", "Con un lavavajillas", "Con un baño de ultrasonidos"], "Esterilización con vapor de agua y sobrepresión.", "S. 40"],
-        ["¿Qué indicadores tiene como mínimo un autoclave de vapor?", ["Termómetro y manómetro", "Solo un temporizador", "Termómetro e higrómetro", "Manómetro y báscula"], "Los aparatos modernos muestran los valores en digital.", "S. 40"],
-        ["¿Cómo se elimina el aire en el procedimiento de vacío?", ["Con bombeo repetido alternado con vapor", "El vapor saturado empuja el aire hacia abajo", "Calentando sin vapor", "Abriendo una válvula al final"], "Prevacío fraccionado.", "S. 41"],
-        ["¿Qué autoclave necesitas si no usas instrumental desechable?", ["Tipo S o, mejor, tipo B con prevacío y registrador", "Tipo N con procedimiento por gravedad, sin prevacío", "Cualquier autoclave de vapor, aunque no tenga registrador", "Esterilizadores de aire caliente con temporizador"], "Para instrumental embolsado y hueco, el tipo B es el estándar.", "S. 41"],
-        ["¿Qué se exige cada vez más para manejar un autoclave de vapor?", ["Una acreditación de competencia técnica", "Un título de maestro artesano", "Una pegatina de inspección del TÜV en el aparato", "Una autorización de la mutua de accidentes laborales"], "Quien reprocesa productos sanitarios debe poder demostrar la competencia necesaria. Muchas oficinas de salud pública lo preguntan.", "S. 41"]
-      ]
-    },
-    {
       titel: "Reprocesar y embolsar el instrumental",
       seite: "S. 42–43",
       inhalt: [
@@ -386,54 +364,34 @@ KURS.module.push({
       ]
     },
     {
-      titel: "Las cuatro fases de la esterilización",
-      seite: "S. 44–45",
+      titel: "Autoclave: tus obligaciones como responsable",
+      seite: "S. 40–47",
       inhalt: [
-        { typ: "text", text: "El autoclave esteriliza con calor húmedo, es decir, con vapor de agua saturado a presión. Un ciclo tiene cuatro fases:" },
-        { typ: "schritte", punkte: [
-          "Tiempo de subida (vacío fraccionado): el autoclave alcanza la temperatura programada. En el tipo B, la temperatura, la presión y el contenido de vapor solo suben después de extraer el aire interior.",
-          "Tiempo de compensación: también los objetos alcanzan en cada punto la temperatura necesaria.",
-          "Fase de esterilización: la duración depende de la temperatura, el tipo de aparato y los microorganismos. Todo el aire interior debe haber sido sustituido por vapor saturado; a 134 °C hay unos 2 bar de sobrepresión (3 bar absolutos), a 121 °C, alrededor de 1 bar.",
-          "Fase de secado: tras la caída de presión a 0 bar y la salida controlada del vapor, se seca la carga; en el tipo B, con secado por vacío pulsado."
+        { typ: "video", id: "autoklav", text: "Autoclave de sobremesa en el estudio y, al lado, material estéril embolsado con tiras indicadoras.", schleife: true },
+        { typ: "text", text: "Un autoclave es un recipiente a presión cerrado de forma estanca al gas y al aire, en el que se esterilizan instrumentos y joyas con calor húmedo, es decir, con vapor de agua saturado a presión. El principio básico se parece al de una olla exprés. Un ciclo funciona de forma automática: extraer el aire, calentar, esterilizar, secar." },
+        { typ: "foto", id: "autoklav", text: "Autoclave en el estudio." },
+        { typ: "merke", text: "Si no trabajas con instrumental desechable, necesitas un autoclave con prevacío y registrador automático; para instrumental embolsado y hueco, el estándar es el tipo B. Lo que es obligatorio lo regulan el reglamento de higiene de tu estado federado y la oficina de salud pública." },
+        { typ: "liste", titel: "Tus obligaciones como responsable", punkte: [
+          "Competencia: para manejar un autoclave se exige cada vez más una acreditación de competencia técnica, es decir, una prueba de que sabes reprocesar y esterilizar instrumentos correctamente. Pregunta a tu oficina de salud pública qué exige.",
+          "Solo el material estéril completamente seco se considera estéril al sacarlo.",
+          "Rotular cada envase estéril con la fecha de esterilización y el número de lote. El número de lote es el número del ciclo (el lote); con él se puede rastrear cada material estéril.",
+          "Guardar el material estéril protegido, mejor en cajones cerrados; en una estantería abierta, solo para usarlo pronto.",
+          "Controlar cada ciclo: la tira indicadora del envase muestra con su cambio de color que se ha esterilizado.",
+          "Hacer revisar el aparato con regularidad: la seguridad del aparato por un ingeniero de inspección, pruebas de esporas en el laboratorio y, en aparatos con prevacío, el test de Bowie-Dick (según el aparato, como test Helix; es un cuerpo de prueba para el autoclave y no tiene nada que ver con el piercing de helix).",
+          "Guardar todos los justificantes de las pruebas y presentarlos a las autoridades cuando lo pidan."
         ] },
-        { typ: "grafik", id: "autoklav" },
-        { typ: "achtung", text: "Solo el material estéril completamente seco se considera estéril tras sacarlo." }
+        { typ: "praxis", text: "Con qué frecuencia toca cada prueba lo indica el manual de tu aparato; lo que exige tu oficina de salud pública, también sobre los plazos de almacenamiento, lo preguntas allí. Estas cifras las consultas en lugar de aprenderlas de memoria." }
       ],
       fragen: [
+        ["¿Con qué se puede comparar el principio básico del autoclave?", ["Con una olla a presión", "Con un horno", "Con un lavavajillas", "Con un baño de ultrasonidos"], "Esterilización con vapor de agua y sobrepresión.", "S. 40"],
         ["¿Mediante qué esteriliza un autoclave?", ["Mediante calor húmedo", "Mediante calor seco", "Mediante luz UV", "Mediante ultrasonidos"], "Vapor de agua saturado.", "S. 44"],
-        ["¿Cuántas etapas tiene la esterilización en el autoclave?", ["Cuatro", "Tres", "Cinco", "Seis"], "Tiempo de subida, tiempo de compensación, fase de esterilización, fase de secado.", "S. 44"],
-        ["¿Qué ocurre durante el tiempo de compensación?", ["También los objetos alcanzan en todas partes la temperatura necesaria", "Se extrae el aire de la cámara varias veces", "Se deja salir el vapor de forma controlada", "El material estéril se seca al vacío"], "Después empieza la fase de esterilización.", "S. 45"],
-        ["¿Qué sobrepresión hay aproximadamente en el programa de 134 °C?", ["Unos 2 bar", "Unos 0,5 bar", "Alrededor de 1 bar", "Unos 5 bar"], "El aire interior debe sustituirse por completo.", "S. 45"],
-        ["¿Cuándo se considera estéril el material tras sacarlo?", ["Solo si está completamente seco", "En cuanto el indicador ha cambiado de color", "Justo al terminar la fase de esterilización", "Si todavía está caliente"], "Fase de secado.", "S. 45"]
-      ]
-    },
-    {
-      titel: "Almacenamiento y control de funcionamiento",
-      seite: "S. 46–47",
-      inhalt: [
-        { typ: "text", text: "El envase de esterilización se marca con la fecha de esterilización y el número de lote. Se recomienda guardar el material estéril en cajones cerrados." },
-        { typ: "tabelle", kopf: [
-          "Almacenamiento",
-          "Estante abierto",
-          "Cajón cerrado"
-        ], zeilen: [["Envase simple", "máx. 48 horas", "máx. 6 meses"], ["Envase doble", "máx. 48 horas", "máx. 5 años, solo con un envase de almacenamiento antipolvo adicional"]] },
-        { typ: "text", text: "En caso de duda: protegido en armario o cajón, como máximo 6 meses; en estante abierto, solo para uso inmediato." },
-        { typ: "liste", titel: "Control de funcionamiento (exigido por el derecho de productos sanitarios, sobre todo el Reglamento de operadores de productos sanitarios (MPBetreibV), y por la mutua de accidentes laborales (Berufsgenossenschaft))", punkte: [
-          "Seguridad eléctrica y mecánica del aparato, una vez al año, por un ingeniero de inspección (TÜV)",
-          "Indicadores físicos: termómetros, medidores de presión y temporizadores en la cámara",
-          "Control continuo con indicadores químicos en los envases o tiras adhesivas (tiras Sponti) que cambian de color, normalmente a marrón",
-          "Cada seis meses o tras 400 lotes: pasar indicadores biológicos (pruebas de esporas) por el autoclave y hacerlos analizar en un laboratorio certificado",
-          "En aparatos con prevacío, el test de Bowie-Dick a diario (según el aparato, como test Helix: un dispositivo de prueba para el autoclave que no tiene nada que ver con el piercing Helix)"
-        ] },
-        { typ: "merke", text: "Estas pruebas se pueden solicitar a la oficina de salud pública competente y deben presentarse a las autoridades locales cuando las pidan." }
-      ],
-      fragen: [
-        ["¿Qué se anota en el envase de esterilización?", ["La fecha de esterilización y el número de lote", "El nombre del cliente", "La fecha de caducidad del autoclave", "El nombre del piercer"], "Almacenamiento en cajones cerrados.", "S. 46"],
-        ["¿Cuánto tiempo puede guardarse el material estéril en un estante abierto?", ["Máximo 48 horas", "Máximo 6 meses", "Máximo 1 semana", "Máximo 5 años"], "Da igual si es envase simple o doble.", "S. 46"],
-        ["¿Cuánto tiempo puede guardarse el material en envase simple en un cajón cerrado?", ["6 meses", "48 horas", "5 años", "4 semanas"], "En envase doble y además protegido del polvo, hasta 5 años.", "S. 46"],
-        ["¿Con qué frecuencia se comprueba la seguridad del aparato?", ["Una vez al año, por un ingeniero de inspección (TÜV)", "Cada 5 años", "Cada seis meses, por el propio operador", "A diario con el test de Bowie-Dick"], "Control de funcionamiento.", "S. 47"],
-        ["¿Con qué frecuencia se analizan las muestras de esporas?", ["Cada seis meses o tras 400 lotes", "Cada mes", "Cada año", "Cada 50 lotes"], "En un laboratorio certificado.", "S. 47"],
-        ["¿Con qué frecuencia se hace el test de Bowie-Dick en aparatos con prevacío?", ["A diario", "Cada semana", "Cada seis meses", "Tras 400 lotes"], "Comprueba la función de vacío.", "S. 47"]
+        ["¿Qué autoclave necesitas si no usas instrumental desechable?", ["Uno con prevacío y registrador automático; el estándar es el tipo B", "Un autoclave de vapor sencillo sin prevacío ni registrador", "Un esterilizador de aire caliente con temporizador", "Ninguno, basta con un baño de ultrasonidos"], "Lo que es obligatorio lo regulan el reglamento de higiene y la oficina de salud pública.", "S. 41"],
+        ["¿Qué se exige cada vez más para manejar un autoclave de vapor?", ["Una acreditación de competencia técnica", "Un título de maestro artesano", "Una pegatina de inspección del TÜV en el aparato", "Una autorización de la mutua de accidentes laborales"], "Quien reprocesa productos sanitarios debe poder demostrar la competencia necesaria. Muchas oficinas de salud pública lo preguntan.", "S. 41"],
+        ["¿Cuándo se considera estéril el material tras sacarlo?", ["Solo si está completamente seco", "En cuanto el indicador ha cambiado de color", "Justo al terminar el ciclo, aunque todavía esté húmedo", "Si todavía está caliente"], "El material estéril húmedo no se considera estéril.", "S. 45"],
+        ["¿Qué se anota en el envase de esterilización?", ["La fecha de esterilización y el número de lote", "El nombre del cliente", "La fecha de caducidad del autoclave", "El nombre del piercer"], "Con el número de lote se puede rastrear cada material estéril.", "S. 46"],
+        ["¿Dónde guardas mejor el material estéril?", ["En cajones cerrados", "En una estantería abierta junto a la camilla", "Sobre la superficie de trabajo, para tenerlo a mano", "En el autoclave hasta el siguiente ciclo"], "En una estantería abierta, solo para usarlo pronto.", "S. 46"],
+        ["¿Cómo sabes con qué frecuencia toca cada prueba del autoclave?", ["Por el manual del aparato; lo que exige la oficina de salud pública lo preguntas allí", "Por la tira indicadora del envase", "Cada responsable lo decide a ojo", "Las pruebas solo hacen falta en aparatos nuevos"], "Estas cifras las consultas en lugar de aprenderlas de memoria.", "Akademie"],
+        ["¿A quién presentas los justificantes de las pruebas del autoclave cuando lo piden?", ["A las autoridades locales, por ejemplo la oficina de salud pública", "Solo al fabricante del aparato", "A nadie, son solo para ti", "Solo a tus clientes"], "Por eso guardas todos los justificantes de las pruebas.", "S. 47"]
       ]
     }
   ],
@@ -441,6 +399,6 @@ KURS.module.push({
     "Realiza la desinfección higiénica de manos según la técnica de fricción en ocho pasos y cronométrate.",
     "Revisa tu futuro puesto de trabajo con la lista de comprobación de la lección «El puesto de trabajo».",
     "Redacta la primera página de un plan de limpieza y desinfección para tu estudio.",
-    "Escribe de memoria las cuatro fases de la esterilización."
+    "Escribe de memoria cuáles son tus obligaciones como responsable de un autoclave."
   ]
 });

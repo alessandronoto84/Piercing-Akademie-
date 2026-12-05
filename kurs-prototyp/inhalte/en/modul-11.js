@@ -55,7 +55,7 @@ KURS.module.push({
         { typ: "liste", titel: "What you keep in writing", punkte: [
           "Framework hygiene plan with cleaning and disinfection plan (agree it with the local public health office)",
           "Sterile goods: every batch with sterilization date and batch number",
-          "Autoclave test records: daily tests, six-monthly spore tests, annual device inspection",
+          "Autoclave test records (tests and inspections as set out in the device manual and by the health authority)",
           "Every client’s consent form, stored securely",
           "Photo consents, before you publish any client pictures"
         ] }

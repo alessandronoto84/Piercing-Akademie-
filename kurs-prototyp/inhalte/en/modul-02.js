@@ -8,10 +8,11 @@ KURS.module.push({
   lektionen: [
     {
       titel: "Legally, piercing is bodily harm",
-      seite: "S. 1",
+      seite: "S. 1–2",
       inhalt: [
         { typ: "text", text: "When piercing, the piercer inflicts intended bodily harm on the client: the opening (piercing) of the skin." },
         { typ: "text", text: "Under the law, certain medical treatments are also bodily harm. They are only lawful if the client or patient has consented. The same applies to piercing." },
+        { typ: "text", text: "Bodily harm is a criminal offense: it can be punished with imprisonment or a fine, and even the attempt is punishable. For your practice this means: without consent, every piercing is a criminal offense." },
         { typ: "merke", text: "That is why the client’s consent must be obtained before every piercing, including from friends and acquaintances and from clients you have pierced before." },
         { typ: "praxis", text: "Make the consent form a fixed routine, just like hand disinfection. That way you will never catch yourself thinking “we can skip it with him”." }
       ],
@@ -19,26 +20,8 @@ KURS.module.push({
         ["From a legal point of view, what does the piercer inflict on the client?", ["Intended bodily harm", "Damage to property", "An administrative offense", "A medical procedure"], "Opening the skin is bodily harm.", "S. 1"],
         ["Why is a piercing nevertheless not unlawful?", ["Because the client has given valid consent", "Because the client pays", "Because piercers have a registered business", "Because piercing is a registered trade"], "As with medical procedures.", "S. 1"],
         ["When do you need consent?", ["Before every piercing, even for friends and regular clients", "Once per client, then it applies to all further piercings", "Only for new clients and for intimate piercings", "Only if the client is under 21"], "There are no exceptions.", "S. 1"],
-        ["Case: Your best friend spontaneously wants a helix piercing. What applies?", ["She too signs the consent form beforehand", "A verbal agreement is enough between friends", "She signs afterwards once everything has healed well", "No form is needed for cartilage piercings"], "The rule expressly applies to friends and acquaintances too.", "S. 1"]
-      ]
-    },
-    {
-      titel: "What counts as bodily harm",
-      seite: "S. 1–2",
-      inhalt: [
-        { typ: "text", text: "Bodily harm is a criminal offense. Whoever physically abuses another person or damages their health is punished with imprisonment or a fine. Even the attempt is punishable." },
-        { typ: "tabelle", kopf: ["Term", "Meaning"], zeilen: [
-          ["Physical abuse", "Any malicious, inappropriate treatment that impairs physical well-being or physical integrity to more than an insignificant degree"],
-          ["Damage to health", "Causing or aggravating a pathological condition, even if it is only temporary"]
-        ] },
-        { typ: "merke", text: "Whether the victim feels pain is irrelevant." }
-      ],
-      fragen: [
-        ["How can bodily harm be punished?", ["With imprisonment or a fine", "Only with a warning", "Only with an administrative fine, like a minor offense", "Not at all, as long as there is no permanent damage"], "Bodily harm is a criminal offense.", "S. 2"],
-        ["Is the mere attempt at bodily harm punishable?", ["Yes", "No, only the completed act", "Only for dangerous bodily harm", "Only if permanent damage is likely"], "Even the attempt is punishable.", "S. 2"],
-        ["What is physical abuse?", ["Malicious, inappropriate treatment that impairs well-being to more than an insignificant degree", "Only an injury that leaves visible marks such as bruises or scars", "Any touch without consent, even if it causes no impairment", "Only an injury that afterwards requires medical treatment"], "What matters is the impairment, not visible marks.", "S. 2"],
-        ["What counts as damage to health?", ["Causing or aggravating a pathological condition, even temporarily", "Only permanent damage", "Only harm requiring a hospital stay", "Only a condition that causes pain"], "A temporary condition is also sufficient.", "S. 2"],
-        ["Does it matter whether the victim feels pain?", ["No, it is irrelevant", "Yes, no pain means no bodily harm", "Only for damage to health", "Only for minors"], "All that matters is physical abuse or damage to health.", "S. 2"]
+        ["Case: Your best friend spontaneously wants a helix piercing. What applies?", ["She too signs the consent form beforehand", "A verbal agreement is enough between friends", "She signs afterwards once everything has healed well", "No form is needed for cartilage piercings"], "The rule expressly applies to friends and acquaintances too.", "S. 1"],
+        ["How can bodily harm be punished?", ["With imprisonment or a fine", "Only with a warning", "Only with an administrative fine, like a minor offense", "Not at all, as long as there is no permanent damage"], "Bodily harm is a criminal offense.", "S. 2"]
       ]
     },
     {
@@ -102,11 +85,11 @@ KURS.module.push({
         { typ: "text", text: "Even when performed properly, there is a risk of unwanted side effects. The sample form lists them in detail so that the client knows what they are getting into." },
         { typ: "liste", titel: "Extract from the list", punkte: [
           "Pain, abnormal sensations, circulatory problems up to loss of consciousness",
-          "Inflammation, infection, rejection, allergies, bleeding",
-          "Wound healing problems, hypergranulation (“proud flesh”), keloid formation, permanent scars",
+          "Inflammation, infection, rejection (the body pushes the jewelry out; it can grow out), allergies, bleeding",
+          "Wound healing problems, hypergranulation (“proud flesh”: a red, fleshy growth at the piercing channel, see Module 10), keloid formation, permanent scars",
           "Nerve injuries, permanent or temporary numbness",
           "Migration of the piercing channel up to rejection (growing out)",
-          "For oral piercings: gum damage, periodontal disease, tooth displacement, tooth damage, speech problems"
+          "For oral piercings: gum damage, periodontal disease (receding gums), tooth displacement, tooth damage, speech problems"
         ] },
         { typ: "foto", id: "frei-keloid", text: "Keloid on the earlobe: a raised, overgrown scar that extends beyond the original wound." },
         { typ: "merke", text: "By signing, the client undertakes to follow the aftercare instructions. They confirm that they have been informed, have had sufficient time to make their decision and are not under the influence of drugs, alcohol or medication." }

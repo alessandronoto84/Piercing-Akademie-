@@ -8,10 +8,11 @@ KURS.module.push({
   lektionen: [
     {
       titel: "Perforar es una lesión corporal",
-      seite: "S. 1",
+      seite: "S. 1–2",
       inhalt: [
         { typ: "text", text: "Al perforar, el piercer causa al cliente una lesión corporal deseada: la apertura (perforación) de la piel." },
         { typ: "text", text: "Según la ley, determinados tratamientos médicos también son una lesión corporal. Solo dejan de ser antijurídicos si el cliente o paciente ha dado su consentimiento. Lo mismo vale para el piercing." },
+        { typ: "text", text: "La lesión corporal es un delito: puede castigarse con pena privativa de libertad o con multa, y ya la tentativa es punible. Para tu práctica significa: sin consentimiento, cada perforación es un delito." },
         { typ: "merke", text: "Por eso, antes de cada piercing hay que obtener el consentimiento del cliente, también de amigos y conocidos y también de clientes a los que ya hayas perforado antes." },
         { typ: "praxis", text: "Convierte el formulario de consentimiento en una rutina fija, como la desinfección de manos. Así nunca se dará la situación de «con este no hace falta»." }
       ],
@@ -19,26 +20,8 @@ KURS.module.push({
         ["Desde el punto de vista jurídico, ¿qué causa el piercer al cliente?", ["Una lesión corporal deseada", "Un daño material", "Una infracción administrativa", "Una intervención médica"], "Abrir la piel es una lesión corporal.", "S. 1"],
         ["¿Por qué, aun así, un piercing no es antijurídico?", ["Porque el cliente ha dado un consentimiento válido", "Porque el cliente paga", "Porque los piercers tienen un negocio registrado", "Porque perforar es un oficio registrado"], "Igual que en las intervenciones médicas.", "S. 1"],
         ["¿Cuándo necesitas un consentimiento?", ["Antes de cada piercing, también con amigos y clientes habituales", "Una vez por cliente; luego vale para todos los piercings siguientes", "Solo con clientes nuevos y en piercings íntimos", "Solo si el cliente es menor de 21 años"], "No hay excepciones.", "S. 1"],
-        ["Caso: Tu mejor amiga quiere de forma espontánea un piercing de helix. ¿Qué hay que hacer?", ["También ella firma antes el formulario de consentimiento", "Entre amigos basta con un sí verbal", "Firma después, cuando todo haya cicatrizado bien", "En piercings de cartílago no hace falta formulario"], "La regla vale expresamente también para amigos y conocidos.", "S. 1"]
-      ]
-    },
-    {
-      titel: "Qué se considera lesión corporal",
-      seite: "S. 1–2",
-      inhalt: [
-        { typ: "text", text: "La lesión corporal es un delito. Quien maltrate físicamente a otra persona o dañe su salud será castigado con pena privativa de libertad o con multa. Ya la tentativa es punible." },
-        { typ: "tabelle", kopf: ["Concepto", "Significado"], zeilen: [
-          ["Maltrato físico", "Todo trato vejatorio e inadecuado que perjudique el bienestar físico o la integridad física de forma no meramente insignificante"],
-          ["Daño a la salud", "Provocar o agravar un estado patológico, aunque sea solo pasajero"]
-        ] },
-        { typ: "merke", text: "Es irrelevante si la víctima siente dolor." }
-      ],
-      fragen: [
-        ["¿Con qué puede castigarse una lesión corporal?", ["Con pena privativa de libertad o con multa", "Solo con una advertencia", "Solo con una sanción administrativa, como una infracción leve", "De ningún modo, mientras no haya un daño permanente"], "La lesión corporal es un delito.", "S. 2"],
-        ["¿Es punible ya la tentativa de lesión corporal?", ["Sí", "No, solo el hecho consumado", "Solo en la lesión corporal peligrosa", "Solo si existe riesgo de daño permanente"], "Ya la tentativa es punible.", "S. 2"],
-        ["¿Qué es un maltrato físico?", ["Un trato vejatorio e inadecuado que perjudica el bienestar de forma no insignificante", "Solo una lesión que deja marcas visibles, como moratones o cicatrices", "Todo contacto sin consentimiento, aunque no cause ningún perjuicio", "Solo una lesión que después requiere tratamiento médico"], "Lo que cuenta es el perjuicio, no las marcas visibles.", "S. 2"],
-        ["¿Qué se considera daño a la salud?", ["Provocar o agravar un estado patológico, aunque sea pasajero", "Solo un daño permanente", "Solo un daño que requiere hospitalización", "Solo un estado que causa dolor"], "Basta también con un estado pasajero.", "S. 2"],
-        ["¿Importa si la víctima siente dolor?", ["No, es irrelevante", "Sí, sin dolor no hay lesión corporal", "Solo en el daño a la salud", "Solo en menores de edad"], "Solo cuentan el maltrato físico o el daño a la salud.", "S. 2"]
+        ["Caso: Tu mejor amiga quiere de forma espontánea un piercing de helix. ¿Qué hay que hacer?", ["También ella firma antes el formulario de consentimiento", "Entre amigos basta con un sí verbal", "Firma después, cuando todo haya cicatrizado bien", "En piercings de cartílago no hace falta formulario"], "La regla vale expresamente también para amigos y conocidos.", "S. 1"],
+        ["¿Con qué puede castigarse una lesión corporal?", ["Con pena privativa de libertad o con multa", "Solo con una advertencia", "Solo con una sanción administrativa, como una infracción leve", "De ningún modo, mientras no haya un daño permanente"], "La lesión corporal es un delito.", "S. 2"]
       ]
     },
     {
@@ -102,11 +85,11 @@ KURS.module.push({
         { typ: "text", text: "Incluso con una ejecución correcta existe el riesgo de efectos secundarios no deseados. El formulario de ejemplo los enumera con detalle para que el cliente sepa a qué se expone." },
         { typ: "liste", titel: "Extracto de la lista", punkte: [
           "Dolor, sensaciones anómalas, problemas circulatorios hasta la pérdida del conocimiento",
-          "Inflamaciones, infecciones, reacción de rechazo, alergias, sangrados",
-          "Trastornos de la cicatrización, hipergranulación («carne salvaje»), formación de queloides, cicatrices permanentes",
+          "Inflamaciones, infecciones, reacción de rechazo (el cuerpo empuja la joya hacia fuera y puede acabar saliéndose), alergias, sangrados",
+          "Trastornos de la cicatrización, hipergranulación («carne salvaje»: un crecimiento rojo y carnoso en el canal de la perforación, ver módulo 10), formación de queloides, cicatrices permanentes",
           "Lesiones nerviosas, entumecimiento permanente o pasajero",
           "Migración del canal de la perforación hasta la expulsión de la joya",
-          "En piercings bucales: daños en las encías, enfermedad periodontal, desplazamiento dental, daños dentales, problemas del habla"
+          "En piercings bucales: daños en las encías, enfermedad periodontal (las encías se retraen), desplazamiento dental, daños dentales, problemas del habla"
         ] },
         { typ: "foto", id: "frei-keloid", text: "Queloide en el lóbulo de la oreja: una cicatriz abultada y excesiva que crece más allá de la herida original." },
         { typ: "merke", text: "Con su firma, el cliente se compromete a seguir las instrucciones de cuidado. Confirma que ha sido informado, que ha tenido tiempo suficiente para tomar su decisión y que no está bajo los efectos de drogas, alcohol o medicamentos." }

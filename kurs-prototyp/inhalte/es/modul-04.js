@@ -46,13 +46,7 @@ KURS.module.push({
       seite: "S. 11–12",
       inhalt: [
         { typ: "achtung", text: "En el piercing es poco habitual, y en Alemania está prohibido, usar anestésicos y analgésicos que requieren receta médica, por ejemplo opiáceos. La anestesia regional de la médula espinal, de plexos nerviosos o de nervios individuales solo puede realizarla un médico. Están permitidos los preparados sin receta de uso externo de la farmacia, por ejemplo cremas con lidocaína como EMLA. Cualquier inyección está reservada a los médicos." },
-        { typ: "tabelle", kopf: [
-          "Procedimiento",
-          "Efecto",
-          "Quién"
-        ], zeilen: [["Anestesia general", "Actúa sobre el cerebro", "Solo un médico especialista (anestesiólogo)"], ["Anestesia regional", "Inhibe durante un tiempo limitado partes de la médula espinal, plexos nerviosos o nervios individuales", "Solo un médico"], ["Anestesia local en sentido amplio", "Bloquea la transmisión de una pequeña superficie directamente en las terminaciones nerviosas", "Piercer, con productos permitidos"]] },
-        { typ: "text", text: "Además de aliviar el dolor, un anestesiólogo se asegura de que se mantengan las funciones vitales y de que el organismo esté protegido de factores de estrés, como el ir y venir de personas, el teléfono o el timbre." },
-        { typ: "merke", text: "También por eso, y no solo por la higiene, trabajas exclusivamente en una sala separada y tranquila a la que solo tienen acceso el cliente y tú. En ese momento, nada es tan importante como para interrumpir esa calma." }
+        { typ: "merke", text: "Trabajas exclusivamente en una sala separada y tranquila a la que solo tienen acceso el cliente y tú: por la higiene y para que no molesten factores de estrés como el ir y venir de personas, el teléfono o el timbre. En ese momento, nada es tan importante como para interrumpir esa calma." }
       ],
       fragen: [
         ["¿Pueden los piercers usar anestésicos o analgésicos con receta, como los opiáceos?", ["No", "Sí, con consentimiento por escrito", "Solo en piercings íntimos", "Sí, si un médico los ha recetado"], "Poco habitual y prohibido en Alemania.", "S. 11"],
@@ -72,39 +66,15 @@ KURS.module.push({
           "Efecto",
           "Observación"
         ], zeilen: [["Espray de frío", "El frío intenso y breve insensibiliza las terminaciones nerviosas durante poco tiempo", "Actúa de inmediato"], ["Pomada de lidocaína (Xylocaína)", "Sin receta en la farmacia, por ejemplo como crema EMLA; se absorbe bien a través de la mucosa (boca, zona íntima), también disponible en espray", "Permitida (sin receta, uso externo), aunque la Academia no la recomienda"]] },
-        { typ: "achtung", text: "Al usar lidocaína, respeta siempre el tiempo de actuación, informa sobre los efectos secundarios y descarta interacciones con otros medicamentos (por ejemplo, betabloqueantes), sobre todo en la boca. Pregunta obligatoriamente al cliente antes sobre la tolerancia: por escrito y de nuevo de forma oral." }
+        { typ: "achtung", text: "Al usar lidocaína, respeta siempre el tiempo de actuación, informa sobre los efectos secundarios y descarta interacciones con otros medicamentos (por ejemplo, betabloqueantes, es decir, medicamentos para el ritmo y la frecuencia cardíaca), sobre todo en la boca. Pregunta obligatoriamente al cliente antes sobre la tolerancia: por escrito y de nuevo de forma oral." },
+        { typ: "praxis", text: "No tienes que saberte de memoria una lista de medicamentos. Lo importante es esto: si un cliente indica que toma medicamentos y no puedes aclarar con seguridad la tolerancia, renuncias a la lidocaína." }
       ],
       fragen: [
         ["¿Cuál es el caso ideal?", ["Quitarle el miedo al cliente y perforar sin anestesia", "Enfriar a cada cliente con espray de frío", "Pomada de lidocaína en cada piercing de mucosa", "Perforar lo más despacio posible"], "Ambiente tranquilo y armonioso.", "S. 13"],
         ["¿Cómo actúa el espray de frío?", ["El frío intenso y breve insensibiliza las terminaciones nerviosas", "Insensibiliza la zona durante una hora aproximadamente", "Desinfecta e insensibiliza a la vez", "Estrecha los vasos para que la zona no sangre"], "Actúa de inmediato y durante poco tiempo.", "S. 13"],
         ["¿Dónde se consigue la pomada de lidocaína (Xylocaína)?", ["En la farmacia", "Solo en mayoristas para médicos", "En la droguería", "En tiendas especializadas en piercing"], "La pomada de lidocaína es un medicamento y solo se vende en farmacias.", "S. 13"],
         ["¿Qué postura tiene la Piercing Akademie sobre la pomada de lidocaína?", ["Permitida, pero no recomendada", "Recomendada en todos los piercings de cartílago", "Prohibida", "Obligatoria en piercings íntimos"], "La Academia apuesta por un ambiente tranquilo en lugar de anestesia, porque la lidocaína conlleva efectos secundarios e interacciones.", "Akademie"],
-        ["¿Qué debes hacer antes de usar lidocaína?", ["Preguntar al cliente por escrito y oralmente sobre la tolerancia", "Solo esperar el tiempo de actuación; no hace falta más", "Enfriar además la zona antes con espray de frío", "Llamar antes al médico de cabecera del cliente"], "Además, ten en cuenta efectos secundarios e interacciones.", "S. 13"]
-      ]
-    },
-    {
-      titel: "Efectos secundarios e interacciones de la lidocaína",
-      seite: "S. 14",
-      inhalt: [
-        { typ: "tabelle", kopf: [
-          "Situación",
-          "Posibles efectos secundarios"
-        ], zeilen: [["Si se ingiere", "Mareo, inquietud, trastornos gastrointestinales, reacciones alérgicas, aumento de la temperatura"], ["Sobre la piel", "en casos poco frecuentes, reacciones de hipersensibilidad"], ["En las mucosas", "ocasionalmente hinchazón en la zona de la faringe y la laringe, muy rara vez ronquera"], ["Sobredosis moderada", "Hormigueo y entumecimiento, sabor metálico, mareo, ligero aturdimiento, mayor sensibilidad al ruido, zumbido en los oídos"], ["Sobredosis grave", "Efectos sobre la actividad cerebral y la circulación"]] },
-        { typ: "liste", titel: "Interacciones", punkte: [
-          "Los medicamentos que influyen en el ritmo o la frecuencia cardíaca (por ejemplo, los betabloqueantes) pueden aumentar o disminuir el efecto de la lidocaína sobre el corazón.",
-          "Otros anestésicos, algunos medicamentos para el corazón y la tensión arterial y las sustancias vasoconstrictoras como la adrenalina potencian el efecto. Con ello aumenta el riesgo de efectos secundarios.",
-          "Los sedantes potencian los efectos secundarios.",
-          "Los medicamentos para la epilepsia reducen el efecto.",
-          "Los detalles figuran en el prospecto del preparado."
-        ] },
-        { typ: "praxis", text: "No tienes que saberte de memoria una lista de medicamentos. Lo importante es esto: si un cliente indica que toma medicamentos y no puedes aclarar con seguridad la tolerancia, renuncias a la lidocaína." }
-      ],
-      fragen: [
-        ["¿Qué efectos secundarios aparecen con una sobredosis moderada?", ["Hormigueo, entumecimiento, sabor metálico, mareo", "Erupción cutánea con picor en todo el cuerpo", "Tensión alta, taquicardia y dolor de cabeza", "Cansancio intenso durante varios días"], "Además, zumbido en los oídos. Con una sobredosis grave, efectos sobre el cerebro y la circulación.", "S. 14"],
-        ["¿Qué puede provocar ocasionalmente la lidocaína en las mucosas?", ["Hinchazón en la zona de la faringe y la laringe", "Una decoloración de la mucosa", "Un sangrado", "Una alergia al níquel"], "Muy rara vez, ronquera.", "S. 14"],
-        ["¿Qué provoca una sobredosis grave?", ["Efectos sobre la actividad cerebral y la circulación", "Solo un ligero hormigueo", "Una anestesia más larga sin riesgo", "Una cicatrización más rápida"], "Por eso hay que dosificar con exactitud.", "S. 14"],
-        ["¿Con qué medicamentos puede interactuar peligrosamente la lidocaína?", ["Con fármacos para el ritmo cardíaco, p. ej. betabloqueantes", "Con antibióticos como la penicilina o la amoxicilina", "Con suplementos de vitaminas y minerales", "Con la píldora anticonceptiva y otras hormonas"], "Sobre todo al aplicarla en la boca.", "S. 14"],
-        ["¿Qué provocan los sedantes junto con la lidocaína?", ["Potencian los efectos secundarios", "Reducen el efecto", "Anulan la anestesia", "No influyen"], "También por eso preguntas antes por todos los medicamentos.", "S. 14"],
+        ["¿Qué debes hacer antes de usar lidocaína?", ["Preguntar al cliente por escrito y oralmente sobre la tolerancia", "Solo esperar el tiempo de actuación; no hace falta más", "Enfriar además la zona antes con espray de frío", "Llamar antes al médico de cabecera del cliente"], "Además, ten en cuenta efectos secundarios e interacciones.", "S. 13"],
         ["Caso: Una clienta toma betabloqueantes y quiere pomada de lidocaína para un piercing de lengua. ¿Qué es correcto?", ["Renuncio a la lidocaína porque es posible una interacción", "Uso solo la mitad de la cantidad", "La aplico, porque la pomada no se absorbe en la boca", "Los betabloqueantes no importan con las pomadas"], "Hay que descartar interacciones, sobre todo en la boca.", "S. 13–14"]
       ]
     },
@@ -112,25 +82,22 @@ KURS.module.push({
       titel: "Usar la lidocaína con seguridad",
       seite: "S. 15",
       inhalt: [
-        { typ: "schritte", punkte: [
-          "El producto no debe entrar en los ojos ni aplicarse sobre piel lesionada. Si ocurre: enjuagar de inmediato con agua corriente.",
-          "Aplicar la pomada con un bastoncillo de algodón antes de la intervención.",
-          "Esperar unos minutos hasta que haga pleno efecto.",
-          "Al aplicarla en la boca y la garganta, la deglución se ve afectada y aumenta el riesgo de mordeduras. Además, se puede aspirar comida por accidente."
-        ] },
-        { typ: "achtung", text: "Al aplicarlo en la boca, el producto no debe tragarse." }
+        { typ: "liste", punkte: [
+          "La lidocaína no debe entrar en los ojos ni en piel lesionada. Si ocurre: enjuagar de inmediato con agua corriente.",
+          "Tarda unos minutos en hacer pleno efecto.",
+          "En la boca no debe tragarse: la deglución se ve afectada y hay riesgo de mordeduras y de aspirar comida sin querer."
+        ] }
       ],
       fragen: [
         ["¿Qué haces si la lidocaína entra en el ojo?", ["Enjuagar de inmediato con agua corriente", "Dar toques con solución salina y esperar", "Neutralizarla con desinfectante", "Tapar el ojo y seguir trabajando"], "Ni en los ojos ni sobre piel lesionada.", "S. 15"],
-        ["¿Con qué aplicas la pomada de lidocaína?", ["Con un bastoncillo de algodón", "Con el dedo enguantado", "Con una toallita con alcohol", "Directamente del tubo sobre la zona"], "Después, espera unos minutos.", "S. 15"],
         ["¿Qué peligro hay con la lidocaína en la boca?", ["Mordeduras y aspiración accidental de comida", "Decoloración de los dientes", "Pérdida permanente del sentido del gusto", "Hipergranulación («carne salvaje») en el piercing de lengua"], "La deglución se ve afectada.", "S. 15"],
-        ["¿Puede tragarse la lidocaína al aplicarla en la boca?", ["No", "Sí, en pequeñas cantidades", "Sí, si después se bebe agua", "Solo con espráis"], "Así lo dice la advertencia.", "S. 15"]
+        ["¿Puede tragarse la lidocaína al aplicarla en la boca?", ["No", "Sí, en pequeñas cantidades", "Sí, si después se bebe agua", "Solo con espráis"], "En la boca, no tragar.", "S. 15"]
       ]
     }
   ],
   uebung: [
     "Formula tres frases con las que transmitir calma a un cliente con miedo antes de la perforación.",
-    "Escribe las preguntas con las que compruebas la tolerancia antes de usar lidocaína.",
+    "Un cliente con miedo pregunta por una pomada anestésica. Explícale en dos frases por qué la Academia renuncia a la lidocaína (efectos secundarios e interacciones) y dile qué haces en su lugar: una sala tranquila y sin interrupciones y una respuesta sincera y tranquila a sus preguntas.",
     "Explica a un cliente en dos frases por qué puede que se sobresalte un instante durante la perforación y por qué la pinza sujeta la zona."
   ]
 });

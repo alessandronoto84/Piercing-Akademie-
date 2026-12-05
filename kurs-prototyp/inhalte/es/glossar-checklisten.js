@@ -2,7 +2,6 @@
 window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
-  ["Algesia", "Término técnico para el dolor.", 4],
   ["Anodizado", "Proceso electroquímico que crea capas de óxido estables y de color sobre metales como el titanio.", 6],
   ["Antisepsia", "Del griego «contra la putrefacción»: todas las medidas para reducir los gérmenes infecciosos en superficies, materiales y heridas.", 5],
   ["ASTM F136", "Norma para el titanio de implantes Ti6Al4V ELI (G23); equivale a ISO 5832-3.", 6],
@@ -15,7 +14,6 @@ KURS.glossar = [
   ["Acero quirúrgico 316L", "Acero con un 10–14 % de níquel; no apto como joya inicial, como segunda joya suele ser inocuo.", 6],
   ["Barbell curvo (banana)", "Barra ligeramente curvada con bolas, por ejemplo para ombligo, ceja, rook.", 6],
   ["Desinfección", "Reducir los gérmenes hasta el punto de que un objeto ya no pueda infectar; las esporas bacterianas sobreviven.", 5],
-  ["Ductus parotideus", "Conducto parotídeo, el conducto salival de la glándula parótida; recorre la mejilla en horizontal unos 2 cm por debajo del arco cigomático.", 3],
   ["Médico de accidentes laborales (Durchgangsarzt, D-Arzt)", "Médico autorizado por las mutuas de accidentes laborales alemanas para accidentes de trabajo, por ejemplo tras un pinchazo con aguja.", 5],
   ["Cónico de inserción", "Varilla que se estrecha en punta para dilatar o abrir con cuidado canales de perforación ya cicatrizados.", 7],
   ["Formulario de consentimiento", "Consentimiento del cliente antes de cada piercing; convierte la lesión corporal en lícita. La forma escrita sirve como prueba.", 2],
@@ -35,12 +33,9 @@ KURS.glossar = [
   ["Lesión corporal (Körperverletzung)", "Jurídicamente, todo piercing es una lesión corporal deseada (§ 223 StGB, Código Penal alemán), permitida solo con consentimiento.", 2],
   ["Labret stud", "Pieza con una placa en un lado y una rosca para una bola en el otro.", 6],
   ["Pomada de lidocaína (Xylocaína)", "Anestésico local sin receta de farmacia (p. ej. crema EMLA); permitido para uso externo, aunque la Academia no lo recomienda.", 4],
-  ["N. facialis", "Nervio facial; sale del cráneo por debajo de la oreja, controla la mímica y se ramifica delante de la oreja en ramas hacia la frente, la mejilla, la boca y el mentón.", 3],
-  ["N. supraorbitalis", "Nervio supraorbitario, nervio sensitivo de la frente; sale del hueso aproximadamente en el límite entre el tercio interno y el tercio medio de la ceja (más o menos por encima de la pupila).", 3],
   ["Contenedor para objetos punzantes", "Recipiente con cierre en el que se depositan de inmediato las agujas usadas.", 5],
   ["Tubo receptor (receiving tube)", "Tubo que recibe la cánula donde no cabe ninguna pinza, por ejemplo en rook y daith.", 7],
   ["Alergia al níquel", "Alergia de tipo retardado: síntomas 48–72 horas después del contacto con níquel.", 6],
-  ["Nociceptores", "Receptores del dolor, en su mayoría terminaciones nerviosas libres.", 4],
   ["Octenidina", "Principio activo de Octenisept; daña las células del cartílago en estudios de laboratorio, por eso nunca en piercings de cartílago.", 10],
   ["Polihexanida", "Principio activo de Prontolind; puede usarse también en piercings de cartílago.", 10],
   ["Pericondritis", "Inflamación del pericondrio, normalmente en el pabellón auricular; urgencia médica, patógeno más frecuente Pseudomonas aeruginosa.", 10],
@@ -81,7 +76,22 @@ KURS.glossar = [
   ["Pinza para bolas", "Sujeta las bolas del piercing y facilita enroscarlas.", 7],
   ["Pinzas", "Colocan piezas pequeñas, por ejemplo la bola en la abertura de un aro de bola cautiva (BCR).", 7],
   ["Prontolind", "Producto de cuidado con el principio activo polihexanida; apto para todos los piercings, también de cartílago.", 10],
-  ["Queloide", "Cicatriz abultada y excesiva que crece más allá de la herida original; posible complicación de un piercing.", 2]
+  ["Queloide", "Cicatriz abultada y excesiva que crece más allá de la herida original; posible complicación de un piercing.", 2],
+  ["Antehélix", "Pliegue de cartílago dentro de la oreja que rodea por detrás la concha; ahí se sitúa el rook.", 8],
+  ["Anti-tragus", "El saliente de cartílago opuesto al tragus, por encima del lóbulo; también el piercing en esa zona.", 8],
+  ["Body modding", "Otra forma de decir arte corporal; el piercing es una de sus formas.", 1],
+  ["Número de lote", "Número del ciclo de esterilización (el lote). Figura junto con la fecha en cada envase estéril para poder rastrear el material estéril.", 5],
+  ["Chlorhexamed", "Enjuague bucal con clorhexidina para la zona de la boca; solo unos pocos días hasta unas 2 semanas, un uso más prolongado puede manchar los dientes y la lengua.", 10],
+  ["Dilatador en espiral", "Ayuda como el dilatador recto: con lubricante se dilata despacio un canal ya cicatrizado, por ejemplo en el lóbulo (de 1 a 2 mm al mes).", 8],
+  ["Ventana (pinza)", "La abertura de la pinza. Al colocarla, la ventana queda sobre la marca.", 7],
+  ["Carne salvaje", "Nombre común de la hipergranulación.", 10],
+  ["Solución salina", "Producto de cuidado para limpiar el piercing recién hecho; adecuado para todos los piercings.", 10],
+  ["Octenisept", "Producto de cuidado con el principio activo octenidina; nunca lo recomiendes en piercings de cartílago, porque puede dañar las células del cartílago.", 10],
+  ["Acreditación de competencia técnica (Sachkundenachweis)", "Prueba de que sabes reprocesar y esterilizar instrumentos correctamente; se exige cada vez más para manejar un autoclave. Lo que se aplica exactamente lo preguntas en la oficina de salud pública.", 5],
+  ["Pinza para septum", "Pinza que sujeta la zona en el piercing de septum.", 7],
+  ["Pinza para tragus", "Pinza que sujeta la zona en el piercing de tragus; como alternativa, el Snaptile.", 7],
+  ["Tyrosur", "Pomada de farmacia que puede ayudar en una inflamación leve; si no mejora en unos días, envías al cliente al médico.", 10],
+  ["Pinza para lengua", "Pinza que sujeta la lengua en el piercing de lengua.", 7]
 ];
 
 KURS.checklisten = [
@@ -128,7 +138,7 @@ KURS.checklisten = [
     "Desinfectar y aclarar a fondo (producto y tiempo de actuación según el fabricante)",
     "Secar a fondo",
     "Empaquetar en bolsas de esterilización con tira indicadora",
-    "Esterilizar en el autoclave (tiempo de subida, tiempo de compensación, fase de esterilización, fase de secado)",
+    "Esterilizar en el autoclave (programa según el manual del aparato)",
     "Sacar solo cuando esté completamente seco",
     "Liberar el lote: comprobar el indicador y los datos del proceso, documentar la liberación",
     "Etiquetar con fecha y número de lote, almacenar protegido"
@@ -141,5 +151,24 @@ KURS.checklisten = [
     "En piercings de lengua: cubitos de hielo de infusión de manzanilla",
     "En ombligo y pezón: apósito durante 3 días",
     "Volver si hay problemas; ir al médico si hay fiebre o enrojecimiento que se extiende"
+  ] },
+  { titel: "La perforación (procedimiento del módulo 9, para imprimir y tener junto a la camilla)", modul: 9, punkte: [
+    "Desinfectarse las manos, ponerse los guantes",
+    "Desinfectar la zona con una toallita con alcohol",
+    "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar",
+    "Marcar los puntos de entrada y de salida con el marcador desechable",
+    "Desinfectar con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca; esperar el tiempo de actuación",
+    "Dejar que el cliente compruebe: ¿está bien la marca?",
+    "Colocar la pinza o el tubo receptor",
+    "Perforar de forma limpia y controlada, idealmente hacia el lado visible",
+    "Retirar la aguja de acero; la vaina de plástico se queda en el canal de la perforación",
+    "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
+    "Cortar con tijeras el cono de la cánula (18G verde, 16G gris); acortar un poco el tubito si hace falta",
+    "Introducir la joya inicial 2–3 mm en el tubito (por qué lado depende del piercing)",
+    "Empujar la joya a través del canal, no tirar de ella; el cliente exhala",
+    "Retirar con cuidado el tubito de la joya",
+    "Tomar la bola, sujetar la joya con la pinza de sujeción y enroscar la bola firmemente",
+    "Rociar de nuevo con Kodan",
+    "Mostrar al cliente el piercing en el espejo"
   ] }
 ];

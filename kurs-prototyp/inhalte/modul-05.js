@@ -13,11 +13,11 @@ KURS.module.push({
         { typ: "liste", titel: "Das gehört zu den Hygienemaßnahmen", punkte: [
           "(Sterile) Einmalhandschuhe, Einmal-Mundschutz und Schutzbrille",
           "Flächen- und Gerätedesinfektionsmittel",
-          "Ausgiebiges Händewaschen mit hautfreundlicher Seife und Abtrocknen mit Einmalhandtüchern",
+          "Händewaschen vor Dienstbeginn und bei Verschmutzung, mit hautfreundlicher Waschlotion; Abtrocknen mit Einmalhandtüchern",
           "Händedesinfektion mit speziellem Mittel (mindestens 30 Sekunden) aus einem geeigneten Spender",
           "Sterile bzw. Einweg-Werkzeuge mit Hautkontakt (Zangen, Nadeln, Ersteinsätze)",
           "Reinigung und Desinfektion von Gegenständen ohne Kontakt zum Sterilfeld (zum Beispiel Taschenlampe oder Messschieber)",
-          "Spülen von medizinischen Instrumenten getrennt vom OP",
+          "Spülen von medizinischen Instrumenten getrennt vom Piercingraum",
           "Arbeitskleidung regelmäßig mit kochheißem Wasser und Waschmittel waschen",
           "Fußboden und Arbeitsflächen mit geeigneten Mitteln reinigen"
         ] },
@@ -26,7 +26,7 @@ KURS.module.push({
       fragen: [
         ["Wie lange desinfizierst du die Hände mindestens?", ["30 Sekunden", "10 Sekunden", "90 Sekunden", "3 Minuten"], "Mindestens 30 Sekunden bzw. nach Herstellerangabe.", "S. 16"],
         ["Welche Werkzeuge müssen steril bzw. Einwegmaterial sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt, auch Schere", "Nur die Nadeln; Zangen und Klemmen werden desinfiziert", "Nur die Ersteinsätze, alles andere wird desinfiziert", "Nur Instrumente, an denen sichtbar Blut klebt"], "Also auch Klemmen, Kugelgreifer und Klemmzange. Sie berühren Überzug, Kugel oder Ersteinsatz.", "Ergänzung"],
-        ["Wo werden medizinische Instrumente gespült?", ["Getrennt vom OP", "Am Handwaschbecken im Arbeitsbereich", "Direkt in der Instrumentenschale", "Im Ultraschallbad neben der Liege"], "Liste der Hygienemaßnahmen.", "S. 16"],
+        ["Wo werden medizinische Instrumente gespült?", ["Getrennt vom Piercingraum", "Am Handwaschbecken im Arbeitsbereich", "Direkt in der Instrumentenschale", "Im Ultraschallbad neben der Liege"], "Liste der Hygienemaßnahmen.", "S. 16"],
         ["Womit wird die Arbeitskleidung gewaschen?", ["Mit kochheißem Wasser und Waschmittel", "Bei 40 °C mit Hygienespüler", "Bei 60 °C ohne Waschmittel", "Kalt mit Desinfektionsmittel"], "Bei Verunreinigung mindestens 90 °C.", "S. 16, 39"],
         ["Womit trocknest du die Hände nach dem Waschen?", ["Mit Einmalhandtüchern", "Mit einem täglich gewechselten Stoffhandtuch", "Mit dem Händetrockner", "Lufttrocknen lassen"], "Stoffhandtücher werden mehrfach benutzt und verbreiten Keime, Einmalhandtücher nicht.", "S. 16"]
       ]
@@ -141,7 +141,7 @@ KURS.module.push({
         { typ: "liste", titel: "Wann waschen", punkte: [
           "vor Arbeitsbeginn und nach Arbeitsende",
           "wenn die Hände erkennbar verschmutzt sind",
-          "wenn die Hände Sporenbildnern ausgesetzt waren",
+          "wenn die Hände Sporenbildnern ausgesetzt waren (Bakterien, die widerstandsfähige Sporen bilden; gegen Sporen wirkt Alkohol kaum)",
           "nach dem Toilettengang",
           "bei verschwitzten oder klebrigen Händen"
         ] },
@@ -302,15 +302,15 @@ KURS.module.push({
         { typ: "liste", titel: "Merke", punkte: [
           "Desinfektionsmittel für Flächen und Instrumente sollten auch gegen Viren wirksam sein (viruzid).",
           "Bei der Anwendung besonders auf Einwirkzeit, Materialverträglichkeit und Konzentration achten.",
-          "Desinfektionsmittel bleiben in der Originalverpackung und werden in keinem Fall umgefüllt oder aufgefüllt.",
+          "Desinfektionsmittel nie in andere Flaschen umfüllen; sie bleiben in der Originalverpackung. Spender nur mit Einmalflaschen bestücken oder vor dem Befüllen leeren, desinfizieren und reinigen.",
           "Spender brauchen ein Sichtfenster, durch das das Etikett erkennbar ist."
         ] },
-        { typ: "achtung", text: "Kanülen und Nadeln sind immer steriles Einwegmaterial und kommen sofort nach dem Stich in den Nadelabwurfbehälter; sie werden nie aufbereitet. Wiederverwendbare Instrumente, die Haut, Stichkanal, Überzug oder Ersteinsatz berühren (Klemmen, Nadelhalter, Schere, Kugelgreifer, Klemmzange), werden nach jeder Behandlung aufbereitet, im Autoklav sterilisiert und steril verpackt gelagert, sofern du kein steriles Einwegmaterial verwendest. Nur der Autoklav tötet auch Bakteriensporen ab." },
+        { typ: "achtung", text: "Kanülen und Nadeln sind immer steriles Einwegmaterial und kommen sofort nach dem Stich in den Nadelabwurfbehälter; sie werden nie aufbereitet. Wiederverwendbare Instrumente, die Haut, Stichkanal, Überzug oder Ersteinsatz berühren (Klemmen, Schere, Kugelgreifer, Klemmzange), werden nach jeder Behandlung aufbereitet, im Autoklav sterilisiert und steril verpackt gelagert, sofern du kein steriles Einwegmaterial verwendest. Nur der Autoklav tötet auch Bakteriensporen ab." },
         { typ: "text", text: "Die zu sterilisierenden Geräte werden idealerweise einzeln in Sterilisationsbeuteln verpackt und aufbewahrt. Bei unverpackter Aufbewahrung in Containern ist auch der Container zu sterilisieren. Vor dem Sterilisieren werden die Instrumente im Ultraschallbad gereinigt und desinfiziert; verschiedene Metalle dabei nicht mischen. Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa Taschenlampe oder Messschieber, werden lediglich gereinigt und desinfiziert." }
       ],
       fragen: [
         ["Was bedeutet „viruzid“?", ["Wirksam gegen Viren", "Wirksam gegen Pilze", "Wirksam gegen Bakteriensporen", "Wirksam gegen Bakterien"], "Mittel für Flächen und Instrumente sollten viruzid sein.", "S. 35"],
-        ["Darf Desinfektionsmittel umgefüllt werden?", ["Nein, es bleibt in der Originalverpackung", "Ja, in beschriftete Sprühflaschen", "Ja, wenn es nicht verdünnt wird", "Ja, in Spender ohne Sichtfenster"], "Spender mit Sichtfenster für das Etikett.", "S. 35"],
+        ["Darf Desinfektionsmittel in andere Flaschen umgefüllt werden?", ["Nein, es bleibt in der Originalverpackung", "Ja, in beschriftete Sprühflaschen", "Ja, wenn es nicht verdünnt wird", "Ja, in Spender ohne Sichtfenster"], "Spender mit Sichtfenster für das Etikett.", "S. 35"],
         ["Was muss im Autoklav sterilisiert werden, wenn kein steriles Einwegmaterial verwendet wird?", ["Wiederverwendbare Instrumente wie Klemmen, Schere und Kugelgreifer", "Auch benutzte Kanülen, damit sie wieder verwendet werden können", "Nur die Instrumentenschale und die Ablageflächen", "Nur Instrumente, an denen sichtbar Blut klebt"], "Nach jeder Behandlung aufbereiten und steril verpackt lagern. Kanülen sind Einmalmaterial und werden nie aufbereitet.", "Ergänzung"],
         ["Was tötet nur die Sterilisation, nicht aber die Desinfektion?", ["Bakteriensporen", "Behüllte Viren", "Pilze", "Transiente Hautkeime"], "Nur der Autoklav tötet auch Bakteriensporen ab.", "S. 35"],
         ["Wie werden Gegenstände ohne Kontakt zum Sterilfeld aufbereitet?", ["Gereinigt und desinfiziert, z. B. Taschenlampe oder Messschieber", "Gar nicht, weil sie den Kunden nie berühren", "Sie werden nach jedem Kunden weggeworfen", "Nur kurz unter fließendem Wasser abgespült"], "Schere, Kugelgreifer und Klemmzange gehören nicht dazu: Sie berühren Überzug, Kugel oder Ersteinsatz und müssen steril sein. Verschiedene Metalle nicht mischen.", "Ergänzung"]
@@ -340,28 +340,6 @@ KURS.module.push({
       ]
     },
     {
-      titel: "Der Autoklav",
-      seite: "S. 40–41",
-      inhalt: [
-        { typ: "video", id: "autoklav", text: "Tischautoklav im Studio, daneben verpacktes Sterilgut mit Indikatorstreifen.", schleife: true },
-        { typ: "text", text: "Ein Autoklav ist ein gas- und luftdicht verschließbarer Druckbehälter. In der Medizin ist es ein Gerät, in dem mittels Wasserdampf und Überdruck Instrumente und Schmuck sterilisiert werden. Das Grundprinzip ähnelt einem Dampfkochtopf." },
-        { typ: "foto", id: "autoklav", text: "Autoklav im Studio." },
-        { typ: "text", text: "Ein Dampfautoklav hat mindestens ein Thermometer und ein Manometer (Druckmessgerät); moderne Geräte zeigen digital an." },
-        { typ: "tabelle", kopf: [
-          "Verfahren",
-          "Wie die Luft entfernt wird"
-        ], zeilen: [["Vakuumverfahren (fraktioniertes Vorvakuum)", "Mehrmaliges Leerpumpen im Wechsel mit Dampfeinströmungen"], ["Strömungs- oder Gravitationsverfahren", "Sattdampf verdrängt die Luft (Dampfkochtopf-Prinzip)"]] },
-        { typ: "merke", text: "Arbeitest du nicht mit Einweginstrumenten, brauchst du einen Autoklav mit Vorvakuum und automatischem Schreiber: Typ S oder besser Typ B. Für verpackte und hohle Instrumente ist Typ B der Standard. Was verbindlich ist, regeln die Hygieneverordnung deines Bundeslandes und das Gesundheitsamt. Für den Betrieb wird immer häufiger ein Sachkundenachweis verlangt." }
-      ],
-      fragen: [
-        ["Womit lässt sich das Grundprinzip des Autoklavs vergleichen?", ["Mit einem Dampfkochtopf", "Mit einem Backofen", "Mit einer Spülmaschine", "Mit einem Ultraschallbad"], "Sterilisation mit Wasserdampf und Überdruck.", "S. 40"],
-        ["Welche Anzeigeinstrumente hat ein Dampfautoklav mindestens?", ["Thermometer und Manometer", "Nur eine Zeitschaltuhr", "Thermometer und Hygrometer", "Manometer und Waage"], "Moderne Geräte zeigen digital an.", "S. 40"],
-        ["Wie wird beim Vakuumverfahren die Luft entfernt?", ["Durch mehrmaliges Leerpumpen im Wechsel mit Dampf", "Sattdampf verdrängt die Luft nach unten", "Durch Erhitzen ohne Dampf", "Durch Öffnen eines Ventils am Ende"], "Fraktioniertes Vorvakuum.", "S. 41"],
-        ["Welchen Autoklav brauchst du, wenn du keine Einweginstrumente verwendest?", ["Typ S oder besser Typ B mit Vorvakuum und Schreiber", "Typ N mit Gravitationsverfahren, ohne Vorvakuum", "Jeden Dampfautoklaven, auch ohne Schreiber", "Heißluftsterilisatoren mit Zeitschaltuhr"], "Für verpackte und hohle Instrumente ist Typ B der Standard.", "S. 41"],
-        ["Was wird für den Betrieb eines Dampfautoklaven immer häufiger verlangt?", ["Ein Sachkundenachweis", "Eine Meisterprüfung", "Eine TÜV-Plakette am Gerät", "Eine Genehmigung der Berufsgenossenschaft"], "Wer Medizinprodukte aufbereitet, muss die nötige Sachkunde nachweisen können. Viele Gesundheitsämter fragen danach.", "S. 41"]
-      ]
-    },
-    {
       titel: "Besteck aufbereiten und verpacken",
       seite: "S. 42–43",
       inhalt: [
@@ -386,54 +364,34 @@ KURS.module.push({
       ]
     },
     {
-      titel: "Die vier Phasen der Sterilisation",
-      seite: "S. 44–45",
+      titel: "Autoklav: deine Pflichten als Betreiber",
+      seite: "S. 40–47",
       inhalt: [
-        { typ: "text", text: "Der Autoklav sterilisiert mit feuchter Hitze, also mit gesättigtem Wasserdampf unter Druck. Ein Durchlauf hat vier Phasen:" },
-        { typ: "schritte", punkte: [
-          "Steigzeit (fraktioniertes Vakuum): Der Autoklav erreicht die eingestellte Temperatur. Beim Typ B steigen Temperatur, Druck und Dampfgehalt erst, nachdem die Innenluft abgepumpt ist.",
-          "Ausgleichszeit: Auch die Gegenstände erreichen an jedem Punkt die nötige Temperatur.",
-          "Sterilisationsphase: Die Dauer hängt von Temperatur, Gerätetyp und Mikroorganismen ab. Die gesamte Innenluft muss durch gesättigten Dampf ersetzt sein; bei 134 °C herrscht dabei etwa 2 bar Überdruck (3 bar absolut), bei 121 °C etwa 1 bar.",
-          "Trockenphase: Nach Druckabfall auf 0 bar und kontrolliertem Ablassen des Dampfes wird getrocknet, beim Typ B mit gepulster Vakuumtrocknung."
+        { typ: "video", id: "autoklav", text: "Tischautoklav im Studio, daneben verpacktes Sterilgut mit Indikatorstreifen.", schleife: true },
+        { typ: "text", text: "Ein Autoklav ist ein gas- und luftdicht verschließbarer Druckbehälter, in dem Instrumente und Schmuck mit feuchter Hitze sterilisiert werden, also mit gesättigtem Wasserdampf unter Druck. Das Grundprinzip ähnelt einem Dampfkochtopf. Ein Durchlauf läuft automatisch ab: Luft entfernen, aufheizen, sterilisieren, trocknen." },
+        { typ: "foto", id: "autoklav", text: "Autoklav im Studio." },
+        { typ: "merke", text: "Arbeitest du nicht mit Einweginstrumenten, brauchst du einen Autoklav mit Vorvakuum und automatischem Schreiber; für verpackte und hohle Instrumente ist Typ B der Standard. Was verbindlich ist, regeln die Hygieneverordnung deines Bundeslandes und das Gesundheitsamt." },
+        { typ: "liste", titel: "Deine Pflichten als Betreiber", punkte: [
+          "Sachkunde: Für den Betrieb wird immer häufiger ein Sachkundenachweis verlangt, also ein Nachweis, dass du Instrumente fachgerecht aufbereiten und sterilisieren kannst. Frag dein Gesundheitsamt, was es verlangt.",
+          "Nur vollständig trockenes Sterilgut gilt nach der Entnahme als steril.",
+          "Jede Sterilgut-Verpackung mit dem Datum der Sterilisation und der Chargennummer beschriften. Die Chargennummer ist die Nummer des Durchlaufs (der Charge); mit ihr lässt sich jedes Sterilgut nachverfolgen.",
+          "Sterilgut geschützt lagern, am besten in geschlossenen Schubladen; im offenen Regal nur zum baldigen Gebrauch.",
+          "Jeden Durchlauf kontrollieren: Der Indikatorstreifen auf der Verpackung zeigt durch Farbumschlag, dass sterilisiert wurde.",
+          "Das Gerät regelmäßig prüfen lassen: Gerätesicherheit durch einen Prüfingenieur, Sporenproben im Labor und bei Geräten mit Vorvakuum der Bowie-Dick-Test (je nach Gerät als Helix-Test; das ist ein Prüfkörper für den Autoklav und hat nichts mit dem Helix-Piercing zu tun).",
+          "Alle Prüfnachweise aufbewahren und den Behörden auf Verlangen vorlegen."
         ] },
-        { typ: "grafik", id: "autoklav" },
-        { typ: "achtung", text: "Nur vollständig trockenes Sterilgut gilt nach der Entnahme als steril." }
+        { typ: "praxis", text: "Wie oft welche Prüfung fällig ist, steht in der Anleitung deines Geräts; was dein Gesundheitsamt verlangt, auch zu Lagerfristen, erfragst du dort. Diese Zahlen schlägst du nach, statt sie auswendig zu lernen." }
       ],
       fragen: [
+        ["Womit lässt sich das Grundprinzip des Autoklavs vergleichen?", ["Mit einem Dampfkochtopf", "Mit einem Backofen", "Mit einer Spülmaschine", "Mit einem Ultraschallbad"], "Sterilisation mit Wasserdampf und Überdruck.", "S. 40"],
         ["Wodurch sterilisiert ein Autoklav?", ["Durch feuchte Hitze", "Durch trockene Hitze", "Durch UV-Licht", "Durch Ultraschall"], "Gesättigter Wasserdampf.", "S. 44"],
-        ["Wie viele Abschnitte hat die Sterilisation im Autoklav?", ["Vier", "Drei", "Fünf", "Sechs"], "Steigzeit, Ausgleichszeit, Sterilisationsphase, Trockenphase.", "S. 44"],
-        ["Was passiert in der Ausgleichszeit?", ["Auch die Gegenstände erreichen überall die nötige Temperatur", "Die Luft wird mehrmals aus der Kammer abgepumpt", "Der Dampf wird kontrolliert abgelassen", "Das Sterilgut trocknet unter Vakuum"], "Danach beginnt die Sterilisationsphase.", "S. 45"],
-        ["Welcher Überdruck herrscht im 134-°C-Programm ungefähr?", ["Etwa 2 bar", "Etwa 0,5 bar", "Etwa 1 bar", "Etwa 5 bar"], "Die Innenluft muss vollständig ersetzt sein.", "S. 45"],
-        ["Wann gilt Sterilgut nach der Entnahme als steril?", ["Nur wenn es vollständig trocken ist", "Sobald der Indikator umgeschlagen ist", "Sofort nach Ende der Sterilisationsphase", "Wenn es noch warm ist"], "Trockenphase.", "S. 45"]
-      ]
-    },
-    {
-      titel: "Lagerung und Funktionskontrolle",
-      seite: "S. 46–47",
-      inhalt: [
-        { typ: "text", text: "Die Sterilisierverpackung wird mit dem Datum der Sterilisation und der Chargennummer versehen. Es empfiehlt sich, Sterilgut in geschlossenen Schubladen aufzubewahren." },
-        { typ: "tabelle", kopf: [
-          "Lagerung",
-          "Offenes Regal",
-          "Geschlossene Schublade"
-        ], zeilen: [["Einzeln verpackt", "max. 48 Stunden", "max. 6 Monate"], ["Doppelt verpackt", "max. 48 Stunden", "max. 5 Jahre, nur mit zusätzlicher staubschützender Lagerverpackung"]] },
-        { typ: "text", text: "Im Zweifel gilt: im Schrank oder in der Schublade höchstens 6 Monate, im offenen Regal nur zum baldigen Gebrauch." },
-        { typ: "liste", titel: "Funktionskontrolle (vorgeschrieben durch das Medizinprodukterecht, vor allem die Medizinprodukte-Betreiberverordnung, und die Berufsgenossenschaft)", punkte: [
-          "Elektrische und mechanische Gerätesicherheit jährlich durch einen Prüfingenieur (TÜV)",
-          "Physikalische Indikatoren: Thermometer, Druckmessgeräte und Zeituhren in der Kammer",
-          "Laufende Kontrolle mit chemischen Indikatoren auf Verpackungen oder Klebestreifen (Spontistreifen) mit Farbumschlag, meist braun",
-          "Halbjährlich bzw. nach 400 Chargen: Erdsporenproben sterilisieren und im zertifizierten Labor auswerten lassen",
-          "Bei Geräten mit Vorvakuum täglich der Bowie-Dick-Test (je nach Gerät als Helix-Test: Das ist ein Prüfkörper für den Autoklav und hat nichts mit dem Helix-Piercing zu tun)"
-        ] },
-        { typ: "merke", text: "Diese Tests können beim zuständigen Gesundheitsamt angefordert werden und sind den örtlichen Behörden auf Verlangen vorzulegen." }
-      ],
-      fragen: [
-        ["Womit wird die Sterilisierverpackung beschriftet?", ["Mit Datum der Sterilisation und Chargennummer", "Mit dem Namen des Kunden", "Mit dem Ablaufdatum des Autoklaven", "Mit dem Namen des Piercers"], "Lagerung in geschlossenen Schubladen.", "S. 46"],
-        ["Wie lange darf Sterilgut im offenen Regal lagern?", ["Maximal 48 Stunden", "Maximal 6 Monate", "Maximal 1 Woche", "Maximal 5 Jahre"], "Egal ob einzeln oder doppelt verpackt.", "S. 46"],
-        ["Wie lange darf einzeln verpacktes Sterilgut in einer geschlossenen Schublade lagern?", ["6 Monate", "48 Stunden", "5 Jahre", "4 Wochen"], "Doppelt verpackt und zusätzlich staubgeschützt bis zu 5 Jahre.", "S. 46"],
-        ["Wie oft wird die Gerätesicherheit geprüft?", ["Jährlich durch einen Prüfingenieur (TÜV)", "Alle 5 Jahre", "Halbjährlich durch den Betreiber", "Täglich mit dem Bowie-Dick-Test"], "Funktionskontrolle.", "S. 47"],
-        ["Wie oft werden Sporenproben ausgewertet?", ["Halbjährlich bzw. nach 400 Chargen", "Monatlich", "Jährlich", "Nach jeder 50. Charge"], "Im zertifizierten Labor.", "S. 47"],
-        ["Wie oft wird der Bowie-Dick-Test bei Geräten mit Vorvakuum gemacht?", ["Täglich", "Wöchentlich", "Halbjährlich", "Nach 400 Chargen"], "Er prüft die Vakuumfunktion.", "S. 47"]
+        ["Welchen Autoklav brauchst du, wenn du keine Einweginstrumente verwendest?", ["Einen mit Vorvakuum und automatischem Schreiber, Standard ist Typ B", "Einen einfachen Dampfautoklav ohne Vorvakuum und ohne Schreiber", "Einen Heißluftsterilisator mit Zeitschaltuhr", "Keinen, ein Ultraschallbad genügt"], "Was verbindlich ist, regeln Hygieneverordnung und Gesundheitsamt.", "S. 41"],
+        ["Was wird für den Betrieb eines Dampfautoklaven immer häufiger verlangt?", ["Ein Sachkundenachweis", "Eine Meisterprüfung", "Eine TÜV-Plakette am Gerät", "Eine Genehmigung der Berufsgenossenschaft"], "Wer Medizinprodukte aufbereitet, muss die nötige Sachkunde nachweisen können. Viele Gesundheitsämter fragen danach.", "S. 41"],
+        ["Wann gilt Sterilgut nach der Entnahme als steril?", ["Nur wenn es vollständig trocken ist", "Sobald der Indikator umgeschlagen ist", "Sofort nach dem Durchlauf, auch wenn es noch feucht ist", "Wenn es noch warm ist"], "Feuchtes Sterilgut gilt nicht als steril.", "S. 45"],
+        ["Womit wird die Sterilisierverpackung beschriftet?", ["Mit Datum der Sterilisation und Chargennummer", "Mit dem Namen des Kunden", "Mit dem Ablaufdatum des Autoklaven", "Mit dem Namen des Piercers"], "Über die Chargennummer lässt sich jedes Sterilgut nachverfolgen.", "S. 46"],
+        ["Wo bewahrst du Sterilgut am besten auf?", ["In geschlossenen Schubladen", "Im offenen Regal neben der Liege", "Offen auf der Arbeitsfläche, damit es griffbereit ist", "Im Autoklav bis zum nächsten Durchlauf"], "Im offenen Regal nur zum baldigen Gebrauch.", "S. 46"],
+        ["Woher weißt du, wie oft welche Prüfung am Autoklav fällig ist?", ["Aus der Anleitung des Geräts; was das Gesundheitsamt verlangt, erfragst du dort", "Vom Indikatorstreifen auf der Verpackung", "Das entscheidet jeder Betreiber nach Gefühl", "Prüfungen sind nur bei neuen Geräten nötig"], "Diese Zahlen schlägst du nach, statt sie auswendig zu lernen.", "Akademie"],
+        ["Wem legst du die Prüfnachweise des Autoklavs auf Verlangen vor?", ["Den örtlichen Behörden, zum Beispiel dem Gesundheitsamt", "Nur dem Hersteller des Geräts", "Niemandem, sie sind nur für dich", "Nur deinen Kunden"], "Deshalb bewahrst du alle Prüfnachweise auf.", "S. 47"]
       ]
     }
   ],
@@ -441,6 +399,6 @@ KURS.module.push({
     "Führe die hygienische Händedesinfektion nach dem Einreibe-Schema in acht Schritten durch und stoppe die Zeit.",
     "Prüfe deinen künftigen Arbeitsplatz mit der Checkliste aus der Lektion „Der Arbeitsplatz“.",
     "Entwirf die erste Seite eines Reinigungs- und Desinfektionsplans für dein Studio.",
-    "Schreibe die vier Phasen der Sterilisation aus dem Gedächtnis auf."
+    "Schreibe aus dem Gedächtnis auf, welche Pflichten du als Betreiber eines Autoklavs hast."
   ]
 });

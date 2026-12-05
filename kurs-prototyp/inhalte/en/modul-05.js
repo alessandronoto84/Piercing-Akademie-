@@ -13,11 +13,11 @@ KURS.module.push({
         { typ: "liste", titel: "Hygiene measures include", punkte: [
           "(Sterile) disposable gloves, disposable face mask and safety goggles",
           "Surface and equipment disinfectants",
-          "Thorough hand washing with skin-friendly soap and drying with disposable towels",
+          "Hand washing before starting work and when hands are dirty, with skin-friendly liquid soap; drying with disposable towels",
           "Hand disinfection with a special product (at least 30 seconds) from a suitable dispenser",
           "Sterile or single-use tools that come into contact with the skin (forceps, needles, initial jewelry)",
           "Cleaning and disinfecting items without contact with the sterile field (for example a flashlight or caliper)",
-          "Rinsing medical instruments separately from the procedure room",
+          "Rinsing medical instruments separately from the piercing room",
           "Washing work clothes regularly on a very hot wash with detergent",
           "Cleaning the floor and work surfaces with suitable products"
         ] },
@@ -26,7 +26,7 @@ KURS.module.push({
       fragen: [
         ["What is the minimum time for disinfecting your hands?", ["30 seconds", "10 seconds", "90 seconds", "3 minutes"], "At least 30 seconds or as specified by the manufacturer.", "S. 16"],
         ["Which tools must be sterile or single-use?", ["Everything that touches skin, channel or initial jewelry, incl. scissors", "Only the needles; forceps and clamps are disinfected", "Only the initial jewelry; everything else is disinfected", "Only instruments with visible blood on them"], "So clamps, ball grabbers and holding pliers too. They touch the sheath, the ball or the initial jewelry.", "Ergänzung"],
-        ["Where are medical instruments rinsed?", ["Separately from the procedure room", "At the hand-wash basin in the work area", "Directly in the instrument tray", "In the ultrasonic bath next to the couch"], "List of hygiene measures.", "S. 16"],
+        ["Where are medical instruments rinsed?", ["Separately from the piercing room", "At the hand-wash basin in the work area", "Directly in the instrument tray", "In the ultrasonic bath next to the couch"], "List of hygiene measures.", "S. 16"],
         ["What are work clothes washed with?", ["A very hot wash with detergent", "At 40 °C with a laundry sanitizer", "At 60 °C without detergent", "Cold with disinfectant"], "If soiled, at least 90 °C.", "S. 16, 39"],
         ["What do you dry your hands with after washing?", ["Disposable towels", "A cloth towel changed daily", "The hand dryer", "Let them air-dry"], "Cloth towels are used several times and spread germs; disposable towels don’t.", "S. 16"]
       ]
@@ -141,7 +141,7 @@ KURS.module.push({
         { typ: "liste", titel: "When to wash", punkte: [
           "before starting and after finishing work",
           "when the hands are visibly dirty",
-          "when the hands have been exposed to spore-forming organisms",
+          "when the hands have been exposed to spore-forming organisms (bacteria that form resistant spores; alcohol hardly works against spores)",
           "after using the toilet",
           "if hands are sweaty or sticky"
         ] },
@@ -302,15 +302,15 @@ KURS.module.push({
         { typ: "liste", titel: "Remember", punkte: [
           "Disinfectants for surfaces and instruments should also be effective against viruses (virucidal).",
           "When using them, pay particular attention to contact time, material compatibility and concentration.",
-          "Disinfectants stay in their original packaging and are never decanted or topped up.",
+          "Never decant disinfectants into other bottles; they stay in their original packaging. Fill dispensers only with single-use bottles, or empty, disinfect and clean them before refilling.",
           "Dispensers need a viewing window through which the label can be seen."
         ] },
-        { typ: "achtung", text: "Cannulas and needles are always sterile single-use material and go into the sharps container right after piercing; they are never reprocessed. Reusable instruments that touch skin, the piercing channel, the sheath or the initial jewelry (clamps, needle holders, scissors, ball grabber, holding pliers) are reprocessed after every treatment, sterilized in the autoclave and stored in sterile packaging, unless you use sterile single-use material. Only the autoclave also kills bacterial spores." },
+        { typ: "achtung", text: "Cannulas and needles are always sterile single-use material and go into the sharps container right after piercing; they are never reprocessed. Reusable instruments that touch skin, the piercing channel, the sheath or the initial jewelry (clamps, scissors, ball grabber, holding pliers) are reprocessed after every treatment, sterilized in the autoclave and stored in sterile packaging, unless you use sterile single-use material. Only the autoclave also kills bacterial spores." },
         { typ: "text", text: "Ideally, the devices to be sterilized are packed and stored individually in sterilization pouches. If they are stored unwrapped in containers, the container must also be sterilized. Before sterilization, the instruments are cleaned in an ultrasonic bath and disinfected; do not mix different metals in the process. Only items without contact with the sterile field, such as a flashlight or caliper, are merely cleaned and disinfected." }
       ],
       fragen: [
         ["What does “virucidal” mean?", ["Effective against viruses", "Effective against fungi", "Effective against bacterial spores", "Effective against bacteria"], "Products for surfaces and instruments should be virucidal.", "S. 35"],
-        ["Can disinfectant be decanted into other containers?", ["No, it stays in the original packaging", "Yes, into labeled spray bottles", "Yes, if it is not diluted", "Yes, into dispensers without a viewing window"], "Dispensers with a viewing window for the label.", "S. 35"],
+        ["Can disinfectant be decanted into other bottles?", ["No, it stays in the original packaging", "Yes, into labeled spray bottles", "Yes, if it is not diluted", "Yes, into dispensers without a viewing window"], "Dispensers with a viewing window for the label.", "S. 35"],
         ["What must be sterilized in the autoclave if no sterile single-use material is used?", ["Reusable instruments such as clamps, scissors and ball grabbers", "Used cannulas too, so that they can be reused", "Only the instrument tray and the storage surfaces", "Only instruments with visible blood on them"], "Reprocess after every treatment and store in sterile packaging. Cannulas are single-use material and are never reprocessed.", "Ergänzung"],
         ["What does only sterilization kill, but not disinfection?", ["Bacterial spores", "Enveloped viruses", "Fungi", "Transient skin germs"], "Only the autoclave also kills bacterial spores.", "S. 35"],
         ["How are items without contact with the sterile field reprocessed?", ["Cleaned and disinfected, e.g. a flashlight or caliper", "Not at all, because they never touch the client", "They are thrown away after every client", "Just briefly rinsed under running water"], "Scissors, ball grabber and holding pliers are not among them: they touch the sheath, ball or initial jewelry and must be sterile. Do not mix different metals.", "Ergänzung"]
@@ -340,28 +340,6 @@ KURS.module.push({
       ]
     },
     {
-      titel: "The autoclave",
-      seite: "S. 40–41",
-      inhalt: [
-        { typ: "video", id: "autoklav", text: "Benchtop autoclave in the studio, next to it packaged sterile goods with indicator strips.", schleife: true },
-        { typ: "text", text: "An autoclave is a pressure vessel that can be sealed gas-tight and airtight. In medicine, it is a device in which instruments and jewelry are sterilized by means of steam and overpressure. The basic principle is similar to a pressure cooker." },
-        { typ: "foto", id: "autoklav", text: "Autoclave in the studio." },
-        { typ: "text", text: "A steam autoclave has at least one thermometer and one manometer (pressure gauge); modern devices have digital displays." },
-        { typ: "tabelle", kopf: [
-          "Process",
-          "How the air is removed"
-        ], zeilen: [["Vacuum process (fractionated pre-vacuum)", "Repeated pumping out alternating with steam injection"], ["Flow or gravity process", "Saturated steam displaces the air (pressure cooker principle)"]] },
-        { typ: "merke", text: "If you don’t work with single-use instruments, you need an autoclave with pre-vacuum and an automatic recorder: type S or, better, type B. For wrapped and hollow instruments, type B is the standard. What is binding is set by your federal state’s hygiene ordinance and the public health office. Proof of competence (Sachkundenachweis) is increasingly required to operate one." }
-      ],
-      fragen: [
-        ["What can the basic principle of the autoclave be compared to?", ["A pressure cooker", "An oven", "A dishwasher", "An ultrasonic bath"], "Sterilization with steam and overpressure.", "S. 40"],
-        ["What gauges does a steam autoclave have as a minimum?", ["Thermometer and manometer", "Only a timer", "Thermometer and hygrometer", "Manometer and scales"], "Modern devices have digital displays.", "S. 40"],
-        ["How is the air removed in the vacuum process?", ["By repeated pumping out alternating with steam", "Saturated steam pushes the air downwards", "By heating without steam", "By opening a valve at the end"], "Fractionated pre-vacuum.", "S. 41"],
-        ["Which autoclave do you need if you don’t use single-use instruments?", ["Type S or, better, type B with pre-vacuum and recorder", "Type N with gravity process, without pre-vacuum", "Any steam autoclave, even without a recorder", "Hot-air sterilizers with a timer"], "For wrapped and hollow instruments, type B is the standard.", "S. 41"],
-        ["What is increasingly required to operate a steam autoclave?", ["Proof of competence", "A master craftsman’s exam", "A TÜV inspection sticker on the device", "Approval from the statutory accident insurance"], "Anyone who reprocesses medical devices must be able to prove the necessary competence. Many public health offices ask about it.", "S. 41"]
-      ]
-    },
-    {
       titel: "Reprocessing and packaging instruments",
       seite: "S. 42–43",
       inhalt: [
@@ -386,54 +364,34 @@ KURS.module.push({
       ]
     },
     {
-      titel: "The four phases of sterilization",
-      seite: "S. 44–45",
+      titel: "Autoclave: your duties as the operator",
+      seite: "S. 40–47",
       inhalt: [
-        { typ: "text", text: "The autoclave sterilizes with moist heat, i.e. with saturated steam under pressure. A cycle has four phases:" },
-        { typ: "schritte", punkte: [
-          "Heat-up time (fractionated vacuum): the autoclave reaches the set temperature. In type B, temperature, pressure and steam content only rise after the internal air has been pumped out.",
-          "Equilibration time: the items also reach the necessary temperature at every point.",
-          "Sterilization phase: the duration depends on temperature, device type and microorganisms. All internal air must have been replaced by saturated steam; at 134 °C the overpressure is about 2 bar (3 bar absolute), at 121 °C about 1 bar.",
-          "Drying phase: after the pressure has dropped to 0 bar and the steam has been released in a controlled way, the load is dried, in type B with pulsed vacuum drying."
+        { typ: "video", id: "autoklav", text: "Benchtop autoclave in the studio, next to it packaged sterile goods with indicator strips.", schleife: true },
+        { typ: "text", text: "An autoclave is a gas- and airtight pressure vessel in which instruments and jewelry are sterilized with moist heat, i.e. with saturated steam under pressure. The basic principle is similar to a pressure cooker. A cycle runs automatically: remove the air, heat up, sterilize, dry." },
+        { typ: "foto", id: "autoklav", text: "Autoclave in the studio." },
+        { typ: "merke", text: "If you don’t work with single-use instruments, you need an autoclave with pre-vacuum and an automatic recorder; for packaged and hollow instruments, Type B is the standard. What is binding is set by your federal state’s hygiene ordinance and the public health office." },
+        { typ: "liste", titel: "Your duties as the operator", punkte: [
+          "Expertise: proof of competence (Sachkundenachweis) is increasingly required for operating an autoclave, i.e. proof that you can properly reprocess and sterilize instruments. Ask your public health office what it requires.",
+          "Only completely dry sterile goods count as sterile after removal.",
+          "Label every sterile package with the date of sterilization and the batch number. The batch number is the number of the cycle (the batch); it lets you trace every item of sterile goods.",
+          "Store sterile goods protected, ideally in closed drawers; on an open shelf only for use soon.",
+          "Check every cycle: the indicator strip on the package shows by changing color that it has been sterilized.",
+          "Have the device checked regularly: device safety by a test engineer, spore tests in the laboratory and, for devices with pre-vacuum, the Bowie-Dick test (depending on the device as a helix test; this is a test body for the autoclave and has nothing to do with the helix piercing).",
+          "Keep all test records and present them to the authorities on request."
         ] },
-        { typ: "grafik", id: "autoklav" },
-        { typ: "achtung", text: "Only completely dry sterile goods are considered sterile after removal." }
+        { typ: "praxis", text: "How often each test is due is stated in your device’s manual; ask your public health office what it requires, including storage periods. You look these numbers up instead of memorizing them." }
       ],
       fragen: [
+        ["What can the basic principle of the autoclave be compared to?", ["A pressure cooker", "An oven", "A dishwasher", "An ultrasonic bath"], "Sterilization with steam and overpressure.", "S. 40"],
         ["How does an autoclave sterilize?", ["By moist heat", "By dry heat", "By UV light", "By ultrasound"], "Saturated steam.", "S. 44"],
-        ["How many stages does sterilization in the autoclave have?", ["Four", "Three", "Five", "Six"], "Heat-up time, equilibration time, sterilization phase, drying phase.", "S. 44"],
-        ["What happens during the equilibration time?", ["The items also reach the necessary temperature everywhere", "The air is pumped out of the chamber several times", "The steam is released in a controlled way", "The sterile goods dry under vacuum"], "Then the sterilization phase begins.", "S. 45"],
-        ["Roughly what overpressure is there in the 134 °C program?", ["About 2 bar", "About 0.5 bar", "About 1 bar", "About 5 bar"], "The internal air must be completely replaced.", "S. 45"],
-        ["When are sterile goods considered sterile after removal?", ["Only if they are completely dry", "As soon as the indicator has changed color", "Immediately after the end of the sterilization phase", "If they are still warm"], "Drying phase.", "S. 45"]
-      ]
-    },
-    {
-      titel: "Storage and function checks",
-      seite: "S. 46–47",
-      inhalt: [
-        { typ: "text", text: "The sterilization packaging is marked with the date of sterilization and the batch number. It is advisable to store sterile goods in closed drawers." },
-        { typ: "tabelle", kopf: [
-          "Storage",
-          "Open shelf",
-          "Closed drawer"
-        ], zeilen: [["Single-wrapped", "max. 48 hours", "max. 6 months"], ["Double-wrapped", "max. 48 hours", "max. 5 years, only with additional dust-protective storage packaging"]] },
-        { typ: "text", text: "If in doubt: protected in a cupboard or drawer for at most 6 months, on an open shelf only for immediate use." },
-        { typ: "liste", titel: "Function checks (required by medical devices law, in particular the Medical Devices Operator Ordinance (MPBetreibV), and by the statutory accident insurance (Berufsgenossenschaft))", punkte: [
-          "Electrical and mechanical device safety annually by an inspection engineer (TÜV)",
-          "Physical indicators: thermometers, pressure gauges and timers in the chamber",
-          "Ongoing checks with chemical indicators on packaging or adhesive strips (Sponti strips) that change color, usually to brown",
-          "Every six months or after 400 batches: run biological indicators (spore tests) through the autoclave and have them evaluated in a certified laboratory",
-          "For devices with pre-vacuum, the Bowie-Dick test daily (depending on the device, as a helix test: a test device for the autoclave that has nothing to do with the helix piercing)"
-        ] },
-        { typ: "merke", text: "These tests can be requested from the responsible public health office and must be presented to the local authorities on request." }
-      ],
-      fragen: [
-        ["What is the sterilization packaging labeled with?", ["Date of sterilization and batch number", "The client’s name", "The autoclave’s expiry date", "The piercer’s name"], "Storage in closed drawers.", "S. 46"],
-        ["How long can sterile goods be stored on an open shelf?", ["Max. 48 hours", "Max. 6 months", "Max. 1 week", "Max. 5 years"], "Whether single- or double-wrapped.", "S. 46"],
-        ["How long can single-wrapped sterile goods be stored in a closed drawer?", ["6 months", "48 hours", "5 years", "4 weeks"], "Double-wrapped and additionally dust-protected up to 5 years.", "S. 46"],
-        ["How often is device safety checked?", ["Annually by an inspection engineer (TÜV)", "Every 5 years", "Every six months by the operator", "Daily with the Bowie-Dick test"], "Function check.", "S. 47"],
-        ["How often are spore samples evaluated?", ["Every six months or after 400 batches", "Monthly", "Annually", "After every 50th batch"], "In a certified laboratory.", "S. 47"],
-        ["How often is the Bowie-Dick test carried out on devices with pre-vacuum?", ["Daily", "Weekly", "Every six months", "After 400 batches"], "It checks the vacuum function.", "S. 47"]
+        ["Which autoclave do you need if you don’t use single-use instruments?", ["One with pre-vacuum and an automatic recorder; Type B is the standard", "A simple steam autoclave without pre-vacuum and without a recorder", "A hot-air sterilizer with a timer", "None, an ultrasonic bath is enough"], "What is binding is set by the hygiene ordinance and the public health office.", "S. 41"],
+        ["What is increasingly required to operate a steam autoclave?", ["Proof of competence", "A master craftsman’s exam", "A TÜV inspection sticker on the device", "Approval from the statutory accident insurance"], "Anyone who reprocesses medical devices must be able to prove the necessary competence. Many public health offices ask about it.", "S. 41"],
+        ["When are sterile goods considered sterile after removal?", ["Only if they are completely dry", "As soon as the indicator has changed color", "Immediately after the cycle, even if they are still damp", "If they are still warm"], "Damp sterile goods do not count as sterile.", "S. 45"],
+        ["What is the sterilization packaging labeled with?", ["Date of sterilization and batch number", "The client’s name", "The autoclave’s expiry date", "The piercer’s name"], "The batch number lets you trace every item of sterile goods.", "S. 46"],
+        ["Where is the best place to keep sterile goods?", ["In closed drawers", "On an open shelf next to the couch", "Out on the work surface so they are ready to hand", "In the autoclave until the next cycle"], "On an open shelf only for use soon.", "S. 46"],
+        ["How do you know how often each test on the autoclave is due?", ["From the device’s manual; you ask the public health office what it requires", "From the indicator strip on the package", "Every operator decides by feel", "Tests are only needed for new devices"], "You look these numbers up instead of memorizing them.", "Akademie"],
+        ["Who do you present the autoclave test records to on request?", ["The local authorities, for example the public health office", "Only the device manufacturer", "No one, they are just for you", "Only your clients"], "That is why you keep all test records.", "S. 47"]
       ]
     }
   ],
@@ -441,6 +399,6 @@ KURS.module.push({
     "Carry out hygienic hand disinfection following the eight-step rubbing technique and time yourself.",
     "Check your future workstation using the checklist from the lesson “The workstation”.",
     "Draft the first page of a cleaning and disinfection plan for your studio.",
-    "Write down the four phases of sterilization from memory."
+    "Write down from memory what your duties are as the operator of an autoclave."
   ]
 });

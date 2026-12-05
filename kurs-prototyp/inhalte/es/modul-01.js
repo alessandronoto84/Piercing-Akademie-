@@ -42,9 +42,11 @@ KURS.module.push({
       seite: "S. 5",
       inhalt: [
         { typ: "text", text: "Hoy perforamos con una cánula intravenosa (catéter, «Braunüle»). La aguja está dentro de una vaina de plástico." },
+        { typ: "grafik", id: "kanuele" },
         { typ: "schritte", punkte: [
           "La aguja se introduce a través de la piel junto con la vaina de plástico.",
           "La aguja se retira y se desecha de inmediato y correctamente en el contenedor para objetos punzantes, un recipiente a prueba de pinchazos para agujas usadas.",
+          "El cono de color de la cánula se corta con tijeras (más detalles en el módulo 9).",
           "En el canal de la perforación solo queda la vaina de plástico (el tubito).",
           "La joya se introduce solo 2–3 mm en el tubito y luego lo empuja por delante a través del canal de la perforación."
         ] },
