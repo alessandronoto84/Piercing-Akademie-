@@ -2,7 +2,6 @@
 window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
-  ["A-delta fibers", "Fast pain fibers (about 20 m/s), well localized.", 4],
   ["Algesia", "Technical term for pain.", 4],
   ["Anodizing", "Electrochemical process that creates stable, colored oxide layers on metals such as titanium.", 6],
   ["Antisepsis", "Greek for “against putrefaction”: all measures to reduce infectious germs on surfaces, materials and wounds.", 5],
@@ -13,10 +12,9 @@ KURS.glossar = [
   ["Biopsy punch", "Tool for a single punch through the skin, e.g. for dermal anchors, tunnels and conch.", 7],
   ["Bowie-Dick test", "Daily test of the vacuum function in autoclaves with fractionated pre-vacuum; depending on the device, also as a Helix test (a test device for the autoclave, unrelated to the helix piercing).", 5],
   ["Braunüle", "IV cannula (catheter needle): a needle inside a plastic sheath, used for piercing today.", 1],
-  ["C fibers", "Slow pain fibers (up to 2.5 m/s), poorly localized.", 4],
   ["Surgical steel 316L", "Steel containing 10–14% nickel; unsuitable as initial jewelry, usually unproblematic as second jewelry.", 6],
   ["Curved barbell (banana)", "Slightly curved bar with balls, e.g. for navel, eyebrow, rook.", 6],
-  ["Disinfection", "Germ reduction by a factor of 10⁵.", 5],
+  ["Disinfection", "Reducing germs so much that an item can no longer cause infection; bacterial spores survive.", 5],
   ["Ductus parotideus", "Parotid duct, the salivary duct of the parotid gland; runs across the cheek about 2 cm below the cheekbone (zygomatic arch).", 3],
   ["Accident insurance doctor (Durchgangsarzt, D-Arzt)", "Doctor approved by the German statutory accident insurance institutions for work accidents, for example after a needlestick injury.", 5],
   ["Insertion taper", "Tapered rod used to carefully stretch or push open healed piercing channels.", 7],
@@ -51,9 +49,8 @@ KURS.glossar = [
   ["Resident skin flora", "The skin’s own protective flora; is only reduced, not destroyed.", 5],
   ["Segment ring", "Two-part ring whose segment is inserted with pliers.", 6],
   ["Snaptile", "Piercing clamp for holding the area, e.g. for lobe, helix, labret.", 7],
-  ["Sterilization", "Making items germ-free with at most a 1 in a million chance that a germ survives (SAL 10⁻⁶; “factor 10⁶” in the course book); also kills bacterial spores.", 5],
+  ["Sterilization", "Making items germ-free: kills all germs, including bacterial spores.", 5],
   ["Surface", "Surface piercing with entry and exit on one plane; takes longer to heal, grows out more easily.", 8],
-  ["Thalamus", "Relay station in the brain through which pain signals reach the cerebral cortex.", 4],
   ["Transient skin flora", "Temporary germs on the skin that are foreign to it; killed by disinfection.", 5],
   ["Extra length", "About 4 mm of additional length in the initial jewelry, because the piercing channel swells.", 6],
   ["VAH list", "List of disinfectants certified by the German Association for Applied Hygiene (Verbund für Angewandte Hygiene, VAH).", 5],

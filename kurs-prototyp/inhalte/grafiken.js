@@ -97,7 +97,7 @@ window.KURS = window.KURS || { module: [] };
   ];
   G.ohr = { w: BW + 2 * OX, h: 650,
     alt: "Foto einer Ohrmuschel mit nummerierten Positionen: 1 Industrial, 2 Helix, 3 Rook, 4 Daith, 5 Tragus, 6 Conch, 7 Snug, 8 Anti-Tragus, 9 Upper Lobe, 10 Lobe. Knorpelpiercings sind gold markiert, Piercings im Ohrläppchen grün.",
-    text: "Die Ohrpiercings auf einen Blick, eingezeichnet auf dem Ohr aus den Datenblättern des Kursbuchs. Gold: Knorpel, mindestens 3 Monate Abheilzeit. Grün: Ohrläppchen (Weichgewebe), ca. 2 Monate. Gestrichelt: Ein- und Austritt bei zweiteiligen Piercings.",
+    text: "Die Ohrpiercings auf einen Blick, eingezeichnet auf dem Ohr aus den Datenblättern. Gold: Knorpel, mindestens 3 Monate Abheilzeit. Grün: Ohrläppchen (Weichgewebe), ca. 2 Monate. Gestrichelt: Ein- und Austritt bei zweiteiligen Piercings.",
     svg: "" };
   Object.defineProperty(G.ohr, "svg", { get: function () {
     return ohrfoto() + POS.map(function (e, i) { return marke(e[1], i + 1, e[2]); }).join("") + legende(POS, OY + 480 + 26);
@@ -105,7 +105,7 @@ window.KURS = window.KURS || { module: [] };
 
   G.perichondritis = { w: BW + 2 * OX, h: 590,
     alt: "Foto einer Ohrmuschel, auf dem der Knorpel nach einem Helix-Piercing rot und geschwollen eingefärbt ist: 1 Helix-Piercing als Eintrittspforte, 2 Knorpel gerötet, geschwollen und heiß, 3 Ohrläppchen nicht betroffen, weil es keinen Knorpel enthält.",
-    text: "So sieht eine Perichondritis typischerweise aus (eingefärbt auf dem Ohr aus dem Kursbuch): 1 Helix-Piercing als Eintrittspforte, 2 Ohrmuschel gerötet, geschwollen und sehr schmerzhaft, 3 das Ohrläppchen bleibt ausgespart, es enthält keinen Knorpel. Das ist ein Fall für den Arzt, und zwar sofort.",
+    text: "So sieht eine Perichondritis typischerweise aus (auf einem Ohrfoto eingefärbt): 1 Helix-Piercing als Eintrittspforte, 2 Ohrmuschel gerötet, geschwollen und sehr schmerzhaft, 3 das Ohrläppchen bleibt ausgespart, es enthält keinen Knorpel. Das ist ein Fall für den Arzt, und zwar sofort.",
     svg: "" };
   Object.defineProperty(G.perichondritis, "svg", { get: function () {
     var rot = "M" + [[250, 34], [300, 22], [340, 38], [360, 84], [368, 150], [362, 220], [348, 290], [328, 328], [296, 334], [262, 322], [228, 300], [214, 270], [226, 240], [250, 214], [246, 170], [232, 120], [236, 60]].map(function (pt) { var q = fp(pt[0], pt[1]); return q[0] + " " + q[1]; }).join(" L") + " Z";
@@ -137,7 +137,7 @@ window.KURS = window.KURS || { module: [] };
   // Augenbraue: Foto 431 × 480, Ausschnitt bis y = 360. Außen links, Nase rechts außerhalb des Bildes.
   G.augenbraue = { w: 463, h: 500,
     alt: "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: N. supraorbitalis etwa über der Pupille und N. supratrochlearis weiter innen.",
-    text: "Die Augenbraue in Dritteln (Foto aus dem Kursbuch, Nerven eingezeichnet, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.",
+    text: "Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.",
     svg: "" };
   Object.defineProperty(G.augenbraue, "svg", { get: function () {
     var X = 16, Y = 10, q = function (x, y) { return [x + X, y + Y]; };
@@ -164,7 +164,7 @@ window.KURS = window.KURS || { module: [] };
   // Gesicht von vorn (Cheek-Datenblatt): Foto 349 × 480. Eingezeichnet auf der Bildseite rechts, Lage schematisch.
   G.wange = { w: 381, h: 700,
     alt: "Foto eines Gesichts von vorn mit Cheek-Piercings. Auf einer Gesichtshälfte sind eingezeichnet: die Äste des Gesichtsnervs vor dem Ohr, die Ohrspeicheldrüse, der Speichelgang bis zum Vorderrand des Kaumuskels und die Gesichtsarterie vom Unterkiefer zum Mundwinkel. Das Cheek-Piercing liegt mitten in diesem Bereich.",
-    text: "Gesicht von vorn (Foto aus dem Kursbuch, Strukturen schematisch eingezeichnet, Lage individuell verschieden). Durch die Wange laufen Äste des Gesichtsnervs, der Speichelgang der Ohrspeicheldrüse und die Gesichtsarterie. Deshalb gehört das Cheek in erfahrene Hände.",
+    text: "Gesicht von vorn (Foto, Strukturen schematisch eingezeichnet, Lage individuell verschieden). Durch die Wange laufen Äste des Gesichtsnervs, der Speichelgang der Ohrspeicheldrüse und die Gesichtsarterie. Deshalb gehört das Cheek in erfahrene Hände.",
     svg: "" };
   Object.defineProperty(G.wange, "svg", { get: function () {
     var X = 16, Y = 10, q = function (x, y) { var a = [x + X, y + Y]; return a[0] + " " + a[1]; }, pt = function (x, y) { return [x + X, y + Y]; };
@@ -217,38 +217,35 @@ window.KURS = window.KURS || { module: [] };
   function box(x, y, w, h, z1, z2, k) {
     return r(x, y, w, h, k || "fsurf s1", 8) + t(x + w / 2, y + (z2 ? h / 2 - 3 : h / 2 + 4), z1, "tb", "middle") + (z2 ? t(x + w / 2, y + h / 2 + 13, z2, "tm", "middle") : "");
   }
-  G.schmerzleitung = { w: 640, h: 300,
-    alt: "Weg des Schmerzes: vom Nozizeptor in der Haut über schnelle A-Delta-Fasern und langsame C-Fasern ins Rückenmark, dort Reflex; über den Vorderseitenstrang zum Thalamus und weiter zur Großhirnrinde und zum limbischen System.",
-    text: "Der Weg des Schmerzes. Die schnellen A-Delta-Fasern melden den hellen ersten Schmerz, die langsamen C-Fasern den dumpfen Nachschmerz. Der Reflex im Rückenmark ist schneller als die bewusste Wahrnehmung – deshalb zuckt der Kunde.",
+  G.schmerzleitung = { w: 640, h: 210,
+    alt: "Weg des Schmerzes: Der Stich reizt die Nervenenden an der Stichstelle. Der Nerv leitet den Reiz ins Rückenmark; dort löst ein Reflex das Zucken aus. Vom Rückenmark geht der Reiz weiter ins Gehirn, erst dort wird der Schmerz bewusst.",
+    text: "Der Weg des Schmerzes. Der Nerv meldet den Reiz von der Stichstelle ans Rückenmark. Dort löst ein Reflex das Zucken aus, noch bevor der Kunde den Schmerz bewusst spürt. Darum hält die Klemme die Stelle fest. Bewusst wird der Schmerz erst im Gehirn.",
     svg: [
-      box(10, 116, 120, 52, "Nozizeptor", "in der Haut", "fs s1"),
-      pfeil(130, 128, 238, 128, "a b2"), t(184, 120, "A-Delta · ca. 20 m/s", "tk", "middle"),
-      pfeil(130, 156, 238, 156, "a b2 dash"), t(184, 174, "C-Faser · bis 2,5 m/s", "tk", "middle"),
-      box(240, 112, 124, 60, "Rückenmark", "Hinterhorn"),
-      pfeil(302, 172, 302, 220, "s"), box(232, 222, 140, 50, "Reflex", "Fluchtbewegung"),
-      t(302, 100, "Endorphine dämpfen hier", "tm", "middle"),
-      pfeil(364, 142, 438, 142, "s"), t(401, 122, "Vorder-", "tk", "middle"), t(401, 135, "seitenstrang", "tk", "middle"),
-      box(440, 118, 80, 48, "Thalamus", "Umschaltung"),
-      pfeil(520, 130, 540, 84, "s"), box(500, 24, 136, 58, "Großhirnrinde", "bewusst: wo, wie stark"),
-      pfeil(520, 154, 540, 202, "s"), box(500, 204, 136, 58, "Limbisches System", "Gefühl, Bewertung"),
-      t(10, 290, "Der Thalamus als Umschaltstation ist eine Ergänzung zum Kursbuch.", "tm")
+      box(6, 26, 144, 52, "Stichstelle", "Reiz durch den Stich", "fs s1"),
+      pfeil(150, 52, 248, 52, "a b2"), t(199, 44, "Nerv", "tk", "middle"),
+      box(250, 26, 130, 52, "Rückenmark", "leitet weiter"),
+      pfeil(315, 78, 315, 116, "s"), box(225, 118, 180, 52, "Reflex: Zucken", "schneller als bewusst"),
+      t(315, 194, "Darum hält die Klemme die Stelle fest.", "tm", "middle"),
+      pfeil(380, 52, 488, 52, "s"),
+      box(490, 22, 140, 60, "Gehirn", "Schmerz wird bewusst")
     ].join("") };
 
   // ---------- Modul 5: Keimreduktion ----------
   (function () {
     function reihe(y, n, titel, sub, rest, k) {
       var s = t(10, y + 16, titel, "tb") + t(10, y + 32, sub, "tm");
-      for (var i = 0; i < 6; i++) s += r(150 + i * 54, y, 50, 30, i < n ? (k || "fa") : "fbg sd", 6) + (i < n ? t(175 + i * 54, y + 20, "÷ 10", "tw", "middle") : "");
+      for (var i = 0; i < 6; i++) s += r(150 + i * 54, y, 50, 30, i < n ? (k || "fa") : "fbg sd", 6);
       return s + t(484, y + 14, rest[0], "tb") + t(484, y + 30, rest[1], "tm");
     }
-    G.keimreduktion = { w: 620, h: 190,
-      alt: "Vergleich der Keimreduktion: Desinfektion verringert die Keimzahl um fünf Zehnerpotenzen, von einer Million auf zehn. Nach einer Sterilisation liegt die Wahrscheinlichkeit, dass noch ein Keim überlebt, höchstens bei 1 zu 1 Million; sie tötet auch Sporen.",
-      text: "Jedes Feld steht für eine Zehnerpotenz. Aus einer Million Keimen bleiben nach einer Desinfektion etwa zehn übrig. Steril heißt mehr: Die Wahrscheinlichkeit, dass auf einem Gegenstand noch ein Keim überlebt, liegt höchstens bei 1 zu 1 Million (SAL 10⁻⁶). Dafür braucht es deutlich mehr als sechs Zehnerpotenzen, und auch Bakteriensporen sind abgetötet.",
+    G.keimreduktion = { w: 620, h: 230,
+      alt: "Drei Stufen: Die Reinigung entfernt Schmutz und einen Teil der Keime. Die Desinfektion tötet viele Keime ab, Sporen bleiben. Die Sterilisation tötet alle Keime ab, auch die Sporen.",
+      text: "Erst reinigen, dann desinfizieren, dann sterilisieren. Je mehr Felder gefüllt sind, desto mehr Keime sind weg. Nach der Desinfektion bleiben Bakteriensporen übrig, erst die Sterilisation tötet auch sie ab.",
       svg: [
-        t(150, 24, "Ausgangslage: 1.000.000 Keime", "tm"),
-        reihe(40, 5, "Desinfektion", "Faktor 10⁵", ["→ 10 Keime", "Sporen nicht sicher"]),
-        reihe(100, 6, "Sterilisation", "SAL 10⁻⁶", ["≤ 1 : 1 Mio.", "auch Sporen tot"]),
-        t(10, 172, "Haut lässt sich nur desinfizieren, nie sterilisieren.", "tm")
+        t(150, 24, "Gefüllte Felder: Keime entfernt", "tm"),
+        reihe(40, 2, "1 Reinigung", "Schmutz entfernen", ["Schmutz weg", "Keime nur zum Teil"]),
+        reihe(98, 5, "2 Desinfektion", "Keime abtöten", ["viele Keime weg", "Sporen bleiben"]),
+        reihe(156, 6, "3 Sterilisation", "im Autoklav", ["alle Keime weg", "auch Sporen"]),
+        t(10, 216, "Haut lässt sich nur desinfizieren, nie sterilisieren.", "tm")
       ].join("") };
   })();
 
@@ -722,7 +719,7 @@ window.KURS = window.KURS || { module: [] };
     G.wundheilung.svg = verzoegert(G.wundheilung.svg, /<rect [^>]*class="fa[^"]*"[^>]*\/>/g, "anim-wachsen", 350);
     G.keimreduktion.svg = verzoegert(G.keimreduktion.svg, /<rect [^>]*class="fa"[^>]*\/>/g, "anim-stufe", 160);
     function punkt(pfad, dauer, k, r) { return '<circle r="' + (r || 4) + '" class="' + k + '"><animateMotion begin="indefinite" dur="' + dauer + '" repeatCount="indefinite" path="' + pfad + '"/></circle>'; }
-    G.schmerzleitung.svg += punkt("M132 128 L236 128", "0.9s", "fa signal") + punkt("M132 156 L236 156", "4.5s", "fa signal o7") + punkt("M364 142 L438 142 L540 84", "1.6s", "fa signal");
+    G.schmerzleitung.svg += punkt("M152 52 L238 52", "0.9s", "fa signal") + punkt("M315 80 L315 108", "0.9s", "fa signal") + punkt("M382 52 L478 52", "1.6s", "fa signal");
     G.kreislauf.svg += punkt("M90 69 H230 V185 H555 V69 H410 V112 C410 130 300 130 90 130 Z", "10s", "fa signal", 6);
   })();
   KURS.grafiken = G;

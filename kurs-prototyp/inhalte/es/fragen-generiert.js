@@ -848,7 +848,7 @@ KURS.lektionsfragen = {
  ],
  "8-16": [
   [
-   "¿Qué dice el libro del curso sobre el piercing «Ampallang»?",
+   "¿Qué se debe hacer con el piercing «Ampallang»?",
    [
     "No realizar",
     "Perforar con 16G y un BCR",
@@ -859,7 +859,7 @@ KURS.lektionsfragen = {
    "S. 103"
   ],
   [
-   "¿Qué dice el libro del curso sobre el piercing «Apadravya»?",
+   "¿Qué se debe hacer con el piercing «Apadravya»?",
    [
     "No realizar",
     "Perforar con 16G y un BCR",
@@ -870,7 +870,7 @@ KURS.lektionsfragen = {
    "S. 104"
   ],
   [
-   "¿Qué dice el libro del curso sobre el piercing «Clítoris directo»?",
+   "¿Qué se debe hacer con el piercing «Clítoris directo»?",
    [
     "No realizar",
     "Perforar con 16G y un BCR",
@@ -881,7 +881,7 @@ KURS.lektionsfragen = {
    "S. 108"
   ],
   [
-   "¿Qué dice el libro del curso sobre el piercing «Princesa Albertina»?",
+   "¿Qué se debe hacer con el piercing «Princesa Albertina»?",
    [
     "No realizar",
     "Perforar con 16G y un BCR",
@@ -892,7 +892,7 @@ KURS.lektionsfragen = {
    "S. 109"
   ],
   [
-   "¿Qué dice el libro del curso sobre el piercing «Fourchette»?",
+   "¿Qué se debe hacer con el piercing «Fourchette»?",
    [
     "No realizar",
     "Perforar con 16G y un BCR",
@@ -912,7 +912,7 @@ KURS.lektionsfragen = {
     "14G, 2,2 mm",
     "20G, 1,1 mm"
    ],
-   "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante; redondeados en el libro.",
+   "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante.",
    "S. 64"
   ],
   [
@@ -923,7 +923,7 @@ KURS.lektionsfragen = {
     "14G, 2,2 mm",
     "20G, 1,1 mm"
    ],
-   "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante; redondeados en el libro.",
+   "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante.",
    "S. 64"
   ],
   [
@@ -934,7 +934,7 @@ KURS.lektionsfragen = {
     "16G, 1,7 mm",
     "20G, 1,1 mm"
    ],
-   "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante; redondeados en el libro.",
+   "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante.",
    "S. 64"
   ]
  ],
@@ -1337,7 +1337,7 @@ KURS.lektionsfragen = {
  ],
  "10-2": [
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un piercing de lóbulo?",
+   "¿Qué tiempo de cicatrización tiene un piercing de lóbulo?",
    [
     "Aprox. 2 meses",
     "Aprox. 1 mes",
@@ -1348,7 +1348,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un piercing de ombligo?",
+   "¿Qué tiempo de cicatrización tiene un piercing de ombligo?",
    [
     "Aprox. 4 a 6 meses",
     "Aprox. 2 meses",
@@ -1359,7 +1359,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un labret?",
+   "¿Qué tiempo de cicatrización tiene un labret?",
    [
     "Aprox. 1 a 2 meses",
     "Aprox. 4 a 6 meses",
@@ -1370,7 +1370,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un piercing de frenillo labial?",
+   "¿Qué tiempo de cicatrización tiene un piercing de frenillo labial?",
    [
     "Aprox. 1 mes",
     "2 a 3 meses",
@@ -1381,7 +1381,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un piercing de lengua?",
+   "¿Qué tiempo de cicatrización tiene un piercing de lengua?",
    [
     "Aprox. 1 mes",
     "2 a 3 meses",
@@ -1392,7 +1392,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un piercing de pezón?",
+   "¿Qué tiempo de cicatrización tiene un piercing de pezón?",
    [
     "3 a 12 meses",
     "Aprox. 2 meses",
@@ -1403,7 +1403,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "¿Qué tiempo de cicatrización indica el libro del curso para un piercing de ceja?",
+   "¿Qué tiempo de cicatrización tiene un piercing de ceja?",
    [
     "Aprox. 1 mes",
     "Aprox. 2 meses",

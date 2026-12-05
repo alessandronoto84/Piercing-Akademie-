@@ -2,7 +2,6 @@
 window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
-  ["A-Delta-Fasern", "Schnelle Schmerzfasern (etwa 20 m/s), gut lokalisiert.", 4],
   ["Algesie", "Fachbegriff für Schmerz.", 4],
   ["Anodisieren", "Elektrochemisches Verfahren, das auf Metallen wie Titan stabile, farbige Oxidschichten erzeugt.", 6],
   ["Antisepsis", "Griechisch „gegen Fäulnis“: alle Maßnahmen zur Verminderung infektiöser Keime auf Oberflächen, Materialien und Wunden.", 5],
@@ -13,10 +12,9 @@ KURS.glossar = [
   ["Biopsiestanze (Punch)", "Werkzeug zur einmaligen Stanzung der Haut, z. B. für Dermal Anchor, Tunnel und Conch.", 7],
   ["Bowie-Dick-Test", "Täglicher Test der Vakuumfunktion bei Autoklaven mit fraktioniertem Vorvakuum; je nach Gerät auch als Helix-Test (ein Prüfkörper für den Autoklav, hat nichts mit dem Helix-Piercing zu tun).", 5],
   ["Braunüle", "Venenverweilkanüle: Nadel im Kunststoffüberzug, mit der heute gestochen wird.", 1],
-  ["C-Fasern", "Langsame Schmerzfasern (bis 2,5 m/s), ungenau lokalisiert.", 4],
   ["Chirurgenstahl 316L", "Stahl mit 10–14 % Nickel; als Ersteinsatz ungeeignet, als Zweiteinsatz meist unbedenklich.", 6],
   ["Curved Barbell (Banane)", "Leicht gebogener Stab mit Kugeln, z. B. für Bauchnabel, Augenbraue, Rook.", 6],
-  ["Desinfektion", "Keimreduktion um den Faktor 10⁵.", 5],
+  ["Desinfektion", "Keime so stark verringern, dass ein Gegenstand nicht mehr infizieren kann; Bakteriensporen überleben dabei.", 5],
   ["Ductus parotideus", "Speichelgang der Ohrspeicheldrüse; verläuft etwa 2 cm unter dem Jochbogen quer über die Wange.", 3],
   ["Durchgangsarzt (D-Arzt)", "Von den Unfallversicherungsträgern zugelassener Arzt für Arbeitsunfälle, zum Beispiel nach einem Nadelstich.", 5],
   ["Einführhilfe", "Spitz zulaufender Stab, um abgeheilte Stichkanäle vorsichtig zu dehnen oder freizuschieben.", 7],
@@ -51,9 +49,8 @@ KURS.glossar = [
   ["Residente Hautflora", "Körpereigene Schutzflora der Haut; wird nur reduziert, nicht zerstört.", 5],
   ["Segmentring", "Zweiteiliger Ring, dessen Segment mit einer Zange eingesetzt wird.", 6],
   ["Snaptile", "Piercingklemme zum Halten der Stelle, z. B. bei Lobe, Helix, Labret.", 7],
-  ["Sterilisation", "Keimfreimachen mit höchstens 1 : 1 Million Wahrscheinlichkeit, dass ein Keim überlebt (SAL 10⁻⁶; im Kursbuch „Faktor 10⁶“); tötet auch Bakteriensporen.", 5],
+  ["Sterilisation", "Keimfreimachen: tötet alle Keime ab, auch Bakteriensporen.", 5],
   ["Surface", "Oberflächenpiercing mit Ein- und Austritt auf einer Ebene; heilt länger, wächst leichter heraus.", 8],
-  ["Thalamus", "Umschaltstation im Gehirn, über die Schmerzsignale zur Großhirnrinde gelangen.", 4],
   ["Transiente Hautflora", "Vorübergehende, hautfremde Keime auf der Haut; werden durch Desinfektion abgetötet.", 5],
   ["Überlänge", "Etwa 4 mm zusätzliche Länge beim Ersteinsatz, weil der Stichkanal anschwillt.", 6],
   ["VAH-Liste", "Liste der Desinfektionsmittel mit Zertifikat des Verbunds für Angewandte Hygiene.", 5],

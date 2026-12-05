@@ -848,7 +848,7 @@ KURS.lektionsfragen = {
  ],
  "8-16": [
   [
-   "What does the course book say about the “Ampallang” piercing?",
+   "What applies to the “Ampallang” piercing?",
    [
     "Do not perform",
     "Pierce with 16G and a BCR",
@@ -859,7 +859,7 @@ KURS.lektionsfragen = {
    "S. 103"
   ],
   [
-   "What does the course book say about the “Apadravya” piercing?",
+   "What applies to the “Apadravya” piercing?",
    [
     "Do not perform",
     "Pierce with 16G and a BCR",
@@ -870,7 +870,7 @@ KURS.lektionsfragen = {
    "S. 104"
   ],
   [
-   "What does the course book say about the “Clitoris (direct)” piercing?",
+   "What applies to the “Clitoris (direct)” piercing?",
    [
     "Do not perform",
     "Pierce with 16G and a BCR",
@@ -881,7 +881,7 @@ KURS.lektionsfragen = {
    "S. 108"
   ],
   [
-   "What does the course book say about the “Princess Albertina” piercing?",
+   "What applies to the “Princess Albertina” piercing?",
    [
     "Do not perform",
     "Pierce with 16G and a BCR",
@@ -892,7 +892,7 @@ KURS.lektionsfragen = {
    "S. 109"
   ],
   [
-   "What does the course book say about the “Fourchette” piercing?",
+   "What applies to the “Fourchette” piercing?",
    [
     "Do not perform",
     "Pierce with 16G and a BCR",
@@ -912,7 +912,7 @@ KURS.lektionsfragen = {
     "14G, 2.2 mm",
     "20G. 1,1 mm"
    ],
-   "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data; rounded in the book.",
+   "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data.",
    "S. 64"
   ],
   [
@@ -923,7 +923,7 @@ KURS.lektionsfragen = {
     "14G, 2.2 mm",
     "20G. 1,1 mm"
    ],
-   "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data; rounded in the book.",
+   "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data.",
    "S. 64"
   ],
   [
@@ -934,7 +934,7 @@ KURS.lektionsfragen = {
     "16G, 1.7 mm",
     "20G. 1,1 mm"
    ],
-   "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data; rounded in the book.",
+   "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data.",
    "S. 64"
   ]
  ],
@@ -1337,7 +1337,7 @@ KURS.lektionsfragen = {
  ],
  "10-2": [
   [
-   "What healing time does the course book give for a lobe piercing?",
+   "What healing time applies to a lobe piercing?",
    [
     "Approx. 2 months",
     "Approx. 1 month",
@@ -1348,7 +1348,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "What healing time does the course book give for a navel piercing?",
+   "What healing time applies to a navel piercing?",
    [
     "Approx. 4 to 6 months",
     "Approx. 2 months",
@@ -1359,7 +1359,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "What healing time does the course book give for a labret?",
+   "What healing time applies to a labret?",
    [
     "Approx. 1 to 2 months",
     "Approx. 4 to 6 months",
@@ -1370,7 +1370,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "What healing time does the course book give for a lip frenulum piercing?",
+   "What healing time applies to a lip frenulum piercing?",
    [
     "Approx. 1 month",
     "2 to 3 months",
@@ -1381,7 +1381,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "What healing time does the course book give for a tongue piercing?",
+   "What healing time applies to a tongue piercing?",
    [
     "Approx. 1 month",
     "2 to 3 months",
@@ -1392,7 +1392,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "What healing time does the course book give for a nipple piercing?",
+   "What healing time applies to a nipple piercing?",
    [
     "3 to 12 months",
     "Approx. 2 months",
@@ -1403,7 +1403,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "What healing time does the course book give for an eyebrow piercing?",
+   "What healing time applies to an eyebrow piercing?",
    [
     "Approx. 1 month",
     "Approx. 2 months",

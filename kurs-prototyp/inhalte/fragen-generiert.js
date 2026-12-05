@@ -848,7 +848,7 @@ KURS.lektionsfragen = {
  ],
  "8-16": [
   [
-   "Was gilt laut Kursbuch für das Piercing „Ampallang“?",
+   "Was gilt für das Piercing „Ampallang“?",
    [
     "Nicht durchführen",
     "Mit 16G und BCR stechen",
@@ -859,7 +859,7 @@ KURS.lektionsfragen = {
    "S. 103"
   ],
   [
-   "Was gilt laut Kursbuch für das Piercing „Apadravya“?",
+   "Was gilt für das Piercing „Apadravya“?",
    [
     "Nicht durchführen",
     "Mit 16G und BCR stechen",
@@ -870,7 +870,7 @@ KURS.lektionsfragen = {
    "S. 104"
   ],
   [
-   "Was gilt laut Kursbuch für das Piercing „Klitoris direkt“?",
+   "Was gilt für das Piercing „Klitoris direkt“?",
    [
     "Nicht durchführen",
     "Mit 16G und BCR stechen",
@@ -881,7 +881,7 @@ KURS.lektionsfragen = {
    "S. 108"
   ],
   [
-   "Was gilt laut Kursbuch für das Piercing „Prinzessin Albertina“?",
+   "Was gilt für das Piercing „Prinzessin Albertina“?",
    [
     "Nicht durchführen",
     "Mit 16G und BCR stechen",
@@ -892,7 +892,7 @@ KURS.lektionsfragen = {
    "S. 109"
   ],
   [
-   "Was gilt laut Kursbuch für das Piercing „Fourchette“?",
+   "Was gilt für das Piercing „Fourchette“?",
    [
     "Nicht durchführen",
     "Mit 16G und BCR stechen",
@@ -912,7 +912,7 @@ KURS.lektionsfragen = {
     "14G, 2,2 mm",
     "20G, 1,1 mm"
    ],
-   "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben; im Buch gerundet.",
+   "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben.",
    "S. 64"
   ],
   [
@@ -923,7 +923,7 @@ KURS.lektionsfragen = {
     "14G, 2,2 mm",
     "20G, 1,1 mm"
    ],
-   "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben; im Buch gerundet.",
+   "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben.",
    "S. 64"
   ],
   [
@@ -934,7 +934,7 @@ KURS.lektionsfragen = {
     "16G, 1,7 mm",
     "20G, 1,1 mm"
    ],
-   "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben; im Buch gerundet.",
+   "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben.",
    "S. 64"
   ]
  ],
@@ -1337,7 +1337,7 @@ KURS.lektionsfragen = {
  ],
  "10-2": [
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Lobe?",
+   "Welche Abheilzeit gilt für ein Lobe?",
    [
     "Ca. 2 Monate",
     "Ca. 1 Monat",
@@ -1348,7 +1348,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Bauchnabelpiercing?",
+   "Welche Abheilzeit gilt für ein Bauchnabelpiercing?",
    [
     "Ca. 4 bis 6 Monate",
     "Ca. 2 Monate",
@@ -1359,7 +1359,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Labret?",
+   "Welche Abheilzeit gilt für ein Labret?",
    [
     "Ca. 1 bis 2 Monate",
     "Ca. 4 bis 6 Monate",
@@ -1370,7 +1370,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Lippenbändchen-Piercing?",
+   "Welche Abheilzeit gilt für ein Lippenbändchen-Piercing?",
    [
     "Ca. 1 Monat",
     "2 bis 3 Monate",
@@ -1381,7 +1381,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Zungenpiercing?",
+   "Welche Abheilzeit gilt für ein Zungenpiercing?",
    [
     "Ca. 1 Monat",
     "2 bis 3 Monate",
@@ -1392,7 +1392,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Brustwarzenpiercing?",
+   "Welche Abheilzeit gilt für ein Brustwarzenpiercing?",
    [
     "3 bis 12 Monate",
     "Ca. 2 Monate",
@@ -1403,7 +1403,7 @@ KURS.lektionsfragen = {
    "S. 49"
   ],
   [
-   "Welche Abheilzeit nennt das Kursbuch für ein Augenbrauenpiercing?",
+   "Welche Abheilzeit gilt für ein Augenbrauenpiercing?",
    [
     "Ca. 1 Monat",
     "Ca. 2 Monate",

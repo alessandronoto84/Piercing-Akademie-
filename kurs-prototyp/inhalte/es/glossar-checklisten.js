@@ -2,7 +2,6 @@
 window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
-  ["Fibras A-delta", "Fibras del dolor rápidas (unos 20 m/s), bien localizadas.", 4],
   ["Algesia", "Término técnico para el dolor.", 4],
   ["Anodizado", "Proceso electroquímico que crea capas de óxido estables y de color sobre metales como el titanio.", 6],
   ["Antisepsia", "Del griego «contra la putrefacción»: todas las medidas para reducir los gérmenes infecciosos en superficies, materiales y heridas.", 5],
@@ -13,10 +12,9 @@ KURS.glossar = [
   ["Punch de biopsia", "Herramienta para perforar la piel de una sola vez, por ejemplo para dermal anchor, túnel y conch.", 7],
   ["Prueba de Bowie-Dick", "Prueba diaria de la función de vacío en autoclaves con prevacío fraccionado; según el equipo, también como prueba Helix (dispositivo de prueba para el autoclave, sin relación con el piercing Helix).", 5],
   ["Braunüle", "Cánula intravenosa (catéter): aguja dentro de una vaina de plástico con la que se perfora hoy en día.", 1],
-  ["Fibras C", "Fibras del dolor lentas (hasta 2,5 m/s), mal localizadas.", 4],
   ["Acero quirúrgico 316L", "Acero con un 10–14 % de níquel; no apto como joya inicial, como segunda joya suele ser inocuo.", 6],
   ["Barbell curvo (banana)", "Barra ligeramente curvada con bolas, por ejemplo para ombligo, ceja, rook.", 6],
-  ["Desinfección", "Reducción de gérmenes en un factor de 10⁵.", 5],
+  ["Desinfección", "Reducir los gérmenes hasta el punto de que un objeto ya no pueda infectar; las esporas bacterianas sobreviven.", 5],
   ["Ductus parotideus", "Conducto parotídeo, el conducto salival de la glándula parótida; recorre la mejilla en horizontal unos 2 cm por debajo del arco cigomático.", 3],
   ["Médico de accidentes laborales (Durchgangsarzt, D-Arzt)", "Médico autorizado por las mutuas de accidentes laborales alemanas para accidentes de trabajo, por ejemplo tras un pinchazo con aguja.", 5],
   ["Cónico de inserción", "Varilla que se estrecha en punta para dilatar o abrir con cuidado canales de perforación ya cicatrizados.", 7],
@@ -51,9 +49,8 @@ KURS.glossar = [
   ["Flora cutánea residente", "Flora protectora propia de la piel; solo se reduce, no se destruye.", 5],
   ["Aro segmento", "Aro de dos piezas cuyo segmento se coloca con una pinza.", 6],
   ["Snaptile", "Pinza de piercing para sujetar la zona, por ejemplo en lobe, helix, labret.", 7],
-  ["Esterilización", "Eliminar gérmenes con una probabilidad máxima de 1 entre 1 millón de que sobreviva uno (SAL 10⁻⁶; «factor 10⁶» en el libro del curso); elimina también las esporas bacterianas.", 5],
+  ["Esterilización", "Eliminar todos los gérmenes, también las esporas bacterianas.", 5],
   ["Surface", "Piercing de superficie con entrada y salida en un mismo plano; tarda más en cicatrizar y se expulsa con más facilidad.", 8],
-  ["Tálamo", "Estación de relevo del cerebro a través de la cual las señales de dolor llegan a la corteza cerebral.", 4],
   ["Flora cutánea transitoria", "Gérmenes pasajeros y ajenos a la piel; la desinfección los elimina.", 5],
   ["Longitud extra", "Unos 4 mm de longitud adicional en la joya inicial, porque el canal de la perforación se hincha.", 6],
   ["Lista VAH", "Lista de desinfectantes con certificado de la Asociación alemana de Higiene Aplicada (Verbund für Angewandte Hygiene, VAH).", 5],

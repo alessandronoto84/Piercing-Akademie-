@@ -62,7 +62,7 @@ function seite(art, titel, inhalt) {
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>${esc(titel)}</title><style>${CSS}</style></head><body>
 <div class="kopf"><div class="marke"><img src="${LOGO}" alt="">Die Piercing Akademie</div><div class="art">${esc(art)}</div></div>
 ${inhalt}
-<p class="fuss">Vorlage der Piercing Akademie, Lingen (Ems), Stand ${new Date().toLocaleDateString("de-DE", { month: "long", year: "numeric" })}. Grundlage: Kursbuch „Die Piercing Akademie – Dein Weg zum Bodypiercer“ und Online-Kurs. Vor dem Einsatz an das eigene Studio anpassen.</p>
+<p class="fuss">Vorlage der Piercing Akademie, Lingen (Ems), Stand ${new Date().toLocaleDateString("de-DE", { month: "long", year: "numeric" })}. Grundlage: Online-Kurs der Piercing Akademie. Vor dem Einsatz an das eigene Studio anpassen.</p>
 </body></html>`;
 }
 const feld = (l) => `<div class="feld"><span>${esc(l)}</span><i></i></div>`;
@@ -117,7 +117,7 @@ function einverstaendnis() {
   return seite("Muster · Einverständniserklärung", "Einverständniserklärung Piercing", `
 <h1>Einverständniserklärung für ein Piercing</h1>
 <p class="lead">Bitte vollständig und wahrheitsgemäß ausfüllen. Falsche Angaben können zu gesundheitlichen Risiken führen.</p>
-<div class="hinweis warn">Muster nach dem Beispiel im Kursbuch (S. 114–115). Vor dem Einsatz an dein Studio anpassen und rechtlich prüfen lassen.</div>
+<div class="hinweis warn">Muster der Piercing Akademie. Vor dem Einsatz an dein Studio anpassen und rechtlich prüfen lassen.</div>
 <h2>1. Personalien</h2>
 <div class="zwei">${feld("Vorname, Name:")}${feld("Telefon:")}${feld("Straße, Nr.:")}${feld("PLZ, Ort:")}${feld("Geburtsdatum:")}${feld("Ausweisnummer:")}</div>
 ${kaestchen(["Ich bin mindestens 18 Jahre alt."])}
@@ -162,7 +162,7 @@ function hygieneplan() {
     ["Instrumente", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), trocknen, verpacken, autoklavieren", "", ""],
     ["Werkzeuge ohne Hautkontakt", "nach Gebrauch", "Ultraschallbad, Desinfektionsbad (Metalle nicht mischen)", "", ""],
     ["Autoklav", "täglich / halbjährlich / jährlich", "Bowie-Dick- bzw. Helix-Test / Sporenprobe / Geräteprüfung, Protokoll führen", "", ""],
-    ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; laut Kursbuch mindestens 30 Minuten bei 90 °C waschen", "", ""],
+    ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
     ["Kanülen", "sofort nach Gebrauch", "Ohne Zurückstecken in den verschließbaren Abwurfbehälter", "", ""],
     ["Abfall", "arbeitstäglich", "Flüssigkeitsdichte, widerstandsfähige Kunststoffsäcke", "", ""]
   ];
