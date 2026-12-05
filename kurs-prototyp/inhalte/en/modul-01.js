@@ -27,8 +27,8 @@ KURS.module.push({
       titel: "A short look at history",
       seite: "S. 3–4",
       inhalt: [
-        { typ: "text", text: "Piercings have existed for thousands of years and in almost all cultures, as an initiation rite or as adornment. With them, people wanted to show that they belonged to a group and at the same time stand out from it." },
-        { typ: "text", text: "Whether with tattoos, piercings, scarifications, hairstyles or clothing: every person has their own way of expressing themselves." },
+        { typ: "text", text: "Piercings have existed for thousands of years and in almost all cultures, as an initiation rite (a ritual of acceptance into a group) or as adornment. With them, people wanted to show that they belonged to a group and at the same time stand out from it." },
+        { typ: "text", text: "Whether with tattoos, piercings, scarifications (decorative scars), hairstyles or clothing: every person has their own way of expressing themselves." },
         { typ: "merke", text: "Good to know: even the famous gold mask of the Egyptian pharaoh Tutankhamun shows pierced ears." }
       ],
       fragen: [

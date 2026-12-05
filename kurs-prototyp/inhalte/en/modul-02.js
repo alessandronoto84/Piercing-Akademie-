@@ -81,7 +81,7 @@ KURS.module.push({
         ["Which health information does the form ask for?", ["Illnesses, allergies and medication", "Only allergies", "Blood group and vaccination status", "Weight and blood pressure"], "Plus eating, drinking, alcohol and drugs.", "S. 114"],
         ["According to the form, for how long beforehand must no alcohol and no drugs have been taken?", ["At least 2 days", "At least 12 hours", "At least 24 hours", "At least 1 week"], "No alcohol and no drugs for two days before the appointment, as in module 1. With their signature, the client confirms this.", "S. 114"],
         ["Which section is filled in by the studio?", ["The treatment details: type, body area, date, risk information", "The information on illnesses, allergies and medication", "The client’s personal details with ID number", "The section on voluntary photo consent"], "“To be filled in by us!”", "S. 114"],
-        ["What can lead to the piercing being refused?", ["Health restrictions, chronic illnesses, heavy use of medication", "The wish for a cartilage piercing instead of an earlobe", "A known nickel allergy with titanium jewelry", "An earlier, well-healed piercing in the same spot"], "Such information can put healing at risk. Then you decide whether to pierce and, if in doubt, refuse.", "S. 114"]
+        ["What can lead to the piercing being refused?", ["Health restrictions, chronic illnesses, heavy use of medication", "The wish for a cartilage piercing instead of an earlobe", "The wish for a particular ball color", "An earlier, well-healed piercing in the same spot"], "Such information can put healing at risk. Then you decide whether to pierce and, if in doubt, refuse.", "S. 114"]
       ]
     },
     {

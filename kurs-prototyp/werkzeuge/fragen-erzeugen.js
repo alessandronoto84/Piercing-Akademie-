@@ -31,6 +31,8 @@ const T = {
     farbe: f => `Eine Kanüle hat einen ${{ Grün: "grünen", Grau: "grauen", Orange: "orangefarbenen" }[f]} Ansatz. Welche Stärke hat sie?`,
     mm: s => s, farbeErkl: "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben.",
     werkzeug: { "Schere": "Wozu brauchst du beim Piercen die Schere?", "Kugelgreifer": "Wozu dient der Kugelgreifer?", "Messschieber": "Wozu dient der Messschieber?", "Ringöffnungs- und Ringschließzange": "Wozu dient die Ringöffnungs- und Ringschließzange?", "Taschenlampe (grünes Licht)": "Wozu dient die Taschenlampe mit grünem Licht?", "Mini-Seitenschneider": "Wozu dient der Mini-Seitenschneider?" },
+    // Kurzantworten statt ganzer Tabellenzeilen (Laien-Test 3, Punkt 22)
+    werkzeugKurz: { "Schere": "Schneidet nach dem Stich den Ansatz der Kanüle ab", "Kugelgreifer": "Hält Kugeln beim Aufschrauben", "Messschieber": "Misst Schmuck und die Position des Piercings", "Ringöffnungs- und Ringschließzange": "Öffnet Ringe leicht; schließt zu weit geöffnete wieder", "Taschenlampe (grünes Licht)": "Durchleuchtet das Ohr, um Blutgefäße zu erkennen", "Mini-Seitenschneider": "Trennt Schmuck auf, wenn die Kugel festsitzt" },
     werkzeugErkl: w => `Werkzeugtabelle: ${w}.`,
     ablauf: (nr, t) => `Ablauf, Schritt ${nr}: „${t}“. Was kommt als Nächstes?`, ablaufErkl: (nr, t) => `Schritt ${nr}: ${t}.`,
     abheil: p => `Welche Abheilzeit gilt für ${{ Knorpelpiercings: "Knorpelpiercings", Lobe: "ein Lobe", Bauchnabel: "ein Bauchnabelpiercing", Labret: "ein Labret", Lippenbändchen: "ein Lippenbändchen-Piercing", Zunge: "ein Zungenpiercing", Brustwarze: "ein Brustwarzenpiercing", Augenbraue: "ein Augenbrauenpiercing", Intim: "Intimpiercings" }[p] || p}?`,
@@ -48,6 +50,7 @@ const T = {
     farbe: f => `A cannula has a ${{ Grün: "green", Grau: "gray", Orange: "orange" }[f]} hub. What gauge is it?`,
     mm: s => s.replace(",", "."), farbeErkl: "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data; rounded in the book.",
     werkzeug: { "Schere": "What do you need the scissors for when piercing?", "Kugelgreifer": "What is the ball grabber for?", "Messschieber": "What is the caliper for?", "Ringöffnungs- und Ringschließzange": "What are the ring opening and ring closing pliers for?", "Taschenlampe (grünes Licht)": "What is the flashlight with green light for?", "Mini-Seitenschneider": "What is the mini side cutter for?" },
+    werkzeugKurz: { "Schere": "Cuts off the cannula hub after piercing", "Kugelgreifer": "Holds balls while you screw them on", "Messschieber": "Measures jewelry and the position of the piercing", "Ringöffnungs- und Ringschließzange": "Opens rings slightly; closes rings opened too far", "Taschenlampe (grünes Licht)": "Shines through the ear to show blood vessels", "Mini-Seitenschneider": "Cuts through jewelry when the ball is stuck" },
     werkzeugErkl: w => `Tool table: ${w}.`,
     ablauf: (nr, t) => `Procedure, step ${nr}: “${t}”. What comes next?`, ablaufErkl: (nr, t) => `Step ${nr}: ${t}.`,
     abheil: p => `What healing time does the course book give for ${{ Knorpelpiercings: "cartilage piercings", Lobe: "a lobe piercing", Bauchnabel: "a navel piercing", Labret: "a labret", Lippenbändchen: "a lip frenulum piercing", Zunge: "a tongue piercing", Brustwarze: "a nipple piercing", Augenbraue: "an eyebrow piercing", Intim: "intimate piercings" }[p] || p}?`,
@@ -65,6 +68,7 @@ const T = {
     farbe: f => `Una cánula tiene el conector de color ${{ Grün: "verde", Grau: "gris", Orange: "naranja" }[f]}. ¿Qué calibre tiene?`,
     mm: s => s, farbeErkl: "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante; redondeados en el libro.",
     werkzeug: { "Schere": "¿Para qué necesitas las tijeras al perforar?", "Kugelgreifer": "¿Para qué sirve la pinza para bolas?", "Messschieber": "¿Para qué sirve el calibre?", "Ringöffnungs- und Ringschließzange": "¿Para qué sirven las pinzas para abrir y cerrar aros?", "Taschenlampe (grünes Licht)": "¿Para qué sirve la linterna de luz verde?", "Mini-Seitenschneider": "¿Para qué sirve el alicate de corte mini?" },
+    werkzeugKurz: { "Schere": "Cortan el cono de la cánula tras perforar", "Kugelgreifer": "Sujeta las bolas al enroscarlas", "Messschieber": "Mide las joyas y la posición del piercing", "Ringöffnungs- und Ringschließzange": "Abren un poco los aros; cierran los abiertos de más", "Taschenlampe (grünes Licht)": "Ilumina la oreja para ver los vasos sanguíneos", "Mini-Seitenschneider": "Corta la joya cuando la bola está atascada" },
     werkzeugErkl: w => `Tabla de herramientas: ${w}.`,
     ablauf: (nr, t) => `Procedimiento, paso ${nr}: «${t}». ¿Qué viene después?`, ablaufErkl: (nr, t) => `Paso ${nr}: ${t}.`,
     abheil: p => `¿Qué tiempo de cicatrización indica el libro del curso para ${{ Knorpelpiercings: "los piercings de cartílago", Lobe: "un piercing de lóbulo", Bauchnabel: "un piercing de ombligo", Labret: "un labret", Lippenbändchen: "un piercing de frenillo labial", Zunge: "un piercing de lengua", Brustwarze: "un piercing de pezón", Augenbraue: "un piercing de ceja", Intim: "los piercings íntimos" }[p] || p}?`,
@@ -133,7 +137,7 @@ function erzeuge(L, UE) {
       tb.zeilen.forEach(([g, mm, farbe]) => neu(7, li, t.farbe(farbe), `${g}, ${t.mm(mm)}`, alle.filter(x => !x.startsWith(g + ",")), t.farbeErkl, "S. 64"));
     }
     if (tb.kopf[0] === "Werkzeug") {
-      const zeilen = tb.zeilen.map((z, i) => [z[0], tu.zeilen[i][0], tu.zeilen[i][1]]).filter(z => t.werkzeug[z[0]]);
+      const zeilen = tb.zeilen.map((z, i) => [z[0], tu.zeilen[i][0], t.werkzeugKurz[z[0]] || tu.zeilen[i][1]]).filter(z => t.werkzeug[z[0]]);
       for (const [w, wUe, wofuer] of zeilen) neu(7, li, t.werkzeug[w], wofuer, falsche(wofuer, zeilen.map(z => z[2]), (a, b) => a !== b), t.werkzeugErkl(wUe), "S. 66–73");
     }
   });

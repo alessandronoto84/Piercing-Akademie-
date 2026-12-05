@@ -258,8 +258,8 @@ en: {
 "Grün": "Green",
 "niedrige Spannung, dünne Oxidschicht": "low voltage, thin oxide layer",
 "hohe Spannung": "high voltage",
-"Farben von anodisiertem Titan mit ungefähren Spannungen: Bronze etwa 15 Volt, Violett 20, Dunkelblau 25, Blau 30, Hellblau 40, Gold 55, Rosa 75, Türkis 85 und Grün 95 Volt.": "Colors of anodized titanium with approximate voltages: bronze about 15 volts, purple 20, dark blue 25, blue 30, light blue 40, gold 55, pink 75, turquoise 85 and green 95 volts.",
-"Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen. Die Spannungen sind Richtwerte und hängen vom Verfahren ab.": "Anodizing colors titanium without dye: the higher the voltage, the thicker the oxide layer, and the light is refracted differently. The voltages are guide values and depend on the process.",
+"Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.": "Colors of anodized titanium, from low to high voltage: bronze, purple, dark blue, blue, light blue, gold, pink, turquoise and green.",
+"Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.": "Anodizing colors titanium without dye: the higher the voltage, the thicker the oxide layer, and the light is refracted differently.",
 // studio3d
 "Arbeitsfläche mit Folie und Instrumentenschale": "Work surface with film and instrument tray",
 "Nadelabwurf in Griffweite": "Sharps container within reach",
@@ -527,8 +527,8 @@ es: {
 "Grün": "Verde",
 "niedrige Spannung, dünne Oxidschicht": "baja tensión, capa de óxido fina",
 "hohe Spannung": "alta tensión",
-"Farben von anodisiertem Titan mit ungefähren Spannungen: Bronze etwa 15 Volt, Violett 20, Dunkelblau 25, Blau 30, Hellblau 40, Gold 55, Rosa 75, Türkis 85 und Grün 95 Volt.": "Colores del titanio anodizado con tensiones aproximadas: bronce unos 15 voltios, violeta 20, azul oscuro 25, azul 30, celeste 40, dorado 55, rosa 75, turquesa 85 y verde 95 voltios.",
-"Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen. Die Spannungen sind Richtwerte und hängen vom Verfahren ab.": "El anodizado colorea el titanio sin tintes: cuanto mayor es la tensión, más gruesa es la capa de óxido y la luz se refracta de otra forma. Las tensiones son valores orientativos y dependen del procedimiento.",
+"Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.": "Colores del titanio anodizado, de tensión baja a alta: bronce, violeta, azul oscuro, azul, celeste, dorado, rosa, turquesa y verde.",
+"Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.": "El anodizado colorea el titanio sin tintes: cuanto mayor es la tensión, más gruesa es la capa de óxido y la luz se refracta de otra forma.",
 // studio3d
 "Arbeitsfläche mit Folie und Instrumentenschale": "Superficie con film y bandeja de instrumental",
 "Nadelabwurf in Griffweite": "Contenedor de punzantes al alcance",

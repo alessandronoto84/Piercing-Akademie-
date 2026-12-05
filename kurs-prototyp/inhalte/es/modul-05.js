@@ -201,6 +201,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "El puesto de trabajo está claramente separado del resto del estudio, idealmente en una sala propia.",
+          "El tratamiento y el reprocesamiento se hacen en zonas separadas para que los instrumentos usados y el material estéril no se crucen (lado sucio y lado limpio).",
           "En la zona de trabajo solo están los muebles y objetos estrictamente necesarios para perforar.",
           "Durante la perforación solo están allí el piercer y el cliente: ni mascotas ni espectadores.",
           "La camilla y el mobiliario que puedan entrar en contacto con sangre o secreciones tienen una superficie lisa y lavable (eventualmente, fundas desechables para la camilla).",
@@ -360,7 +361,7 @@ KURS.module.push({
         ["¿Qué autoprotección llevas al reprocesar?", ["Como mínimo gafas de protección, guantes y mascarilla", "Solo guantes, porque no se derrama nada", "Guantes y un delantal", "Solo una mascarilla contra los vapores"], "También al limpiar.", "S. 42"],
         ["¿Qué tienes en cuenta respecto a la temperatura del baño de ultrasonidos?", ["No superar unos 45 °C, o se adhieren los restos de sangre", "A ser posible 80 °C, para que todo quede sin gérmenes", "Calentar a 134 °C como en el autoclave", "La temperatura no importa"], "El calor antes de la limpieza fija las proteínas. Tiempo y temperatura según las indicaciones del limpiador.", "Ergänzung"],
         ["¿Por qué se seca el instrumental después de la limpieza previa?", ["Para evitar manchas y óxido", "Porque el instrumental mojado no se puede esterilizar", "Para que actúe el desinfectante", "Para que la tira indicadora cambie de color"], "Después se embolsa.", "S. 43"],
-        ["¿Qué muestra la tira indicadora de la bolsa de esterilización?", ["El estado del envase", "La fecha de caducidad", "El número de lote", "El tipo de aparato"], "Por ejemplo, en el film de MELAG.", "S. 43"],
+        ["¿Qué muestra la tira indicadora de la bolsa de esterilización?", ["El estado del envase", "La fecha de caducidad", "El número de lote", "El tipo de aparato"], "La tira está en el lateral de la bolsa o del tubo de film.", "S. 43"],
         ["¿Se reprocesan las cánulas usadas?", ["No, van directamente al contenedor para objetos punzantes", "Sí, en el baño de ultrasonidos y el autoclave", "Sí, si solo se usaron poco tiempo", "Solo se reprocesa la vaina de plástico"], "Solo se reprocesa el instrumental reutilizable, como las pinzas.", "S. 27"]
       ]
     },

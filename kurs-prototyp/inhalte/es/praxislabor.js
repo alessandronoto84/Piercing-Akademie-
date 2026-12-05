@@ -422,7 +422,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Guantes desechables (nitrilo) y empapadores desechables",
+      "name": "Guantes desechables (nitrilo, para practicar con silicona) y empapadores desechables",
       "wofuer": "Preparar el puesto de trabajo y ponerse los guantes",
       "module": [
         5
@@ -539,7 +539,7 @@ window.KURS.labor.stich = {
       clipText: "Lobe en la oreja de silicona: marcar, pinza, perforar con 18G, retirar la aguja, quitar la pinza, cortar el cono de la cánula, empujar el labret, enroscar la bola.",
       material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Pinza", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Marcar los puntos de entrada y de salida en el lóbulo (paso 9) y comprobar la marca (paso 10).",
+        "Limpiar el lóbulo con la toallita con alcohol (paso 8); después, marcar los puntos de entrada y de salida (paso 9) y comprobar la marca (paso 10).",
         "Colocar la pinza; la marca queda en la ventana (paso 11).",
         "Perforar de forma limpia y controlada hacia el lado visible, es decir, desde delante, donde después irá la bola (paso 12).",
         "Retirar la aguja de acero y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación. Desechar la aguja de inmediato (pasos 13 y 13a).",
@@ -598,13 +598,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial en la oreja de silicona: marcar los dos puntos de modo que un barbell de 38 mm pase en línea recta y después perforar con 16G.",
-      material: ["Oreja de silicona", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell de 38 mm"],
+      material: ["Oreja de silicona", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell de 38 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Marcar los dos puntos en el borde superior de la oreja (ficha técnica Industrial): cerca de la cabeza y enfrente, en el borde exterior.",
         "Sostener el barbell de prueba sobre las marcas: debe unir ambos puntos en línea recta sin doblar la oreja.",
         "Perforar ambos puntos con la cánula 16G (a mano alzada, como en la ficha técnica). Desechar cada aguja de inmediato.",
         "Después de cada perforación, cortar con las tijeras el cono gris de la cánula, de modo que en el canal solo quede el tubito transparente.",
-        "Empujar el barbell a través de los dos tubitos; los va empujando por delante. Retirar cada tubito en cuanto salga. Después, enroscar las bolas."
+        "Empujar el barbell a través de los dos tubitos; los va empujando por delante. Retirar cada tubito en cuanto salga. Después, tomar las bolas con la pinza para bolas y enroscarlas, sujetando la barra con la pinza de sujeción."
       ],
       kontrolle: [
         "El barbell queda recto y no comprime el pabellón auricular.",
@@ -701,14 +701,14 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-zunge",
       clipText: "Lengua en el modelo de silicona: marcar un punto en el centro, Snaptile o pinza de gasa, perforar con 16G desde abajo junto al frenillo, retirar la aguja, quitar la pinza, empujar desde abajo el barbell (al menos 19 mm, nosotros usamos 20 mm), enroscar la bola de arriba.",
-      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Lengua de silicona", "Guantes", "Papel", "Cánula 16G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Barbell de al menos 19 mm, nosotros usamos 20 mm", "Pinza para bolas"],
+      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Lengua de silicona", "Guantes", "Papel", "Cánula 16G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Barbell de al menos 19 mm, nosotros usamos 20 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Con un cliente, primero se enjuaga con Chlorhexamed; en el modelo solo secas la lengua con el papel. Después dibujar un punto en el centro de la lengua (ficha técnica Lengua, módulo 8) y comprobar la marca (pasos 9 y 10).",
         "Colocar el Snaptile o la pinza de gasa sobre el punto, centrado arriba y abajo (paso 11).",
         "Perforar con la cánula 16G desde abajo, de forma limpia y controlada, un poco inclinado hacia arriba: la entrada está justo al lado del frenillo y la punta sale arriba justo en el punto (paso 12).",
         "Retirar la aguja de acero hacia abajo y después quitar la pinza; el tubito se queda en el canal de la perforación. La aguja, de inmediato al contenedor (pasos 13 y 13a).",
         "Por debajo, cortar el cono gris con las tijeras. Introducir el barbell (al menos 19 mm, nosotros usamos 20 mm; la bola de abajo ya está puesta) solo 2–3 mm en el tubito desde abajo (pasos 14 y 15).",
-        "Empujar el barbell desde abajo, no tirar; saca el tubito por arriba. Retirar el tubito y enroscar la bola de arriba (pasos 16 a 19).",
+        "Empujar el barbell desde abajo, no tirar; saca el tubito por arriba. Retirar el tubito, sujetar el barbell con la pinza de sujeción y enroscar la bola de arriba (pasos 16 a 19).",
         "Repetir hasta que te sientas seguro."
       ],
       kontrolle: [

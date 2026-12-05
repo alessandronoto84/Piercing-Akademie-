@@ -81,7 +81,7 @@ KURS.module.push({
         ["¿Qué datos de salud pide el formulario?", ["Enfermedades, alergias y medicamentos", "Solo alergias", "Grupo sanguíneo y estado de vacunación", "Peso y tensión arterial"], "Además, comida, bebida, alcohol y drogas.", "S. 114"],
         ["Según el formulario, ¿cuánto tiempo antes no se deben haber tomado alcohol ni drogas?", ["Al menos 2 días", "Al menos 12 horas", "Al menos 24 horas", "Al menos 1 semana"], "Dos días antes de la cita, nada de alcohol ni drogas, como en el módulo 1. Con su firma, el cliente lo confirma.", "S. 114"],
         ["¿Qué parte rellena el estudio?", ["Los datos del tratamiento: tipo, zona, fecha, información de riesgos", "Los datos sobre enfermedades, alergias y medicamentos", "Los datos personales del cliente con número de documento", "La sección del consentimiento voluntario para fotos"], "«¡Lo rellenamos nosotros!»", "S. 114"],
-        ["¿Qué puede llevar a rechazar el piercing?", ["Limitaciones de salud, enfermedades crónicas, mucha medicación", "El deseo de un piercing de cartílago en lugar de un lóbulo", "Una alergia conocida al níquel con joyas de titanio", "Un piercing anterior, bien cicatrizado, en la misma zona"], "Estos datos pueden poner en riesgo la cicatrización. Entonces decides tú si perforas y, en caso de duda, lo rechazas.", "S. 114"]
+        ["¿Qué puede llevar a rechazar el piercing?", ["Limitaciones de salud, enfermedades crónicas, mucha medicación", "El deseo de un piercing de cartílago en lugar de un lóbulo", "El deseo de un color de bola concreto", "Un piercing anterior, bien cicatrizado, en la misma zona"], "Estos datos pueden poner en riesgo la cicatrización. Entonces decides tú si perforas y, en caso de duda, lo rechazas.", "S. 114"]
       ]
     },
     {

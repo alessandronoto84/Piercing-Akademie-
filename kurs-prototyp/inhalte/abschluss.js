@@ -14,28 +14,28 @@ KURS.abschluss = {
   starterpaket: [
     { gruppe: "Werkzeuge und Hilfsmittel", punkte: [
       ["Kanülen 18G", "50"], ["Kanülen 16G", "50"], ["Snaptiles", "30"], ["Nadelauffangrohr", "1"], ["Klemmzangen", "2"], ["Schere", "1"],
-      ["Einmalhandschuhe", "100"], ["Chirurgenstifte (Einmal-Hautmarker)", "5"], ["Einführhilfen", "1,2 mm und 1,6 mm"], ["Kugelgreifer", "2, 3, 4 und 5 mm"],
+      ["Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)", "100"], ["Chirurgenstifte (Einmal-Hautmarker)", "5"], ["Einführhilfen", "1,2 mm und 1,6 mm"], ["Kugelgreifer", "2, 3, 4 und 5 mm"],
       ["Messschieber", "1"], ["Ringöffnungszange und Ringschließzange", "je 1"], ["Alkoholtupfer", "1 Packung"], ["Einmalunterlagen", "1 Packung"],
-      ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächen- und Instrumentendesinfektion", "1"], ["Kochsalzlösung", "20"],
-      ["Nadelabwurfbehälter", "1"], ["Sterile Pflaster 5 × 7 cm", ""], ["Haargummis und Haarklammern", ""], ["Einmal-Instrumententrays", "50"], ["Handspiegel", ""]
+      ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächendesinfektion", "1"], ["Instrumentendesinfektion", "1"], ["Kochsalzlösung", "20"],
+      ["Nadelabwurfbehälter", "1"], ["Sterile Pflaster 5 × 7 cm", ""], ["Haargummis und Haarklammern", ""], ["Einmal-Instrumententrays (Instrumentenschale)", "50"], ["Handspiegel", ""], ["Taschenlampe, idealerweise mit Grünlicht (Adern sieht man besser)", "1"]
     ] },
     { gruppe: "Ersteinsätze, steril (Titan oder PTFE)", punkte: [
       ["Labret 1,2 × 7 mm", "5"], ["Labret 1,2 × 8 mm", "10"], ["Labret 1,2 × 9 mm", "5"], ["Labret 1,2 × 10 mm", "5"], ["Labret 1,2 × 12 mm", "3"],
       ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell 1,6 × 20 mm", "4"], ["Barbell 1,6 × 38 mm", "4"],
       ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane PTFE 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzer 1,6 × 14 mm", "3"],
-      ["Hufeisen 1,2 × 6 mm", "4"], ["Hufeisen 1,2 × 8 mm", "4"], ["Hufeisen 1,2 × 9 mm", "4"]
+      ["Hufeisen 1,2 mm, Innendurchmesser 6 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 8 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 9 mm", "4"]
     ] },
     { gruppe: "Silikon-Übungsmodelle (Set)", punkte: [
       ["Silikon-Ohr", "1"], ["Silikon-Nase", "1"], ["Silikon-Mund", "1"], ["Silikon-Zunge", "1"], ["Silikon-Bauchnabel", "1"]
     ] },
     { gruppe: "Kugeln aus Titan", punkte: [
-      ["Silber 1,2 × 3 mm", "20"], ["Silber 1,6 × 4 mm", "10"], ["Silber 1,6 × 5 mm", "10"], ["Silber Glitzer 1,2 × 3 mm (2,5 mm)", ""], ["Gold Glitzer 1,2 × 3 mm (2,5 mm)", ""]
+      ["Silberfarben 1,2 × 3 mm", "20"], ["Silberfarben 1,6 × 4 mm", "10"], ["Silberfarben 1,6 × 5 mm", "10"], ["Silberfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm)", ""], ["Goldfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm)", ""]
     ] }
   ],
   // Empfohlene Shops der Akademie
   shopsTitel: "Hier kaufen wir ein",
   shops: [
-    { name: "Youlindo", url: "https://www.youlindo.de", wofuer: "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen gibt es bei Murostar, Instrumententrays und Kochsalzlösung kaufst du woanders." },
+    { name: "Youlindo", url: "https://www.youlindo.de", wofuer: "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung kaufst du woanders." },
     { name: "Murostar", url: "https://www.murostar.com", wofuer: "Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays" }
   ],
   zusatzTitel: "Außerdem brauchst du für dein Studio",
@@ -137,7 +137,7 @@ KURS.abschluss = {
   "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst.": "This is what you need to work as a piercer. First the Academy's starter kit with quantities, below it what you also need for your studio.",
   "Außerdem brauchst du für dein Studio": "You also need for your studio",
   "Hier kaufen wir ein": "Where we shop",
-  "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen gibt es bei Murostar, Instrumententrays und Kochsalzlösung kaufst du woanders.": "The Academy's partner shop, for almost everything. Exceptions: needles/cannulas come from Murostar; you buy instrument trays and saline solution elsewhere.",
+  "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung kaufst du woanders.": "The Academy's partner shop, for almost everything. Exceptions: needles/cannulas, jewellery and jewellery displays come from Murostar; you buy instrument trays and saline solution elsewhere.",
   "Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays": "Needles/cannulas, jewellery and jewellery displays",
   "Werkzeuge und Hilfsmittel": "Tools and supplies",
   "Kanülen 18G": "18G cannulas",
@@ -146,7 +146,7 @@ KURS.abschluss = {
   "Nadelauffangrohr": "Needle receiving tube",
   "Klemmzangen": "Clamping pliers",
   "Schere": "Scissors",
-  "Einmalhandschuhe": "Disposable gloves",
+  "Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)": "Sterile disposable gloves (packed in pairs, in your size)",
   "Chirurgenstifte (Einmal-Hautmarker)": "Surgical pens (disposable skin markers)",
   "Einführhilfen": "Insertion tapers",
   "1,2 mm und 1,6 mm": "1.2 mm and 1.6 mm",
@@ -159,13 +159,15 @@ KURS.abschluss = {
   "Einmalunterlagen": "Disposable pads",
   "Liegenüberzüge": "Couch covers",
   "Kodan": "Kodan",
-  "Flächen- und Instrumentendesinfektion": "Surface and instrument disinfectant",
+  "Flächendesinfektion": "Surface disinfectant",
+  "Instrumentendesinfektion": "Instrument disinfectant",
   "Kochsalzlösung": "Saline solution",
   "Nadelabwurfbehälter": "Sharps container",
   "Sterile Pflaster 5 × 7 cm": "Sterile plasters 5 × 7 cm",
   "Haargummis und Haarklammern": "Hair ties and hair clips",
-  "Einmal-Instrumententrays": "Disposable instrument trays",
+  "Einmal-Instrumententrays (Instrumentenschale)": "Disposable instrument trays",
   "Handspiegel": "Hand mirror",
+  "Taschenlampe, idealerweise mit Grünlicht (Adern sieht man besser)": "Flashlight, ideally with green light (blood vessels are easier to see)",
   "Ersteinsätze, steril (Titan oder PTFE)": "Starter jewellery, sterile (titanium or PTFE)",
   "Silikon-Übungsmodelle (Set)": "Silicone practice models (set)",
   "Silikon-Ohr": "Silicone ear",
@@ -193,14 +195,14 @@ KURS.abschluss = {
   "Banane 1,2 × 12 mm": "Curved barbell 1.2 × 12 mm",
   "Banane PTFE 1,6 × 14 mm": "PTFE curved barbell 1.6 × 14 mm",
   "Bauchnabel-Banane mit Glitzer 1,6 × 14 mm": "Navel curved barbell with glitter 1.6 × 14 mm",
-  "Hufeisen 1,2 × 6 mm": "Horseshoe 1.2 × 6 mm",
-  "Hufeisen 1,2 × 8 mm": "Horseshoe 1.2 × 8 mm",
-  "Hufeisen 1,2 × 9 mm": "Horseshoe 1.2 × 9 mm",
-  "Silber 1,2 × 3 mm": "Silver 1.2 × 3 mm",
-  "Silber 1,6 × 4 mm": "Silver 1.6 × 4 mm",
-  "Silber 1,6 × 5 mm": "Silver 1.6 × 5 mm",
-  "Silber Glitzer 1,2 × 3 mm (2,5 mm)": "Silver glitter 1.2 × 3 mm (2.5 mm)",
-  "Gold Glitzer 1,2 × 3 mm (2,5 mm)": "Gold glitter 1.2 × 3 mm (2.5 mm)"
+  "Hufeisen 1,2 mm, Innendurchmesser 6 mm": "Horseshoe 1.2 mm, inner diameter 6 mm",
+  "Hufeisen 1,2 mm, Innendurchmesser 8 mm": "Horseshoe 1.2 mm, inner diameter 8 mm",
+  "Hufeisen 1,2 mm, Innendurchmesser 9 mm": "Horseshoe 1.2 mm, inner diameter 9 mm",
+  "Silberfarben 1,2 × 3 mm": "Silver-coloured 1.2 × 3 mm",
+  "Silberfarben 1,6 × 4 mm": "Silver-coloured 1.6 × 4 mm",
+  "Silberfarben 1,6 × 5 mm": "Silver-coloured 1.6 × 5 mm",
+  "Silberfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm)": "Silver-coloured, glitter 1.2 × 3 mm (ball diameter 2.5 mm)",
+  "Goldfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm)": "Gold-coloured, glitter 1.2 × 3 mm (ball diameter 2.5 mm)"
  },
  "es": {
   "Paket Basis": "Paquete Básico",
@@ -265,7 +267,7 @@ KURS.abschluss = {
   "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst.": "Esto es lo que necesitas para trabajar como piercer. Primero el paquete inicial de la Academia con cantidades y, debajo, lo que necesitas además para tu estudio.",
   "Außerdem brauchst du für dein Studio": "Además necesitas para tu estudio",
   "Hier kaufen wir ein": "Dónde compramos",
-  "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen gibt es bei Murostar, Instrumententrays und Kochsalzlösung kaufst du woanders.": "Tienda colaboradora de la Academia, para casi todo. Excepciones: las agujas o cánulas, en Murostar; las bandejas de instrumental y la solución salina las compras en otro sitio.",
+  "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung kaufst du woanders.": "Tienda colaboradora de la Academia, para casi todo. Excepciones: las agujas o cánulas, las joyas y los expositores de joyas, en Murostar; las bandejas de instrumental y la solución salina las compras en otro sitio.",
   "Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays": "Agujas o cánulas, joyas y expositores de joyas",
   "Werkzeuge und Hilfsmittel": "Herramientas y material",
   "Kanülen 18G": "Cánulas 18G",
@@ -274,7 +276,7 @@ KURS.abschluss = {
   "Nadelauffangrohr": "Tubo receptor de aguja",
   "Klemmzangen": "Pinzas de sujeción",
   "Schere": "Tijeras",
-  "Einmalhandschuhe": "Guantes desechables",
+  "Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)": "Guantes desechables estériles (envasados por pares, de tu talla)",
   "Chirurgenstifte (Einmal-Hautmarker)": "Rotuladores quirúrgicos (marcadores cutáneos desechables)",
   "Einführhilfen": "Cónicos de inserción",
   "1,2 mm und 1,6 mm": "1,2 mm y 1,6 mm",
@@ -287,13 +289,15 @@ KURS.abschluss = {
   "Einmalunterlagen": "Empapadores desechables",
   "Liegenüberzüge": "Fundas para la camilla",
   "Kodan": "Kodan",
-  "Flächen- und Instrumentendesinfektion": "Desinfectante de superficies e instrumentos",
+  "Flächendesinfektion": "Desinfectante de superficies",
+  "Instrumentendesinfektion": "Desinfectante de instrumental",
   "Kochsalzlösung": "Solución salina",
   "Nadelabwurfbehälter": "Contenedor para objetos punzantes",
   "Sterile Pflaster 5 × 7 cm": "Apósitos estériles 5 × 7 cm",
   "Haargummis und Haarklammern": "Gomas y pinzas para el pelo",
-  "Einmal-Instrumententrays": "Bandejas de instrumentos desechables",
+  "Einmal-Instrumententrays (Instrumentenschale)": "Bandejas de instrumental desechables",
   "Handspiegel": "Espejo de mano",
+  "Taschenlampe, idealerweise mit Grünlicht (Adern sieht man besser)": "Linterna, idealmente de luz verde (los vasos sanguíneos se ven mejor)",
   "Ersteinsätze, steril (Titan oder PTFE)": "Joyas iniciales, estériles (titanio o PTFE)",
   "Silikon-Übungsmodelle (Set)": "Modelos de práctica de silicona (set)",
   "Silikon-Ohr": "Oreja de silicona",
@@ -321,14 +325,14 @@ KURS.abschluss = {
   "Banane 1,2 × 12 mm": "Banana 1,2 × 12 mm",
   "Banane PTFE 1,6 × 14 mm": "Banana de PTFE 1,6 × 14 mm",
   "Bauchnabel-Banane mit Glitzer 1,6 × 14 mm": "Banana de ombligo con brillo 1,6 × 14 mm",
-  "Hufeisen 1,2 × 6 mm": "Herradura 1,2 × 6 mm",
-  "Hufeisen 1,2 × 8 mm": "Herradura 1,2 × 8 mm",
-  "Hufeisen 1,2 × 9 mm": "Herradura 1,2 × 9 mm",
-  "Silber 1,2 × 3 mm": "Plata 1,2 × 3 mm",
-  "Silber 1,6 × 4 mm": "Plata 1,6 × 4 mm",
-  "Silber 1,6 × 5 mm": "Plata 1,6 × 5 mm",
-  "Silber Glitzer 1,2 × 3 mm (2,5 mm)": "Plata con brillo 1,2 × 3 mm (2,5 mm)",
-  "Gold Glitzer 1,2 × 3 mm (2,5 mm)": "Oro con brillo 1,2 × 3 mm (2,5 mm)"
+  "Hufeisen 1,2 mm, Innendurchmesser 6 mm": "Herradura 1,2 mm, diámetro interior 6 mm",
+  "Hufeisen 1,2 mm, Innendurchmesser 8 mm": "Herradura 1,2 mm, diámetro interior 8 mm",
+  "Hufeisen 1,2 mm, Innendurchmesser 9 mm": "Herradura 1,2 mm, diámetro interior 9 mm",
+  "Silberfarben 1,2 × 3 mm": "Color plata 1,2 × 3 mm",
+  "Silberfarben 1,6 × 4 mm": "Color plata 1,6 × 4 mm",
+  "Silberfarben 1,6 × 5 mm": "Color plata 1,6 × 5 mm",
+  "Silberfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm)": "Color plata, con brillo 1,2 × 3 mm (diámetro de la bola 2,5 mm)",
+  "Goldfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm)": "Color oro, con brillo 1,2 × 3 mm (diámetro de la bola 2,5 mm)"
  }
 }
 };

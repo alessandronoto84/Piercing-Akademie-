@@ -45,7 +45,7 @@ KURS.module.push({
       titel: "Acero quirúrgico",
       seite: "S. 55",
       inhalt: [
-        { typ: "text", text: "Para joyería, los piercers usan sobre todo acero quirúrgico 316L y, con menos frecuencia, 316 LVM o acero para implantes. Estos aceros pueden cumplir los límites de níquel de la UE y entonces son aptos como segunda joya (tras la cicatrización completa)." },
+        { typ: "text", text: "Para joyería, los piercers usan sobre todo acero quirúrgico 316L y, con menos frecuencia, acero para implantes 316 LVM. Estos aceros pueden cumplir los límites de níquel de la UE y entonces son aptos como segunda joya (tras la cicatrización completa)." },
         { typ: "achtung", text: "El acero quirúrgico 316L contiene entre un 10 y un 14 por ciento de níquel y no es apto como joya inicial. Como segunda joya, por lo general no presenta problemas." }
       ],
       fragen: [
@@ -92,6 +92,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "El PTFE es un plástico que muchos conocen por su nombre comercial Teflon." },
         { typ: "liste", titel: "Características especiales", punkte: ["químicamente muy resistente", "muy liso, con muy poca fricción", "prácticamente nada se adhiere al PTFE, lo que lo convierte en la joya inicial ideal", "según la experiencia, los piercings con PTFE como joya inicial suelen cicatrizar más rápido que con titanio; no está demostrado por estudios", "gracias a su alta resistencia térmica, se puede esterilizar en autoclave sin problemas"] },
+        { typ: "merke", text: "Para las joyas iniciales, la Academia usa siempre titanio o PTFE." },
         { typ: "achtung", text: "Excepción: no uses PTFE en el piercing de lengua (pág. 90)." }
       ],
       fragen: [
@@ -109,7 +110,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Material", "Clasificación en este curso"], zeilen: [
           ["Titanio G23 de calidad para implantes", "Estándar para la joya inicial"],
           ["Titanio puro (sin alear) de calidad para implantes", "apto para implantes y libre de níquel; en la Academia no se usa como joya inicial"],
-          ["Acero para implantes 316LVM", "contiene níquel; en la Academia no se usa como joya inicial"],
+          ["Acero para implantes 316 LVM", "contiene níquel; en la Academia no se usa como joya inicial"],
           ["Oro: macizo, mínimo 14 quilates, sin níquel ni cadmio", "admitido por asociaciones profesionales; en la Academia no se usa como joya inicial"],
           ["PTFE de calidad médica", "joya inicial, no en la lengua"]
         ] },
@@ -155,7 +156,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Joya", "Cómo se cierra"], zeilen: [
           ["Aro segmento", "Dos piezas: un segmento con pernos se inserta con una pinza en los huecos del aro; así se forma un aro continuo."],
           ["Aro clicker", "Dos piezas unidas de forma fija con una bisagra; se abre y se cierra sin herramientas con un «clic»."],
-          ["BCR (aro de bola cautiva)", "También llamado ball closure ring o captive ring. La bola tiene dos pequeñas hendiduras y encaja en la abertura del aro. Para colocarlo, el aro se abre con cuidado con una pinza para abrir aros. Después la bola queda sujeta por la tensión del aro; para esto no necesitas la pinza para cerrar aros. Solo la necesitas para enderezar un aro que se abrió demasiado y se deformó."],
+          ["BCR (aro de bola cautiva)", "También llamado ball closure ring o captive ring. La bola tiene dos pequeñas hendiduras y encaja en la abertura del aro. Para colocarlo, el aro se abre con cuidado y solo un poco con una pinza para abrir aros. Después la bola queda sujeta por la tensión del aro; para esto no necesitas la pinza para cerrar aros. Solo la necesitas para enderezar un aro que se abrió demasiado y se deformó."],
           ["Herradura (circular barbell)", "Aro abierto con rosca en ambos extremos para bolas, puntas y otros cierres."]
         ] },
         { typ: "grafik", id: "ringe" },
@@ -165,7 +166,7 @@ KURS.module.push({
         ["¿Cómo se cierra un aro segmento?", ["El segmento se inserta con una pinza en los huecos", "Con una bisagra y un clic", "Una bola encaja en la abertura", "Con bolas roscadas en ambos extremos"], "Consta de dos piezas.", "S. 62"],
         ["¿Cómo se abre y se cierra un aro clicker?", ["Con bisagra y «clic», sin herramientas", "Con la pinza para abrir aros", "Desenroscando una bola", "Insertando un segmento"], "Dos piezas unidas de forma fija.", "S. 62"],
         ["¿Cómo se llama el aro cuya bola encaja en la abertura?", ["BCR (aro de bola cautiva)", "Clicker", "Aro segmento", "Threaded ring"], "También ball closure ring.", "S. 63"],
-        ["¿Con qué se abre un BCR para colocar la bola?", ["Con una pinza para abrir aros", "Con la pinza para bolas", "Con la pinza de sujeción", "Con el alicate de corte"], "Abrirlo con cuidado.", "S. 63"],
+        ["¿Con qué se abre un BCR para colocar la bola?", ["Con una pinza para abrir aros", "Con la pinza para bolas", "Con la pinza de sujeción", "Con el alicate de corte"], "Abrirlo con cuidado y solo un poco.", "S. 63"],
         ["¿Cómo se llama también el threaded ring?", ["Herradura", "Banana", "Clicker", "Captive ring"], "Aro abierto con rosca en ambos extremos.", "S. 63"]
       ]
     },

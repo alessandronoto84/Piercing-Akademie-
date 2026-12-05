@@ -659,16 +659,16 @@ window.KURS = window.KURS || { module: [] };
 
   // ---------- Anodisierfarben von Titan ----------
   (function () {
-    var farben = [["Bronze", "≈ 15 V", "#9c6b30"], ["Violett", "≈ 20 V", "#6a3fa0"], ["Dunkelblau", "≈ 25 V", "#24418f"], ["Blau", "≈ 30 V", "#2f6fd0"], ["Hellblau", "≈ 40 V", "#7fb8e8"], ["Gold", "≈ 55 V", "#d9b44a"], ["Rosa", "≈ 75 V", "#d76a9a"], ["Türkis", "≈ 85 V", "#3cb7ae"], ["Grün", "≈ 95 V", "#5daa5a"]];
+    var farben = [["Bronze", "#9c6b30"], ["Violett", "#6a3fa0"], ["Dunkelblau", "#24418f"], ["Blau", "#2f6fd0"], ["Hellblau", "#7fb8e8"], ["Gold", "#d9b44a"], ["Rosa", "#d76a9a"], ["Türkis", "#3cb7ae"], ["Grün", "#5daa5a"]];
     var defs = "", svg = "";
     farben.forEach(function (f, i) {
-      defs += '<radialGradient id="an' + i + '" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="' + f[2] + '" stop-opacity=".85"/><stop offset="1" stop-color="' + f[2] + '"/></radialGradient>';
+      defs += '<radialGradient id="an' + i + '" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="' + f[1] + '" stop-opacity=".85"/><stop offset="1" stop-color="' + f[1] + '"/></radialGradient>';
       var x = 40 + i * 70;
-      svg += e(x, 92, 24, 5, "schatten") + '<circle cx="' + x + '" cy="62" r="22" fill="url(#an' + i + ')"/>' + t(x, 120, f[0], "tb", "middle") + t(x, 136, f[1], "tm", "middle");
+      svg += e(x, 92, 24, 5, "schatten") + '<circle cx="' + x + '" cy="62" r="22" fill="url(#an' + i + ')"/>' + t(x, 126, f[0], "tb", "middle");
     });
     G.anodisieren = { w: 640, h: 170,
-      alt: "Farben von anodisiertem Titan mit ungefähren Spannungen: Bronze etwa 15 Volt, Violett 20, Dunkelblau 25, Blau 30, Hellblau 40, Gold 55, Rosa 75, Türkis 85 und Grün 95 Volt.",
-      text: "Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen. Die Spannungen sind Richtwerte und hängen vom Verfahren ab.",
+      alt: "Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.",
+      text: "Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.",
       svg: "<defs>" + defs + "</defs>" + svg + l(20, 156, 620, 156, "sd") + pfeil(560, 156, 620, 156, "s") + t(20, 166, "niedrige Spannung, dünne Oxidschicht", "tk") + t(620, 166, "hohe Spannung", "tk", "end") };
   })();
 

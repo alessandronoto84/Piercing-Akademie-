@@ -422,7 +422,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Disposable gloves (nitrile) and disposable underpads",
+      "name": "Disposable gloves (nitrile, for practice on silicone) and disposable underpads",
       "wofuer": "Setting up the workstation, putting on gloves",
       "module": [
         5
@@ -539,7 +539,7 @@ window.KURS.labor.stich = {
       clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out, clamp off, cut off the cannula hub, push the labret through, screw on the ball.",
       material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
-        "Mark the entry and exit points on the earlobe (step 9) and check the marking (step 10).",
+        "Wipe the earlobe with the alcohol swab (step 8), then mark the entry and exit points (step 9) and check the marking (step 10).",
         "Apply the clamp, with the marking in the window (step 11).",
         "Pierce cleanly and in a controlled way into the visible side, i.e. from the front, where the ball will later sit (step 12).",
         "Pull out the steel needle, then remove the clamp; the plastic sheath stays in the piercing channel. Dispose of the needle immediately (steps 13 and 13a).",
@@ -598,13 +598,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial on the silicone ear: mark both points so that a 38 mm barbell fits straight through, then pierce with 16G.",
-      material: ["Silicone ear", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 38 mm"],
+      material: ["Silicone ear", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 38 mm", "Ball grabber", "Holding pliers"],
       schritte: [
         "Mark both points on the upper rim of the ear (industrial data sheet): close to the head and opposite on the outer rim.",
         "Hold the barbell over the markings as a test: it must connect both points in a straight line without bending the ear.",
         "Pierce both spots with the 16G cannula (freehand, as in the data sheet). Dispose of each needle immediately.",
         "After each piercing, cut off the gray hub of the cannula with the scissors so that only the transparent tube stays in the channel.",
-        "Push the barbell through both tubes; it pushes them ahead of it. Pull off each tube as soon as it is out. Then screw on the balls."
+        "Push the barbell through both tubes; it pushes them ahead of it. Pull off each tube as soon as it is out. Then pick up the balls with the ball grabber and screw them on, holding the bar with the holding pliers."
       ],
       kontrolle: [
         "The barbell sits straight and does not squeeze the auricle together.",
@@ -701,14 +701,14 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-zunge",
       clipText: "Tongue on the silicone model: mark a dot in the middle, Snaptile or gauze clamp, pierce with 16G from below next to the frenulum, needle out, clamp off, push the barbell (at least 19 mm, we use 20 mm) through from below, screw on the ball on top.",
-      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone tongue", "Gloves", "Paper towel", "16G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Barbell, at least 19 mm, we use 20 mm", "Ball grabber"],
+      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone tongue", "Gloves", "Paper towel", "16G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Barbell, at least 19 mm, we use 20 mm", "Ball grabber", "Holding pliers"],
       schritte: [
         "With a client, they first rinse with Chlorhexamed; on the model you just pat the tongue dry with the paper towel. Then draw a dot in the middle of the tongue (tongue data sheet, module 8) and check the marking (steps 9 and 10).",
         "Apply the Snaptile or gauze clamp over the dot, centred on top and underneath (step 11).",
         "Pierce with the 16G cannula from below, cleanly and in a controlled way, angled slightly upwards: the entry point is just beside the frenulum, the tip comes out exactly on the dot on top (step 12).",
         "Pull the steel needle out downwards, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
         "Underneath, cut off the grey hub with the scissors. Insert the barbell (at least 19 mm, we use 20 mm; the lower ball is already on) only 2–3 mm into the tube from below (steps 14 and 15).",
-        "Push the barbell through from below, don’t pull; it pushes the tube out at the top. Remove the tube and screw on the ball at the top (steps 16 to 19).",
+        "Push the barbell through from below, don’t pull; it pushes the tube out at the top. Remove the tube, hold the barbell with the holding pliers and screw on the ball at the top (steps 16 to 19).",
         "Repeat until you feel confident."
       ],
       kontrolle: [

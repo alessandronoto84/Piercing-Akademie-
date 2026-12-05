@@ -59,7 +59,7 @@ KURS.module.push({
         ["Was gilt für Nagellack und lange Fingernägel?", ["Sie sind verboten", "Farbloser Nagellack ist erlaubt", "Lange Nägel sind unter Handschuhen erlaubt", "Gel-Nägel sind erlaubt"], "Voraussetzung Nr. 2.", "S. 18"],
         ["Warum sind Hautschutz und Hautpflege Pflicht?", ["Nur intakte Haut lässt sich sicher desinfizieren", "Weil Desinfektionsmittel sonst nicht verdunstet", "Damit die Handschuhe besser sitzen", "Weil sie die Desinfektion ersetzen"], "Voraussetzung Nr. 4.", "S. 18"],
         ["Warum verwendest du einen Trittmülleimer?", ["Damit Müll kontaktlos entsorgt wird", "Weil er sich luftdicht verschließt", "Weil er für Kanülen zugelassen ist", "Damit der Müll nicht riecht"], "Voraussetzung Nr. 6.", "S. 18"],
-        ["Fall: Du trägst deinen Ehering. Was tust du vor dem Piercen?", ["Ich lege ihn ab", "Ich desinfiziere ihn mit", "Ich ziehe den Handschuh darüber", "Ich drehe den Stein nach innen"], "Kein Schmuck an Händen und Unterarmen.", "S. 18"]
+        ["Fall: Du trägst deinen Ehering. Was tust du vor dem Piercen?", ["Ich lege ihn ab", "Ich desinfiziere ihn zusammen mit den Händen", "Ich ziehe den Handschuh darüber", "Ich drehe den Stein nach innen"], "Kein Schmuck an Händen und Unterarmen.", "S. 18"]
       ]
     },
     {
@@ -201,6 +201,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Der Arbeitsplatz ist deutlich vom übrigen Studio getrennt, am besten ein eigener Raum.",
+          "Behandlung und Aufbereitung trennst du räumlich, damit sich benutzte Instrumente und Sterilgut nicht kreuzen (unreine und reine Seite).",
           "Im Arbeitsbereich stehen nur die Möbel und Gegenstände, die für das Piercen unbedingt nötig sind.",
           "Während des Piercens halten sich nur Piercer und Kunde dort auf, keine Haustiere oder Zuschauer.",
           "Liege und Mobiliar, die mit Blut oder Sekreten in Kontakt kommen können, haben eine glatte, abwaschbare Oberfläche (eventuell Einweg-Liegenbezüge).",
@@ -360,7 +361,7 @@ KURS.module.push({
         ["Welchen Selbstschutz trägst du beim Aufbereiten?", ["Mindestens Schutzbrille, Handschuhe und Mundschutz", "Nur Handschuhe, weil du nichts verschüttest", "Handschuhe und eine Schürze", "Nur einen Mundschutz gegen Dämpfe"], "Auch beim Reinigen.", "S. 42"],
         ["Worauf achtest du bei der Temperatur im Ultraschallbad?", ["Nicht über etwa 45 °C, sonst brennen Blutreste ein", "Möglichst 80 °C, damit alles keimfrei wird", "Wie im Autoklav auf 134 °C heizen", "Die Temperatur spielt keine Rolle"], "Hitze vor der Reinigung fixiert Eiweiß. Zeit und Temperatur nach Angabe des Reinigungsmittels.", "Ergänzung"],
         ["Warum wird das Besteck nach der Vorreinigung getrocknet?", ["Um Flecken und Rost zu vermeiden", "Weil nasse Instrumente nicht sterilisiert werden können", "Damit das Desinfektionsmittel einwirkt", "Damit der Indikatorstreifen umschlägt"], "Danach wird verpackt.", "S. 43"],
-        ["Was zeigt der Indikationsstreifen am Sterilisationsbeutel?", ["Den Zustand der Verpackung", "Das Ablaufdatum", "Die Chargennummer", "Den Gerätetyp"], "Zum Beispiel bei MELAG-Folien.", "S. 43"],
+        ["Was zeigt der Indikationsstreifen am Sterilisationsbeutel?", ["Den Zustand der Verpackung", "Das Ablaufdatum", "Die Chargennummer", "Den Gerätetyp"], "Der Streifen sitzt seitlich am Beutel bzw. Folienschlauch.", "S. 43"],
         ["Werden benutzte Kanülen aufbereitet?", ["Nein, sie kommen sofort in den Abwurfbehälter", "Ja, im Ultraschallbad und Autoklav", "Ja, wenn sie nur kurz benutzt wurden", "Nur der Kunststoffüberzug wird aufbereitet"], "Aufbereitet werden nur wiederverwendbare Instrumente wie Klemmen.", "S. 27"]
       ]
     },

@@ -21,7 +21,6 @@ KURS.module.push({
         ] },
         { typ: "grafik", id: "haut" },
         { typ: "grafik", id: "haut3d" },
-        { typ: "foto", id: "frei-haut-3d", text: "Three-dimensional illustration of the skin layers: epidermis, dermis and hypodermis with hairs, glands and vessels (labeled in English)." },
         { typ: "merke", text: "The more layers and tissues the piercing channel crosses, the longer it takes to heal." }
       ],
       fragen: [

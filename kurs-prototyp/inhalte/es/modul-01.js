@@ -27,8 +27,8 @@ KURS.module.push({
       titel: "Un breve repaso a la historia",
       seite: "S. 3–4",
       inhalt: [
-        { typ: "text", text: "Los piercings existen desde hace miles de años y en casi todas las culturas, como rito de iniciación o como adorno. Con ellos, las personas querían mostrar su pertenencia a un grupo y, al mismo tiempo, destacar dentro de él." },
-        { typ: "text", text: "Ya sea con tatuajes, piercings, escarificaciones, peinados o ropa: cada persona tiene su propia forma de expresarse." },
+        { typ: "text", text: "Los piercings existen desde hace miles de años y en casi todas las culturas, como rito de iniciación (ritual de admisión en un grupo) o como adorno. Con ellos, las personas querían mostrar su pertenencia a un grupo y, al mismo tiempo, destacar dentro de él." },
+        { typ: "text", text: "Ya sea con tatuajes, piercings, escarificaciones (cicatrices decorativas), peinados o ropa: cada persona tiene su propia forma de expresarse." },
         { typ: "merke", text: "Bueno saberlo: ya la famosa máscara de oro del faraón egipcio Tutankamón muestra orificios en las orejas." }
       ],
       fragen: [

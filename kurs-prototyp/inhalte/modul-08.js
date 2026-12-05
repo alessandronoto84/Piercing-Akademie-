@@ -98,7 +98,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Nase (Nostril)", "Durch den Nasenflügel.", "Labret", "18G", "Gazeklemme, Snaptile", "", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "Durch das Bindegewebe unterhalb des Nasenscheidewandknorpels. Dehnbar für größeren Schmuck.", "Hufeisen", "18G, 16G", "Septum-Zange", "", "S. 88"),
+          db("Septum", "Durch das Bindegewebe unterhalb des Nasenscheidewandknorpels, den „Sweet Spot“, den du vor dem Stich ertastest. Dehnbar für größeren Schmuck.", "Hufeisen", "18G, 16G", "Septum-Zange", "", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -139,7 +139,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 87, 90",
         inhalt: [
           db("Lippenbändchen (Smiley)", "Durch das Frenulum, das die Oberlippe in der Mitte mit dem Zahnfleisch verbindet; nur beim Lächeln sichtbar.", "Hufeisen, BCR", "18G", "Septum-Zange, Freihand", "", "S. 87"),
-          db("Zunge", "Vertikal in der Mitte der Zunge. Das Zungenbändchen nicht verletzen, von unten nach oben stechen, sofort mit Eiswürfel kühlen (Eiswürfel aus Kamillentee empfehlen), kein PTFE verwenden, auf mögliche Zahnschäden hinweisen.", "Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer)", "16G", "Snaptile, Gazeklemme, Zungenklemme", "Kürzen nur durch den Piercer, steril und mit Ersteinsatz-Material (siehe Modul 10).", "S. 90"),
+          db("Zunge", "Vertikal in der Mitte der Zunge. Vorher mit Chlorhexamed spülen lassen und die Zunge trocken tupfen. Das Zungenbändchen nicht verletzen, von unten nach oben stechen, sofort mit Eiswürfel kühlen (Eiswürfel aus Kamillentee empfehlen), kein PTFE verwenden, auf mögliche Zahnschäden hinweisen.", "Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer)", "16G", "Snaptile, Gazeklemme, Zungenklemme", "Kürzen nur durch den Piercer, steril und mit Ersteinsatz-Material (siehe Modul 10).", "S. 90"),
           { typ: "animation", id: "labor-zunge" }
         ],
         fragen: [
@@ -184,14 +184,14 @@ window.KURS = window.KURS || { module: [] };
         ],
         fragen: [
           ["Was muss zum Anzeichnen eines Brustwarzenpiercings geschehen?", ["Den Oberkörper komplett frei machen", "Nur die eine Seite frei machen", "Den Kunden hinlegen", "Die Brustwarze vorher kühlen"], "Datenblatt Brustwarze.", "S. 95"],
-          ["Wie lange heilt ein Brustwarzenpiercing?", ["3 bis 12 Monate", "1 bis 2 Monate", "4 bis 6 Monate", "Mindestens 3 Monate wie Knorpel"], "Datenblatt Brustwarze; alle Abheilzeiten in Modul 10.", "S. 49"]
+          ["Wie lange heilt ein Brustwarzenpiercing?", ["3 bis 12 Monate", "1 bis 2 Monate", "Etwa 2 Wochen", "Etwa 1 Monat"], "Datenblatt Brustwarze; alle Abheilzeiten in Modul 10.", "S. 49"]
         ]
       },
       {
         titel: "Surface",
         seite: "S. 96",
         inhalt: [
-          db("Surface", "Oberflächenpiercing an Stellen, die weder konvex noch konkav sind; Ein- und Austritt liegen auf einer Ebene. Wird häufiger abgestoßen und wächst heraus, die Heilung dauert deutlich länger. Passender Schmuck und präzise Platzierung senken das Risiko.", "Bar, Banane, Dermal Anchor", "16G, 18G, Punch", "Freihand, Snaptile, Gazeklemme", "", "S. 96")
+          db("Surface", "Oberflächenpiercing an Stellen, die weder konvex noch konkav sind; Ein- und Austritt liegen auf einer Ebene. Wird häufiger abgestoßen und wächst heraus, die Heilung dauert deutlich länger. Passender Schmuck und präzise Platzierung senken das Risiko.", "Surface Bar, Banane, Dermal Anchor", "16G, 18G, Punch", "Freihand, Snaptile, Gazeklemme", "", "S. 96")
         ],
         fragen: [
           ["Was ist typisch für Surface-Piercings?", ["Sie werden häufiger abgestoßen und heilen deutlich länger", "Sie heilen schneller als Lobe", "Sie liegen immer an gewölbten Stellen", "Sie werden nur mit Nadelauffangrohr gestochen"], "Ein- und Austritt auf einer Ebene.", "S. 96"],
@@ -206,7 +206,7 @@ window.KURS = window.KURS || { module: [] };
           db("Frenulum", "Etwas unterhalb des Vorhautbändchens, damit das Bändchen nicht ausreißt. Heilt meist in vier bis acht Wochen; bei beschnittenen Männern nur möglich, wenn genug Bändchen vorhanden ist.", "Banane, Barbell", "16G, 18G", "Nadelauffangrohr, Freihand, Gazeklemme", "", "S. 97"),
           db("Prinz Albert", "Von der Harnröhre bis zur Unterseite des Penis. Die Nadel zuerst etwas in die Kanüle zurückziehen, richtig platzieren, dann durch Vorschieben der Nadel stechen. Der Kunststoffüberzug darf nicht abknicken.", "BCR", "14G", "Freihand", "Standard der Akademie: 14G-Kanüle.", "S. 98"),
           db("Dydoe", "Durch den Rand der Eichel, überwiegend bei beschnittenen Männern.", "Banane, Barbell", "16G, 18G", "Freihand", "", "S. 99"),
-          db("Pubic", "Am Penisansatz, meist waagerecht genau an der Übergangsstelle. Oberflächenpiercing, neigt zum Herauswachsen; Schambehaarung vorher entfernen.", "BCR, Barbell, Bar, Banane", "16G, 18G", "Freihand, Gazeklemme", "", "S. 100"),
+          db("Pubic", "Am Penisansatz, meist waagerecht genau an der Übergangsstelle. Oberflächenpiercing, neigt zum Herauswachsen; Schambehaarung vorher entfernen.", "BCR, Barbell, Surface Bar, Banane", "16G, 18G", "Freihand, Gazeklemme", "", "S. 100"),
           db("Hafada", "Auch Scrotal. In der Haut des Hodensacks, nicht sehr tief; geringe Gefahr des Herauswachsens.", "BCR, Banane", "16G, 18G", "Freihand, Snaptile, Gazeklemme", "", "S. 101"),
           db("Guiche", "Durch die Raphe (Damm), quer zur Naht; auch bei Frauen möglich.", "BCR, Barbell", "16G, 18G", "Freihand", "", "S. 102")
         ],

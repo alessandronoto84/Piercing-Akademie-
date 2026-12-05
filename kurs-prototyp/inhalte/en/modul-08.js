@@ -98,7 +98,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Nose (Nostril)", "Through the side of the nose (nasal ala).", "labret", "18G", "gauze clamp, Snaptile", "", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "Through the connective tissue below the cartilage of the nasal septum. Can be stretched for larger jewelry.", "horseshoe (circular barbell)", "18G, 16G", "septum forceps", "", "S. 88"),
+          db("Septum", "Through the connective tissue below the cartilage of the nasal septum, the “sweet spot” you feel for before piercing. Can be stretched for larger jewelry.", "horseshoe (circular barbell)", "18G, 16G", "septum forceps", "", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -139,7 +139,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 87, 90",
         inhalt: [
           db("Lip frenulum (Smiley)", "Through the frenulum that connects the middle of the upper lip to the gum; only visible when smiling.", "horseshoe (circular barbell), BCR", "18G", "septum forceps, freehand", "", "S. 87"),
-          db("Tongue", "Vertically in the middle of the tongue. Do not injure the tongue frenulum, pierce from below upwards, cool with ice cubes immediately (recommend ice cubes made from chamomile tea), do not use PTFE, point out possible dental damage.", "Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed)", "16G", "Snaptile, gauze clamp, tongue forceps", "Only the piercer shortens it, under sterile conditions and with initial-jewelry material (see module 10).", "S. 90"),
+          db("Tongue", "Vertically in the middle of the tongue. Have the client rinse with Chlorhexamed first and dab the tongue dry. Do not injure the tongue frenulum, pierce from below upwards, cool with ice cubes immediately (recommend ice cubes made from chamomile tea), do not use PTFE, point out possible dental damage.", "Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed)", "16G", "Snaptile, gauze clamp, tongue forceps", "Only the piercer shortens it, under sterile conditions and with initial-jewelry material (see module 10).", "S. 90"),
           { typ: "animation", id: "labor-zunge" }
         ],
         fragen: [
@@ -184,7 +184,7 @@ window.KURS = window.KURS || { module: [] };
         ],
         fragen: [
           ["What has to happen before marking a nipple piercing?", ["The upper body must be completely uncovered", "Only the one side is uncovered", "The client lies down", "The nipple is cooled beforehand"], "Nipple data sheet.", "S. 95"],
-          ["How long does a nipple piercing take to heal?", ["3 to 12 months", "1 to 2 months", "4 to 6 months", "At least 3 months, like cartilage"], "Nipple data sheet; all healing times are in module 10.", "S. 49"]
+          ["How long does a nipple piercing take to heal?", ["3 to 12 months", "1 to 2 months", "About 2 weeks", "About 1 month"], "Nipple data sheet; all healing times are in module 10.", "S. 49"]
         ]
       },
       {

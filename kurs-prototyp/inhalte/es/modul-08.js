@@ -98,7 +98,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Nariz (Nostril)", "A través del ala de la nariz.", "labret", "18G", "pinza de gasa, Snaptile", "", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "A través del tejido conjuntivo situado bajo el cartílago del tabique nasal. Se puede dilatar para joyas más grandes.", "herradura (circular barbell)", "18G, 16G", "pinza para septum", "", "S. 88"),
+          db("Septum", "A través del tejido conjuntivo situado bajo el cartílago del tabique nasal, el «punto dulce» (sweet spot) que buscas al tacto antes de perforar. Se puede dilatar para joyas más grandes.", "herradura (circular barbell)", "18G, 16G", "pinza para septum", "", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -139,7 +139,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 87, 90",
         inhalt: [
           db("Frenillo labial (Smiley)", "A través del frenillo que une el centro del labio superior con la encía; solo se ve al sonreír.", "herradura (circular barbell), BCR", "18G", "pinza para septum, a mano alzada", "", "S. 87"),
-          db("Lengua", "En vertical en el centro de la lengua. No lesionar el frenillo lingual, perforar de abajo hacia arriba, enfriar de inmediato con cubitos de hielo (recomendar cubitos de manzanilla), no usar PTFE, advertir de posibles daños dentales.", "Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario)", "16G", "Snaptile, pinza de gasa, pinza para lengua", "Solo el piercer lo acorta, en condiciones estériles y con material de joya inicial (ver módulo 10).", "S. 90"),
+          db("Lengua", "En vertical en el centro de la lengua. Antes, pedir al cliente que se enjuague con Chlorhexamed y secar la lengua con toques. No lesionar el frenillo lingual, perforar de abajo hacia arriba, enfriar de inmediato con cubitos de hielo (recomendar cubitos de manzanilla), no usar PTFE, advertir de posibles daños dentales.", "Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario)", "16G", "Snaptile, pinza de gasa, pinza para lengua", "Solo el piercer lo acorta, en condiciones estériles y con material de joya inicial (ver módulo 10).", "S. 90"),
           { typ: "animation", id: "labor-zunge" }
         ],
         fragen: [
@@ -184,7 +184,7 @@ window.KURS = window.KURS || { module: [] };
         ],
         fragen: [
           ["¿Qué hay que hacer para marcar un piercing de pezón?", ["Descubrir el torso por completo", "Descubrir solo un lado", "Tumbar al cliente", "Enfriar antes el pezón"], "Ficha técnica del pezón.", "S. 95"],
-          ["¿Cuánto tarda en cicatrizar un piercing de pezón?", ["De 3 a 12 meses", "De 1 a 2 meses", "De 4 a 6 meses", "Al menos 3 meses, como el cartílago"], "Ficha técnica del pezón; todos los tiempos de cicatrización están en el módulo 10.", "S. 49"]
+          ["¿Cuánto tarda en cicatrizar un piercing de pezón?", ["De 3 a 12 meses", "De 1 a 2 meses", "Unas 2 semanas", "Más o menos 1 mes"], "Ficha técnica del pezón; todos los tiempos de cicatrización están en el módulo 10.", "S. 49"]
         ]
       },
       {

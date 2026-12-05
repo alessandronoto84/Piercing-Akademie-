@@ -20,8 +20,8 @@ KURS.module.push({
         { typ: "praxis", text: "La conversación es más que cortesía. Aquí descubres lo que el cliente realmente quiere y detectas inseguridad, miedo o riesgos como medicamentos antes de que alguien esté tumbado en la camilla." }
       ],
       fragen: [
-        ["¿Cómo empieza la conversación cuando el cliente entra al estudio?", ["Saludo y conversación informal", "Rellenar el formulario de consentimiento", "Preparar el puesto de trabajo", "Aclarar el piercing deseado"], "Procedimiento, cap. 11.", "S. 111"],
-        ["¿Qué aclaras en el paso 3?", ["Qué piercings desea y, si hace falta, quitarle el miedo", "Qué cánula vas a usar", "Cuánto tiempo tiene disponible", "Qué producto de cuidado tiene"], "Procedimiento, cap. 11.", "S. 111"],
+        ["¿Cómo empieza la conversación cuando el cliente entra al estudio?", ["Saludo y conversación informal", "Rellenar el formulario de consentimiento", "Preparar el puesto de trabajo", "Aclarar el piercing deseado"], "Paso 2.", "S. 111"],
+        ["¿Qué aclaras en el paso 3?", ["Qué piercings desea y, si hace falta, quitarle el miedo", "Qué cánula vas a usar", "Cuánto tiempo tiene disponible", "Qué producto de cuidado tiene"], "Paso 3.", "S. 111"],
         ["¿Cuándo pides que rellene el formulario de consentimiento?", ["Antes de perforar, en el paso 4", "Después de marcar, justo antes de perforar", "Después de perforar, junto con las instrucciones de cuidado", "Al reservar la cita por teléfono"], "Al mismo tiempo preparas el puesto de trabajo.", "S. 111"]
       ]
     },
@@ -37,7 +37,7 @@ KURS.module.push({
           "Desinfectar la zona (toallita con alcohol).",
           { nr: "8a", text: "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar después." },
           "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable.",
-          { nr: "9a", text: "Desinfectar la zona con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca y esperar el tiempo de actuación." },
+          { nr: "9a", text: "Desinfectar la zona con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca y esperar el tiempo de actuación. Por qué dos veces: la toallita con alcohol (paso 8) limpia la zona antes de marcar; después, Kodan desinfecta el punto ya marcado." },
           "Dejar que el cliente compruebe si le parece bien."
         ] },
         { typ: "merke", text: "El paso 10 es tu red de seguridad: el cliente ve la marca antes de que se perfore. Lo que ahora no encaje todavía se puede cambiar." },
@@ -94,7 +94,7 @@ KURS.module.push({
       fragen: [
         ["¿Con qué sujetas la joya mientras enroscas la bola?", ["Con la pinza de sujeción", "Con la pinza para bolas", "Con la pinza con ventana", "Con el calibre"], "Paso 19.", "S. 112"],
         ["¿Con qué se rocía de nuevo después de colocar la joya?", ["Con Kodan", "Con Octenisept", "Con espray de frío", "Con solución salina"], "Paso 20.", "S. 112"],
-        ["¿Qué haces cuando la bola ya está bien enroscada y has vuelto a rociar con Kodan?", ["Mostrar al cliente el piercing en el espejo", "Rociar con Kodan", "Enroscar la bola firmemente", "Cubrir con un apósito"], "Procedimiento, cap. 11.", "S. 112"]
+        ["¿Qué haces cuando la bola ya está bien enroscada y has vuelto a rociar con Kodan?", ["Mostrar al cliente el piercing en el espejo", "Rociar con Kodan", "Enroscar la bola firmemente", "Cubrir con un apósito"], "Paso 21.", "S. 112"]
       ]
     },
     {
@@ -132,7 +132,7 @@ KURS.module.push({
       fragen: [
         ["¿Qué ayuda cuando baja la tensión?", ["Tumbarse, piernas en alto, descansar; luego glucosa y algo de beber", "Sentarlo erguido y darle café", "Seguir perforando para que acabe rápido", "Agua fría en la cara y hacer que se levante"], "Ver pág. 113.", "S. 113"],
         ["¿Cómo detectas a tiempo una bajada de tensión?", ["Pregunto siempre durante el procedimiento", "Mido la tensión antes", "Solo me fijo en el sudor", "No lo hago, el cliente ya avisará"], "«¡Pregunta siempre!»", "S. 113"],
-        ["¿Qué números de emergencia deben estar expuestos?", ["Médico de urgencias, médico de cabecera, bomberos", "Policía y oficina local de salud pública", "Solo la policía (110)", "Oficina local de salud pública y oficina de comercio"], "Cap. 5.4.", "S. 26"],
+        ["¿Qué números de emergencia deben estar expuestos?", ["Médico de urgencias, médico de cabecera, bomberos", "Policía y oficina local de salud pública", "Solo la policía (110)", "Oficina local de salud pública y oficina de comercio"], "Ver la lista «Estar preparado».", "S. 26"],
         ["¿Qué número marcas en caso de pérdida de conciencia?", ["112", "110", "116 117", "El número del médico de cabecera"], "El 112 comunica en toda Europa con los servicios de emergencias y los bomberos. El 110 es la policía y el 116 117 el servicio médico de guardia (en Alemania).", "Ergänzung"],
         ["Caso: mientras perforas, la clienta se pone pálida y se marea. ¿Qué haces?", ["Interrumpir, tumbarla, piernas en alto, glucosa después", "Terminar rápido de perforar y dejar que descanse", "Hacer que se levante y dé unos pasos", "Darle enseguida glucosa y un vaso de agua"], "Bajada de tensión, ver pág. 113.", "S. 113"]
       ]

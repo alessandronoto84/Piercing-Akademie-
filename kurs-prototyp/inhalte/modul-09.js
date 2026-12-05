@@ -20,8 +20,8 @@ KURS.module.push({
         { typ: "praxis", text: "Das Gespräch ist mehr als Höflichkeit. Hier erfährst du, was der Kunde wirklich will, und du erkennst Unsicherheit, Angst oder Risiken wie Medikamente, bevor jemand auf der Liege liegt." }
       ],
       fragen: [
-        ["Womit beginnt das Gespräch, wenn der Kunde das Studio betritt?", ["Begrüßung und Small Talk", "Einverständniserklärung ausfüllen", "Arbeitsplatz vorbereiten", "Gewünschtes Piercing klären"], "Ablauf Kap. 11.", "S. 111"],
-        ["Was klärst du in Schritt 3?", ["Welche Piercings gewünscht sind, eventuell Angst nehmen", "Welche Kanüle du nimmst", "Wie viel Zeit er mitgebracht hat", "Welches Pflegemittel er hat"], "Ablauf Kap. 11.", "S. 111"],
+        ["Womit beginnt das Gespräch, wenn der Kunde das Studio betritt?", ["Begrüßung und Small Talk", "Einverständniserklärung ausfüllen", "Arbeitsplatz vorbereiten", "Gewünschtes Piercing klären"], "Schritt 2.", "S. 111"],
+        ["Was klärst du in Schritt 3?", ["Welche Piercings gewünscht sind, eventuell Angst nehmen", "Welche Kanüle du nimmst", "Wie viel Zeit er mitgebracht hat", "Welches Pflegemittel er hat"], "Schritt 3.", "S. 111"],
         ["Wann lässt du die Einverständniserklärung ausfüllen?", ["Vor dem Stich, in Schritt 4", "Nach dem Anzeichnen, kurz vor dem Stich", "Nach dem Stich, zusammen mit den Pflegehinweisen", "Bei der Terminvereinbarung am Telefon"], "Parallel bereitest du den Arbeitsplatz vor.", "S. 111"]
       ]
     },
@@ -37,7 +37,7 @@ KURS.module.push({
           "Die Stelle desinfizieren (Alkoholtupfer).",
           { nr: "8a", text: "Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren." },
           "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren.",
-          { nr: "9a", text: "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten." },
+          { nr: "9a", text: "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten. Warum zweimal: Der Alkoholtupfer (Schritt 8) reinigt die Stelle vor dem Anzeichnen, Kodan desinfiziert danach die fertig markierte Stichstelle." },
           "Den Kunden schauen lassen, ob es so passt."
         ] },
         { typ: "merke", text: "Schritt 10 ist dein Sicherheitsnetz: Der Kunde sieht die Markierung, bevor gestochen wird. Was jetzt nicht passt, lässt sich noch ändern." },
@@ -94,7 +94,7 @@ KURS.module.push({
       fragen: [
         ["Womit hältst du den Schmuck fest, während du die Kugel aufdrehst?", ["Mit der Klemmzange", "Mit dem Kugelgreifer", "Mit der Piercing-Zange mit Fenster", "Mit dem Messschieber"], "Schritt 19.", "S. 112"],
         ["Womit wird nach dem Einsetzen nochmals eingesprüht?", ["Mit Kodan", "Mit Octenisept", "Mit Eisspray", "Mit Kochsalzlösung"], "Schritt 20.", "S. 112"],
-        ["Was tust du, wenn die Kugel fest sitzt und du nochmals mit Kodan eingesprüht hast?", ["Dem Kunden das Piercing im Spiegel zeigen", "Mit Kodan einsprühen", "Die Kugel fest aufdrehen", "Mit Pflaster abkleben"], "Ablauf Kap. 11.", "S. 112"]
+        ["Was tust du, wenn die Kugel fest sitzt und du nochmals mit Kodan eingesprüht hast?", ["Dem Kunden das Piercing im Spiegel zeigen", "Mit Kodan einsprühen", "Die Kugel fest aufdrehen", "Mit Pflaster abkleben"], "Schritt 21.", "S. 112"]
       ]
     },
     {
@@ -132,7 +132,7 @@ KURS.module.push({
       fragen: [
         ["Was hilft bei einem Kreislaufabfall?", ["Hinlegen, Beine hoch, ruhen lassen; dann Traubenzucker und etwas trinken", "Aufrecht hinsetzen und Kaffee geben", "Weiterstechen, damit es schnell vorbei ist", "Kaltes Wasser ins Gesicht und aufstehen lassen"], "Siehe S. 113.", "S. 113"],
         ["Wie erkennst du rechtzeitig einen Kreislaufabfall?", ["Ich frage während des Vorgangs immer nach", "Ich messe vorher den Blutdruck", "Ich achte nur auf Schweiß", "Gar nicht, der Kunde meldet sich"], "„Immer fragen!“", "S. 113"],
-        ["Welche Notfallnummern sollten aushängen?", ["Notarzt, Hausarzt, Feuerwehr", "Polizei und Gesundheitsamt", "Nur die 110", "Gesundheitsamt und Gewerbeamt"], "Kap. 5.4.", "S. 26"],
+        ["Welche Notfallnummern sollten aushängen?", ["Notarzt, Hausarzt, Feuerwehr", "Polizei und Gesundheitsamt", "Nur die 110", "Gesundheitsamt und Gewerbeamt"], "Siehe Liste „Vorbereitet sein“.", "S. 26"],
         ["Welche Nummer wählst du bei Bewusstlosigkeit?", ["112", "110", "116 117", "Die Nummer des Hausarztes"], "112 erreicht in ganz Europa Rettungsdienst und Feuerwehr. 110 ist die Polizei, 116 117 der ärztliche Bereitschaftsdienst.", "Ergänzung"],
         ["Fall: Beim Stechen wird die Kundin blass und ihr wird schwindelig. Was tust du?", ["Abbrechen, hinlegen, Beine hoch, später Traubenzucker", "Schnell zu Ende stechen, dann ausruhen lassen", "Sie aufstehen und ein paar Schritte gehen lassen", "Sofort Traubenzucker und ein Glas Wasser geben"], "Kreislaufabfall, siehe S. 113.", "S. 113"]
       ]

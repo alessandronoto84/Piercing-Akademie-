@@ -20,8 +20,8 @@ KURS.module.push({
         { typ: "praxis", text: "The conversation is more than politeness. This is where you find out what the client really wants, and where you notice uncertainty, anxiety or risks such as medication before anyone is lying on the couch." }
       ],
       fragen: [
-        ["How does the conversation begin when the client enters the studio?", ["Greeting and small talk", "Filling in the consent form", "Preparing the workstation", "Clarifying the desired piercing"], "Procedure, ch. 11.", "S. 111"],
-        ["What do you clarify in step 3?", ["Which piercings are wanted; easing any anxiety", "Which cannula you will use", "How much time the client has", "Which aftercare product the client has"], "Procedure, ch. 11.", "S. 111"],
+        ["How does the conversation begin when the client enters the studio?", ["Greeting and small talk", "Filling in the consent form", "Preparing the workstation", "Clarifying the desired piercing"], "Step 2.", "S. 111"],
+        ["What do you clarify in step 3?", ["Which piercings are wanted; easing any anxiety", "Which cannula you will use", "How much time the client has", "Which aftercare product the client has"], "Step 3.", "S. 111"],
         ["When do you have the consent form filled in?", ["Before piercing, in step 4", "After marking, just before piercing", "After piercing, together with the aftercare instructions", "When booking the appointment by phone"], "At the same time, you prepare the workstation.", "S. 111"]
       ]
     },
@@ -37,7 +37,7 @@ KURS.module.push({
           "Disinfect the area (alcohol swab).",
           { nr: "8a", text: "Shave if necessary (disposable razor) and disinfect again afterwards." },
           "Mark the entry and exit points of the cannula with the single-use marker.",
-          { nr: "9a", text: "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time." },
+          { nr: "9a", text: "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time. Why twice: the alcohol swab (step 8) cleans the area before marking; Kodan then disinfects the marked piercing site." },
           "Let the client check whether it looks right."
         ] },
         { typ: "merke", text: "Step 10 is your safety net: the client sees the marking before the piercing is done. Anything that isn’t right can still be changed now." },
@@ -94,7 +94,7 @@ KURS.module.push({
       fragen: [
         ["What do you hold the jewelry with while screwing on the ball?", ["The holding pliers", "The ball grabber", "The clamp with a window", "The caliper"], "Step 19.", "S. 112"],
         ["What is sprayed on again after inserting the jewelry?", ["Kodan", "Octenisept", "Ice spray", "Saline solution"], "Step 20.", "S. 112"],
-        ["What do you do once the ball is secure and you have sprayed with Kodan again?", ["Showing the client the piercing in the mirror", "Spraying with Kodan", "Screwing the ball on firmly", "Covering with a bandage"], "Procedure, ch. 11.", "S. 112"]
+        ["What do you do once the ball is secure and you have sprayed with Kodan again?", ["Showing the client the piercing in the mirror", "Spraying with Kodan", "Screwing the ball on firmly", "Covering with a bandage"], "Step 21.", "S. 112"]
       ]
     },
     {
@@ -132,7 +132,7 @@ KURS.module.push({
       fragen: [
         ["What helps when circulation drops?", ["Lie down, legs up, let them rest; then glucose and something to drink", "Sit upright and give coffee", "Keep piercing so it’s over quickly", "Cold water on the face and let them stand up"], "See p. 113.", "S. 113"],
         ["How do you spot a drop in circulation in time?", ["I always ask during the procedure", "I measure blood pressure beforehand", "I only watch for sweating", "I don’t – the client will say something"], "“Always ask!”", "S. 113"],
-        ["Which emergency numbers should be posted?", ["Emergency doctor, family doctor, fire brigade", "Police and local public health office", "Only the police (110)", "Local public health office and trade office"], "Ch. 5.4.", "S. 26"],
+        ["Which emergency numbers should be posted?", ["Emergency doctor, family doctor, fire brigade", "Police and local public health office", "Only the police (110)", "Local public health office and trade office"], "See the list “Be prepared”.", "S. 26"],
         ["Which number do you call in case of unconsciousness?", ["112", "110", "116 117", "The family doctor’s number"], "112 reaches the ambulance service and fire brigade throughout Europe. 110 is the police, 116 117 the out-of-hours medical service (in Germany).", "Ergänzung"],
         ["Case: While you are piercing, the client turns pale and feels dizzy. What do you do?", ["Stop, lay her down, legs up, glucose later", "Quickly finish piercing, then let her rest", "Let her stand up and walk a few steps", "Give her glucose and a glass of water right away"], "Drop in circulation, see p. 113.", "S. 113"]
       ]

@@ -11,7 +11,7 @@ KURS.glossar = [
   ["Punch de biopsia", "Herramienta para perforar la piel de una sola vez, por ejemplo para dermal anchor, túnel y conch.", 7],
   ["Dermal anchor (microdermal)", "Piercing con una sola abertura: una pequeña placa base queda bajo la piel como anclaje y arriba se enrosca un accesorio. Se coloca normalmente con punch. No es un piercing para principiantes.", 8],
   ["Surface bar", "Piercing en la superficie de la piel con entrada y salida: una barra con los dos extremos doblados hacia arriba en ángulo recto que queda plana bajo la piel. Se rechaza con más facilidad que un dermal anchor.", 8],
-  ["Prueba de Bowie-Dick", "Prueba diaria de la función de vacío en autoclaves con prevacío fraccionado; según el equipo, también como prueba Helix (dispositivo de prueba para el autoclave, sin relación con el piercing Helix).", 5],
+  ["Prueba de Bowie-Dick", "Prueba de la función de vacío en autoclaves con prevacío; la frecuencia figura en el manual de tu aparato. Según el equipo, también como prueba Helix (dispositivo de prueba para el autoclave, sin relación con el piercing Helix).", 5],
   ["Braunüle", "Cánula intravenosa (catéter): aguja dentro de una vaina de plástico con la que se perfora hoy en día.", 1],
   ["Acero quirúrgico 316L", "Acero con un 10–14 % de níquel; no apto como joya inicial, como segunda joya suele ser inocuo.", 6],
   ["Barbell curvo (banana)", "Barra ligeramente curvada con bolas, por ejemplo para ombligo, ceja, rook.", 6],
@@ -110,7 +110,7 @@ KURS.checklisten = [
     "Lavarse las manos (obligatorio antes de empezar a trabajar) y secarlas por completo",
     "Ninguna joya en manos y antebrazos, uñas cortas, sin esmalte",
     "Dispensadores de desinfectante, jabón líquido y toallas llenos",
-    "Prueba de Bowie-Dick en el autoclave (a diario con prevacío)",
+    "Prueba de Bowie-Dick en el autoclave cuando toque (con prevacío; la frecuencia figura en el manual de tu aparato)",
     "Zona de trabajo limpiada en húmedo",
     "Botiquín de primeros auxilios completo, números de emergencia expuestos",
     "Glucosa y bebida preparadas"
@@ -138,13 +138,12 @@ KURS.checklisten = [
   ] },
   { titel: "Reprocesar los instrumentos", modul: 5, punkte: [
     "Autoprotección: gafas de protección, guantes, mascarilla",
-    "Baño de ultrasonidos con detergente para instrumental, tiempo y temperatura según el fabricante, sin superar unos 45 °C (si no, los restos de sangre se quedan adheridos)",
-    "Desinfectar y aclarar a fondo (producto y tiempo de actuación según el fabricante)",
+    "Limpiar y desinfectar en el baño de ultrasonidos con detergente para instrumental, tiempo y temperatura según el fabricante, sin superar unos 45 °C (si no, los restos de sangre se quedan adheridos)",
     "Secar a fondo",
     "Empaquetar en bolsas de esterilización con tira indicadora",
     "Esterilizar en el autoclave (programa según el manual del aparato)",
     "Sacar solo cuando esté completamente seco",
-    "Liberar el lote: comprobar el indicador y los datos del proceso, documentar la liberación",
+    "Comprobar la tira indicadora: el cambio de color muestra que se ha esterilizado",
     "Etiquetar con fecha y número de lote, almacenar protegido"
   ] },
   { titel: "Instrucciones de cuidado para el cliente", modul: 10, punkte: [

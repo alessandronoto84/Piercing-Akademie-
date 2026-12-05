@@ -21,7 +21,6 @@ KURS.module.push({
         ] },
         { typ: "grafik", id: "haut" },
         { typ: "grafik", id: "haut3d" },
-        { typ: "foto", id: "frei-haut-3d", text: "Representación tridimensional de las capas de la piel: epidermis, dermis e hipodermis con pelos, glándulas y vasos (rotulado en inglés)." },
         { typ: "merke", text: "Cuantas más capas y tejidos atraviese el canal de la perforación, más tiempo necesitará para cicatrizar." }
       ],
       fragen: [

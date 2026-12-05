@@ -27,8 +27,8 @@ KURS.module.push({
       titel: "Ein kurzer Blick in die Geschichte",
       seite: "S. 3–4",
       inhalt: [
-        { typ: "text", text: "Piercings gibt es seit Jahrtausenden und in fast allen Kulturen, als Initiationsritus oder als Schmuck. Menschen wollten damit ihre Zugehörigkeit zu einer Gruppe zeigen und sich zugleich aus ihr hervorheben." },
-        { typ: "text", text: "Ob mit Tattoos, Piercings, Scarifications, Frisuren oder Kleidung: Jeder Mensch hat seine eigene Art, sich auszudrücken." },
+        { typ: "text", text: "Piercings gibt es seit Jahrtausenden und in fast allen Kulturen, als Initiationsritus (Aufnahmeritual) oder als Schmuck. Menschen wollten damit ihre Zugehörigkeit zu einer Gruppe zeigen und sich zugleich aus ihr hervorheben." },
+        { typ: "text", text: "Ob mit Tattoos, Piercings, Scarifications (Schmucknarben), Frisuren oder Kleidung: Jeder Mensch hat seine eigene Art, sich auszudrücken." },
         { typ: "merke", text: "Gut zu wissen: Schon die berühmte Goldmaske des ägyptischen Pharaos Tutanchamun zeigt Ohrlöcher." }
       ],
       fragen: [

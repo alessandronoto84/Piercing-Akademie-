@@ -147,7 +147,7 @@ KURS.module.push({
       titel: "¿Estéril o solo limpio?",
       seite: "S. 35",
       inhalt: [
-        { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave." },
+        { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinzas (para colocar piezas pequeñas), pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave." },
         { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
         { typ: "text", text: "Por qué también las tijeras, la pinza para bolas y la pinza de sujeción deben estar estériles: las tijeras cortan el cono de la cánula justo en la vaina que está dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
       ],

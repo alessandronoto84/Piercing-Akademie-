@@ -422,7 +422,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Einmalhandschuhe (Nitril) und Einmalunterlagen",
+      "name": "Einmalhandschuhe (Nitril, zum Üben am Silikon) und Einmalunterlagen",
       "wofuer": "Arbeitsplatz und Handschuhe anziehen",
       "module": [
         5
@@ -539,7 +539,7 @@ window.KURS.labor.stich = {
       clipText: "Lobe am Silikonohr: anzeichnen, Klemme, 18G stechen, Nadel heraus, Klemme ab, Kanülenansatz abschneiden, Labret durchdrücken, Kugel aufdrehen.",
       material: ["Silikonohr", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Klemme", "Hautmarker", "Schere", "Labret", "Kugelgreifer", "Klemmzange"],
       schritte: [
-        "Ein- und Austrittsstelle am Ohrläppchen markieren (Schritt 9) und die Markierung prüfen (Schritt 10).",
+        "Das Ohrläppchen mit dem Alkoholtupfer abwischen (Schritt 8), dann Ein- und Austrittsstelle markieren (Schritt 9) und die Markierung prüfen (Schritt 10).",
         "Klemme anlegen, die Markierung liegt im Fenster (Schritt 11).",
         "Sauber und kontrolliert in die sichtbare Seite stechen, also von vorn, wo später die Kugel sitzt (Schritt 12).",
         "Stahlnadel herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal. Die Nadel sofort entsorgen (Schritte 13 und 13a).",
@@ -598,13 +598,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial am Silikonohr: beide Punkte so anzeichnen, dass ein 38-mm-Barbell gerade hindurchpasst, dann mit 16G stechen.",
-      material: ["Silikonohr", "zwei 16G-Kanülen", "Nadelabwurfbehälter", "Hautmarker", "Schere", "Barbell 38 mm"],
+      material: ["Silikonohr", "zwei 16G-Kanülen", "Nadelabwurfbehälter", "Hautmarker", "Schere", "Barbell 38 mm", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Beide Punkte am oberen Ohrrand anzeichnen (Datenblatt Industrial): nahe dem Kopf und gegenüber am äußeren Rand.",
         "Den Barbell probehalber über die Markierungen halten: Er muss beide Punkte gerade verbinden, ohne das Ohr zu verbiegen.",
         "Beide Stellen mit der 16G-Kanüle stechen (Freihand, wie im Datenblatt). Nadeln jeweils sofort entsorgen.",
         "Nach jedem Stich den grauen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen im Stichkanal bleibt.",
-        "Den Barbell durch beide Röhrchen schieben; er schiebt sie vor sich her. Jedes Röhrchen abziehen, sobald es heraus ist. Dann die Kugeln aufdrehen."
+        "Den Barbell durch beide Röhrchen schieben; er schiebt sie vor sich her. Jedes Röhrchen abziehen, sobald es heraus ist. Dann die Kugeln mit dem Kugelgreifer greifen und aufdrehen, den Stab dabei mit der Klemmzange halten."
       ],
       kontrolle: [
         "Der Barbell liegt gerade und drückt die Ohrmuschel nicht zusammen.",
@@ -701,14 +701,14 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-zunge",
       clipText: "Zunge am Silikonmodell: Punkt mittig anzeichnen, Snaptile oder Gazeklemme, mit 16G von unten neben dem Zungenbändchen stechen, Nadel heraus, Klemme ab, Barbell (mindestens 19 mm, wir nehmen 20 mm) von unten durchschieben, Kugel oben aufdrehen.",
-      material: ["Im Paket Komplett im Übungsset, sonst freiwillig selbst kaufen. Ansehen kannst du dir den Ablauf in jedem Fall in der Animation.", "Silikonzunge", "Handschuhe", "Papiertuch", "16G-Kanüle", "Nadelabwurfbehälter", "Snaptile oder Gazeklemme", "Hautmarker", "Schere", "Barbell, mindestens 19 mm, wir nehmen 20 mm", "Kugelgreifer"],
+      material: ["Im Paket Komplett im Übungsset, sonst freiwillig selbst kaufen. Ansehen kannst du dir den Ablauf in jedem Fall in der Animation.", "Silikonzunge", "Handschuhe", "Papiertuch", "16G-Kanüle", "Nadelabwurfbehälter", "Snaptile oder Gazeklemme", "Hautmarker", "Schere", "Barbell, mindestens 19 mm, wir nehmen 20 mm", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Beim Kunden spült er zuerst mit Chlorhexamed; am Modell tupfst du die Zunge nur mit dem Papiertuch trocken. Dann einen Punkt mittig auf die Zunge zeichnen (Datenblatt Zunge, Modul 8) und die Markierung prüfen (Schritte 9 und 10).",
         "Snaptile oder Gazeklemme auf den Punkt anlegen, oben und unten mittig (Schritt 11).",
         "Mit der 16G-Kanüle von unten sauber und kontrolliert, leicht schräg nach oben stechen: Der Einstich liegt knapp neben dem Zungenbändchen, die Spitze kommt oben genau auf dem Punkt heraus (Schritt 12).",
         "Stahlnadel nach unten herausziehen, danach die Klemme abnehmen; das Röhrchen bleibt im Stichkanal. Die Nadel sofort in den Abwurfbehälter (Schritte 13 und 13a).",
         "Unten den grauen Ansatz mit der Schere abschneiden. Den Barbell (mindestens 19 mm, wir nehmen 20 mm; die untere Kugel ist schon drauf) nur 2–3 mm von unten in das Röhrchen stecken (Schritte 14 und 15).",
-        "Den Barbell von unten durchschieben, nicht ziehen; er schiebt das Röhrchen oben hinaus. Röhrchen abnehmen und oben die Kugel aufdrehen (Schritte 16 bis 19).",
+        "Den Barbell von unten durchschieben, nicht ziehen; er schiebt das Röhrchen oben hinaus. Röhrchen abnehmen, den Barbell mit der Klemmzange halten und oben die Kugel aufdrehen (Schritte 16 bis 19).",
         "Wiederholen, bis du dich sicher fühlst."
       ],
       kontrolle: [

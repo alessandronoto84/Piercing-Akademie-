@@ -45,7 +45,7 @@ KURS.module.push({
       titel: "Surgical steel",
       seite: "S. 55",
       inhalt: [
-        { typ: "text", text: "For jewelry, piercers mainly use surgical steel 316L, less often 316 LVM or implant steel. These steels can meet the EU limits for nickel and are then suitable as second jewelry (after complete healing)." },
+        { typ: "text", text: "For jewelry, piercers mainly use surgical steel 316L, less often implant steel 316 LVM. These steels can meet the EU limits for nickel and are then suitable as second jewelry (after complete healing)." },
         { typ: "achtung", text: "Surgical steel 316L contains 10 to 14 percent nickel and is unsuitable as initial jewelry. As second jewelry it is usually safe." }
       ],
       fragen: [
@@ -92,6 +92,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "PTFE is a plastic that many people know by the trade name Teflon." },
         { typ: "liste", titel: "Special features", punkte: ["chemically very resistant", "very smooth, with very low friction", "practically nothing sticks to PTFE, which makes it the ideal initial jewelry", "in practice, piercings with PTFE as initial jewelry often heal faster than with titanium; this has not been proven by studies", "thanks to its high heat resistance, it can be autoclaved without any problem"] },
+        { typ: "merke", text: "For initial jewelry, the Academy always uses titanium or PTFE." },
         { typ: "achtung", text: "Exception: do not use PTFE for tongue piercings (p. 90)." }
       ],
       fragen: [
@@ -109,7 +110,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Material", "How this course rates it"], zeilen: [
           ["Implant-grade titanium G23", "Standard for initial jewelry"],
           ["Implant-grade commercially pure titanium (unalloyed)", "implant-grade and nickel-free; not used as initial jewelry at the Academy"],
-          ["Implant steel 316LVM", "contains nickel; not used as initial jewelry at the Academy"],
+          ["Implant steel 316 LVM", "contains nickel; not used as initial jewelry at the Academy"],
           ["Gold: solid, at least 14 carat, nickel- and cadmium-free", "accepted by professional associations; not used as initial jewelry at the Academy"],
           ["Medical-grade PTFE", "initial jewelry, not for the tongue"]
         ] },
@@ -155,7 +156,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Jewelry", "How it closes"], zeilen: [
           ["Segment ring", "Two parts: a segment with pins is inserted into the recesses of the ring with pliers, creating a continuous ring."],
           ["Clicker ring", "Two parts permanently joined by a hinge; opens and closes without tools with a “click”."],
-          ["Ball closure ring (BCR)", "Also called a captive bead ring. The ball has two small dimples and snaps into the ring opening. For insertion, the ring is carefully spread with ring opening pliers. The ball is then held in place by the ring’s tension; you do not need ring closing pliers for this. You only need them to bend back a ring that was opened too far and bent."],
+          ["Ball closure ring (BCR)", "Also called a captive bead ring. The ball has two small dimples and snaps into the ring opening. For insertion, the ring is carefully opened slightly with ring opening pliers. The ball is then held in place by the ring’s tension; you do not need ring closing pliers for this. You only need them to bend back a ring that was opened too far and bent."],
           ["Threaded ring (horseshoe)", "Open ring with a thread at both ends for balls, spikes and other closures."]
         ] },
         { typ: "grafik", id: "ringe" },
@@ -165,7 +166,7 @@ KURS.module.push({
         ["How is a segment ring closed?", ["The segment is inserted into the recesses with pliers", "With a hinge and a click", "A ball snaps into the opening", "With threaded balls at both ends"], "It consists of two parts.", "S. 62"],
         ["How does a clicker ring open and close?", ["With a hinge and a “click”, without tools", "With ring opening pliers", "By unscrewing a ball", "By inserting a segment"], "Two permanently joined parts.", "S. 62"],
         ["What is the ring whose ball snaps into the ring opening called?", ["Ball closure ring (BCR)", "Clicker", "Segment ring", "Threaded ring"], "Also called a captive bead ring.", "S. 63"],
-        ["What do you use to open a BCR to insert the ball?", ["Ring opening pliers", "The ball grabber", "The holding pliers", "The side cutter"], "Spread it carefully.", "S. 63"],
+        ["What do you use to open a BCR to insert the ball?", ["Ring opening pliers", "The ball grabber", "The holding pliers", "The side cutter"], "Open it carefully and only slightly.", "S. 63"],
         ["What is the threaded ring also called?", ["Horseshoe", "Banana", "Clicker", "Captive ring"], "Open ring with a thread at both ends.", "S. 63"]
       ]
     },

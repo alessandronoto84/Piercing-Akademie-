@@ -9,7 +9,7 @@ KURS.glossar = [
   ["Ball Closure Ring (BCR)", "Klemmkugelring; die Kugel rastet in die Ringöffnung ein.", 6],
   ["Barbell", "Gerader Metallstift mit Gewinde und verschraubbaren Kugeln (engl. Hantel).", 6],
   ["Biopsiestanze (Punch)", "Werkzeug zur einmaligen Stanzung der Haut, z. B. für Dermal Anchor, Tunnel und Conch.", 7],
-  ["Bowie-Dick-Test", "Täglicher Test der Vakuumfunktion bei Autoklaven mit fraktioniertem Vorvakuum; je nach Gerät auch als Helix-Test (ein Prüfkörper für den Autoklav, hat nichts mit dem Helix-Piercing zu tun).", 5],
+  ["Bowie-Dick-Test", "Test der Vakuumfunktion bei Autoklaven mit Vorvakuum; wie oft, steht in der Anleitung deines Geräts. Je nach Gerät auch als Helix-Test (ein Prüfkörper für den Autoklav, hat nichts mit dem Helix-Piercing zu tun).", 5],
   ["Braunüle", "Venenverweilkanüle: Nadel im Kunststoffüberzug, mit der heute gestochen wird.", 1],
   ["Chirurgenstahl 316L", "Stahl mit 10–14 % Nickel; als Ersteinsatz ungeeignet, als Zweiteinsatz meist unbedenklich.", 6],
   ["Curved Barbell (Banane)", "Leicht gebogener Stab mit Kugeln, z. B. für Bauchnabel, Augenbraue, Rook.", 6],
@@ -110,7 +110,7 @@ KURS.checklisten = [
     "Hände waschen (Pflicht vor Dienstbeginn) und vollständig trocknen",
     "Kein Schmuck an Händen und Unterarmen, Nägel kurz, kein Nagellack",
     "Desinfektionsmittel-, Waschlotion- und Handtuchspender gefüllt",
-    "Bowie-Dick-Test am Autoklav (bei Vorvakuum täglich)",
+    "Bowie-Dick-Test am Autoklav, wenn er fällig ist (bei Vorvakuum; wie oft, steht in der Anleitung deines Geräts)",
     "Arbeitsbereich feucht gereinigt",
     "Erste-Hilfe-Kasten vollständig, Notfallnummern ausgehängt",
     "Traubenzucker und Getränk bereit"
@@ -138,13 +138,12 @@ KURS.checklisten = [
   ] },
   { titel: "Instrumente aufbereiten", modul: 5, punkte: [
     "Selbstschutz: Schutzbrille, Handschuhe, Mundschutz",
-    "Ultraschallbad mit Instrumenten-Reinigungsmittel, Zeit und Temperatur nach Herstellerangabe, nicht über etwa 45 °C (sonst brennen Blutreste ein)",
-    "Desinfizieren und gründlich spülen (Mittel und Einwirkzeit nach Herstellerangabe)",
+    "Im Ultraschallbad mit Instrumenten-Reinigungsmittel reinigen und desinfizieren, Zeit und Temperatur nach Herstellerangabe, nicht über etwa 45 °C (sonst brennen Blutreste ein)",
     "Gründlich trocknen",
     "In Sterilisationsbeutel mit Indikatorstreifen verpacken",
     "Im Autoklav sterilisieren (Programm nach Anleitung des Geräts)",
     "Nur vollständig trocken entnehmen",
-    "Charge freigeben: Indikator und Prozessdaten prüfen, Freigabe dokumentieren",
+    "Indikatorstreifen prüfen: Der Farbumschlag zeigt, dass sterilisiert wurde",
     "Mit Datum und Chargennummer beschriften, geschützt lagern"
   ] },
   { titel: "Pflegehinweise für den Kunden", modul: 10, punkte: [

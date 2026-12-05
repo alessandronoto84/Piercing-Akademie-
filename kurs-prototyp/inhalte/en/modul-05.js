@@ -201,6 +201,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "The workstation is clearly separated from the rest of the studio, ideally a separate room.",
+          "You keep treatment and reprocessing in separate areas so that used instruments and sterile goods never cross paths (unclean and clean side).",
           "The work area contains only the furniture and objects that are absolutely necessary for piercing.",
           "During piercing, only the piercer and the client are there: no pets or onlookers.",
           "The couch and furniture that may come into contact with blood or secretions have a smooth, washable surface (possibly disposable couch covers).",
@@ -360,7 +361,7 @@ KURS.module.push({
         ["What self-protection do you wear during reprocessing?", ["At least safety goggles, gloves and face mask", "Only gloves, because nothing gets spilled", "Gloves and an apron", "Only a face mask against fumes"], "During cleaning too.", "S. 42"],
         ["What do you watch out for regarding temperature in the ultrasonic bath?", ["Not above about 45 °C, otherwise blood residues bake on", "80 °C if possible, so that everything is germ-free", "Heat to 134 °C as in the autoclave", "Temperature doesn’t matter"], "Heat before cleaning fixes protein. Time and temperature as specified for the cleaning agent.", "Ergänzung"],
         ["Why are the instruments dried after pre-cleaning?", ["To prevent stains and rust", "Because wet instruments cannot be sterilized", "So that the disinfectant takes effect", "So that the indicator strip changes color"], "Then they are packed.", "S. 43"],
-        ["What does the indicator strip on the sterilization pouch show?", ["The status of the packaging", "The expiry date", "The batch number", "The device type"], "For example with MELAG film.", "S. 43"],
+        ["What does the indicator strip on the sterilization pouch show?", ["The status of the packaging", "The expiry date", "The batch number", "The device type"], "The strip is on the side of the pouch or film tube.", "S. 43"],
         ["Are used cannulas reprocessed?", ["No, they go straight into the sharps container", "Yes, in the ultrasonic bath and autoclave", "Yes, if they were only used briefly", "Only the plastic sheath is reprocessed"], "Only reusable instruments such as clamps are reprocessed.", "S. 27"]
       ]
     },

@@ -21,7 +21,6 @@ KURS.module.push({
         ] },
         { typ: "grafik", id: "haut" },
         { typ: "grafik", id: "haut3d" },
-        { typ: "foto", id: "frei-haut-3d", text: "Dreidimensionale Darstellung der Hautschichten: Oberhaut (Epidermis), Lederhaut (Dermis) und Unterhaut (Hypodermis) mit Haaren, Drüsen und Gefäßen (englisch beschriftet)." },
         { typ: "merke", text: "Je mehr Schichten und Gewebe der Stichkanal durchquert, desto länger braucht er zum Heilen." }
       ],
       fragen: [

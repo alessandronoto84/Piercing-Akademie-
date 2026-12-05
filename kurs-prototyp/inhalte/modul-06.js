@@ -45,7 +45,7 @@ KURS.module.push({
       titel: "Chirurgenstahl",
       seite: "S. 55",
       inhalt: [
-        { typ: "text", text: "Als Schmuck verwenden Piercer vor allem Chirurgenstahl 316L, seltener 316 LVM oder Implantatstahl. Diese Stähle können die EU-Grenzwerte für Nickel einhalten und sind dann als Zweiteinsatz (nach vollständiger Abheilung) geeignet." },
+        { typ: "text", text: "Als Schmuck verwenden Piercer vor allem Chirurgenstahl 316L, seltener Implantatstahl 316 LVM. Diese Stähle können die EU-Grenzwerte für Nickel einhalten und sind dann als Zweiteinsatz (nach vollständiger Abheilung) geeignet." },
         { typ: "achtung", text: "Chirurgenstahl 316L enthält 10 bis 14 Prozent Nickel und ist als Ersteinsatz ungeeignet. Als Zweiteinsatz ist er meistens bedenkenlos." }
       ],
       fragen: [
@@ -92,6 +92,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "PTFE ist ein Kunststoff, den viele unter dem Handelsnamen Teflon kennen." },
         { typ: "liste", titel: "Besonderheiten", punkte: ["chemisch sehr beständig", "sehr glatt, mit sehr geringer Reibung", "an PTFE haftet so gut wie nichts, das macht es zum idealen Ersteinsatz", "nach Erfahrung heilen Piercings mit PTFE als Ersteinsatz oft schneller als mit Titan; durch Studien belegt ist das nicht", "wegen der hohen Wärmebeständigkeit problemlos autoklavierbar"] },
+        { typ: "merke", text: "Für Ersteinsätze nimmt die Akademie immer Titan oder PTFE." },
         { typ: "achtung", text: "Ausnahme: Beim Zungenpiercing kein PTFE verwenden (S. 90)." }
       ],
       fragen: [
@@ -109,7 +110,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Material", "Einordnung in diesem Kurs"], zeilen: [
           ["Titan G23 in Implantatqualität", "Standard für den Ersteinsatz"],
           ["Reintitan (unlegiert) in Implantatqualität", "implantattauglich und nickelfrei; in der Akademie kein Ersteinsatz"],
-          ["Implantatstahl 316LVM", "enthält Nickel; in der Akademie kein Ersteinsatz"],
+          ["Implantatstahl 316 LVM", "enthält Nickel; in der Akademie kein Ersteinsatz"],
           ["Gold: massiv, mindestens 14 Karat, nickel- und cadmiumfrei", "von Fachverbänden zugelassen; in der Akademie kein Ersteinsatz"],
           ["PTFE in medizinischer Qualität", "Ersteinsatz, nicht bei der Zunge"]
         ] },
@@ -155,7 +156,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Schmuck", "Wie er schließt"], zeilen: [
           ["Segmentring", "Zwei Teile: Ein Segment mit Stiften wird mit einer Zange in die Vertiefungen des Rings eingesetzt; so entsteht ein durchlaufender Ring."],
           ["Clicker-Ring", "Zwei Teile, mit Scharnier fest verbunden; öffnet und schließt ohne Werkzeug mit einem „Klick“."],
-          ["Ball Closure Ring (BCR)", "Auch Klemmkugelring oder Captive Ring. Die Kugel hat zwei kleine Einbuchtungen und rastet in die Ringöffnung ein. Zum Einsetzen wird der Ring vorsichtig mit einer Spreizzange gedehnt. Danach sitzt die Kugel auf Spannung; eine Ringschließzange brauchst du dafür nicht. Die brauchst du nur, um einen zu weit geöffneten, verbogenen Ring zurückzubiegen."],
+          ["Ball Closure Ring (BCR)", "Auch Klemmkugelring oder Captive Ring. Die Kugel hat zwei kleine Einbuchtungen und rastet in die Ringöffnung ein. Zum Einsetzen wird der Ring vorsichtig mit einer Ringöffnungszange leicht geöffnet. Danach sitzt die Kugel auf Spannung; eine Ringschließzange brauchst du dafür nicht. Die brauchst du nur, um einen zu weit geöffneten, verbogenen Ring zurückzubiegen."],
           ["Threaded Ring (Hufeisen)", "Offener Ring mit Gewinde an beiden Enden für Kugeln, Spitzen und andere Verschlüsse."]
         ] },
         { typ: "grafik", id: "ringe" },
@@ -165,7 +166,7 @@ KURS.module.push({
         ["Wie wird ein Segmentring geschlossen?", ["Das Segment wird mit einer Zange in die Vertiefungen eingesetzt", "Mit einem Scharnier und Klick", "Eine Kugel rastet in die Öffnung ein", "Mit Gewindekugeln an beiden Enden"], "Er besteht aus zwei Teilen.", "S. 62"],
         ["Wie öffnet und schließt ein Clicker-Ring?", ["Mit Scharnier und „Klick“, ohne Werkzeug", "Mit der Ringöffnungszange", "Durch Herausdrehen einer Kugel", "Durch Einsetzen eines Segments"], "Zwei fest verbundene Teile.", "S. 62"],
         ["Wie nennt man den Ring, dessen Kugel in die Ringöffnung einrastet?", ["Ball Closure Ring (BCR)", "Clicker", "Segmentring", "Threaded Ring"], "Auch Klemmkugelring.", "S. 63"],
-        ["Womit wird ein BCR zum Einsetzen der Kugel geöffnet?", ["Mit einer Spreizzange (Ringöffnungszange)", "Mit dem Kugelgreifer", "Mit der Klemmzange", "Mit dem Seitenschneider"], "Vorsichtig dehnen.", "S. 63"],
+        ["Womit wird ein BCR zum Einsetzen der Kugel geöffnet?", ["Mit einer Ringöffnungszange", "Mit dem Kugelgreifer", "Mit der Klemmzange", "Mit dem Seitenschneider"], "Vorsichtig und nur leicht öffnen.", "S. 63"],
         ["Wie nennt man den Threaded Ring auch?", ["Hufeisen", "Banane", "Clicker", "Captive Ring"], "Offener Ring mit Gewinde an beiden Enden.", "S. 63"]
       ]
     },

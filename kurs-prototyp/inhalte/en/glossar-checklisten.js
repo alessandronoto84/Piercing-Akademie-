@@ -9,7 +9,7 @@ KURS.glossar = [
   ["Ball closure ring (BCR)", "Captive bead ring; the ball snaps into the ring opening.", 6],
   ["Barbell", "Straight metal bar with a thread and screw-on balls (named after the weightlifting bar).", 6],
   ["Biopsy punch", "Tool for a single punch through the skin, e.g. for dermal anchors, tunnels and conch.", 7],
-  ["Bowie-Dick test", "Daily test of the vacuum function in autoclaves with fractionated pre-vacuum; depending on the device, also as a Helix test (a test device for the autoclave, unrelated to the helix piercing).", 5],
+  ["Bowie-Dick test", "Test of the vacuum function in autoclaves with pre-vacuum; how often is stated in your device’s manual. Depending on the device, also as a Helix test (a test device for the autoclave, unrelated to the helix piercing).", 5],
   ["Braunüle", "IV cannula (catheter needle): a needle inside a plastic sheath, used for piercing today.", 1],
   ["Surgical steel 316L", "Steel containing 10–14% nickel; unsuitable as initial jewelry, usually unproblematic as second jewelry.", 6],
   ["Curved barbell (banana)", "Slightly curved bar with balls, e.g. for navel, eyebrow, rook.", 6],
@@ -110,7 +110,7 @@ KURS.checklisten = [
     "Wash your hands (mandatory before starting work) and dry them completely",
     "No jewelry on hands and forearms, nails short, no nail polish",
     "Disinfectant, liquid soap and towel dispensers filled",
-    "Bowie-Dick test on the autoclave (daily with pre-vacuum)",
+    "Bowie-Dick test on the autoclave when it is due (with pre-vacuum; how often is stated in your device’s manual)",
     "Work area damp-cleaned",
     "First aid kit complete, emergency numbers posted",
     "Glucose and a drink ready"
@@ -138,13 +138,12 @@ KURS.checklisten = [
   ] },
   { titel: "Reprocessing instruments", modul: 5, punkte: [
     "Self-protection: safety goggles, gloves, face mask",
-    "Ultrasonic bath with instrument cleaning agent, time and temperature as specified by the manufacturer, not above about 45 °C (otherwise blood residues bake on)",
-    "Disinfect and rinse thoroughly (product and contact time as specified by the manufacturer)",
+    "Clean and disinfect in the ultrasonic bath with instrument cleaning agent, time and temperature as specified by the manufacturer, not above about 45 °C (otherwise blood residues bake on)",
     "Dry thoroughly",
     "Pack in sterilization pouches with indicator strips",
     "Sterilize in the autoclave (program according to the device’s manual)",
     "Remove only when completely dry",
-    "Release the batch: check the indicator and process data, document the release",
+    "Check the indicator strip: the color change shows that sterilization took place",
     "Label with date and batch number, store protected"
   ] },
   { titel: "Aftercare instructions for the client", modul: 10, punkte: [
