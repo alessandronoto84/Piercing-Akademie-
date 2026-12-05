@@ -12,7 +12,18 @@ KURS.module.push({
       seite: "S. 48",
       inhalt: [
         { typ: "text", text: "Después de perforar, es imprescindible que el propio cliente trate y cuide correctamente el piercing para que la cicatrización transcurra de la mejor manera posible. Por eso, en todos los casos debes explicarle al cliente cómo tratar y cuidar el piercing recién hecho." },
-        { typ: "merke", text: "Entrega al cliente en el momento el producto de cuidado adecuado y las instrucciones de cuidado por escrito." }
+        { typ: "liste", titel: "Lo que le explicas al cliente", punkte: [
+          "Lavarse bien las manos antes de cada contacto.",
+          "No girar ni mover la joya sin necesidad.",
+          "Durante unas 2 semanas, limpiar 2 o 3 veces al día con el producto de cuidado entregado (cuál, lo ves en la lección siguiente).",
+          "No dormir sobre el piercing recién hecho; evitar presión y roce (ropa, pelo, auriculares, teléfono).",
+          "Durante la cicatrización, evitar en lo posible piscinas, lagos, sauna y solárium.",
+          "Tras piercings de lengua y labio: cubitos de hielo (por ejemplo, de infusión de manzanilla) contra la hinchazón; durante la cicatrización, en lo posible no fumar ni beber alcohol.",
+          "En ombligo y pezón: proteger con un apósito los primeros 3 días.",
+          "Cambiar la joya solo cuando haya cicatrizado por completo.",
+          "Ir al médico de inmediato si hay fiebre, enrojecimiento que se extiende, hinchazón o dolor fuertes o en aumento, pus, o si en un piercing de cartílago de la oreja todo el pabellón se pone caliente y rojo. No quitar la joya uno mismo: lo decide el médico."
+        ] },
+        { typ: "merke", text: "Entrega al cliente en el momento el producto de cuidado adecuado y las instrucciones de cuidado por escrito. La plantilla «Instrucciones de cuidado» de la sección de plantillas contiene todos los puntos anteriores, lista para imprimir." }
       ],
       fragen: [
         ["¿Quién cuida el piercing recién hecho después de la perforación?", ["El propio cliente", "El piercer, en citas diarias", "El médico de cabecera", "Nadie, se cura solo"], "Por eso hay que darle instrucciones precisas.", "S. 48"],
@@ -23,6 +34,7 @@ KURS.module.push({
       titel: "Los productos de cuidado adecuados",
       seite: "S. 48",
       inhalt: [
+        { typ: "text", text: "Prontolind es un producto de cuidado listo para usar con el principio activo polihexanida; se vende en farmacias como solución o como espray." },
         { typ: "tabelle", kopf: ["Producto de cuidado", "Uso"], zeilen: [
           ["Prontolind (polihexanida)", "Adecuado para todos los piercings, también para cartílago"],
           ["Octenisept (octenidina)", "No aplicar en cartílago: puede dañar las células del cartílago"],
@@ -49,7 +61,7 @@ KURS.module.push({
           alt: "Gráfico de barras de los tiempos de cicatrización en meses: lengua, frenillo labial y ceja aprox. 1, labret 1 a 2, lobe aprox. 2, genital 2 a 3, cartílago al menos 3, ombligo 4 a 6, pezón 3 a 12 meses.",
           text: "Oscuro: valor orientativo o límite inferior; claro: rango. La lengua, el frenillo labial y la ceja cicatrizan más rápido; el cartílago, el ombligo y el pezón son los que más tardan.",
           zeilen: [["Lengua", 1, null, false, "aprox. 1"], ["Frenillo labial", 1, null, false, "aprox. 1"], ["Ceja", 1, null, false, "aprox. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "aprox. 2"], ["Genital", 2, 3, false, "2–3"], ["Cartílago", 3, null, true, "al menos 3"], ["Ombligo", 4, 6, false, "4–6"], ["Pezón", 3, 12, false, "3–12"]] },
-        { typ: "ergaenzung", text: "Otras fuentes indican a veces tiempos bastante más largos, por ejemplo cartílago 3 a 12 meses, ombligo 6 a 12 meses, ceja 6 a 8 semanas. Es mejor informar a tus clientes con prudencia: mejor esperar demasiado que cambiar demasiado pronto." },
+        { typ: "ergaenzung", text: "Dile al cliente el tiempo de la tabla y añade: en algunas personas tarda más. Mejor esperar demasiado que cambiar demasiado pronto." },
         { typ: "achtung", text: "La joya solo puede cambiarse cuando el piercing haya cicatrizado por completo; de lo contrario, existe riesgo de complicaciones como una infección. Las excepciones son acortar la joya inicial (por ejemplo, en la lengua) y un cambio por complicaciones: solo lo hace el piercer, en condiciones estériles y con material apto como joya inicial." }
       ],
       fragen: [
@@ -91,7 +103,7 @@ KURS.module.push({
       fragen: [
         ["¿Cuál suele ser la causa de una inflamación?", ["Gérmenes o sustancias extrañas en la herida", "Demasiada longitud extra", "La solución salina", "Una joya inicial de PTFE"], "Por ejemplo, del pelo.", "S. 50"],
         ["¿Qué riesgo hay si el pus no puede drenar?", ["Una septicemia", "Una alergia al níquel", "Hipergranulación", "Una cicatrización más rápida"], "El pus debe poder drenar.", "S. 50"],
-        ["¿Qué pomada de farmacia recomiendas ante una inflamación leve?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Recomiéndale al cliente que la compre; si no mejora, al médico.", "S. 50"],
+        ["¿Qué aconsejas ante una inflamación leve?", ["Limpiar a diario y pomada Tyrosur de la farmacia; si no mejora, al médico", "Quitar la joya para que la herida se cierre rápido", "Aplicar aceite de árbol de té sin diluir", "No hacer nada, una inflamación siempre se cura sola"], "El pus tiene que poder salir. Con fiebre o enrojecimiento que se extiende, el cliente va de inmediato al médico.", "S. 50"],
         ["¿Qué se puede decir de remedios caseros como la manzanilla, el aceite de árbol de té o la miel de manuka?", ["Su efecto no está demostrado con seguridad; lo importante es limpiar a diario", "Funcionan mejor que cualquier producto de farmacia", "El aceite de árbol de té funciona mejor sin diluir", "Si hay fiebre, sustituyen la visita al médico"], "El aceite de árbol de té, solo diluido: puede provocar alergias de contacto. Si hay fiebre o enrojecimiento que se extiende, el cliente va al médico.", "S. 50"],
         ["Caso: un cliente llama; el piercing está muy enrojecido y tiene fiebre. ¿Qué haces?", ["Lo envío de inmediato al médico", "Le recomiendo aceite de árbol de té y esperar 3 días", "Cambio la joya por una de PTFE", "Le recomiendo Tyrosur y reposo"], "La fiebre indica que la inflamación se está extendiendo por el cuerpo. Esto debe ponerse de inmediato en manos de un médico, no tratarse con el botiquín de casa.", "Ergänzung"]
       ]
@@ -130,7 +142,7 @@ KURS.module.push({
         { typ: "text", text: "La hipergranulación («carne salvaje») se produce por una irritación continua de la herida, por ejemplo por presión, roce o movimiento de la joya: el tejido de granulación crece más allá del borde de la herida y forma una masa roja con aspecto de carne, de modo que la herida ya no puede cerrarse con piel." },
         { typ: "schritte", titel: "Cómo puedes proceder", punkte: [
           "No hacer nada: puede desaparecer por sí sola; normalmente el cuerpo la elimina.",
-          "Deshidratarla: la solución salina, la infusión de manzanilla, el aceite de árbol de té o el aceite de eucalipto ayudan a hacerla retroceder. Nada de agua oxigenada: también daña el tejido sano.",
+          "Deshidratarla: la solución salina o la infusión de manzanilla pueden ayudar a hacerla retroceder. El aceite de árbol de té o el de eucalipto no están demostrados con seguridad, solo diluidos (ver la lección «Inflamaciones»). Nada de agua oxigenada: también daña el tejido sano.",
           "Disco para hipergranulación: un disco de plástico que se coloca sobre la joya.",
           "Cambiar la forma o el material de la joya, por ejemplo sustituir un labret de titanio por un barbell de PTFE. Solo lo hace el piercer, en condiciones estériles y con material de joya inicial.",
           "Si nada de esto ayuda: el cliente acude a un médico o dermatólogo, que extirpa la hipergranulación quirúrgicamente."

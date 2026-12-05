@@ -93,7 +93,8 @@ KURS.module.push({
           "Desinfectantes de la lista VAH (Asociación alemana de Higiene Aplicada) con eficacia demostrada.",
           "Cánulas, pinzas y material fungible de proveedores especializados en material médico o para estudios."
         ] },
-        { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." }
+        { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." },
+        { typ: "praxis", text: "Encontrarás una lista de materiales con cantidades (el paquete inicial de la Academia y los modelos de práctica de silicona) en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) y Murostar (cánulas, herramientas, material de higiene y joyas, www.murostar.com)." }
       ],
       fragen: [
         ["¿Qué joyas iniciales compras?", ["Titanio G23 o PTFE con certificado de material", "316L, porque es más barato", "Titanio oro circonio", "Acero 303"], "Ver módulo 6.", "S. 56"],

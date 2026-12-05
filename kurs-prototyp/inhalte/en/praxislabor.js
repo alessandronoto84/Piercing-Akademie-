@@ -5,10 +5,10 @@
    Format: { id, titel, modul (reference), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Here you practice the hand movements you will need on the practice day. Part 1 consists of dry exercises without piercing: on the silicone practice model, on paper and at the workstation. In part 2, clips show you how piercing is done, and you pierce yourself, but only into the practice model (silicone or rubber ear), never into people. This also applies to the Basic package. Every exercise has a self-check. Only tick off what you have really managed. Bring the completed practice template with you to the practice day.",
+  einleitung: "Here you practice the hand movements you will need on the practice day. Part 1 consists of dry exercises without piercing: on the silicone practice model, on paper and at the workstation. In part 2, clips show you how piercing is done, and you pierce yourself, but only into the practice model (silicone or rubber ear), never into people. This also applies to the Basic package. Every exercise has a self-check. Only tick off what you have really managed. If you have booked a practice day, bring the completed practice template with you.",
   sicherheit: [
     "No piercing is done in the dry exercises. In the piercing exercises (part 2), you only pierce the practice model, i.e. the silicone or rubber ear; this applies to every package, including the Basic package. You never pierce people or animals; you learn that on the practice day under supervision.",
-    "Only use cannulas as a dry exercise with the protective cap on. Used or uncapped cannulas go straight into the sharps container.",
+    "In the dry exercises (part 1), only use cannulas with the protective cap on. Used or uncapped cannulas go straight into the sharps container.",
     "The online course and the practice lab do not replace hands-on supervision."
   ],
   material: "Silicone practice model (e.g. a silicone or rubber ear or practice skin from a specialist supplier of piercing and tattoo supplies; a practice set is included in the Complete package), single-use skin marker, ruler with millimeter markings, clamp, cannula with protective cap, disposable underpad, gloves, the practice template to print out.",
@@ -112,13 +112,13 @@ window.KURS.labor = {
       modul: 9,
       material: ["Practice template (page 2) or a blank sheet"],
       schritte: [
-        "Write down all 26 steps of the procedure from module 9, including the Academy additions (7a, 8a, 9a, 13a), from memory.",
+        "Write down all 26 steps and the four additions 7a, 8a, 9a, 13a from module 9 from memory.",
         "Compare with module 9 and add anything missing in red.",
         "Repeat the next day until everything is correct without red.",
         "Explain the aftercare instructions (steps 24 and 25) out loud to another person as if they were your client."
       ],
       kontrolle: [
-        "All 26 steps and the four additions are correct and in the right order.",
+        "All 26 steps and the four additions 7a, 8a, 9a, 13a are correct and in the right order.",
         "I can explain why the jewelry is pushed, not pulled, through the piercing channel (step 16).",
         "I explained the aftercare instructions without a cheat sheet."
       ]
@@ -236,17 +236,19 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "modul": 4,
     "material": [
       "a second person as “client”",
-      "your list of questions on lidocaine tolerance (exercise from module 4)"
+      "module 4 for reference"
     ],
     "schritte": [
-      "Your “client” is nervous and asks: “Does it hurt?” Answer honestly and calmly explain what is about to happen.",
-      "The “client” asks for numbing. Ask all the tolerance questions before you offer anything.",
+      "Your “client” is nervous and asks: “Does it hurt?” Answer honestly (everyone feels it differently, it is a short moment) and calmly explain what is about to happen.",
+      "The “client” asks for a numbing cream. Explain why the Academy does not recommend lidocaine: it is allowed without a prescription, but it brings side effects and interactions. The better way is to take away the client’s fear.",
+      "Calm the client without numbing: create a calm, pleasant atmosphere, show them the marking (step 10) and tell them to breathe out while the jewelry is pushed through (step 16).",
       "Explain which kinds of anesthesia you are not allowed to use as a piercer.",
       "Switch roles and talk afterwards about what helped calm you down."
     ],
     "kontrolle": [
       "I did not promise anything like “I guarantee it won't hurt.”",
-      "I asked all the tolerance questions.",
+      "I was able to explain why the Academy does without lidocaine.",
+      "I calmed the client without numbing: calm atmosphere, marking shown, breathing out announced.",
       "I explained correctly: prescription anesthetics and nerve blocks are not for piercers; only a doctor does that."
     ]
   },
@@ -323,9 +325,9 @@ window.KURS.labor.einkauf = {
     "name": "Youlindo",
     "url": "https://www.youlindo.de"
   },
-  "komplett": "With the Complete package, we mail you the practice set. Items marked “in the practice set” are included; you get the rest yourself.",
-  "selbst": "With the Basic and Practice packages, you get the materials yourself. You use them to pierce the silicone or rubber ear (practice model) in the piercing exercises, never people. You will find jewelry and accessories at our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy.",
-  "prototyp": "With the Complete package, we mail you the practice set. With the Basic and Practice packages, you get the materials yourself (you only use them to pierce the silicone or rubber ear, never people), for example from our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy.",
+  "komplett": "With the Complete package, we mail you the practice set. Items marked “in the practice set” are included; you get the rest yourself. The Academy’s full materials list with quantities (starter pack, silicone practice models) is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy from Youlindo (the Academy’s partner shop) and from Murostar (cannulas, tools, hygiene supplies and jewelry, www.murostar.com); see also module 11, lesson “Purchasing”.",
+  "selbst": "With the Basic and Practice packages, you get the materials yourself. You use them to pierce the silicone or rubber ear (practice model) in the piercing exercises, never people. You will find jewelry and accessories at our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy. The Academy’s full materials list with quantities (starter pack, silicone practice models) is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy from Youlindo (the Academy’s partner shop) and from Murostar (cannulas, tools, hygiene supplies and jewelry, www.murostar.com); see also module 11, lesson “Purchasing”.",
+  "prototyp": "With the Complete package, we mail you the practice set. With the Basic and Practice packages, you get the materials yourself (you only use them to pierce the silicone or rubber ear, never people), for example from our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy. The Academy’s full materials list with quantities (starter pack, silicone practice models) is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy from Youlindo (the Academy’s partner shop) and from Murostar (cannulas, tools, hygiene supplies and jewelry, www.murostar.com); see also module 11, lesson “Purchasing”.",
   "knopf": "Go to the Youlindo shop",
   "liste": [
     {
@@ -367,7 +369,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Scissors (for the cannula hub)",
-      "wofuer": "Cut off the green cannula hub after piercing",
+      "wofuer": "Cut off the cannula hub (green for 18G, gray for 16G) after piercing",
       "module": [
         7,
         9
@@ -389,6 +391,14 @@ window.KURS.labor.einkauf = {
       "module": [
         7,
         9
+      ],
+      "imSet": true
+    },
+    {
+      "name": "Tweezers",
+      "wofuer": "Inserting the ball into the ball closure ring",
+      "module": [
+        7
       ],
       "imSet": true
     },
@@ -491,7 +501,7 @@ window.KURS.labor.stich = {
     "Work with gloves on a disposable underpad, without distractions and out of reach of children. Keep cannulas and the sharps container locked away.",
     "If you do prick yourself, the checklist “After a needlestick injury” from module 5 applies."
   ],
-  set: ["Silicone ear", "IV cannulas: at least 8 × 18G and 2 × 16G", "Small sharps container", "Clamp (Snaptile or gauze clamp)", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: three labrets, ball closure ring (BCR), barbell 38 mm", "Scissors for the cannula hub", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers"],
+  set: ["Silicone ear", "IV cannulas: at least 8 × 18G and 2 × 16G", "Small sharps container", "Clamp (Snaptile or gauze clamp)", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: three labrets, ball closure ring (BCR), barbell 38 mm", "Scissors for the cannula hub", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers", "Tweezers"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -519,7 +529,7 @@ window.KURS.labor.stich = {
       modul: 9,
       clip: "labor-lobe",
       clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out, cut off the cannula hub, push the labret through, screw on the ball.",
-      material: ["Silicone ear", "18G cannula", "Clamp", "Skin marker", "Scissors", "Labret", "Holding pliers"],
+      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
         "Mark the entry and exit points on the earlobe (step 9) and check the marking (step 10).",
         "Apply the clamp, with the marking in the window (step 11).",
@@ -580,12 +590,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial on the silicone ear: mark both points so that a 38 mm barbell fits straight through, then pierce with 16G.",
-      material: ["Silicone ear", "Two 16G cannulas", "Skin marker", "Barbell 38 mm"],
+      material: ["Silicone ear", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 38 mm"],
       schritte: [
         "Mark both points on the upper rim of the ear (industrial data sheet): close to the head and opposite on the outer rim.",
         "Hold the barbell over the markings as a test: it must connect both points in a straight line without bending the ear.",
         "Pierce both spots with the 16G cannula (freehand, as in the data sheet). Dispose of each needle immediately.",
-        "Pass the barbell through both sheaths and screw on the balls."
+        "After each piercing, cut off the gray hub of the cannula with the scissors so that only the transparent tube stays in the channel.",
+        "Push the barbell through both tubes; it pushes them ahead of it. Pull off each tube as soon as it is out. Then screw on the balls."
       ],
       kontrolle: [
         "The barbell sits straight and does not squeeze the auricle together.",
@@ -599,7 +610,7 @@ window.KURS.labor.stich = {
       modul: 7,
       clip: "labor-schmuck",
       clipText: "Screw on a ball with the ball grabber and holding pliers, open a ball closure ring and insert the ball with tweezers, change jewelry on the silicone ear.",
-      material: ["Silicone ear with pierced channels", "Ball grabber", "Holding pliers", "Ring opening pliers and ring closing pliers", "Practice jewelry"],
+      material: ["Silicone ear with pierced channels", "Ball grabber", "Holding pliers", "Ring opening pliers and ring closing pliers", "Tweezers", "Practice jewelry"],
       schritte: [
         "Pick up a ball with the ball grabber and screw it onto the bar you are holding with the holding pliers.",
         "Open a ball closure ring slightly with the ring-opening pliers, take out the ball and put it back with tweezers. The ring holds it with its tension.",
@@ -620,7 +631,7 @@ window.KURS.labor.stich = {
       clipText: "The complete procedure on the silicone ear, from the workstation to the aftercare instructions, at normal speed.",
       material: ["Complete practice set", "A second person as the “client”", "Consent form and aftercare instructions (templates)"],
       schritte: [
-        "Go through the procedure from module 9 from step 4 to 25: the second person fills in the consent form while you prepare the workstation.",
+        "Go through the procedure from module 9 from step 4 to 26, including the additions 7a, 8a, 9a, 13a: the second person fills in the consent form while you prepare the workstation.",
         "The piercing is done into the silicone ear lying next to the person; you do everything else with them (conversation, showing the marking, aftercare instructions).",
         "Have the person keep an eye on the clock and say at the end what they noticed."
       ],

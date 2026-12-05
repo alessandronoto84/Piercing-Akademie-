@@ -69,7 +69,7 @@ KURS.module.push({
       seite: "S. 65",
       inhalt: [
         { typ: "text", text: "Los punches de biopsia (biopsy punch) para la piel están diseñados para un solo uso y se ofrecen en distintos tamaños o diámetros. Al perforar con el punch, el tejido cutáneo sufre solo un traumatismo leve, lo que permite una cicatrización rápida de la herida." },
-        { typ: "text", text: "Se utilizan principalmente para dermal anchors, túneles y Conch." },
+        { typ: "text", text: "Se utilizan principalmente para dermal anchors, túneles y Conch. La ficha técnica también indica el punch para Tragus y Surface; como principiante, ahí perforas con la cánula." },
         { typ: "foto", id: "biopsiestanze", text: "Punch de biopsia (biopsy punch)." }
       ],
       fragen: [

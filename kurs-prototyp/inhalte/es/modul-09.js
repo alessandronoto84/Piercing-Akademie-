@@ -60,18 +60,18 @@ KURS.module.push({
         { typ: "foto", id: "stechen", text: "Trabajo en la oreja con guantes y pinza." },
         { typ: "schritte", start: 11, punkte: [
           "Colocar la pinza o el tubo receptor.",
-          "Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Perforar de forma limpia y controlada.",
-          "Retirar la cánula; la vaina de plástico se queda en el canal de la perforación.",
+          "Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Excepciones: la lengua desde abajo, el septum de lado (ver ficha técnica y animación en el módulo 8). Perforar de forma limpia y controlada.",
+          "Retirar la aguja de acero por el mango; la vaina de plástico se queda en el canal de la perforación.",
           { nr: "13a", text: "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes." },
           "Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), porque pesa; en el canal solo queda el tubito transparente (la vaina de plástico). Si la joya entra con dificultad, acorta un poco el tubito con las tijeras si hace falta.",
-          "Introducir la joya inicial solo 2–3 mm en la vaina de plástico. Después la joya empuja el tubo por delante a través del canal. Por qué lado se introduce la joya depende de la joya.",
+          "Introducir la joya inicial solo 2–3 mm en la vaina de plástico. Después la joya empuja el tubo por delante a través del canal. Por qué lado se introduce la joya depende del piercing (ver las animaciones del módulo 8 y del laboratorio de práctica).",
           "Empujarla a través del canal de la perforación, no tirar de ella; si no, la joya puede salirse. Es doloroso: pide al cliente que exhale mientras tanto."
         ] },
         { typ: "merke", text: "Bueno saber: donde detrás del punto de perforación no hay nada que puedas perforar sin querer (por ejemplo, lobe, helix o conch), los piercers con experiencia perforan con rapidez. Cuanto más rápido, menos lo nota el cliente. Pero como principiante, perforas siempre de forma limpia y controlada." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
-        ["¿Hacia dónde perforas idealmente?", ["Hacia el lado visible; en el labret, donde va la bola", "Siempre de dentro hacia fuera", "Siempre de atrás hacia delante", "Hacia donde va la placa"], "Paso 12.", "S. 112"],
+        ["¿Hacia dónde perforas idealmente?", ["Hacia el lado visible; en el labret, donde va la bola", "Siempre de dentro hacia fuera", "Siempre de atrás hacia delante", "Hacia donde va la placa"], "Paso 12. Excepciones: la lengua desde abajo, el septum de lado.", "S. 112"],
         ["¿Qué es cierto sobre la velocidad de la perforación?", ["Perforar de forma limpia y controlada", "Lo más rápido posible, así duele menos", "Perforar despacio para que el tejido ceda", "Rápido solo en cartílago, si no, despacio"], "Paso 12: Como principiante, perforas siempre de forma limpia y controlada.", "S. 112"],
         ["¿Qué cortas con las tijeras en el paso 14?", ["El cono de la cánula, de modo que solo el tubito transparente quede en el canal", "El tubito transparente justo a ras de la piel", "La punta de la aguja de acero", "Un trozo de la joya inicial"], "Paso 14: Después se introduce la joya en el tubito.", "S. 112"],
         ["¿Qué le pides al cliente mientras empujas la joya?", ["Que exhale", "Que inhale y aguante la respiración", "Que cuente en voz alta", "Que cierre los ojos y trague"], "Paso 16.", "S. 112"]

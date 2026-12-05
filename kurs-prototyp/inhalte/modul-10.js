@@ -12,7 +12,18 @@ KURS.module.push({
       seite: "S. 48",
       inhalt: [
         { typ: "text", text: "Nach dem Stechen ist eine richtige Behandlung und Pflege durch den Kunden selbst unumgänglich, damit die Abheilung bestmöglich verläuft. Deshalb musst du den Kunden in jedem Fall darauf hinweisen, wie das neu gestochene Piercing behandelt und gepflegt wird." },
-        { typ: "merke", text: "Gib dem Kunden direkt das richtige Pflegemittel und die Pflegehinweise in schriftlicher Form mit." }
+        { typ: "liste", titel: "Das erklärst du dem Kunden", punkte: [
+          "Vor jedem Berühren die Hände gründlich waschen.",
+          "Den Schmuck nicht unnötig drehen oder bewegen.",
+          "Etwa 2 Wochen lang 2- bis 3-mal täglich mit dem mitgegebenen Pflegemittel reinigen (welches, steht in der nächsten Lektion).",
+          "Nicht auf dem frischen Piercing schlafen; Druck und Reibung vermeiden (Kleidung, Haare, Kopfhörer, Telefon).",
+          "In der Heilungszeit Schwimmbad, Badesee, Sauna und Solarium möglichst meiden.",
+          "Nach Zungen- und Lippenpiercings: Eiswürfel (zum Beispiel aus Kamillentee) gegen die Schwellung; in der Heilungszeit möglichst nicht rauchen und keinen Alkohol trinken.",
+          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit Pflaster schützen.",
+          "Den Schmuck erst nach vollständiger Abheilung wechseln.",
+          "Sofort zum Arzt bei Fieber, sich ausbreitender Rötung, starker oder zunehmender Schwellung und Schmerzen, Eiter oder wenn am Ohrknorpel die ganze Ohrmuschel heiß und rot wird. Den Schmuck nicht selbst herausnehmen, das entscheidet der Arzt."
+        ] },
+        { typ: "merke", text: "Gib dem Kunden direkt das richtige Pflegemittel und die Pflegehinweise in schriftlicher Form mit. Die Vorlage „Pflegehinweise“ im Bereich Vorlagen enthält alle Punkte oben zum Ausdrucken." }
       ],
       fragen: [
         ["Wer pflegt das frische Piercing nach dem Stechen?", ["Der Kunde selbst", "Der Piercer bei täglichen Terminen", "Der Hausarzt", "Niemand, es heilt von selbst"], "Deshalb muss er genau angeleitet werden.", "S. 48"],
@@ -23,6 +34,7 @@ KURS.module.push({
       titel: "Die richtigen Pflegemittel",
       seite: "S. 48",
       inhalt: [
+        { typ: "text", text: "Prontolind ist ein fertiges Pflegemittel mit dem Wirkstoff Polihexanid; es ist als Lösung oder Spray in der Apotheke erhältlich." },
         { typ: "tabelle", kopf: ["Pflegemittel", "Einsatz"], zeilen: [
           ["Prontolind (Polihexanid)", "Für alle Piercings geeignet, auch für Knorpel"],
           ["Octenisept (Octenidin)", "Nicht auf Knorpel anwenden: Es kann Knorpelzellen schädigen"],
@@ -49,7 +61,7 @@ KURS.module.push({
           alt: "Balkendiagramm der Abheilzeiten in Monaten: Zunge, Lippenbändchen und Augenbraue etwa 1, Labret 1 bis 2, Lobe etwa 2, Intim 2 bis 3, Knorpel mindestens 3, Bauchnabel 4 bis 6, Brustwarze 3 bis 12 Monate.",
           text: "Dunkel: Richtwert bzw. Untergrenze, hell: Spanne. Zunge, Lippenbändchen und Augenbraue heilen am schnellsten; Knorpel, Bauchnabel und Brustwarze brauchen am längsten.",
           zeilen: [["Zunge", 1, null, false, "ca. 1"], ["Lippenbändchen", 1, null, false, "ca. 1"], ["Augenbraue", 1, null, false, "ca. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "ca. 2"], ["Intim", 2, 3, false, "2–3"], ["Knorpel", 3, null, true, "mindestens 3"], ["Bauchnabel", 4, 6, false, "4–6"], ["Brustwarze", 3, 12, false, "3–12"]] },
-        { typ: "ergaenzung", text: "Andere Quellen nennen teils deutlich längere Zeiten, zum Beispiel Knorpel 3 bis 12 Monate, Bauchnabel 6 bis 12 Monate, Augenbraue 6 bis 8 Wochen. Kläre deine Kunden lieber vorsichtig auf: Lieber zu lange warten als zu früh wechseln." },
+        { typ: "ergaenzung", text: "Nenne dem Kunden die Zeit aus der Tabelle und sag dazu: Bei manchen dauert es länger. Lieber zu lange warten als zu früh wechseln." },
         { typ: "achtung", text: "Erst nach vollständiger Ausheilung darf der Schmuck gewechselt werden, sonst besteht die Gefahr von Komplikationen wie einer Infektion. Ausnahmen sind das Kürzen des Ersteinsatzes (zum Beispiel bei der Zunge) und ein Wechsel wegen Komplikationen: Das macht nur der Piercer, steril und mit Material, das als Ersteinsatz geeignet ist." }
       ],
       fragen: [
@@ -91,7 +103,7 @@ KURS.module.push({
       fragen: [
         ["Was ist meist die Ursache einer Entzündung?", ["Keime oder Fremdstoffe in der Wunde", "Zu viel Überlänge", "Die Kochsalzlösung", "Ein Ersteinsatz aus PTFE"], "Zum Beispiel von den Haaren.", "S. 50"],
         ["Was droht, wenn Eiter nicht abfließen kann?", ["Eine Blutvergiftung", "Eine Nickelallergie", "Wildes Fleisch", "Eine schnellere Heilung"], "Eiter muss abfließen können.", "S. 50"],
-        ["Welche Salbe aus der Apotheke empfiehlst du bei einer leichten Entzündung?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Lege dem Kunden nahe, sie zu kaufen; wird es nicht besser, ab zum Arzt.", "S. 50"],
+        ["Was rätst du bei einer leichten Entzündung?", ["Täglich reinigen, Tyrosur-Salbe aus der Apotheke; ohne Besserung zum Arzt", "Den Schmuck herausnehmen, damit die Wunde schnell zugeht", "Teebaumöl unverdünnt auftragen", "Nichts tun, eine Entzündung heilt immer von selbst"], "Eiter muss abfließen können. Bei Fieber oder sich ausbreitender Rötung geht der Kunde sofort zum Arzt.", "S. 50"],
         ["Was gilt für Hausmittel wie Kamille, Teebaumöl oder Manukahonig?", ["Ihre Wirkung ist nicht sicher belegt; wichtig ist das tägliche Reinigen", "Sie wirken besser als jedes Mittel aus der Apotheke", "Teebaumöl wirkt am besten unverdünnt", "Bei Fieber ersetzen sie den Arztbesuch"], "Teebaumöl nur verdünnt, es kann Kontaktallergien auslösen. Bei Fieber oder sich ausbreitender Rötung geht der Kunde zum Arzt.", "S. 50"],
         ["Fall: Ein Kunde ruft an, das Piercing ist stark gerötet, und er hat Fieber. Was tust du?", ["Ich schicke ihn sofort zum Arzt", "Ich empfehle Teebaumöl und 3 Tage abwarten", "Ich wechsle den Schmuck auf PTFE", "Ich empfehle Tyrosur und Ruhe"], "Fieber zeigt, dass sich die Entzündung im Körper ausbreitet. Das gehört sofort in ärztliche Hände, nicht in die Hausapotheke.", "Ergänzung"]
       ]
@@ -130,7 +142,7 @@ KURS.module.push({
         { typ: "text", text: "Wildes Fleisch (Fachbegriff: Hypergranulation) entsteht durch dauerhafte Reizung der Wunde, zum Beispiel durch Druck, Reibung oder Bewegung des Schmucks: Das Granulationsgewebe wächst über den Wundrand hinaus und bildet eine rote, fleischähnliche Masse, sodass sich die Wunde nicht mehr mit Haut schließen kann." },
         { typ: "schritte", titel: "So kannst du vorgehen", punkte: [
           "Nichts tun: Es kann von selbst verschwinden; meist stößt der Körper es ab.",
-          "Dehydrieren: Kochsalzlösung, Kamillentee, Teebaumöl oder Eukalyptusöl helfen, es zurückzudrängen. Kein Wasserstoffperoxid: Es schädigt auch gesundes Gewebe.",
+          "Dehydrieren: Kochsalzlösung oder Kamillentee können helfen, es zurückzudrängen. Teebaumöl oder Eukalyptusöl sind nicht sicher belegt, nur verdünnt (siehe Lektion „Entzündungen“). Kein Wasserstoffperoxid: Es schädigt auch gesundes Gewebe.",
           "Wildfleischdisk: eine Kunststoffscheibe, die auf den Schmuck gestülpt wird.",
           "Schmuckform oder Material ändern, zum Beispiel ein Titan-Labret gegen einen PTFE-Barbell tauschen. Das macht nur der Piercer, steril und mit Ersteinsatz-Material.",
           "Hilft nichts davon: Der Kunde geht zum Arzt oder Dermatologen, der das wilde Fleisch chirurgisch entfernt."

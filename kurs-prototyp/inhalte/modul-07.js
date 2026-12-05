@@ -69,7 +69,7 @@ KURS.module.push({
       seite: "S. 65",
       inhalt: [
         { typ: "text", text: "Biopsiestanzen (Biopsy Punch) für die Haut sind für die einmalige Stanzung konzipiert und in verschiedenen Größen bzw. Durchmessern erhältlich. Das Hautgewebe wird bei der Stanzung nur geringfügig traumatisiert, so dass eine schnelle Wundheilung möglich ist." },
-        { typ: "text", text: "Eingesetzt werden sie hauptsächlich für Dermal Anchor, Tunnel und Conch." },
+        { typ: "text", text: "Eingesetzt werden sie hauptsächlich für Dermal Anchor, Tunnel und Conch. Im Datenblatt steht der Punch auch bei Tragus und Surface; als Anfänger stichst du dort mit der Kanüle." },
         { typ: "foto", id: "biopsiestanze", text: "Biopsiestanze (Biopsy Punch)." }
       ],
       fragen: [

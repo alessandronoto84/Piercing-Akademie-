@@ -25,7 +25,7 @@ const T = {
     instrument: n => `Welches Instrument nennt das Datenblatt für ${artikelDe(n)}?`,
     nicht: n => `Was gilt für das Piercing „${n}“?`, nichtAntw: ["Nicht durchführen", "Mit 16G und BCR stechen", "Nur mit Betäubung stechen", "Nur durch erfahrene Piercer"],
     info: (n, e, k, kl) => `Datenblatt ${n}: Ersteinsatz ${e}; Kanüle ${k}; ${kl}.`,
-    schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Banane (Curved Barbell)", BCR: "BCR (Klemmkugelring)", Hufeisen: "Hufeisen (Threaded Ring)", Bar: "Surface Bar", "Dermal Anchor": "Dermal Anchor" },
+    schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Banane (Curved Barbell)", BCR: "BCR (Klemmkugelring)", Hufeisen: "Hufeisen (Threaded Ring)", Bar: "Surface Bar", "Dermal Anchor": "Dermal Anchor", Segmentring: "Segmentring", Clicker: "Clicker-Ring" },
     kanueleText: k => k === "Punch" ? "Biopsiestanze (Punch)" : k + "-Kanüle",
     instrumentText: { Traguszange: "Traguszange", Nadelauffangrohr: "Nadelauffangrohr", "Septum-Zange": "Septum-Zange", Zungenklemme: "Zungenklemme", Snaptile: "Snaptile", Gazeklemme: "Gazeklemme" },
     farbe: f => `Eine Kanüle hat einen ${{ Grün: "grünen", Grau: "grauen", Orange: "orangefarbenen" }[f]} Ansatz. Welche Stärke hat sie?`,
@@ -42,7 +42,7 @@ const T = {
     instrument: n => `Which instrument does the “${n}” data sheet list?`,
     nicht: n => `What does the course book say about the “${n}” piercing?`, nichtAntw: ["Do not perform", "Pierce with 16G and a BCR", "Only pierce under anesthesia", "Only by experienced piercers"],
     info: (n, e, k, kl) => `${n} data sheet: initial jewelry ${e}; cannula ${k}; ${kl}.`,
-    schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Curved barbell (banana)", BCR: "BCR (ball closure ring)", Hufeisen: "Horseshoe (circular barbell)", Bar: "Surface bar", "Dermal Anchor": "Dermal anchor" },
+    schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Curved barbell (banana)", BCR: "BCR (ball closure ring)", Hufeisen: "Horseshoe (circular barbell)", Bar: "Surface bar", "Dermal Anchor": "Dermal anchor", Segmentring: "Segment ring", Clicker: "Clicker ring" },
     kanueleText: k => k === "Punch" ? "Biopsy punch" : k + " cannula",
     instrumentText: { Traguszange: "Tragus forceps", Nadelauffangrohr: "Receiving tube", "Septum-Zange": "Septum forceps", Zungenklemme: "Tongue forceps", Snaptile: "Snaptile", Gazeklemme: "Gauze clamp" },
     farbe: f => `A cannula has a ${{ Grün: "green", Grau: "gray", Orange: "orange" }[f]} hub. What gauge is it?`,
@@ -59,7 +59,7 @@ const T = {
     instrument: n => `¿Qué instrumento indica la ficha técnica «${n}»?`,
     nicht: n => `¿Qué dice el libro del curso sobre el piercing «${n}»?`, nichtAntw: ["No realizar", "Perforar con 16G y un BCR", "Solo perforar con anestesia", "Solo por piercers con experiencia"],
     info: (n, e, k, kl) => `Ficha técnica ${n}: joya inicial ${e}; cánula ${k}; ${kl}.`,
-    schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Barbell curvo (banana)", BCR: "BCR (aro de bola cautiva)", Hufeisen: "Herradura (circular barbell)", Bar: "Barra de superficie", "Dermal Anchor": "Dermal anchor" },
+    schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Barbell curvo (banana)", BCR: "BCR (aro de bola cautiva)", Hufeisen: "Herradura (circular barbell)", Bar: "Barra de superficie", "Dermal Anchor": "Dermal anchor", Segmentring: "Aro segmento", Clicker: "Aro clicker" },
     kanueleText: k => k === "Punch" ? "Punch de biopsia" : "Cánula " + k,
     instrumentText: { Traguszange: "Pinza para tragus", Nadelauffangrohr: "Tubo receptor", "Septum-Zange": "Pinza para septum", Zungenklemme: "Pinza para lengua", Snaptile: "Snaptile", Gazeklemme: "Pinza de gasa" },
     farbe: f => `Una cánula tiene el conector de color ${{ Grün: "verde", Grau: "gris", Orange: "naranja" }[f]}. ¿Qué calibre tiene?`,
@@ -78,6 +78,9 @@ function artikelDe(n) {
 }
 
 const SCHMUCK = ["Labret", "Barbell", "Banane", "BCR", "Hufeisen", "Bar", "Dermal Anchor"];
+// Als Antwort nur Schmuck, den Modul 6 erklärt: „Bar“ (Surface Bar) und „Dermal Anchor“ erklärt der Kurs nicht (Laien-Test 2, Punkt 40).
+// Segmentring und Clicker-Ring stehen in keinem Datenblatt und dienen nur als Ablenker.
+const SCHMUCK_ANTWORT = ["Labret", "Barbell", "Banane", "BCR", "Hufeisen", "Segmentring", "Clicker"];
 const KANUELEN = ["20G", "18G", "16G", "14G", "12G", "Punch"];
 const SPEZIAL = ["Traguszange", "Nadelauffangrohr", "Septum-Zange", "Zungenklemme"];
 const INSTRUMENTE = SPEZIAL.concat(["Snaptile", "Gazeklemme"]);
@@ -115,7 +118,7 @@ function erzeuge(L, UE) {
     if (/NICHT DURCHFÜHREN/.test(d.hinweis)) { neu(8, li, t.nicht(u.name), t.nichtAntw[0], t.nichtAntw.slice(1), u.hinweis, d.seite); return; }
     const info = t.info(u.name, u.ersteinsatz, u.kanuele, u.klemme);
     // „Welcher Schmuck … für das Labret? → Labret“ wäre trivial: gleichnamigen Schmuck nicht als richtige Antwort nehmen
-    const sm = auswahl(schmuckVon(d.ersteinsatz).filter(x => !d.name.includes(x)), SCHMUCK, schmuckVon(d.ersteinsatz));
+    const sm = auswahl(schmuckVon(d.ersteinsatz).filter(x => !d.name.includes(x) && SCHMUCK_ANTWORT.includes(x)), SCHMUCK_ANTWORT, schmuckVon(d.ersteinsatz));
     if (sm) neu(8, li, t.schmuck(u.name), t.schmuckText[sm.richtig], sm.falsch.map(x => t.schmuckText[x]), info, d.seite);
     const ka = auswahl(kanuelenVon(d.kanuele), KANUELEN, KANUELEN.filter(k => (d.kanuele + " " + d.hinweis + " " + d.beschreibung).includes(k)));
     if (ka) neu(8, li, t.kanuele(u.name), t.kanueleText(ka.richtig), ka.falsch.map(t.kanueleText), info, d.seite);
@@ -135,7 +138,8 @@ function erzeuge(L, UE) {
     }
   });
 
-  // Modul 9: Reihenfolge der 26 Ablaufschritte samt Unterschritten der Akademie (7a, 8a, 9a, 13a), Ablenker aus der Nähe.
+  // Modul 9: Reihenfolge der Ablaufschritte, Ablenker aus der Nähe. Gefragt wird nur nach den Pflichtschritten
+  // (7a, 9a, 13a, 14, 16; Laien-Test 2, Punkt 35), nicht nach jeder Nummer; die Zufallsfolge läuft für alle Paare weiter.
   // Antworten in Kurzform (bis zum Doppelpunkt bzw. ersten Satz), damit die richtige nicht auffällig die längste ist.
   const kurz = s => {
     s = s.replace(/\.$/, "").split(/(?<!\b(?:bzw|z|B|p|e|g|ej|S))\. (?=\p{Lu})/u)[0].split(": ")[0];
@@ -144,6 +148,7 @@ function erzeuge(L, UE) {
     while (k.length < 25 && teile.length) k += ", " + teile.shift();
     return k;
   };
+  const PFLICHT = ["7a", "9a", "13a", "14", "16"];
   const schritte = [];
   bloecke(9, "schritte", (b, u, li) => { let nr = (b.start || 1) - 1; b.punkte.forEach((p, i) => {
     const up = u.punkte[i], zusatz = typeof p !== "string", text = (zusatz ? up.text : up).replace(/\.$/, "");
@@ -154,7 +159,8 @@ function erzeuge(L, UE) {
   for (let i = 0; i < schritte.length - 1; i++) {
     const a = schritte[i], b = schritte[i + 1];
     const nah = schritte.filter(s => s !== a && s !== b && Math.abs(s.pos - b.pos) <= 5).map(s => s.kurz);
-    neu(9, b.li, t.ablauf(a.nr, a.text), b.kurz, mische(nah).slice(0, 3), t.ablaufErkl(b.nr, b.text), b.zusatz ? "Ergänzung" : b.nr <= 10 ? "S. 111" : b.nr <= 21 ? "S. 112" : "S. 113");
+    const ablenker = mische(nah).slice(0, 3);
+    if (PFLICHT.includes(String(b.nr))) neu(9, b.li, t.ablauf(a.nr, a.text), b.kurz, ablenker, t.ablaufErkl(b.nr, b.text), b.zusatz ? "Ergänzung" : b.nr <= 10 ? "S. 111" : b.nr <= 21 ? "S. 112" : "S. 113");
   }
 
   // Modul 10: Abheilzeiten (Überschneidung anhand der deutschen Werte, Anzeige übersetzt)

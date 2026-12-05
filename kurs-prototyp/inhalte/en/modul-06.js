@@ -35,14 +35,10 @@ KURS.module.push({
       titel: "Blackline and zircon gold",
       seite: "S. 54",
       inhalt: [
-        { typ: "text", text: "Blackline titanium G23 is coated using PVD (Physical Vapor Deposition). This creates a wafer-thin, abrasion-resistant layer without changing the material itself. According to the manufacturer, Blackline piercings are almost permanently scratch-resistant, colorfast and well tolerated." },
-        { typ: "text", text: "Zircon gold titanium G23 was developed as an alternative to gold jewelry. It is kinder to the skin than gold, rarely discolors, has a smoother surface, weighs less, is cheaper and yet more durable." },
-        { typ: "ergaenzung", text: "Zircon gold is not gold but a gold-colored coating. The advantages above are manufacturer claims. Coatings can wear off over time, so for initial jewelry you use uncoated material." }
+        { typ: "text", text: "Blackline titanium (black) and zircon gold titanium (gold-colored) are G23 titanium with a thin coating. Coatings can wear off, so neither is used as initial jewelry." }
       ],
       fragen: [
-        ["Which process is used to coat Blackline titanium?", ["PVD (Physical Vapor Deposition)", "Electroplating", "Anodizing", "Powder coating"], "Wafer-thin and abrasion-resistant.", "S. 54"],
-        ["What properties do Blackline piercings have?", ["According to the manufacturer, scratch-resistant, colorfast and well tolerated", "They are turned black by anodizing", "They contain black nickel", "They are especially recommended as initial jewelry"], "The PVD layer is very thin and hard. For initial jewelry, the Academy still sticks to G23 titanium or PTFE.", "S. 54"],
-        ["What is zircon gold titanium?", ["Titanium with a gold-colored coating, an alternative to gold", "Solid 14-carat gold with a titanium core", "Gold-plated 316L surgical steel", "An alloy of gold and titanium"], "Smoother, lighter, cheaper.", "S. 54"]
+        ["Are Blackline or zircon gold titanium suitable as initial jewelry?", ["No, they are coated, and coatings can wear off", "Yes, because they are made of G23 titanium", "Yes, but only for a lobe", "Only zircon gold, because it contains no nickel"], "For initial jewelry you use uncoated G23 titanium or PTFE.", "S. 54"]
       ]
     },
     {
@@ -71,7 +67,6 @@ KURS.module.push({
         ["Which materials do you use as initial jewelry?", ["G23 titanium or PTFE", "G23 titanium or 316L", "PTFE or zircon gold", "316 LVM or Blackline titanium"], "Many people have a nickel allergy without knowing it.", "S. 56"],
         ["What applies to 303 steel?", ["It causes considerable reactions in nickel-sensitive people and must be avoided", "It is safe as second jewelry", "It is nickel-free but hard to machine", "It is identical to 316L"], "Unsuitable for piercing jewelry.", "S. 56"],
         ["Which materials would be possible but do not make economic sense?", ["Niobium or high-purity gold", "PTFE and G23 titanium", "316L and 303 steel", "Blackline and zircon gold titanium"], "Possible but expensive: niobium and high-purity gold. In practice, G23 titanium and PTFE remain the choice.", "S. 56"],
-        ["Under EU law, what is the maximum nickel release for jewelry in fresh piercings?", ["0.2 µg per cm² per week", "0.5 µg per cm² per week", "2 µg per cm² per week", "0.02 µg per cm² per day"], "EU limit; the Academy’s rule goes beyond this.", "Ergänzung"],
         ["Case: A client brings his own surgical steel jewelry for his fresh piercing. What do you do?", ["I insert G23 titanium or PTFE as initial jewelry", "I insert his jewelry after autoclaving it", "I insert it if it has 4 mm extra length", "I insert it if the client signs a form"], "316L is unsuitable as initial jewelry.", "S. 55–56"]
       ]
     },
@@ -81,7 +76,6 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "When the skin of an allergic person comes into contact with nickel, it reddens, swells, becomes rough and dry and itches. Sometimes these so-called contact eczemas scale or weep, or swell painfully. The rash may stay limited to small areas or spread over large areas of skin, even over the whole body." },
         { typ: "text", text: "Eczema can appear on any part of the body that has come into contact with nickel, for example the hands, face, arms, legs, the oral mucosa or the genitals." },
-        { typ: "foto", id: "frei-metalle", text: "Metals that can trigger contact allergies, marked in the periodic table. What matters for you is nickel (Ni); titanium allergies are very rare." },
         { typ: "merke", text: "The symptoms only appear around 48 to 72 hours after contact. Doctors call this a delayed-type allergy. This makes it hard to recognize." }
       ],
       fragen: [
@@ -132,7 +126,6 @@ KURS.module.push({
       fragen: [
         ["Why is an internal thread better for initial jewelry?", ["The bar is smooth and does not scrape the channel", "The ball is easier to lose", "It is cheaper to manufacture", "It allows thicker balls"], "An external thread scrapes during insertion.", "Ergänzung"],
         ["What do you ask the manufacturer for when buying?", ["A material certificate", "A CE marking for fashion jewelry", "A photo of the jewelry on a model", "A return guarantee"], "Only a certificate proves the material.", "Ergänzung"],
-        ["Which gold do professional associations accept for fresh piercings?", ["Solid, at least 14 carat, nickel- and cadmium-free", "Gold-plated, at least 18 carat plating", "Solid, at least 8 carat", "White gold containing nickel"], "Gold plating can wear off. The Academy still uses only G23 titanium or PTFE.", "Ergänzung"],
         ["What must the surface of initial jewelry be like?", ["Mirror-polished, without scratches or burrs", "Matt brushed so it does not slip", "Slightly roughened for better grip in the tissue", "With a casting seam, which is normal for titanium"], "Rough spots irritate the piercing channel.", "Ergänzung"]
       ]
     },

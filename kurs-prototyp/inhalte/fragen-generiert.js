@@ -8,7 +8,7 @@ KURS.lektionsfragen = {
    [
     "Labret",
     "Hufeisen (Threaded Ring)",
-    "Surface Bar",
+    "Segmentring",
     "BCR (Klemmkugelring)"
    ],
    "Datenblatt Lobe: Ersteinsatz Labret; Kanüle 18G; Snaptile, Gazeklemme.",
@@ -20,7 +20,7 @@ KURS.lektionsfragen = {
     "Labret",
     "Banane (Curved Barbell)",
     "Barbell",
-    "Surface Bar"
+    "Segmentring"
    ],
    "Datenblatt Upper Lobe: Ersteinsatz Labret; Kanüle 18G, 16G; Snaptile, Gazeklemme.",
    "S. 75"
@@ -43,8 +43,8 @@ KURS.lektionsfragen = {
    [
     "Barbell",
     "Banane (Curved Barbell)",
-    "Dermal Anchor",
-    "Surface Bar"
+    "Segmentring",
+    "Clicker-Ring"
    ],
    "Datenblatt Tragus: Ersteinsatz Labret, BCR, Barbell; Kanüle Punch, 18G, 16G; Traguszange oder Snaptile, Nadelauffangrohr.",
    "S. 76"
@@ -76,8 +76,8 @@ KURS.lektionsfragen = {
    [
     "BCR (Klemmkugelring)",
     "Labret",
-    "Surface Bar",
-    "Dermal Anchor"
+    "Segmentring",
+    "Clicker-Ring"
    ],
    "Datenblatt Anti-Tragus: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
    "S. 77"
@@ -110,7 +110,7 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Helix-Piercing?",
    [
     "Labret",
-    "Dermal Anchor",
+    "Segmentring",
     "Barbell",
     "Banane (Curved Barbell)"
    ],
@@ -132,7 +132,7 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Industrial-Piercing?",
    [
     "Barbell",
-    "Surface Bar",
+    "Segmentring",
     "Hufeisen (Threaded Ring)",
     "Banane (Curved Barbell)"
    ],
@@ -166,7 +166,7 @@ KURS.lektionsfragen = {
    [
     "Banane (Curved Barbell)",
     "Labret",
-    "Dermal Anchor",
+    "Segmentring",
     "Barbell"
    ],
    "Datenblatt Allergiepiercing: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Freihand, Nadelauffangrohr.",
@@ -201,7 +201,7 @@ KURS.lektionsfragen = {
    [
     "Labret",
     "Hufeisen (Threaded Ring)",
-    "Surface Bar",
+    "Segmentring",
     "Banane (Curved Barbell)"
    ],
    "Datenblatt Conch: Ersteinsatz Labret, Barbell, BCR; Kanüle 18G, 16G, Punch; Snaptile, Gazeklemme.",
@@ -222,9 +222,9 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Snug-Piercing?",
    [
     "Banane (Curved Barbell)",
-    "Dermal Anchor",
+    "Segmentring",
     "Labret",
-    "Surface Bar"
+    "Clicker-Ring"
    ],
    "Datenblatt Snug: Ersteinsatz Banane, Barbell, BCR, Hufeisen; Kanüle 18G; Freihand, Nadelauffangrohr.",
    "S. 82"
@@ -258,8 +258,8 @@ KURS.lektionsfragen = {
    [
     "Hufeisen (Threaded Ring)",
     "Barbell",
-    "Surface Bar",
-    "Dermal Anchor"
+    "Segmentring",
+    "Clicker-Ring"
    ],
    "Datenblatt Rook: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
    "S. 80"
@@ -290,9 +290,9 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Daith-Piercing?",
    [
     "Banane (Curved Barbell)",
-    "Surface Bar",
+    "Segmentring",
     "Barbell",
-    "Dermal Anchor"
+    "Clicker-Ring"
    ],
    "Datenblatt Daith: Ersteinsatz Banane, BCR; Kanüle 18G (evtl. biegen); Nadelauffangrohr.",
    "S. 81"
@@ -326,8 +326,8 @@ KURS.lektionsfragen = {
    [
     "Labret",
     "Banane (Curved Barbell)",
-    "Dermal Anchor",
-    "Surface Bar"
+    "Segmentring",
+    "Clicker-Ring"
    ],
    "Datenblatt Nase (Nostril): Ersteinsatz Labret; Kanüle 18G; Gazeklemme, Snaptile.",
    "S. 85"
@@ -347,7 +347,7 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Septum-Piercing?",
    [
     "Hufeisen (Threaded Ring)",
-    "Dermal Anchor",
+    "Segmentring",
     "Barbell",
     "Banane (Curved Barbell)"
    ],
@@ -382,9 +382,9 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Augenbrauenpiercing?",
    [
     "Hufeisen (Threaded Ring)",
-    "Dermal Anchor",
+    "Segmentring",
     "Labret",
-    "Surface Bar"
+    "Clicker-Ring"
    ],
    "Datenblatt Augenbraue: Ersteinsatz Banane, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme.",
    "S. 89"
@@ -428,8 +428,8 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Labret-Piercing?",
    [
     "Hufeisen (Threaded Ring)",
-    "Dermal Anchor",
-    "Surface Bar",
+    "Segmentring",
+    "Clicker-Ring",
     "Banane (Curved Barbell)"
    ],
    "Datenblatt Labret: Ersteinsatz Labret, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme.",
@@ -452,7 +452,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "BCR (Klemmkugelring)",
-    "Dermal Anchor"
+    "Segmentring"
    ],
    "Datenblatt vertikales Labret: Ersteinsatz Barbell, Banane; Kanüle 18G; Snaptile, Gazeklemme, Freihand.",
    "S. 93"
@@ -474,7 +474,7 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Lippenbändchen-(Smiley)-Piercing?",
    [
     "Hufeisen (Threaded Ring)",
-    "Dermal Anchor",
+    "Segmentring",
     "Barbell",
     "Banane (Curved Barbell)"
    ],
@@ -544,7 +544,7 @@ KURS.lektionsfragen = {
     "Labret",
     "Hufeisen (Threaded Ring)",
     "Banane (Curved Barbell)",
-    "Dermal Anchor"
+    "Segmentring"
    ],
    "Datenblatt Cheek: Ersteinsatz Barbell, Labret; Kanüle 18G; Snaptile, Gazeklemme.",
    "S. 92"
@@ -567,7 +567,7 @@ KURS.lektionsfragen = {
    [
     "BCR (Klemmkugelring)",
     "Hufeisen (Threaded Ring)",
-    "Surface Bar",
+    "Segmentring",
     "Barbell"
    ],
    "Datenblatt Bauchnabel: Ersteinsatz Banane, BCR; Kanüle 16G; Gazeklemme oder Snaptile, Freihand.",
@@ -590,9 +590,9 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Brustwarzenpiercing?",
    [
     "BCR (Klemmkugelring)",
-    "Surface Bar",
+    "Segmentring",
     "Hufeisen (Threaded Ring)",
-    "Dermal Anchor"
+    "Clicker-Ring"
    ],
    "Datenblatt Brustwarze: Ersteinsatz Barbell, BCR; Kanüle 16G; Snaptile, Gazeklemme.",
    "S. 95"
@@ -613,7 +613,7 @@ KURS.lektionsfragen = {
   [
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Surface-Piercing?",
    [
-    "Dermal Anchor",
+    "Banane (Curved Barbell)",
     "Labret",
     "BCR (Klemmkugelring)",
     "Barbell"
@@ -640,7 +640,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "Labret",
-    "Surface Bar"
+    "Segmentring"
    ],
    "Datenblatt Frenulum: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Nadelauffangrohr, Freihand, Gazeklemme.",
    "S. 97"
@@ -671,7 +671,7 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Prinz-Albert-Piercing?",
    [
     "BCR (Klemmkugelring)",
-    "Dermal Anchor",
+    "Segmentring",
     "Labret",
     "Barbell"
    ],
@@ -695,7 +695,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "BCR (Klemmkugelring)",
-    "Dermal Anchor"
+    "Segmentring"
    ],
    "Datenblatt Dydoe: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Freihand.",
    "S. 99"
@@ -714,8 +714,8 @@ KURS.lektionsfragen = {
   [
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Pubic-Piercing?",
    [
-    "Surface Bar",
-    "Dermal Anchor",
+    "BCR (Klemmkugelring)",
+    "Segmentring",
     "Labret",
     "Hufeisen (Threaded Ring)"
    ],
@@ -737,8 +737,8 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Hafada-Piercing?",
    [
     "Banane (Curved Barbell)",
-    "Dermal Anchor",
-    "Surface Bar",
+    "Segmentring",
+    "Clicker-Ring",
     "Labret"
    ],
    "Datenblatt Hafada: Ersteinsatz BCR, Banane; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
@@ -761,7 +761,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "Banane (Curved Barbell)",
-    "Surface Bar"
+    "Segmentring"
    ],
    "Datenblatt Guiche: Ersteinsatz BCR, Barbell; Kanüle 16G, 18G; Freihand.",
    "S. 102"
@@ -784,7 +784,7 @@ KURS.lektionsfragen = {
    [
     "BCR (Klemmkugelring)",
     "Hufeisen (Threaded Ring)",
-    "Surface Bar",
+    "Segmentring",
     "Labret"
    ],
    "Datenblatt Christina: Ersteinsatz Banane, Barbell, BCR; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
@@ -805,9 +805,9 @@ KURS.lektionsfragen = {
    "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Klitorisvorhautpiercing?",
    [
     "Banane (Curved Barbell)",
-    "Dermal Anchor",
+    "Segmentring",
     "Hufeisen (Threaded Ring)",
-    "Surface Bar"
+    "Clicker-Ring"
    ],
    "Datenblatt Klitorisvorhaut: Ersteinsatz BCR, Banane, Barbell; Kanüle 16G, 18G; Freihand.",
    "S. 106"
@@ -829,7 +829,7 @@ KURS.lektionsfragen = {
     "BCR (Klemmkugelring)",
     "Labret",
     "Barbell",
-    "Surface Bar"
+    "Segmentring"
    ],
    "Datenblatt Schamlippe: Ersteinsatz BCR; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
    "S. 107"
@@ -1006,75 +1006,7 @@ KURS.lektionsfragen = {
    "S. 66–73"
   ]
  ],
- "9-0": [
-  [
-   "Ablauf, Schritt 1: „Der Kunde betritt das Piercingstudio“. Was kommt als Nächstes?",
-   [
-    "Begrüßung, Small Talk",
-    "Fragen, welche Piercings gewünscht sind, eventuell Angst nehmen",
-    "Der Kunde betritt den Piercingraum",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen"
-   ],
-   "Schritt 2: Begrüßung, Small Talk.",
-   "S. 111"
-  ],
-  [
-   "Ablauf, Schritt 2: „Begrüßung, Small Talk“. Was kommt als Nächstes?",
-   [
-    "Fragen, welche Piercings gewünscht sind, eventuell Angst nehmen",
-    "Einverständniserklärung ausfüllen lassen",
-    "Der Kunde betritt den Piercingraum",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen"
-   ],
-   "Schritt 3: Fragen, welche Piercings gewünscht sind, eventuell Angst nehmen.",
-   "S. 111"
-  ],
-  [
-   "Ablauf, Schritt 3: „Fragen, welche Piercings gewünscht sind, eventuell Angst nehmen“. Was kommt als Nächstes?",
-   [
-    "Einverständniserklärung ausfüllen lassen",
-    "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)",
-    "Der Kunde betritt den Piercingraum",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen"
-   ],
-   "Schritt 4: Einverständniserklärung ausfüllen lassen.",
-   "S. 111"
-  ]
- ],
  "9-1": [
-  [
-   "Ablauf, Schritt 4: „Einverständniserklärung ausfüllen lassen“. Was kommt als Nächstes?",
-   [
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
-    "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren",
-    "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)",
-    "Hände desinfizieren und Handschuhe anziehen"
-   ],
-   "Schritt 5: Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen.",
-   "S. 111"
-  ],
-  [
-   "Ablauf, Schritt 5: „Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen“. Was kommt als Nächstes?",
-   [
-    "Der Kunde betritt den Piercingraum",
-    "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren",
-    "Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren",
-    "Begrüßung, Small Talk"
-   ],
-   "Schritt 6: Der Kunde betritt den Piercingraum: für eine angenehme Atmosphäre sorgen, dem Kunden die Angst nehmen.",
-   "S. 111"
-  ],
-  [
-   "Ablauf, Schritt 6: „Der Kunde betritt den Piercingraum: für eine angenehme Atmosphäre sorgen, dem Kunden die Angst nehmen“. Was kommt als Nächstes?",
-   [
-    "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
-    "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
-    "Klemme bzw. Nadelauffangrohr anlegen"
-   ],
-   "Schritt 7: Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!).",
-   "S. 111"
-  ],
   [
    "Ablauf, Schritt 7: „Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)“. Was kommt als Nächstes?",
    [
@@ -1087,39 +1019,6 @@ KURS.lektionsfragen = {
    "Ergänzung"
   ],
   [
-   "Ablauf, Schritt 7a: „Hände desinfizieren und Handschuhe anziehen“. Was kommt als Nächstes?",
-   [
-    "Die Stelle desinfizieren (Alkoholtupfer)",
-    "Den Kunden schauen lassen, ob es so passt",
-    "Der Kunde betritt den Piercingraum",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen"
-   ],
-   "Schritt 8: Die Stelle desinfizieren (Alkoholtupfer).",
-   "S. 111"
-  ],
-  [
-   "Ablauf, Schritt 8: „Die Stelle desinfizieren (Alkoholtupfer)“. Was kommt als Nächstes?",
-   [
-    "Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren",
-    "Stechen, im Idealfall immer in die sichtbare Seite",
-    "Klemme bzw. Nadelauffangrohr anlegen",
-    "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren"
-   ],
-   "Schritt 8a: Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren.",
-   "Ergänzung"
-  ],
-  [
-   "Ablauf, Schritt 8a: „Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren“. Was kommt als Nächstes?",
-   [
-    "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
-    "Einverständniserklärung ausfüllen lassen",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
-    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
-   ],
-   "Schritt 9: Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren.",
-   "S. 111"
-  ],
-  [
    "Ablauf, Schritt 9: „Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren“. Was kommt als Nächstes?",
    [
     "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren",
@@ -1129,55 +1028,11 @@ KURS.lektionsfragen = {
    ],
    "Schritt 9a: Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten.",
    "Ergänzung"
-  ],
-  [
-   "Ablauf, Schritt 9a: „Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten“. Was kommt als Nächstes?",
-   [
-    "Den Kunden schauen lassen, ob es so passt",
-    "Ersteinsatz in den Kunststoffüberzug stecken",
-    "Klemme bzw. Nadelauffangrohr anlegen",
-    "Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren"
-   ],
-   "Schritt 10: Den Kunden schauen lassen, ob es so passt.",
-   "S. 111"
   ]
  ],
  "9-2": [
   [
-   "Ablauf, Schritt 10: „Den Kunden schauen lassen, ob es so passt“. Was kommt als Nächstes?",
-   [
-    "Klemme bzw. Nadelauffangrohr anlegen",
-    "Ersteinsatz in den Kunststoffüberzug stecken",
-    "Durch den Stichkanal drücken",
-    "Der Kunde betritt den Piercingraum"
-   ],
-   "Schritt 11: Klemme bzw. Nadelauffangrohr anlegen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 11: „Klemme bzw. Nadelauffangrohr anlegen“. Was kommt als Nächstes?",
-   [
-    "Stechen, im Idealfall immer in die sichtbare Seite",
-    "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)",
-    "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
-    "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren"
-   ],
-   "Schritt 12: Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Sauber und kontrolliert stechen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 12: „Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Sauber und kontrolliert stechen“. Was kommt als Nächstes?",
-   [
-    "Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
-    "Röhrchen vorsichtig vom Schmuck abziehen",
-    "Die Stelle desinfizieren (Alkoholtupfer)",
-    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
-   ],
-   "Schritt 13: Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 13: „Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 13: „Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal“. Was kommt als Nächstes?",
    [
     "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
     "Durch den Stichkanal drücken",
@@ -1192,21 +1047,10 @@ KURS.lektionsfragen = {
    [
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
-    "Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
+    "Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
     "Stechen, im Idealfall immer in die sichtbare Seite"
    ],
    "Schritt 14: Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, denn er hat Gewicht; im Stichkanal bleibt nur das transparente Röhrchen (der Kunststoffüberzug). Geht der Schmuck schwer hinein, das Röhrchen bei Bedarf mit der Schere leicht kürzen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 14: „Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt“. Was kommt als Nächstes?",
-   [
-    "Ersteinsatz in den Kunststoffüberzug stecken",
-    "Röhrchen vorsichtig vom Schmuck abziehen",
-    "Stechen, im Idealfall immer in die sichtbare Seite",
-    "Klemme bzw. Nadelauffangrohr anlegen"
-   ],
-   "Schritt 15: Ersteinsatz in den Kunststoffüberzug stecken.",
    "S. 112"
   ],
   [
@@ -1219,120 +1063,6 @@ KURS.lektionsfragen = {
    ],
    "Schritt 16: Durch den Stichkanal drücken, nicht ziehen, sonst kann der Schmuck abrutschen. Das ist schmerzhaft: den Kunden dabei ausatmen lassen.",
    "S. 112"
-  ]
- ],
- "9-3": [
-  [
-   "Ablauf, Schritt 16: „Durch den Stichkanal drücken, nicht ziehen, sonst kann der Schmuck abrutschen. Das ist schmerzhaft: den Kunden dabei ausatmen lassen“. Was kommt als Nächstes?",
-   [
-    "Röhrchen vorsichtig vom Schmuck abziehen",
-    "Nochmals mit Kodan einsprühen",
-    "Stechen, im Idealfall immer in die sichtbare Seite",
-    "Kugel greifen"
-   ],
-   "Schritt 17: Röhrchen vorsichtig vom Schmuck abziehen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 17: „Röhrchen vorsichtig vom Schmuck abziehen“. Was kommt als Nächstes?",
-   [
-    "Kugel greifen",
-    "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen",
-    "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
-    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
-   ],
-   "Schritt 18: Kugel greifen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 18: „Kugel greifen“. Was kommt als Nächstes?",
-   [
-    "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen",
-    "Nochmals mit Kodan einsprühen",
-    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
-    "Pflegemittel mitgeben und Pflegehinweise mündlich erklären"
-   ],
-   "Schritt 19: Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 19: „Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen“. Was kommt als Nächstes?",
-   [
-    "Nochmals mit Kodan einsprühen",
-    "Ersteinsatz in den Kunststoffüberzug stecken",
-    "Röhrchen vorsichtig vom Schmuck abziehen",
-    "Pflegehinweise am besten auch schriftlich aushändigen"
-   ],
-   "Schritt 20: Nochmals mit Kodan einsprühen.",
-   "S. 112"
-  ],
-  [
-   "Ablauf, Schritt 20: „Nochmals mit Kodan einsprühen“. Was kommt als Nächstes?",
-   [
-    "Dem Kunden das Piercing im Spiegel zeigen",
-    "Eventuell mit Pflaster abkleben (Brustwarze, Bauchnabel)",
-    "Pflegehinweise am besten auch schriftlich aushändigen",
-    "Pflegemittel mitgeben und Pflegehinweise mündlich erklären"
-   ],
-   "Schritt 21: Dem Kunden das Piercing im Spiegel zeigen.",
-   "S. 112"
-  ]
- ],
- "9-4": [
-  [
-   "Ablauf, Schritt 21: „Dem Kunden das Piercing im Spiegel zeigen“. Was kommt als Nächstes?",
-   [
-    "Eventuell mit Pflaster abkleben (Brustwarze, Bauchnabel)",
-    "Pflegemittel mitgeben und Pflegehinweise mündlich erklären",
-    "Bei Zungenpiercings einen Eiswürfel geben",
-    "Bei Wundheilstörungen soll der Kunde zur Beratung wiederkommen (siehe Modul 10)"
-   ],
-   "Schritt 22: Eventuell mit Pflaster abkleben (Brustwarze, Bauchnabel).",
-   "S. 113"
-  ],
-  [
-   "Ablauf, Schritt 22: „Eventuell mit Pflaster abkleben (Brustwarze, Bauchnabel)“. Was kommt als Nächstes?",
-   [
-    "Bei Zungenpiercings einen Eiswürfel geben",
-    "Pflegemittel mitgeben und Pflegehinweise mündlich erklären",
-    "Kugel greifen",
-    "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen"
-   ],
-   "Schritt 23: Bei Zungenpiercings einen Eiswürfel geben.",
-   "S. 113"
-  ],
-  [
-   "Ablauf, Schritt 23: „Bei Zungenpiercings einen Eiswürfel geben“. Was kommt als Nächstes?",
-   [
-    "Pflegemittel mitgeben und Pflegehinweise mündlich erklären",
-    "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen",
-    "Dem Kunden das Piercing im Spiegel zeigen",
-    "Nochmals mit Kodan einsprühen"
-   ],
-   "Schritt 24: Pflegemittel mitgeben und Pflegehinweise mündlich erklären.",
-   "S. 113"
-  ],
-  [
-   "Ablauf, Schritt 24: „Pflegemittel mitgeben und Pflegehinweise mündlich erklären“. Was kommt als Nächstes?",
-   [
-    "Pflegehinweise am besten auch schriftlich aushändigen",
-    "Nochmals mit Kodan einsprühen",
-    "Bei Zungenpiercings einen Eiswürfel geben",
-    "Dem Kunden das Piercing im Spiegel zeigen"
-   ],
-   "Schritt 25: Pflegehinweise am besten auch schriftlich aushändigen.",
-   "S. 113"
-  ],
-  [
-   "Ablauf, Schritt 25: „Pflegehinweise am besten auch schriftlich aushändigen“. Was kommt als Nächstes?",
-   [
-    "Bei Wundheilstörungen soll der Kunde zur Beratung wiederkommen (siehe Modul 10)",
-    "Eventuell mit Pflaster abkleben (Brustwarze, Bauchnabel)",
-    "Bei Zungenpiercings einen Eiswürfel geben",
-    "Pflegemittel mitgeben und Pflegehinweise mündlich erklären"
-   ],
-   "Schritt 26: Bei Wundheilstörungen soll der Kunde zur Beratung wiederkommen (siehe Modul 10).",
-   "S. 113"
   ]
  ],
  "10-2": [

@@ -69,7 +69,7 @@ KURS.module.push({
       seite: "S. 65",
       inhalt: [
         { typ: "text", text: "Skin biopsy punches are designed for single use and are available in various sizes and diameters. Punching causes only minor trauma to the skin tissue, so the wound can heal quickly." },
-        { typ: "text", text: "They are mainly used for dermal anchors, tunnels and Conch piercings." },
+        { typ: "text", text: "They are mainly used for dermal anchors, tunnels and Conch piercings. The data sheets also list the punch for Tragus and Surface; as a beginner, you pierce those with the cannula." },
         { typ: "foto", id: "biopsiestanze", text: "Biopsy punch." }
       ],
       fragen: [

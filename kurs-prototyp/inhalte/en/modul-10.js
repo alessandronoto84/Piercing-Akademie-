@@ -12,7 +12,18 @@ KURS.module.push({
       seite: "S. 48",
       inhalt: [
         { typ: "text", text: "After piercing, correct treatment and care by the client themselves is essential for healing to go as well as possible. That is why you must always tell the client how to treat and care for the freshly pierced piercing." },
-        { typ: "merke", text: "Give the client the right aftercare product and the aftercare instructions in writing to take home right away." }
+        { typ: "liste", titel: "What you explain to the client", punkte: [
+          "Wash your hands thoroughly before every touch.",
+          "Do not turn or move the jewelry unnecessarily.",
+          "Clean 2 to 3 times a day for about 2 weeks with the aftercare product provided (which one is in the next lesson).",
+          "Do not sleep on the fresh piercing; avoid pressure and friction (clothing, hair, headphones, phone).",
+          "During healing, avoid swimming pools, lakes, saunas and solariums as far as possible.",
+          "After tongue and lip piercings: ice cubes (for example made from chamomile tea) against the swelling; during healing, avoid smoking and alcohol as far as possible.",
+          "For navel and nipple: protect with a bandage for the first 3 days.",
+          "Only change the jewelry once it has fully healed.",
+          "See a doctor immediately in case of fever, spreading redness, severe or increasing swelling and pain, pus, or if the whole auricle becomes hot and red with an ear cartilage piercing. Do not remove the jewelry yourself; the doctor decides."
+        ] },
+        { typ: "merke", text: "Give the client the right aftercare product and the aftercare instructions in writing to take home right away. The “Aftercare instructions” template in the templates section contains all the points above, ready to print." }
       ],
       fragen: [
         ["Who cares for the fresh piercing after it has been done?", ["The client themselves", "The piercer, at daily appointments", "The family doctor", "No one, it heals by itself"], "That is why the client must be instructed precisely.", "S. 48"],
@@ -23,6 +34,7 @@ KURS.module.push({
       titel: "The right aftercare products",
       seite: "S. 48",
       inhalt: [
+        { typ: "text", text: "Prontolind is a ready-to-use aftercare product with the active ingredient polihexanide; it is available from pharmacies as a solution or a spray." },
         { typ: "tabelle", kopf: ["Aftercare product", "Use"], zeilen: [
           ["Prontolind (polihexanide)", "Suitable for all piercings, including cartilage"],
           ["Octenisept (octenidine)", "Do not use on cartilage: it can damage cartilage cells"],
@@ -49,7 +61,7 @@ KURS.module.push({
           alt: "Bar chart of healing times in months: tongue, lip frenulum and eyebrow about 1, labret 1 to 2, lobe about 2, genital 2 to 3, cartilage at least 3, navel 4 to 6, nipple 3 to 12 months.",
           text: "Dark: guide value or lower limit, light: range. Tongue, lip frenulum and eyebrow heal fastest; cartilage, navel and nipple take the longest.",
           zeilen: [["Tongue", 1, null, false, "approx. 1"], ["Lip frenulum", 1, null, false, "approx. 1"], ["Eyebrow", 1, null, false, "approx. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "approx. 2"], ["Genital", 2, 3, false, "2–3"], ["Cartilage", 3, null, true, "at least 3"], ["Navel", 4, 6, false, "4–6"], ["Nipple", 3, 12, false, "3–12"]] },
-        { typ: "ergaenzung", text: "Other sources sometimes give considerably longer times, for example cartilage 3 to 12 months, navel 6 to 12 months, eyebrow 6 to 8 weeks. When advising clients, err on the side of caution: better to wait too long than to change too early." },
+        { typ: "ergaenzung", text: "Tell the client the time from the table and add: for some people it takes longer. Better to wait too long than to change too early." },
         { typ: "achtung", text: "The jewelry may only be changed once the piercing has fully healed; otherwise there is a risk of complications such as an infection. Exceptions are shortening the initial jewelry (for example in the tongue) and a change because of complications: only the piercer does this, under sterile conditions and with material suitable as initial jewelry." }
       ],
       fragen: [
@@ -91,7 +103,7 @@ KURS.module.push({
       fragen: [
         ["What is usually the cause of inflammation?", ["Germs or foreign substances in the wound", "Too much extra length", "The saline solution", "Initial jewelry made of PTFE"], "For example from hair.", "S. 50"],
         ["What is the risk if pus cannot drain?", ["Blood poisoning", "A nickel allergy", "Hypergranulation", "Faster healing"], "Pus must be able to drain.", "S. 50"],
-        ["Which pharmacy ointment do you recommend for mild inflammation?", ["Tyrosur", "Bepanthen", "Betaisodona", "Fucidine"], "Encourage the client to buy it; if it does not improve, they should see a doctor.", "S. 50"],
+        ["What do you advise for a mild inflammation?", ["Clean daily, Tyrosur ointment from the pharmacy; if it does not improve, see a doctor", "Remove the jewelry so the wound closes quickly", "Apply undiluted tea tree oil", "Do nothing, inflammation always heals by itself"], "Pus must be able to drain. With fever or spreading redness, the client goes to a doctor immediately.", "S. 50"],
         ["What is true of home remedies such as chamomile, tea tree oil or manuka honey?", ["Their effect is not reliably proven; daily cleaning is what matters", "They work better than any pharmacy product", "Tea tree oil works best undiluted", "If there is fever, they replace a visit to the doctor"], "Tea tree oil only diluted, it can trigger contact allergies. If there is fever or spreading redness, the client goes to a doctor.", "S. 50"],
         ["Case: A client calls; the piercing is very red and he has a fever. What do you do?", ["I send him to a doctor immediately", "I recommend tea tree oil and waiting 3 days", "I change the jewelry to PTFE", "I recommend Tyrosur and rest"], "Fever shows that the inflammation is spreading in the body. This belongs in a doctor’s hands immediately, not in the home medicine cabinet.", "Ergänzung"]
       ]
@@ -130,7 +142,7 @@ KURS.module.push({
         { typ: "text", text: "Hypergranulation (“proud flesh”) is caused by persistent irritation of the wound, for example through pressure, friction or movement of the jewelry: the granulation tissue grows beyond the wound edge and forms a red, flesh-like mass, so the wound can no longer close over with skin." },
         { typ: "schritte", titel: "How you can proceed", punkte: [
           "Do nothing: it may disappear on its own; the body usually rejects it.",
-          "Dehydrate it: saline solution, chamomile tea, tea tree oil or eucalyptus oil help to push it back. No hydrogen peroxide: it also damages healthy tissue.",
+          "Dehydrate it: saline solution or chamomile tea can help to push it back. Tea tree oil or eucalyptus oil are not reliably proven, only diluted (see the lesson “Inflammation”). No hydrogen peroxide: it also damages healthy tissue.",
           "Hypergranulation disc: a plastic disc that is slipped over the jewelry.",
           "Change the shape or material of the jewelry, for example swap a titanium labret for a PTFE barbell. Only the piercer does this, under sterile conditions and with initial-jewelry material.",
           "If none of this helps: the client goes to a doctor or dermatologist, who removes the hypergranulation surgically."

@@ -8,7 +8,7 @@ KURS.lektionsfragen = {
    [
     "Labret",
     "Horseshoe (circular barbell)",
-    "Surface bar",
+    "Segment ring",
     "BCR (ball closure ring)"
    ],
    "Lobe data sheet: initial jewelry labret; cannula 18G; Snaptile, gauze clamp.",
@@ -20,7 +20,7 @@ KURS.lektionsfragen = {
     "Labret",
     "Curved barbell (banana)",
     "Barbell",
-    "Surface bar"
+    "Segment ring"
    ],
    "Upper Lobe data sheet: initial jewelry labret; cannula 18G, 16G; Snaptile, gauze clamp.",
    "S. 75"
@@ -43,8 +43,8 @@ KURS.lektionsfragen = {
    [
     "Barbell",
     "Curved barbell (banana)",
-    "Dermal anchor",
-    "Surface bar"
+    "Segment ring",
+    "Clicker ring"
    ],
    "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps or Snaptile, receiving tube.",
    "S. 76"
@@ -76,8 +76,8 @@ KURS.lektionsfragen = {
    [
     "BCR (ball closure ring)",
     "Labret",
-    "Surface bar",
-    "Dermal anchor"
+    "Segment ring",
+    "Clicker ring"
    ],
    "Anti-Tragus data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
    "S. 77"
@@ -110,7 +110,7 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Helix” data sheet list as suitable initial jewelry?",
    [
     "Labret",
-    "Dermal anchor",
+    "Segment ring",
     "Barbell",
     "Curved barbell (banana)"
    ],
@@ -132,7 +132,7 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Industrial” data sheet list as suitable initial jewelry?",
    [
     "Barbell",
-    "Surface bar",
+    "Segment ring",
     "Horseshoe (circular barbell)",
     "Curved barbell (banana)"
    ],
@@ -166,7 +166,7 @@ KURS.lektionsfragen = {
    [
     "Curved barbell (banana)",
     "Labret",
-    "Dermal anchor",
+    "Segment ring",
     "Barbell"
    ],
    "Allergy piercing data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; freehand, receiving tube.",
@@ -201,7 +201,7 @@ KURS.lektionsfragen = {
    [
     "Labret",
     "Horseshoe (circular barbell)",
-    "Surface bar",
+    "Segment ring",
     "Curved barbell (banana)"
    ],
    "Conch data sheet: initial jewelry labret, barbell, BCR; cannula 18G, 16G, biopsy punch; Snaptile, gauze clamp.",
@@ -222,9 +222,9 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Snug” data sheet list as suitable initial jewelry?",
    [
     "Curved barbell (banana)",
-    "Dermal anchor",
+    "Segment ring",
     "Labret",
-    "Surface bar"
+    "Clicker ring"
    ],
    "Snug data sheet: initial jewelry curved barbell (banana), barbell, BCR, horseshoe (circular barbell); cannula 18G; freehand, receiving tube.",
    "S. 82"
@@ -258,8 +258,8 @@ KURS.lektionsfragen = {
    [
     "Horseshoe (circular barbell)",
     "Barbell",
-    "Surface bar",
-    "Dermal anchor"
+    "Segment ring",
+    "Clicker ring"
    ],
    "Rook data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
    "S. 80"
@@ -290,9 +290,9 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Daith” data sheet list as suitable initial jewelry?",
    [
     "Curved barbell (banana)",
-    "Surface bar",
+    "Segment ring",
     "Barbell",
-    "Dermal anchor"
+    "Clicker ring"
    ],
    "Daith data sheet: initial jewelry curved barbell (banana), BCR; cannula 18G (bend if necessary); receiving tube.",
    "S. 81"
@@ -326,8 +326,8 @@ KURS.lektionsfragen = {
    [
     "Labret",
     "Curved barbell (banana)",
-    "Dermal anchor",
-    "Surface bar"
+    "Segment ring",
+    "Clicker ring"
    ],
    "Nose (Nostril) data sheet: initial jewelry labret; cannula 18G; gauze clamp, Snaptile.",
    "S. 85"
@@ -347,7 +347,7 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Septum” data sheet list as suitable initial jewelry?",
    [
     "Horseshoe (circular barbell)",
-    "Dermal anchor",
+    "Segment ring",
     "Barbell",
     "Curved barbell (banana)"
    ],
@@ -382,9 +382,9 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Eyebrow” data sheet list as suitable initial jewelry?",
    [
     "Horseshoe (circular barbell)",
-    "Dermal anchor",
+    "Segment ring",
     "Labret",
-    "Surface bar"
+    "Clicker ring"
    ],
    "Eyebrow data sheet: initial jewelry curved barbell (banana), horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp.",
    "S. 89"
@@ -428,8 +428,8 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Labret” data sheet list as suitable initial jewelry?",
    [
     "Horseshoe (circular barbell)",
-    "Dermal anchor",
-    "Surface bar",
+    "Segment ring",
+    "Clicker ring",
     "Curved barbell (banana)"
    ],
    "Labret data sheet: initial jewelry labret, horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp.",
@@ -452,7 +452,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Horseshoe (circular barbell)",
     "BCR (ball closure ring)",
-    "Dermal anchor"
+    "Segment ring"
    ],
    "Vertical labret data sheet: initial jewelry barbell, curved barbell (banana); cannula 18G; Snaptile, gauze clamp, freehand.",
    "S. 93"
@@ -474,7 +474,7 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Lip frenulum (Smiley)” data sheet list as suitable initial jewelry?",
    [
     "Horseshoe (circular barbell)",
-    "Dermal anchor",
+    "Segment ring",
     "Barbell",
     "Curved barbell (banana)"
    ],
@@ -544,7 +544,7 @@ KURS.lektionsfragen = {
     "Labret",
     "Horseshoe (circular barbell)",
     "Curved barbell (banana)",
-    "Dermal anchor"
+    "Segment ring"
    ],
    "Cheek data sheet: initial jewelry barbell, labret; cannula 18G; Snaptile, gauze clamp.",
    "S. 92"
@@ -567,7 +567,7 @@ KURS.lektionsfragen = {
    [
     "BCR (ball closure ring)",
     "Horseshoe (circular barbell)",
-    "Surface bar",
+    "Segment ring",
     "Barbell"
    ],
    "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; gauze clamp or Snaptile, freehand.",
@@ -590,9 +590,9 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Nipple” data sheet list as suitable initial jewelry?",
    [
     "BCR (ball closure ring)",
-    "Surface bar",
+    "Segment ring",
     "Horseshoe (circular barbell)",
-    "Dermal anchor"
+    "Clicker ring"
    ],
    "Nipple data sheet: initial jewelry barbell, BCR; cannula 16G; Snaptile, gauze clamp.",
    "S. 95"
@@ -613,7 +613,7 @@ KURS.lektionsfragen = {
   [
    "Which jewelry does the “Surface” data sheet list as suitable initial jewelry?",
    [
-    "Dermal anchor",
+    "Curved barbell (banana)",
     "Labret",
     "BCR (ball closure ring)",
     "Barbell"
@@ -640,7 +640,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Horseshoe (circular barbell)",
     "Labret",
-    "Surface bar"
+    "Segment ring"
    ],
    "Frenulum data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; receiving tube, freehand, gauze clamp.",
    "S. 97"
@@ -671,7 +671,7 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Prince Albert” data sheet list as suitable initial jewelry?",
    [
     "BCR (ball closure ring)",
-    "Dermal anchor",
+    "Segment ring",
     "Labret",
     "Barbell"
    ],
@@ -695,7 +695,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Horseshoe (circular barbell)",
     "BCR (ball closure ring)",
-    "Dermal anchor"
+    "Segment ring"
    ],
    "Dydoe data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; freehand.",
    "S. 99"
@@ -714,8 +714,8 @@ KURS.lektionsfragen = {
   [
    "Which jewelry does the “Pubic” data sheet list as suitable initial jewelry?",
    [
-    "Surface bar",
-    "Dermal anchor",
+    "BCR (ball closure ring)",
+    "Segment ring",
     "Labret",
     "Horseshoe (circular barbell)"
    ],
@@ -737,8 +737,8 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Hafada” data sheet list as suitable initial jewelry?",
    [
     "Curved barbell (banana)",
-    "Dermal anchor",
-    "Surface bar",
+    "Segment ring",
+    "Clicker ring",
     "Labret"
    ],
    "Hafada data sheet: initial jewelry BCR, curved barbell (banana); cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
@@ -761,7 +761,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Horseshoe (circular barbell)",
     "Curved barbell (banana)",
-    "Surface bar"
+    "Segment ring"
    ],
    "Guiche data sheet: initial jewelry BCR, barbell; cannula 16G, 18G; freehand.",
    "S. 102"
@@ -784,7 +784,7 @@ KURS.lektionsfragen = {
    [
     "BCR (ball closure ring)",
     "Horseshoe (circular barbell)",
-    "Surface bar",
+    "Segment ring",
     "Labret"
    ],
    "Christina data sheet: initial jewelry curved barbell (banana), barbell, BCR; cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
@@ -805,9 +805,9 @@ KURS.lektionsfragen = {
    "Which jewelry does the “Clitoral hood” data sheet list as suitable initial jewelry?",
    [
     "Curved barbell (banana)",
-    "Dermal anchor",
+    "Segment ring",
     "Horseshoe (circular barbell)",
-    "Surface bar"
+    "Clicker ring"
    ],
    "Clitoral hood data sheet: initial jewelry BCR, curved barbell (banana), barbell; cannula 16G, 18G; freehand.",
    "S. 106"
@@ -829,7 +829,7 @@ KURS.lektionsfragen = {
     "BCR (ball closure ring)",
     "Labret",
     "Barbell",
-    "Surface bar"
+    "Segment ring"
    ],
    "Labia data sheet: initial jewelry BCR; cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
    "S. 107"
@@ -1006,75 +1006,7 @@ KURS.lektionsfragen = {
    "S. 66–73"
   ]
  ],
- "9-0": [
-  [
-   "Procedure, step 1: “The client enters the piercing studio”. What comes next?",
-   [
-    "Greeting, small talk",
-    "Ask which piercings the client wants; ease any anxiety if needed",
-    "The client enters the piercing room",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand"
-   ],
-   "Step 2: Greeting, small talk.",
-   "S. 111"
-  ],
-  [
-   "Procedure, step 2: “Greeting, small talk”. What comes next?",
-   [
-    "Ask which piercings the client wants; ease any anxiety if needed",
-    "Have the client fill in the consent form",
-    "The client enters the piercing room",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand"
-   ],
-   "Step 3: Ask which piercings the client wants; ease any anxiety if needed.",
-   "S. 111"
-  ],
-  [
-   "Procedure, step 3: “Ask which piercings the client wants; ease any anxiety if needed”. What comes next?",
-   [
-    "Have the client fill in the consent form",
-    "Examine the area and choose suitable initial jewelry (extra length!)",
-    "The client enters the piercing room",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand"
-   ],
-   "Step 4: Have the client fill in the consent form.",
-   "S. 111"
-  ]
- ],
  "9-1": [
-  [
-   "Procedure, step 4: “Have the client fill in the consent form”. What comes next?",
-   [
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
-    "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time",
-    "Examine the area and choose suitable initial jewelry (extra length!)",
-    "Disinfect your hands and put on gloves"
-   ],
-   "Step 5: Meanwhile, prepare the workstation and lay out all instruments ready to hand.",
-   "S. 111"
-  ],
-  [
-   "Procedure, step 5: “Meanwhile, prepare the workstation and lay out all instruments ready to hand”. What comes next?",
-   [
-    "The client enters the piercing room",
-    "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time",
-    "Shave if necessary (disposable razor) and disinfect again afterwards",
-    "Greeting, small talk"
-   ],
-   "Step 6: The client enters the piercing room: create a pleasant atmosphere and ease the client’s anxiety.",
-   "S. 111"
-  ],
-  [
-   "Procedure, step 6: “The client enters the piercing room: create a pleasant atmosphere and ease the client’s anxiety”. What comes next?",
-   [
-    "Examine the area and choose suitable initial jewelry (extra length!)",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
-    "Mark the entry and exit points of the cannula with the single-use marker",
-    "Apply the clamp or receiving tube"
-   ],
-   "Step 7: Examine the area and choose suitable initial jewelry (extra length!).",
-   "S. 111"
-  ],
   [
    "Procedure, step 7: “Examine the area and choose suitable initial jewelry (extra length!)”. What comes next?",
    [
@@ -1087,39 +1019,6 @@ KURS.lektionsfragen = {
    "Ergänzung"
   ],
   [
-   "Procedure, step 7a: “Disinfect your hands and put on gloves”. What comes next?",
-   [
-    "Disinfect the area (alcohol swab)",
-    "Let the client check whether it looks right",
-    "The client enters the piercing room",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand"
-   ],
-   "Step 8: Disinfect the area (alcohol swab).",
-   "S. 111"
-  ],
-  [
-   "Procedure, step 8: “Disinfect the area (alcohol swab)”. What comes next?",
-   [
-    "Shave if necessary (disposable razor) and disinfect again afterwards",
-    "Pierce, ideally always into the visible side – with a labret",
-    "Apply the clamp or receiving tube",
-    "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time"
-   ],
-   "Step 8a: Shave if necessary (disposable razor) and disinfect again afterwards.",
-   "Ergänzung"
-  ],
-  [
-   "Procedure, step 8a: “Shave if necessary (disposable razor) and disinfect again afterwards”. What comes next?",
-   [
-    "Mark the entry and exit points of the cannula with the single-use marker",
-    "Have the client fill in the consent form",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
-    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
-   ],
-   "Step 9: Mark the entry and exit points of the cannula with the single-use marker.",
-   "S. 111"
-  ],
-  [
    "Procedure, step 9: “Mark the entry and exit points of the cannula with the single-use marker”. What comes next?",
    [
     "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time",
@@ -1129,55 +1028,11 @@ KURS.lektionsfragen = {
    ],
    "Step 9a: Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time.",
    "Ergänzung"
-  ],
-  [
-   "Procedure, step 9a: “Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time”. What comes next?",
-   [
-    "Let the client check whether it looks right",
-    "Insert the initial jewelry into the plastic sheath",
-    "Apply the clamp or receiving tube",
-    "Shave if necessary (disposable razor) and disinfect again afterwards"
-   ],
-   "Step 10: Let the client check whether it looks right.",
-   "S. 111"
   ]
  ],
  "9-2": [
   [
-   "Procedure, step 10: “Let the client check whether it looks right”. What comes next?",
-   [
-    "Apply the clamp or receiving tube",
-    "Insert the initial jewelry into the plastic sheath",
-    "Push it through the piercing channel",
-    "The client enters the piercing room"
-   ],
-   "Step 11: Apply the clamp or receiving tube.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 11: “Apply the clamp or receiving tube”. What comes next?",
-   [
-    "Pierce, ideally always into the visible side – with a labret",
-    "Examine the area and choose suitable initial jewelry (extra length!)",
-    "Drop the steel needle straight into the sharps container",
-    "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time"
-   ],
-   "Step 12: Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Pierce cleanly and in a controlled way.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 12: “Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Pierce cleanly and in a controlled way”. What comes next?",
-   [
-    "Pull out the cannula; the plastic sheath stays in the piercing channel",
-    "Carefully pull the tube off the jewelry",
-    "Disinfect the area (alcohol swab)",
-    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
-   ],
-   "Step 13: Pull out the cannula; the plastic sheath stays in the piercing channel.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 13: “Pull out the cannula; the plastic sheath stays in the piercing channel”. What comes next?",
+   "Procedure, step 13: “Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel”. What comes next?",
    [
     "Drop the steel needle straight into the sharps container",
     "Push it through the piercing channel",
@@ -1192,21 +1047,10 @@ KURS.lektionsfragen = {
    [
     "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Mark the entry and exit points of the cannula with the single-use marker",
-    "Pull out the cannula; the plastic sheath stays in the piercing channel",
+    "Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel",
     "Pierce, ideally always into the visible side – with a labret"
    ],
    "Step 14: Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors, because it adds weight; only the transparent tube (the plastic sheath) stays in the piercing channel. If the jewelry is hard to insert, shorten the tube slightly with the scissors if needed.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 14: “Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel”. What comes next?",
-   [
-    "Insert the initial jewelry into the plastic sheath",
-    "Carefully pull the tube off the jewelry",
-    "Pierce, ideally always into the visible side – with a labret",
-    "Apply the clamp or receiving tube"
-   ],
-   "Step 15: Insert the initial jewelry into the plastic sheath.",
    "S. 112"
   ],
   [
@@ -1219,120 +1063,6 @@ KURS.lektionsfragen = {
    ],
    "Step 16: Push it through the piercing channel, don’t pull, or the jewelry may slip off. This is painful: have the client breathe out while you do it.",
    "S. 112"
-  ]
- ],
- "9-3": [
-  [
-   "Procedure, step 16: “Push it through the piercing channel, don’t pull, or the jewelry may slip off. This is painful: have the client breathe out while you do it”. What comes next?",
-   [
-    "Carefully pull the tube off the jewelry",
-    "Spray again with Kodan",
-    "Pierce, ideally always into the visible side – with a labret",
-    "Pick up the ball"
-   ],
-   "Step 17: Carefully pull the tube off the jewelry.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 17: “Carefully pull the tube off the jewelry”. What comes next?",
-   [
-    "Pick up the ball",
-    "Hold the jewelry with the holding pliers and screw the ball on firmly",
-    "Drop the steel needle straight into the sharps container",
-    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
-   ],
-   "Step 18: Pick up the ball.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 18: “Pick up the ball”. What comes next?",
-   [
-    "Hold the jewelry with the holding pliers and screw the ball on firmly",
-    "Spray again with Kodan",
-    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
-    "Hand over the aftercare product and explain the aftercare instructions verbally"
-   ],
-   "Step 19: Hold the jewelry with the holding pliers and screw the ball on firmly.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 19: “Hold the jewelry with the holding pliers and screw the ball on firmly”. What comes next?",
-   [
-    "Spray again with Kodan",
-    "Insert the initial jewelry into the plastic sheath",
-    "Carefully pull the tube off the jewelry",
-    "Ideally, also hand over the aftercare instructions in writing"
-   ],
-   "Step 20: Spray again with Kodan.",
-   "S. 112"
-  ],
-  [
-   "Procedure, step 20: “Spray again with Kodan”. What comes next?",
-   [
-    "Show the client the piercing in the mirror",
-    "If needed, cover with a bandage (nipple, navel)",
-    "Ideally, also hand over the aftercare instructions in writing",
-    "Hand over the aftercare product and explain the aftercare instructions verbally"
-   ],
-   "Step 21: Show the client the piercing in the mirror.",
-   "S. 112"
-  ]
- ],
- "9-4": [
-  [
-   "Procedure, step 21: “Show the client the piercing in the mirror”. What comes next?",
-   [
-    "If needed, cover with a bandage (nipple, navel)",
-    "Hand over the aftercare product and explain the aftercare instructions verbally",
-    "For tongue piercings, give the client an ice cube",
-    "If wound healing problems occur, the client should come back for advice (see module 10)"
-   ],
-   "Step 22: If needed, cover with a bandage (nipple, navel).",
-   "S. 113"
-  ],
-  [
-   "Procedure, step 22: “If needed, cover with a bandage (nipple, navel)”. What comes next?",
-   [
-    "For tongue piercings, give the client an ice cube",
-    "Hand over the aftercare product and explain the aftercare instructions verbally",
-    "Pick up the ball",
-    "Hold the jewelry with the holding pliers and screw the ball on firmly"
-   ],
-   "Step 23: For tongue piercings, give the client an ice cube.",
-   "S. 113"
-  ],
-  [
-   "Procedure, step 23: “For tongue piercings, give the client an ice cube”. What comes next?",
-   [
-    "Hand over the aftercare product and explain the aftercare instructions verbally",
-    "Hold the jewelry with the holding pliers and screw the ball on firmly",
-    "Show the client the piercing in the mirror",
-    "Spray again with Kodan"
-   ],
-   "Step 24: Hand over the aftercare product and explain the aftercare instructions verbally.",
-   "S. 113"
-  ],
-  [
-   "Procedure, step 24: “Hand over the aftercare product and explain the aftercare instructions verbally”. What comes next?",
-   [
-    "Ideally, also hand over the aftercare instructions in writing",
-    "Spray again with Kodan",
-    "For tongue piercings, give the client an ice cube",
-    "Show the client the piercing in the mirror"
-   ],
-   "Step 25: Ideally, also hand over the aftercare instructions in writing.",
-   "S. 113"
-  ],
-  [
-   "Procedure, step 25: “Ideally, also hand over the aftercare instructions in writing”. What comes next?",
-   [
-    "If wound healing problems occur, the client should come back for advice (see module 10)",
-    "If needed, cover with a bandage (nipple, navel)",
-    "For tongue piercings, give the client an ice cube",
-    "Hand over the aftercare product and explain the aftercare instructions verbally"
-   ],
-   "Step 26: If wound healing problems occur, the client should come back for advice (see module 10).",
-   "S. 113"
   ]
  ],
  "10-2": [

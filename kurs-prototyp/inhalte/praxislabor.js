@@ -5,10 +5,10 @@
    Format: { id, titel, modul (Bezug), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Hier übst du die Handgriffe, die du am Praxistag brauchst. Teil 1 sind Trockenübungen ohne Stechen: am Silikon-Übungsmodell, auf Papier und am Arbeitsplatz. In Teil 2 zeigen dir Clips, wie gestochen wird, und du stichst selbst, aber nur ins Übungsmodell (Silikon- oder Gummiohr), nie in Menschen. Das gilt auch im Paket Basis. Jede Aufgabe hat eine Selbstkontrolle. Hake nur ab, was du wirklich geschafft hast. Bring die ausgefüllte Übungsvorlage zum Praxistag mit.",
+  einleitung: "Hier übst du die Handgriffe, die du am Praxistag brauchst. Teil 1 sind Trockenübungen ohne Stechen: am Silikon-Übungsmodell, auf Papier und am Arbeitsplatz. In Teil 2 zeigen dir Clips, wie gestochen wird, und du stichst selbst, aber nur ins Übungsmodell (Silikon- oder Gummiohr), nie in Menschen. Das gilt auch im Paket Basis. Jede Aufgabe hat eine Selbstkontrolle. Hake nur ab, was du wirklich geschafft hast. Falls du einen Praxistag gebucht hast, bring die ausgefüllte Übungsvorlage mit.",
   sicherheit: [
     "Bei den Trockenübungen wird nicht gestochen. In den Stichübungen (Teil 2) stichst du nur ins Übungsmodell, also ins Silikon- oder Gummiohr; das gilt in jedem Paket, auch im Paket Basis. In Menschen oder Tiere stichst du nie; das lernst du am Praxistag unter Anleitung.",
-    "Benutze Kanülen nur als Trockenübung mit aufgesetzter Schutzkappe. Gebrauchte oder offene Kanülen gehören sofort in den Nadelabwurfbehälter.",
+    "Bei den Trockenübungen (Teil 1) benutzt du Kanülen nur mit aufgesetzter Schutzkappe. Gebrauchte oder offene Kanülen gehören sofort in den Nadelabwurfbehälter.",
     "Der Online-Kurs und das Praxislabor ersetzen keine praktische Anleitung."
   ],
   material: "Silikon-Übungsmodell (z. B. Silikon- oder Gummiohr oder Übungshaut aus dem Fachhandel für Piercing- und Tattoobedarf; im Paket Komplett ist ein Übungsset dabei), Einmal-Hautmarker, Lineal mit Millimetereinteilung, Klemme, Kanüle mit Schutzkappe, Einmalunterlage, Handschuhe, die Übungsvorlage zum Ausdrucken.",
@@ -112,13 +112,13 @@ window.KURS.labor = {
       modul: 9,
       material: ["Übungsvorlage (Seite 2) oder ein leeres Blatt"],
       schritte: [
-        "Alle 26 Schritte des Ablaufs aus Modul 9 mit den Ergänzungen der Akademie (7a, 8a, 9a, 13a) aus dem Gedächtnis aufschreiben.",
+        "Alle 26 Schritte und die vier Ergänzungen 7a, 8a, 9a, 13a aus Modul 9 aus dem Gedächtnis aufschreiben.",
         "Mit Modul 9 vergleichen und Fehlendes rot ergänzen.",
         "Am nächsten Tag wiederholen, bis alles ohne Rot stimmt.",
         "Die Pflegehinweise (Schritte 24 und 25) einer anderen Person laut erklären, als wäre sie dein Kunde."
       ],
       kontrolle: [
-        "Alle 26 Schritte und die vier Ergänzungen stimmen, in der richtigen Reihenfolge.",
+        "Alle 26 Schritte und die vier Ergänzungen 7a, 8a, 9a, 13a stimmen, in der richtigen Reihenfolge.",
         "Ich kann erklären, warum der Schmuck durch den Stichkanal gedrückt und nicht gezogen wird (Schritt 16).",
         "Ich habe die Pflegehinweise ohne Spickzettel erklärt."
       ]
@@ -236,17 +236,19 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "modul": 4,
     "material": [
       "eine zweite Person als „Kunde“",
-      "deine Liste mit den Fragen zur Verträglichkeit von Lidocain (Übung aus Modul 4)"
+      "Modul 4 zum Nachlesen"
     ],
     "schritte": [
-      "Dein „Kunde“ ist nervös und fragt: „Tut das weh?“ Antworte ehrlich und erkläre ruhig, was gleich passiert.",
-      "Der „Kunde“ fragt nach einer Betäubung. Stell alle Fragen zur Verträglichkeit, bevor du etwas anbietest.",
+      "Dein „Kunde“ ist nervös und fragt: „Tut das weh?“ Antworte ehrlich (jeder empfindet es anders, es ist ein kurzer Moment) und erkläre ruhig, was gleich passiert.",
+      "Der „Kunde“ fragt nach einer Betäubungssalbe. Erkläre, warum die Akademie Lidocain nicht empfiehlt: Es ist rezeptfrei erlaubt, bringt aber Neben- und Wechselwirkungen mit sich. Der bessere Weg ist, dem Kunden die Angst zu nehmen.",
+      "Beruhige ihn ohne Betäubung: Sorg für eine ruhige, angenehme Atmosphäre, zeig ihm die Markierung (Schritt 10) und sag ihm, dass er beim Durchdrücken des Schmucks ausatmen soll (Schritt 16).",
       "Erkläre, welche Betäubung du als Piercer nicht einsetzen darfst.",
       "Tauscht die Rollen und sprecht danach darüber, was beruhigt hat."
     ],
     "kontrolle": [
       "Ich habe nichts versprochen wie „Das tut garantiert nicht weh“.",
-      "Ich habe alle Fragen zur Verträglichkeit gestellt.",
+      "Ich konnte erklären, warum die Akademie auf Lidocain verzichtet.",
+      "Ich habe den Kunden ohne Betäubung beruhigt: ruhige Atmosphäre, Markierung gezeigt, Ausatmen angekündigt.",
       "Ich habe richtig erklärt: verschreibungspflichtige Anästhetika und Nervenblockaden sind nichts für Piercer, das macht nur ein Arzt."
     ]
   },
@@ -323,9 +325,9 @@ window.KURS.labor.einkauf = {
     "name": "Youlindo",
     "url": "https://www.youlindo.de"
   },
-  "komplett": "Im Paket Komplett schicken wir dir das Übungsset per Post. Was mit „im Übungsset“ markiert ist, ist darin enthalten; den Rest besorgst du dir selbst.",
-  "selbst": "In den Paketen Basis und Praxis besorgst du das Material selbst. Damit stichst du in den Stichübungen ins Silikon- oder Gummiohr (Übungsmodell), nie in Menschen. Schmuck und Zubehör findest du bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke.",
-  "prototyp": "Im Paket Komplett schicken wir dir das Übungsset per Post. In den Paketen Basis und Praxis besorgst du das Material selbst (gestochen wird damit nur ins Silikon- oder Gummiohr, nie in Menschen), zum Beispiel bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke.",
+  "komplett": "Im Paket Komplett schicken wir dir das Übungsset per Post. Was mit „im Übungsset“ markiert ist, ist darin enthalten; den Rest besorgst du dir selbst. Die vollständige Materialliste der Akademie mit Mengen (Starterpaket, Silikon-Übungsmodelle) steht auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“, die sich nach bestandener Prüfungssimulation öffnet. Wir kaufen bei Youlindo (Partner-Shop der Akademie) und bei Murostar (Kanülen, Werkzeug, Hygienebedarf und Schmuck, www.murostar.com); siehe auch Modul 11, Lektion „Einkauf“.",
+  "selbst": "In den Paketen Basis und Praxis besorgst du das Material selbst. Damit stichst du in den Stichübungen ins Silikon- oder Gummiohr (Übungsmodell), nie in Menschen. Schmuck und Zubehör findest du bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke. Die vollständige Materialliste der Akademie mit Mengen (Starterpaket, Silikon-Übungsmodelle) steht auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“, die sich nach bestandener Prüfungssimulation öffnet. Wir kaufen bei Youlindo (Partner-Shop der Akademie) und bei Murostar (Kanülen, Werkzeug, Hygienebedarf und Schmuck, www.murostar.com); siehe auch Modul 11, Lektion „Einkauf“.",
+  "prototyp": "Im Paket Komplett schicken wir dir das Übungsset per Post. In den Paketen Basis und Praxis besorgst du das Material selbst (gestochen wird damit nur ins Silikon- oder Gummiohr, nie in Menschen), zum Beispiel bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke. Die vollständige Materialliste der Akademie mit Mengen (Starterpaket, Silikon-Übungsmodelle) steht auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“, die sich nach bestandener Prüfungssimulation öffnet. Wir kaufen bei Youlindo (Partner-Shop der Akademie) und bei Murostar (Kanülen, Werkzeug, Hygienebedarf und Schmuck, www.murostar.com); siehe auch Modul 11, Lektion „Einkauf“.",
   "knopf": "Zum Shop von Youlindo",
   "liste": [
     {
@@ -367,7 +369,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Schere (für den Kanülenansatz)",
-      "wofuer": "Den grünen Kanülenansatz nach dem Stich abschneiden",
+      "wofuer": "Den Kanülenansatz (grün bei 18G, grau bei 16G) nach dem Stich abschneiden",
       "module": [
         7,
         9
@@ -389,6 +391,14 @@ window.KURS.labor.einkauf = {
       "module": [
         7,
         9
+      ],
+      "imSet": true
+    },
+    {
+      "name": "Pinzette",
+      "wofuer": "Kugel in den Klemmkugelring einsetzen",
+      "module": [
+        7
       ],
       "imSet": true
     },
@@ -491,7 +501,7 @@ window.KURS.labor.stich = {
     "Arbeite mit Handschuhen auf einer Einmalunterlage, ohne Ablenkung und außer Reichweite von Kindern. Kanülen und Abwurfbehälter bewahrst du verschlossen auf.",
     "Stichst du dich doch einmal, gilt die Checkliste „Nach einer Nadelstichverletzung“ aus Modul 5."
   ],
-  set: ["Silikonohr", "Venenverweilkanülen: mindestens 8 × 18G und 2 × 16G", "kleiner Nadelabwurfbehälter", "Klemme (Snaptile oder Gazeklemme)", "Einmal-Hautmarker", "Einmalhandschuhe und Einmalunterlage", "Übungsschmuck: drei Labrets, Klemmkugelring (BCR), Barbell 38 mm", "Schere für den Kanülenansatz", "Klemmzange", "Kugelgreifer", "Ringöffnungs- und Ringschließzange"],
+  set: ["Silikonohr", "Venenverweilkanülen: mindestens 8 × 18G und 2 × 16G", "kleiner Nadelabwurfbehälter", "Klemme (Snaptile oder Gazeklemme)", "Einmal-Hautmarker", "Einmalhandschuhe und Einmalunterlage", "Übungsschmuck: drei Labrets, Klemmkugelring (BCR), Barbell 38 mm", "Schere für den Kanülenansatz", "Klemmzange", "Kugelgreifer", "Ringöffnungs- und Ringschließzange", "Pinzette"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -519,7 +529,7 @@ window.KURS.labor.stich = {
       modul: 9,
       clip: "labor-lobe",
       clipText: "Lobe am Silikonohr: anzeichnen, Klemme, 18G stechen, Nadel heraus, Kanülenansatz abschneiden, Labret durchdrücken, Kugel aufdrehen.",
-      material: ["Silikonohr", "18G-Kanüle", "Klemme", "Hautmarker", "Schere", "Labret", "Klemmzange"],
+      material: ["Silikonohr", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Klemme", "Hautmarker", "Schere", "Labret", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Ein- und Austrittsstelle am Ohrläppchen markieren (Schritt 9) und die Markierung prüfen (Schritt 10).",
         "Klemme anlegen, die Markierung liegt im Fenster (Schritt 11).",
@@ -580,12 +590,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial am Silikonohr: beide Punkte so anzeichnen, dass ein 38-mm-Barbell gerade hindurchpasst, dann mit 16G stechen.",
-      material: ["Silikonohr", "zwei 16G-Kanülen", "Hautmarker", "Barbell 38 mm"],
+      material: ["Silikonohr", "zwei 16G-Kanülen", "Nadelabwurfbehälter", "Hautmarker", "Schere", "Barbell 38 mm"],
       schritte: [
         "Beide Punkte am oberen Ohrrand anzeichnen (Datenblatt Industrial): nahe dem Kopf und gegenüber am äußeren Rand.",
         "Den Barbell probehalber über die Markierungen halten: Er muss beide Punkte gerade verbinden, ohne das Ohr zu verbiegen.",
         "Beide Stellen mit der 16G-Kanüle stechen (Freihand, wie im Datenblatt). Nadeln jeweils sofort entsorgen.",
-        "Den Barbell durch beide Überzüge führen und die Kugeln aufdrehen."
+        "Nach jedem Stich den grauen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen im Stichkanal bleibt.",
+        "Den Barbell durch beide Röhrchen schieben; er schiebt sie vor sich her. Jedes Röhrchen abziehen, sobald es heraus ist. Dann die Kugeln aufdrehen."
       ],
       kontrolle: [
         "Der Barbell liegt gerade und drückt die Ohrmuschel nicht zusammen.",
@@ -599,7 +610,7 @@ window.KURS.labor.stich = {
       modul: 7,
       clip: "labor-schmuck",
       clipText: "Kugel mit Kugelgreifer und Klemmzange aufdrehen, Klemmkugelring öffnen und die Kugel mit der Pinzette einsetzen, Schmuck am Silikonohr wechseln.",
-      material: ["Silikonohr mit gestochenen Kanälen", "Kugelgreifer", "Klemmzange", "Ringöffnungs- und Ringschließzange", "Übungsschmuck"],
+      material: ["Silikonohr mit gestochenen Kanälen", "Kugelgreifer", "Klemmzange", "Ringöffnungs- und Ringschließzange", "Pinzette", "Übungsschmuck"],
       schritte: [
         "Eine Kugel mit dem Kugelgreifer aufnehmen und auf den Stab drehen, den du mit der Klemmzange hältst.",
         "Einen Klemmkugelring mit der Ringöffnungszange leicht öffnen, die Kugel herausnehmen und mit der Pinzette wieder einsetzen. Der Ring hält sie mit seiner Spannung.",
@@ -620,7 +631,7 @@ window.KURS.labor.stich = {
       clipText: "Der komplette Ablauf am Silikonohr, vom Arbeitsplatz bis zu den Pflegehinweisen, in normaler Geschwindigkeit.",
       material: ["Übungsset komplett", "eine zweite Person als „Kunde“", "Einverständniserklärung und Pflegehinweise (Vorlagen)"],
       schritte: [
-        "Spiele den Ablauf aus Modul 9 von Schritt 4 bis 25 durch: Die zweite Person füllt die Einverständniserklärung aus, du bereitest den Arbeitsplatz vor.",
+        "Spiele den Ablauf aus Modul 9 von Schritt 4 bis 26 durch, mit den Ergänzungen 7a, 8a, 9a, 13a: Die zweite Person füllt die Einverständniserklärung aus, du bereitest den Arbeitsplatz vor.",
         "Gestochen wird ins Silikonohr, das neben der Person liegt; alles andere (Gespräch, Markierung zeigen, Pflegehinweise) machst du mit ihr.",
         "Lass die Person auf die Uhr schauen und am Ende sagen, was ihr aufgefallen ist."
       ],

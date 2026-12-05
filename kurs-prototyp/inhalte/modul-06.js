@@ -35,14 +35,10 @@ KURS.module.push({
       titel: "Blackline und Zirkon Gold",
       seite: "S. 54",
       inhalt: [
-        { typ: "text", text: "Blackline-Titan G23 wird im Verfahren PVD (Physical Vapor Deposition) beschichtet. Dabei entsteht eine hauchdünne, abriebfeste Schicht, ohne das Material selbst zu verändern. Blackline-Piercings sind laut Hersteller nahezu dauerhaft kratzbeständig, farbsicher und gut verträglich." },
-        { typ: "text", text: "Zirkon-Gold-Titan G23 wurde als Alternative zu Goldschmuck entwickelt. Es ist hautverträglicher als Gold, verfärbt sich nur selten, hat eine glattere Oberfläche, wiegt weniger, ist preiswerter und dennoch widerstandsfähiger." },
-        { typ: "ergaenzung", text: "Zirkon-Gold ist kein Gold, sondern eine goldfarbene Beschichtung. Die Vorteile oben sind Herstellerangaben. Beschichtungen können sich mit der Zeit abreiben; für den Ersteinsatz nimmst du deshalb unbeschichtetes Material." }
+        { typ: "text", text: "Blackline-Titan (schwarz) und Zirkon-Gold-Titan (goldfarben) sind G23-Titan mit einer dünnen Beschichtung. Beschichtungen können sich abreiben, deshalb sind beide kein Ersteinsatz." }
       ],
       fragen: [
-        ["Mit welchem Verfahren wird Blackline-Titan beschichtet?", ["PVD (Physical Vapor Deposition)", "Galvanisieren", "Anodisieren", "Pulverbeschichtung"], "Hauchdünn und abriebfest.", "S. 54"],
-        ["Welche Eigenschaften haben Blackline-Piercings?", ["Laut Hersteller kratzbeständig, farbsicher und verträglich", "Sie werden durch Anodisieren schwarz", "Sie enthalten schwarzes Nickel", "Sie sind besonders für den Ersteinsatz empfohlen"], "Die PVD-Schicht ist sehr dünn und hart. Als Ersteinsatz bleibt die Akademie trotzdem bei G23-Titan oder PTFE.", "S. 54"],
-        ["Was ist Zirkon-Gold-Titan?", ["Titan mit goldfarbener Beschichtung als Alternative zu Gold", "Massives Gold mit 14 Karat und Titankern", "Vergoldeter Chirurgenstahl 316L", "Eine Legierung aus Gold und Titan"], "Glatter, leichter, preiswerter.", "S. 54"]
+        ["Sind Blackline- oder Zirkon-Gold-Titan als Ersteinsatz geeignet?", ["Nein, sie sind beschichtet, und Beschichtungen können sich abreiben", "Ja, weil sie aus G23-Titan bestehen", "Ja, aber nur beim Lobe", "Nur Zirkon-Gold, weil es kein Nickel enthält"], "Als Ersteinsatz nimmst du unbeschichtetes G23-Titan oder PTFE.", "S. 54"]
       ]
     },
     {
@@ -71,7 +67,6 @@ KURS.module.push({
         ["Welche Materialien verwendest du als Ersteinsatz?", ["G23-Titan oder PTFE", "G23-Titan oder 316L", "PTFE oder Zirkon-Gold", "316 LVM oder Blackline-Titan"], "Viele Menschen haben unbemerkt eine Nickelallergie.", "S. 56"],
         ["Was gilt für 303er Stahl?", ["Er ruft bei Nickelsensitiven erhebliche Reaktionen hervor und ist zu meiden", "Er ist als Zweiteinsatz unbedenklich", "Er ist nickelfrei, aber schwer zu verarbeiten", "Er ist identisch mit 316L"], "Für Piercingschmuck ungeeignet.", "S. 56"],
         ["Welche Materialien wären möglich, sind aber wirtschaftlich nicht sinnvoll?", ["Niob oder hochreines Gold", "PTFE und G23-Titan", "316L und 303er Stahl", "Blackline- und Zirkon-Gold-Titan"], "Möglich, aber teuer: Niob und hochreines Gold. In der Praxis bleibt es bei G23-Titan und PTFE.", "S. 56"],
-        ["Wie viel Nickel darf Schmuck für frische Piercings nach EU-Recht höchstens abgeben?", ["0,2 µg pro cm² und Woche", "0,5 µg pro cm² und Woche", "2 µg pro cm² und Woche", "0,02 µg pro cm² und Tag"], "EU-Grenzwert; die Regel der Akademie geht darüber hinaus.", "Ergänzung"],
         ["Fall: Ein Kunde bringt eigenen Schmuck aus Chirurgenstahl für sein frisches Piercing mit. Was tust du?", ["Ich setze als Ersteinsatz G23-Titan oder PTFE ein", "Ich setze seinen Schmuck nach dem Autoklavieren ein", "Ich setze ihn ein, wenn er 4 mm Überlänge hat", "Ich setze ihn ein, wenn der Kunde unterschreibt"], "316L ist als Ersteinsatz ungeeignet.", "S. 55–56"]
       ]
     },
@@ -81,7 +76,6 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Kommt die Haut einer allergischen Person mit Nickel in Berührung, rötet sie sich, schwillt an, wird rau und trocken und juckt. Manchmal schuppen oder nässen diese sogenannten Kontaktekzeme oder schwellen schmerzhaft an. Der Ausschlag kann auf kleine Flächen begrenzt bleiben oder sich über breite Hautareale bis über den ganzen Körper ausbreiten." },
         { typ: "text", text: "Ekzeme können an allen Körperstellen auftreten, die mit Nickel in Berührung gekommen sind, etwa an Händen, Gesicht, Armen, Beinen, in der Mundschleimhaut oder an den Genitalien." },
-        { typ: "foto", id: "frei-metalle", text: "Metalle, die Kontaktallergien auslösen können, im Periodensystem markiert. Für dich entscheidend ist Nickel (Ni); Titanallergien sind sehr selten." },
         { typ: "merke", text: "Die Symptome zeigen sich erst rund 48 bis 72 Stunden nach dem Kontakt. Mediziner sprechen von einer Spättyp-Allergie. Das macht sie schwer zu erkennen." }
       ],
       fragen: [
@@ -132,7 +126,6 @@ KURS.module.push({
       fragen: [
         ["Warum ist ein Innengewinde beim Ersteinsatz besser?", ["Der Stab ist glatt und reibt nicht durch den Stichkanal", "Die Kugel lässt sich leichter verlieren", "Es ist günstiger herzustellen", "Es erlaubt dickere Kugeln"], "Ein Außengewinde schrammt beim Einsetzen.", "Ergänzung"],
         ["Was verlangst du beim Einkauf vom Hersteller?", ["Ein Materialzertifikat", "Eine CE-Kennzeichnung für Modeschmuck", "Ein Foto des Schmucks am Modell", "Eine Rücknahmegarantie"], "Nur so ist das Material belegt.", "Ergänzung"],
-        ["Welches Gold lassen Fachverbände für frische Piercings zu?", ["Massiv, mindestens 14 Karat, nickel- und cadmiumfrei", "Vergoldet, mindestens 18 Karat Auflage", "Massiv, mindestens 8 Karat", "Weißgold mit Nickelanteil"], "Eine Vergoldung kann sich abreiben. Die Akademie nimmt trotzdem nur G23-Titan oder PTFE.", "Ergänzung"],
         ["Wie muss die Oberfläche eines Ersteinsatzes sein?", ["Spiegelglatt poliert, ohne Kratzer und Grate", "Matt gebürstet, damit er nicht rutscht", "Leicht angeraut für besseren Halt im Gewebe", "Mit Gussnaht, das ist bei Titan normal"], "Raue Stellen reizen den Stichkanal.", "Ergänzung"]
       ]
     },

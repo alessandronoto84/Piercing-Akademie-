@@ -35,14 +35,10 @@ KURS.module.push({
       titel: "Blackline y oro circonio",
       seite: "S. 54",
       inhalt: [
-        { typ: "text", text: "El titanio G23 Blackline se recubre mediante PVD (Physical Vapor Deposition). Así se forma una capa finísima y resistente a la abrasión, sin alterar el material en sí. Según el fabricante, los piercings Blackline son prácticamente resistentes a los arañazos de forma permanente, de color estable y bien tolerados." },
-        { typ: "text", text: "El titanio G23 oro circonio se desarrolló como alternativa a las joyas de oro. Es más compatible con la piel que el oro, rara vez se decolora, tiene una superficie más lisa, pesa menos, es más económico y aun así más resistente." },
-        { typ: "ergaenzung", text: "El oro circonio no es oro, sino un recubrimiento de color dorado. Las ventajas mencionadas son datos del fabricante. Los recubrimientos pueden desgastarse con el tiempo; por eso, para la joya inicial usas material sin recubrimiento." }
+        { typ: "text", text: "El titanio Blackline (negro) y el titanio oro circonio (dorado) son titanio G23 con un recubrimiento fino. Los recubrimientos pueden desgastarse; por eso ninguno de los dos se usa como joya inicial." }
       ],
       fragen: [
-        ["¿Con qué proceso se recubre el titanio Blackline?", ["PVD (Physical Vapor Deposition)", "Galvanizado", "Anodizado", "Pintura en polvo"], "Finísimo y resistente a la abrasión.", "S. 54"],
-        ["¿Qué propiedades tienen los piercings Blackline?", ["Según el fabricante, resistentes a los arañazos, de color estable y bien tolerados", "Se vuelven negros por anodizado", "Contienen níquel negro", "Se recomiendan especialmente como joya inicial"], "La capa PVD es muy fina y dura. Aun así, para la joya inicial la Academia se mantiene en titanio G23 o PTFE.", "S. 54"],
-        ["¿Qué es el titanio oro circonio?", ["Titanio con recubrimiento dorado, alternativa a las joyas de oro", "Oro macizo de 14 quilates con núcleo de titanio", "Acero quirúrgico 316L bañado en oro", "Una aleación de oro y titanio"], "Más liso, más ligero, más económico.", "S. 54"]
+        ["¿Son aptos el titanio Blackline o el titanio oro circonio como joya inicial?", ["No, están recubiertos y los recubrimientos pueden desgastarse", "Sí, porque son de titanio G23", "Sí, pero solo en el lobe", "Solo el oro circonio, porque no contiene níquel"], "Como joya inicial usas titanio G23 sin recubrimiento o PTFE.", "S. 54"]
       ]
     },
     {
@@ -71,7 +67,6 @@ KURS.module.push({
         ["¿Qué materiales usas como joya inicial?", ["Titanio G23 o PTFE", "Titanio G23 o 316L", "PTFE u oro circonio", "316 LVM o titanio Blackline"], "Muchas personas tienen alergia al níquel sin saberlo.", "S. 56"],
         ["¿Qué ocurre con el acero 303?", ["Provoca reacciones considerables en personas sensibles al níquel y debe evitarse", "Es seguro como segunda joya", "Es libre de níquel pero difícil de mecanizar", "Es idéntico al 316L"], "No apto para joyería de piercing.", "S. 56"],
         ["¿Qué materiales serían posibles, pero no tienen sentido económico?", ["Niobio u oro de alta pureza", "PTFE y titanio G23", "316L y acero 303", "Titanio Blackline y oro circonio"], "Posibles, pero caros: niobio y oro de alta pureza. En la práctica se usan titanio G23 y PTFE.", "S. 56"],
-        ["Según la legislación de la UE, ¿cuánto níquel puede liberar como máximo una joya para piercings recientes?", ["0,2 µg por cm² y semana", "0,5 µg por cm² y semana", "2 µg por cm² y semana", "0,02 µg por cm² y día"], "Límite de la UE; la regla de la Academia va más allá.", "Ergänzung"],
         ["Caso: un cliente trae su propia joya de acero quirúrgico para su piercing nuevo. ¿Qué haces?", ["Coloco titanio G23 o PTFE como joya inicial", "Coloco su joya después de esterilizarla en autoclave", "La coloco si tiene 4 mm de longitud extra", "La coloco si el cliente firma"], "El 316L no es apto como joya inicial.", "S. 55–56"]
       ]
     },
@@ -81,7 +76,6 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Cuando la piel de una persona alérgica entra en contacto con níquel, se enrojece, se hincha, se vuelve áspera y seca y pica. A veces estos llamados eccemas de contacto descaman o supuran, o se hinchan de forma dolorosa. La erupción puede limitarse a zonas pequeñas o extenderse por amplias áreas de piel, incluso por todo el cuerpo." },
         { typ: "text", text: "Los eccemas pueden aparecer en cualquier parte del cuerpo que haya estado en contacto con níquel, por ejemplo en manos, cara, brazos, piernas, en la mucosa bucal o en los genitales." },
-        { typ: "foto", id: "frei-metalle", text: "Metales que pueden provocar alergias de contacto, marcados en la tabla periódica. Para ti lo decisivo es el níquel (Ni); las alergias al titanio son muy raras." },
         { typ: "merke", text: "Los síntomas no aparecen hasta unas 48 a 72 horas después del contacto. Los médicos hablan de una alergia de tipo retardado. Por eso es difícil de reconocer." }
       ],
       fragen: [
@@ -132,7 +126,6 @@ KURS.module.push({
       fragen: [
         ["¿Por qué es mejor una rosca interna en la joya inicial?", ["La barra es lisa y no raspa el canal", "La bola se pierde con más facilidad", "Es más barata de fabricar", "Permite bolas más gruesas"], "Una rosca externa raspa al colocarla.", "Ergänzung"],
         ["¿Qué le pides al fabricante al comprar?", ["Un certificado de material", "Un marcado CE para bisutería", "Una foto de la joya en un modelo", "Una garantía de devolución"], "Solo así está acreditado el material.", "Ergänzung"],
-        ["¿Qué oro admiten las asociaciones profesionales para piercings recientes?", ["Macizo, mínimo 14 quilates, sin níquel ni cadmio", "Bañado en oro, baño de mínimo 18 quilates", "Macizo, mínimo 8 quilates", "Oro blanco con contenido de níquel"], "Un baño de oro puede desgastarse. Aun así, la Academia solo usa titanio G23 o PTFE.", "Ergänzung"],
         ["¿Cómo debe ser la superficie de una joya inicial?", ["Pulida a espejo, sin arañazos ni rebabas", "Cepillada mate, para que no resbale", "Ligeramente rugosa para que agarre en el tejido", "Con costura de fundición, normal en titanio"], "Las zonas rugosas irritan el canal de la perforación.", "Ergänzung"]
       ]
     },

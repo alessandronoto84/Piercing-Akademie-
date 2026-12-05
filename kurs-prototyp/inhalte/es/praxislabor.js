@@ -5,10 +5,10 @@
    Formato: { id, titel, modul (referencia), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Aquí practicas los movimientos que necesitarás el día de práctica. La parte 1 son ejercicios en seco sin perforar: en el modelo de práctica de silicona, en papel y en el puesto de trabajo. En la parte 2, unos clips te muestran cómo se perfora y perforas tú mismo, pero solo en el modelo de práctica (oreja de silicona o de goma), nunca a personas. Esto también vale para el paquete Básico. Cada ejercicio tiene un autocontrol. Marca solo lo que de verdad hayas conseguido. Lleva la plantilla de práctica rellenada al día de práctica.",
+  einleitung: "Aquí practicas los movimientos que necesitarás el día de práctica. La parte 1 son ejercicios en seco sin perforar: en el modelo de práctica de silicona, en papel y en el puesto de trabajo. En la parte 2, unos clips te muestran cómo se perfora y perforas tú mismo, pero solo en el modelo de práctica (oreja de silicona o de goma), nunca a personas. Esto también vale para el paquete Básico. Cada ejercicio tiene un autocontrol. Marca solo lo que de verdad hayas conseguido. Si has reservado un día de práctica, lleva la plantilla de práctica rellenada.",
   sicherheit: [
     "En los ejercicios en seco no se perfora. En los ejercicios de perforación (parte 2) solo perforas el modelo de práctica, es decir, la oreja de silicona o de goma; esto vale para todos los paquetes, también el Básico. Nunca perforas a personas ni a animales; eso lo aprendes el día de práctica bajo supervisión.",
-    "Usa las cánulas solo como ejercicio en seco, con el capuchón protector puesto. Las cánulas usadas o destapadas van de inmediato al contenedor para objetos punzantes.",
+    "En los ejercicios en seco (parte 1), usa las cánulas solo con el capuchón protector puesto. Las cánulas usadas o destapadas van de inmediato al contenedor para objetos punzantes.",
     "El curso online y el laboratorio de práctica no sustituyen la formación práctica supervisada."
   ],
   material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona o de goma, o piel de práctica de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica), marcador cutáneo desechable, regla con escala milimétrica, pinza, cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
@@ -112,13 +112,13 @@ window.KURS.labor = {
       modul: 9,
       material: ["Plantilla de práctica (página 2) o una hoja en blanco"],
       schritte: [
-        "Escribe de memoria los 26 pasos del procedimiento del módulo 9, con los añadidos de la Academia (7a, 8a, 9a, 13a).",
+        "Escribe de memoria los 26 pasos y los cuatro añadidos 7a, 8a, 9a, 13a del módulo 9.",
         "Compararlos con el módulo 9 y completar en rojo lo que falte.",
         "Repetirlo al día siguiente hasta que todo esté bien sin rojo.",
         "Explicar en voz alta las instrucciones de cuidado (pasos 24 y 25) a otra persona como si fuera tu cliente."
       ],
       kontrolle: [
-        "Los 26 pasos y los cuatro añadidos son correctos y están en el orden correcto.",
+        "Los 26 pasos y los cuatro añadidos 7a, 8a, 9a, 13a son correctos y están en el orden correcto.",
         "Puedo explicar por qué la joya se empuja a través del canal de la perforación y no se tira de ella (paso 16).",
         "He explicado las instrucciones de cuidado sin chuleta."
       ]
@@ -236,17 +236,19 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "modul": 4,
     "material": [
       "una segunda persona como «cliente»",
-      "tu lista de preguntas sobre la tolerancia a la lidocaína (ejercicio del módulo 4)"
+      "el módulo 4 para consultar"
     ],
     "schritte": [
-      "Tu «cliente» está nervioso y pregunta: «¿Duele?». Responde con sinceridad y explica con calma lo que va a pasar.",
-      "El «cliente» pide anestesia. Haz todas las preguntas de tolerancia antes de ofrecer nada.",
+      "Tu «cliente» está nervioso y pregunta: «¿Duele?». Responde con sinceridad (cada persona lo siente de forma distinta, es un momento breve) y explica con calma lo que va a pasar.",
+      "El «cliente» pide una pomada anestésica. Explica por qué la Academia no recomienda la lidocaína: está permitida sin receta, pero conlleva efectos secundarios e interacciones. Lo mejor es quitarle el miedo al cliente.",
+      "Tranquilízalo sin anestesia: crea un ambiente tranquilo y agradable, enséñale la marca (paso 10) y dile que exhale mientras se empuja la joya (paso 16).",
       "Explica qué anestesia no puedes usar como piercer.",
       "Intercambiad los papeles y hablad después de lo que os ha tranquilizado."
     ],
     "kontrolle": [
       "No he prometido nada como «Te garantizo que no duele».",
-      "He hecho todas las preguntas de tolerancia.",
+      "He sabido explicar por qué la Academia prescinde de la lidocaína.",
+      "He tranquilizado al cliente sin anestesia: ambiente tranquilo, marca enseñada, exhalación anunciada.",
       "He explicado bien: los anestésicos con receta y los bloqueos nerviosos no son para piercers; eso solo lo hace un médico."
     ]
   },
@@ -323,9 +325,9 @@ window.KURS.labor.einkauf = {
     "name": "Youlindo",
     "url": "https://www.youlindo.de"
   },
-  "komplett": "Con el paquete Completo te enviamos el set de práctica por correo. Lo marcado con «en el set de práctica» viene incluido; el resto lo consigues tú.",
-  "selbst": "Con los paquetes Básico y Práctica, el material lo consigues tú. Con él perforas la oreja de silicona o de goma (modelo de práctica) en los ejercicios de perforación, nunca a personas. Las joyas y los accesorios los encuentras en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia.",
-  "prototyp": "Con el paquete Completo te enviamos el set de práctica por correo. Con los paquetes Básico y Práctica, el material lo consigues tú (con él solo perforas la oreja de silicona o de goma, nunca a personas), por ejemplo en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia.",
+  "komplett": "Con el paquete Completo te enviamos el set de práctica por correo. Lo marcado con «en el set de práctica» viene incluido; el resto lo consigues tú. La lista completa de materiales de la Academia con cantidades (paquete inicial, modelos de práctica de silicona) está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos en Youlindo (tienda asociada de la Academia) y en Murostar (cánulas, herramientas, material de higiene y joyas, www.murostar.com); ver también el módulo 11, lección «Compras».",
+  "selbst": "Con los paquetes Básico y Práctica, el material lo consigues tú. Con él perforas la oreja de silicona o de goma (modelo de práctica) en los ejercicios de perforación, nunca a personas. Las joyas y los accesorios los encuentras en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia. La lista completa de materiales de la Academia con cantidades (paquete inicial, modelos de práctica de silicona) está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos en Youlindo (tienda asociada de la Academia) y en Murostar (cánulas, herramientas, material de higiene y joyas, www.murostar.com); ver también el módulo 11, lección «Compras».",
+  "prototyp": "Con el paquete Completo te enviamos el set de práctica por correo. Con los paquetes Básico y Práctica, el material lo consigues tú (con él solo perforas la oreja de silicona o de goma, nunca a personas), por ejemplo en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia. La lista completa de materiales de la Academia con cantidades (paquete inicial, modelos de práctica de silicona) está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos en Youlindo (tienda asociada de la Academia) y en Murostar (cánulas, herramientas, material de higiene y joyas, www.murostar.com); ver también el módulo 11, lección «Compras».",
   "knopf": "Ir a la tienda de Youlindo",
   "liste": [
     {
@@ -367,7 +369,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Tijeras (para el cono de la cánula)",
-      "wofuer": "Cortar el cono verde de la cánula tras la perforación",
+      "wofuer": "Cortar el cono de la cánula (verde en 18G, gris en 16G) tras la perforación",
       "module": [
         7,
         9
@@ -389,6 +391,14 @@ window.KURS.labor.einkauf = {
       "module": [
         7,
         9
+      ],
+      "imSet": true
+    },
+    {
+      "name": "Pinzas de precisión",
+      "wofuer": "Colocar la bola en el aro de bola cautiva",
+      "module": [
+        7
       ],
       "imSet": true
     },
@@ -491,7 +501,7 @@ window.KURS.labor.stich = {
     "Trabaja con guantes sobre un empapador desechable, sin distracciones y fuera del alcance de los niños. Guarda las cánulas y el contenedor bajo llave.",
     "Si a pesar de todo te pinchas, se aplica la lista de control «Tras un pinchazo con aguja» del módulo 5."
   ],
-  set: ["Oreja de silicona", "Cánulas intravenosas: al menos 8 × 18G y 2 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros"],
+  set: ["Oreja de silicona", "Cánulas intravenosas: al menos 8 × 18G y 2 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros", "Pinzas de precisión"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -519,7 +529,7 @@ window.KURS.labor.stich = {
       modul: 9,
       clip: "labor-lobe",
       clipText: "Lobe en la oreja de silicona: marcar, pinza, perforar con 18G, retirar la aguja, cortar el cono de la cánula, empujar el labret, enroscar la bola.",
-      material: ["Oreja de silicona", "Cánula 18G", "Pinza", "Marcador cutáneo", "Tijeras", "Labret", "Pinza de sujeción"],
+      material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Pinza", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Marcar los puntos de entrada y de salida en el lóbulo (paso 9) y comprobar la marca (paso 10).",
         "Colocar la pinza; la marca queda en la ventana (paso 11).",
@@ -580,12 +590,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial en la oreja de silicona: marcar los dos puntos de modo que un barbell de 38 mm pase en línea recta y después perforar con 16G.",
-      material: ["Oreja de silicona", "Dos cánulas 16G", "Marcador cutáneo", "Barbell de 38 mm"],
+      material: ["Oreja de silicona", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell de 38 mm"],
       schritte: [
         "Marcar los dos puntos en el borde superior de la oreja (ficha técnica Industrial): cerca de la cabeza y enfrente, en el borde exterior.",
         "Sostener el barbell de prueba sobre las marcas: debe unir ambos puntos en línea recta sin doblar la oreja.",
         "Perforar ambos puntos con la cánula 16G (a mano alzada, como en la ficha técnica). Desechar cada aguja de inmediato.",
-        "Pasar el barbell por las dos vainas y enroscar las bolas."
+        "Después de cada perforación, cortar con las tijeras el cono gris de la cánula, de modo que en el canal solo quede el tubito transparente.",
+        "Empujar el barbell a través de los dos tubitos; los va empujando por delante. Retirar cada tubito en cuanto salga. Después, enroscar las bolas."
       ],
       kontrolle: [
         "El barbell queda recto y no comprime el pabellón auricular.",
@@ -599,7 +610,7 @@ window.KURS.labor.stich = {
       modul: 7,
       clip: "labor-schmuck",
       clipText: "Enroscar una bola con la pinza para bolas y la pinza de sujeción, abrir un aro de bola cautiva y colocar la bola con pinzas, cambiar joyas en la oreja de silicona.",
-      material: ["Oreja de silicona con canales perforados", "Pinza para bolas", "Pinza de sujeción", "Pinza para abrir aros y pinza para cerrar aros", "Joyas de práctica"],
+      material: ["Oreja de silicona con canales perforados", "Pinza para bolas", "Pinza de sujeción", "Pinza para abrir aros y pinza para cerrar aros", "Pinzas de precisión", "Joyas de práctica"],
       schritte: [
         "Tomar una bola con la pinza para bolas y enroscarla en la barra que sujetas con la pinza de sujeción.",
         "Abrir un poco un aro de bola cautiva con los alicates de apertura, sacar la bola y volver a colocarla con pinzas. El aro la sujeta con su tensión.",
@@ -620,7 +631,7 @@ window.KURS.labor.stich = {
       clipText: "El procedimiento completo en la oreja de silicona, desde el puesto de trabajo hasta las instrucciones de cuidado, a velocidad normal.",
       material: ["Kit de práctica completo", "Una segunda persona como «cliente»", "Formulario de consentimiento e instrucciones de cuidado (plantillas)"],
       schritte: [
-        "Recorre el procedimiento del módulo 9 del paso 4 al 25: la segunda persona rellena el formulario de consentimiento y tú preparas el puesto de trabajo.",
+        "Recorre el procedimiento del módulo 9 del paso 4 al 26, con los añadidos 7a, 8a, 9a, 13a: la segunda persona rellena el formulario de consentimiento y tú preparas el puesto de trabajo.",
         "Se perfora en la oreja de silicona colocada junto a la persona; todo lo demás (conversación, mostrar la marca, instrucciones de cuidado) lo haces con ella.",
         "Pide a la persona que controle el reloj y que al final diga qué le ha llamado la atención."
       ],
