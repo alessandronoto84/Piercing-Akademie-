@@ -65,7 +65,7 @@ KURS.lektionsfragen = {
    [
     "Tragus forceps",
     "Septum forceps",
-    "Gauze clamp",
+    "Ball grabber",
     "Tongue forceps"
    ],
    "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps or Snaptile, receiving tube.",
@@ -624,12 +624,12 @@ KURS.lektionsfragen = {
   [
    "What does the “Surface” data sheet say you pierce with?",
    [
-    "Biopsy punch",
+    "16G cannula",
     "20G cannula",
     "14G cannula",
     "12G cannula"
    ],
-   "Surface data sheet: initial jewelry surface bar, curved barbell (banana), Dermal Anchor; cannula 16G, 18G, biopsy punch; freehand, Snaptile, gauze clamp.",
+   "Surface data sheet: cannula 16G, 18G, biopsy punch. As a beginner, you pierce the surface with the cannula (module 7); the biopsy punch is mainly intended for dermal anchors, tunnels and conch.",
    "S. 96"
   ]
  ],
@@ -942,10 +942,10 @@ KURS.lektionsfragen = {
   [
    "What do you need the scissors for when piercing?",
    [
-    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
-    "Measures jewelry and adjusts the position of the piercing",
-    "Shines through the ear, for example, to identify blood vessels",
-    "Holds piercing balls and makes screwing them on easier"
+    "Cuts off the cannula hub after piercing",
+    "Measures jewelry and the position of the piercing",
+    "Shines through the ear to show blood vessels",
+    "Holds balls while you screw them on"
    ],
    "Tool table: Scissors.",
    "S. 66–73"
@@ -953,10 +953,10 @@ KURS.lektionsfragen = {
   [
    "What is the ball grabber for?",
    [
-    "Holds piercing balls and makes screwing them on easier",
-    "Measures jewelry and adjusts the position of the piercing",
-    "Shines through the ear, for example, to identify blood vessels",
-    "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process"
+    "Holds balls while you screw them on",
+    "Measures jewelry and the position of the piercing",
+    "Shines through the ear to show blood vessels",
+    "Opens rings slightly; closes rings opened too far"
    ],
    "Tool table: Ball grabber.",
    "S. 66–73"
@@ -964,10 +964,10 @@ KURS.lektionsfragen = {
   [
    "What is the caliper for?",
    [
-    "Measures jewelry and adjusts the position of the piercing",
-    "Cuts through jewelry when a ball can no longer be loosened",
-    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
-    "Shines through the ear, for example, to identify blood vessels"
+    "Measures jewelry and the position of the piercing",
+    "Cuts through jewelry when the ball is stuck",
+    "Cuts off the cannula hub after piercing",
+    "Shines through the ear to show blood vessels"
    ],
    "Tool table: Caliper.",
    "S. 66–73"
@@ -975,10 +975,10 @@ KURS.lektionsfragen = {
   [
    "What are the ring opening and ring closing pliers for?",
    [
-    "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process",
-    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
-    "Shines through the ear, for example, to identify blood vessels",
-    "Measures jewelry and adjusts the position of the piercing"
+    "Opens rings slightly; closes rings opened too far",
+    "Cuts off the cannula hub after piercing",
+    "Shines through the ear to show blood vessels",
+    "Measures jewelry and the position of the piercing"
    ],
    "Tool table: Ring opening and ring closing pliers.",
    "S. 66–73"
@@ -986,10 +986,10 @@ KURS.lektionsfragen = {
   [
    "What is the flashlight with green light for?",
    [
-    "Shines through the ear, for example, to identify blood vessels",
-    "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process",
-    "Measures jewelry and adjusts the position of the piercing",
-    "Cuts through jewelry when a ball can no longer be loosened"
+    "Shines through the ear to show blood vessels",
+    "Opens rings slightly; closes rings opened too far",
+    "Measures jewelry and the position of the piercing",
+    "Cuts through jewelry when the ball is stuck"
    ],
    "Tool table: Flashlight (green light).",
    "S. 66–73"
@@ -997,10 +997,10 @@ KURS.lektionsfragen = {
   [
    "What is the mini side cutter for?",
    [
-    "Cuts through jewelry when a ball can no longer be loosened",
-    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
-    "Shines through the ear, for example, to identify blood vessels",
-    "Measures jewelry and adjusts the position of the piercing"
+    "Cuts through jewelry when the ball is stuck",
+    "Cuts off the cannula hub after piercing",
+    "Shines through the ear to show blood vessels",
+    "Measures jewelry and the position of the piercing"
    ],
    "Tool table: Mini side cutter.",
    "S. 66–73"

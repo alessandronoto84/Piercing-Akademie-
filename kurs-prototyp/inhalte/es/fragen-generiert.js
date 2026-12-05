@@ -65,7 +65,7 @@ KURS.lektionsfragen = {
    [
     "Pinza para tragus",
     "Pinza para septum",
-    "Pinza de gasa",
+    "Pinza para bolas",
     "Pinza para lengua"
    ],
    "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus o Snaptile, tubo receptor.",
@@ -624,12 +624,12 @@ KURS.lektionsfragen = {
   [
    "Según la ficha técnica «Surface», ¿con qué se perfora?",
    [
-    "Punch de biopsia",
+    "Cánula 16G",
     "Cánula 20G",
     "Cánula 14G",
     "Cánula 12G"
    ],
-   "Ficha técnica Surface: joya inicial barra de superficie, barbell curvo (banana), Dermal Anchor; cánula 16G, 18G, punch de biopsia; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Surface: cánula 16G, 18G, punch de biopsia. Como principiante, el surface lo perforas con la cánula (módulo 7); el punch de biopsia está pensado sobre todo para dermal anchor, túnel y conch.",
    "S. 96"
   ]
  ],
@@ -942,10 +942,10 @@ KURS.lektionsfragen = {
   [
    "¿Para qué necesitas las tijeras al perforar?",
    [
-    "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya",
-    "Mide las joyas y ajusta la posición del piercing",
-    "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Sujeta las bolas del piercing y facilita enroscarlas"
+    "Cortan el cono de la cánula tras perforar",
+    "Mide las joyas y la posición del piercing",
+    "Ilumina la oreja para ver los vasos sanguíneos",
+    "Sujeta las bolas al enroscarlas"
    ],
    "Tabla de herramientas: Tijeras.",
    "S. 66–73"
@@ -953,10 +953,10 @@ KURS.lektionsfragen = {
   [
    "¿Para qué sirve la pinza para bolas?",
    [
-    "Sujeta las bolas del piercing y facilita enroscarlas",
-    "Mide las joyas y ajusta la posición del piercing",
-    "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó"
+    "Sujeta las bolas al enroscarlas",
+    "Mide las joyas y la posición del piercing",
+    "Ilumina la oreja para ver los vasos sanguíneos",
+    "Abren un poco los aros; cierran los abiertos de más"
    ],
    "Tabla de herramientas: Pinza para bolas.",
    "S. 66–73"
@@ -964,10 +964,10 @@ KURS.lektionsfragen = {
   [
    "¿Para qué sirve el calibre?",
    [
-    "Mide las joyas y ajusta la posición del piercing",
-    "Corta la joya cuando una bola ya no se puede desenroscar",
-    "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya",
-    "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos"
+    "Mide las joyas y la posición del piercing",
+    "Corta la joya cuando la bola está atascada",
+    "Cortan el cono de la cánula tras perforar",
+    "Ilumina la oreja para ver los vasos sanguíneos"
    ],
    "Tabla de herramientas: Calibre.",
    "S. 66–73"
@@ -975,10 +975,10 @@ KURS.lektionsfragen = {
   [
    "¿Para qué sirven las pinzas para abrir y cerrar aros?",
    [
-    "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó",
-    "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya",
-    "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Mide las joyas y ajusta la posición del piercing"
+    "Abren un poco los aros; cierran los abiertos de más",
+    "Cortan el cono de la cánula tras perforar",
+    "Ilumina la oreja para ver los vasos sanguíneos",
+    "Mide las joyas y la posición del piercing"
    ],
    "Tabla de herramientas: Pinza para abrir aros y pinza para cerrar aros.",
    "S. 66–73"
@@ -986,10 +986,10 @@ KURS.lektionsfragen = {
   [
    "¿Para qué sirve la linterna de luz verde?",
    [
-    "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó",
-    "Mide las joyas y ajusta la posición del piercing",
-    "Corta la joya cuando una bola ya no se puede desenroscar"
+    "Ilumina la oreja para ver los vasos sanguíneos",
+    "Abren un poco los aros; cierran los abiertos de más",
+    "Mide las joyas y la posición del piercing",
+    "Corta la joya cuando la bola está atascada"
    ],
    "Tabla de herramientas: Linterna (luz verde).",
    "S. 66–73"
@@ -997,10 +997,10 @@ KURS.lektionsfragen = {
   [
    "¿Para qué sirve el alicate de corte mini?",
    [
-    "Corta la joya cuando una bola ya no se puede desenroscar",
-    "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya",
-    "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Mide las joyas y ajusta la posición del piercing"
+    "Corta la joya cuando la bola está atascada",
+    "Cortan el cono de la cánula tras perforar",
+    "Ilumina la oreja para ver los vasos sanguíneos",
+    "Mide las joyas y la posición del piercing"
    ],
    "Tabla de herramientas: Alicate de corte mini.",
    "S. 66–73"

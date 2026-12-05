@@ -65,7 +65,7 @@ KURS.lektionsfragen = {
    [
     "Traguszange",
     "Septum-Zange",
-    "Gazeklemme",
+    "Kugelgreifer",
     "Zungenklemme"
    ],
    "Datenblatt Tragus: Ersteinsatz Labret, BCR, Barbell; Kanüle Punch, 18G, 16G; Traguszange oder Snaptile, Nadelauffangrohr.",
@@ -618,18 +618,18 @@ KURS.lektionsfragen = {
     "BCR (Klemmkugelring)",
     "Barbell"
    ],
-   "Datenblatt Surface: Ersteinsatz Bar, Banane, Dermal Anchor; Kanüle 16G, 18G, Punch; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Surface: Ersteinsatz Surface Bar, Banane, Dermal Anchor; Kanüle 16G, 18G, Punch; Freihand, Snaptile, Gazeklemme.",
    "S. 96"
   ],
   [
    "Womit wird das Surface-Piercing laut Datenblatt gestochen?",
    [
-    "Biopsiestanze (Punch)",
+    "16G-Kanüle",
     "20G-Kanüle",
     "14G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Surface: Ersteinsatz Bar, Banane, Dermal Anchor; Kanüle 16G, 18G, Punch; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Surface: Kanüle 16G, 18G, Punch. Als Anfänger stichst du das Surface mit der Kanüle (Modul 7); die Biopsiestanze (Punch) ist vor allem für Dermal Anchor, Tunnel und Conch gedacht.",
    "S. 96"
   ]
  ],
@@ -719,7 +719,7 @@ KURS.lektionsfragen = {
     "Labret",
     "Hufeisen (Threaded Ring)"
    ],
-   "Datenblatt Pubic: Ersteinsatz BCR, Barbell, Bar, Banane; Kanüle 16G, 18G; Freihand, Gazeklemme.",
+   "Datenblatt Pubic: Ersteinsatz BCR, Barbell, Surface Bar, Banane; Kanüle 16G, 18G; Freihand, Gazeklemme.",
    "S. 100"
   ],
   [
@@ -730,7 +730,7 @@ KURS.lektionsfragen = {
     "20G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Pubic: Ersteinsatz BCR, Barbell, Bar, Banane; Kanüle 16G, 18G; Freihand, Gazeklemme.",
+   "Datenblatt Pubic: Ersteinsatz BCR, Barbell, Surface Bar, Banane; Kanüle 16G, 18G; Freihand, Gazeklemme.",
    "S. 100"
   ],
   [
@@ -942,10 +942,10 @@ KURS.lektionsfragen = {
   [
    "Wozu brauchst du beim Piercen die Schere?",
    [
-    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
-    "Misst Schmuck und justiert die Position des Piercings",
-    "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Hält Piercingkugeln und erleichtert das Aufschrauben"
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab",
+    "Misst Schmuck und die Position des Piercings",
+    "Durchleuchtet das Ohr, um Blutgefäße zu erkennen",
+    "Hält Kugeln beim Aufschrauben"
    ],
    "Werkzeugtabelle: Schere.",
    "S. 66–73"
@@ -953,10 +953,10 @@ KURS.lektionsfragen = {
   [
    "Wozu dient der Kugelgreifer?",
    [
-    "Hält Piercingkugeln und erleichtert das Aufschrauben",
-    "Misst Schmuck und justiert die Position des Piercings",
-    "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde"
+    "Hält Kugeln beim Aufschrauben",
+    "Misst Schmuck und die Position des Piercings",
+    "Durchleuchtet das Ohr, um Blutgefäße zu erkennen",
+    "Öffnet Ringe leicht; schließt zu weit geöffnete wieder"
    ],
    "Werkzeugtabelle: Kugelgreifer.",
    "S. 66–73"
@@ -964,10 +964,10 @@ KURS.lektionsfragen = {
   [
    "Wozu dient der Messschieber?",
    [
-    "Misst Schmuck und justiert die Position des Piercings",
-    "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt",
-    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
-    "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen"
+    "Misst Schmuck und die Position des Piercings",
+    "Trennt Schmuck auf, wenn die Kugel festsitzt",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab",
+    "Durchleuchtet das Ohr, um Blutgefäße zu erkennen"
    ],
    "Werkzeugtabelle: Messschieber.",
    "S. 66–73"
@@ -975,10 +975,10 @@ KURS.lektionsfragen = {
   [
    "Wozu dient die Ringöffnungs- und Ringschließzange?",
    [
-    "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde",
-    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
-    "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Misst Schmuck und justiert die Position des Piercings"
+    "Öffnet Ringe leicht; schließt zu weit geöffnete wieder",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab",
+    "Durchleuchtet das Ohr, um Blutgefäße zu erkennen",
+    "Misst Schmuck und die Position des Piercings"
    ],
    "Werkzeugtabelle: Ringöffnungs- und Ringschließzange.",
    "S. 66–73"
@@ -986,10 +986,10 @@ KURS.lektionsfragen = {
   [
    "Wozu dient die Taschenlampe mit grünem Licht?",
    [
-    "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde",
-    "Misst Schmuck und justiert die Position des Piercings",
-    "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt"
+    "Durchleuchtet das Ohr, um Blutgefäße zu erkennen",
+    "Öffnet Ringe leicht; schließt zu weit geöffnete wieder",
+    "Misst Schmuck und die Position des Piercings",
+    "Trennt Schmuck auf, wenn die Kugel festsitzt"
    ],
    "Werkzeugtabelle: Taschenlampe (grünes Licht).",
    "S. 66–73"
@@ -997,10 +997,10 @@ KURS.lektionsfragen = {
   [
    "Wozu dient der Mini-Seitenschneider?",
    [
-    "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt",
-    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
-    "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Misst Schmuck und justiert die Position des Piercings"
+    "Trennt Schmuck auf, wenn die Kugel festsitzt",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab",
+    "Durchleuchtet das Ohr, um Blutgefäße zu erkennen",
+    "Misst Schmuck und die Position des Piercings"
    ],
    "Werkzeugtabelle: Mini-Seitenschneider.",
    "S. 66–73"
