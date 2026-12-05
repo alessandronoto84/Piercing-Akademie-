@@ -34,7 +34,7 @@ KURS.module.push({
       titel: "The right aftercare products",
       seite: "S. 48",
       inhalt: [
-        { typ: "text", text: "Prontolind is a ready-to-use aftercare product with the active ingredient polihexanide; it is available from pharmacies as a solution or a spray." },
+        { typ: "text", text: "Prontolind is a ready-to-use aftercare product with the active ingredient polihexanide; it comes as a solution, spray or gel, for example from piercing suppliers." },
         { typ: "tabelle", kopf: ["Aftercare product", "Use"], zeilen: [
           ["Prontolind (polihexanide)", "Suitable for all piercings, including cartilage"],
           ["Octenisept (octenidine)", "Do not use on cartilage: it can damage cartilage cells"],

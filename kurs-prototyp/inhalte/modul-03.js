@@ -88,7 +88,7 @@ KURS.module.push({
       titel: "Gefäße erkennen, Schwellkörper meiden",
       seite: "S. 73, 90, 104",
       inhalt: [
-        { typ: "text", text: "Mit einer Taschenlampe mit grünem Licht kannst du zum Beispiel das Ohr durchleuchten und so Blutgefäße erkennen. Stich nie durch ein Blutgefäß, sonst kann der Kunde stark bluten." },
+        { typ: "text", text: "Mit einer Taschenlampe mit grünem Licht kannst du zum Beispiel das Ohr durchleuchten und so Blutgefäße erkennen. Grünes Licht ist ideal, weil sich die Adern darin am deutlichsten abzeichnen. Stich nie durch ein Blutgefäß, sonst kann der Kunde stark bluten." },
         { typ: "liste", titel: "Weitere Stellen, an denen du besonders aufpasst", punkte: [
           "Zunge: das Zungenbändchen nicht verletzen (S. 90).",
           "Penis: nie durch die Schwellkörper stechen. Es drohen ernsthafte Schäden bis zum Verbluten des Kunden (S. 104)."

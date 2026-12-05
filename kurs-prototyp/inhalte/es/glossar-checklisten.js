@@ -9,6 +9,8 @@ KURS.glossar = [
   ["BCR (aro de bola cautiva, ball closure ring)", "Aro con bola a presión; la bola encaja en la abertura del aro.", 6],
   ["Barbell", "Barra recta de metal con rosca y bolas que se enroscan (del inglés «barbell», barra de pesas).", 6],
   ["Punch de biopsia", "Herramienta para perforar la piel de una sola vez, por ejemplo para dermal anchor, túnel y conch.", 7],
+  ["Dermal anchor (microdermal)", "Piercing con una sola abertura: una pequeña placa base queda bajo la piel como anclaje y arriba se enrosca un accesorio. Se coloca normalmente con punch. No es un piercing para principiantes.", 8],
+  ["Surface bar", "Piercing en la superficie de la piel con entrada y salida: una barra con los dos extremos doblados hacia arriba en ángulo recto que queda plana bajo la piel. Se rechaza con más facilidad que un dermal anchor.", 8],
   ["Prueba de Bowie-Dick", "Prueba diaria de la función de vacío en autoclaves con prevacío fraccionado; según el equipo, también como prueba Helix (dispositivo de prueba para el autoclave, sin relación con el piercing Helix).", 5],
   ["Braunüle", "Cánula intravenosa (catéter): aguja dentro de una vaina de plástico con la que se perfora hoy en día.", 1],
   ["Acero quirúrgico 316L", "Acero con un 10–14 % de níquel; no apto como joya inicial, como segunda joya suele ser inocuo.", 6],

@@ -71,6 +71,8 @@ KURS.glossar = [
   ["Kunststoffüberzug", "Das transparente Röhrchen der Kanüle um die Stahlnadel. Es bleibt nach dem Stich im Stichkanal; der Schmuck wird hineingesteckt und schiebt es durch den Kanal.", 9],
   ["Kanülenansatz", "Der farbige Kunststoffansatz am Ende der Kanüle (bei 18G grün). Nach dem Stich schneidest du ihn mit der Schere ab, sodass nur das transparente Röhrchen im Stichkanal bleibt.", 9],
   ["Punch", "Siehe Biopsiestanze.", 7],
+  ["Dermal Anchor (Microdermal)", "Piercing mit nur einer Öffnung: Eine kleine Grundplatte sitzt als Anker unter der Haut, oben wird ein Aufsatz in das Gewinde geschraubt. Gesetzt meist mit dem Punch. Kein Ersteinsatz für Anfänger.", 8],
+  ["Surface Bar", "Piercing durch die Hautoberfläche mit Ein- und Ausstich: ein Stab mit zwei rechtwinklig nach oben gebogenen Enden, der flach unter der Haut liegt. Wächst leichter heraus als ein Dermal Anchor.", 8],
   ["Tunnel", "Größeres Loch, meist im Ohrläppchen: gestanzt (Punch) oder aus einem abgeheilten Stichkanal um 1 bis 2 mm pro Monat gedehnt.", 8],
   ["Messschieber", "Messwerkzeug: misst Schmuck und hilft, die Position des Piercings zu justieren.", 7],
   ["Kugelgreifer", "Hält Piercingkugeln und erleichtert das Aufschrauben.", 7],

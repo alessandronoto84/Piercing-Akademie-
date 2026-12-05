@@ -88,7 +88,7 @@ KURS.module.push({
       titel: "Recognizing vessels, avoiding erectile tissue",
       seite: "S. 73, 90, 104",
       inhalt: [
-        { typ: "text", text: "With a flashlight with green light, you can, for example, shine through the ear and thus recognize blood vessels. Never pierce through a blood vessel, otherwise the client may bleed heavily." },
+        { typ: "text", text: "With a flashlight with green light, you can, for example, shine through the ear and thus recognize blood vessels. Green light is ideal because the veins show up most clearly in it. Never pierce through a blood vessel, otherwise the client may bleed heavily." },
         { typ: "liste", titel: "Other places where you take particular care", punkte: [
           "Tongue: do not injure the frenulum of the tongue (p. 90).",
           "Penis: never pierce through the erectile tissue (corpora cavernosa). There is a risk of serious damage, up to the client bleeding to death (p. 104)."

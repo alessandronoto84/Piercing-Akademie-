@@ -71,6 +71,8 @@ KURS.glossar = [
   ["Plastic sheath", "The transparent tube of the cannula around the steel needle. It stays in the piercing channel after piercing; the jewelry is inserted into it and pushes it through the channel.", 9],
   ["Cannula hub", "The colored plastic hub at the end of the cannula (green for 18G). After piercing, you cut it off with scissors so that only the transparent tube stays in the piercing channel.", 9],
   ["Punch", "See biopsy punch.", 7],
+  ["Dermal anchor (microdermal)", "Piercing with only one opening: a small base plate sits under the skin as an anchor, and a top is screwed into its thread. Usually placed with a punch. Not a starter piercing for beginners.", 8],
+  ["Surface bar", "Piercing through the skin surface with entry and exit point: a bar with two ends bent upwards at right angles that lies flat under the skin. Is rejected more easily than a dermal anchor.", 8],
   ["Tunnel", "Larger hole, usually in the earlobe: punched or stretched from a healed piercing channel by 1 to 2 mm per month.", 8],
   ["Caliper", "Measuring tool: measures jewelry and helps adjust the position of the piercing.", 7],
   ["Ball grabber", "Holds piercing balls and makes screwing them on easier.", 7],

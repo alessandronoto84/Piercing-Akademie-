@@ -34,7 +34,7 @@ KURS.module.push({
       titel: "Die richtigen Pflegemittel",
       seite: "S. 48",
       inhalt: [
-        { typ: "text", text: "Prontolind ist ein fertiges Pflegemittel mit dem Wirkstoff Polihexanid; es ist als Lösung oder Spray in der Apotheke erhältlich." },
+        { typ: "text", text: "Prontolind ist ein fertiges Pflegemittel mit dem Wirkstoff Polihexanid; es gibt ihn als Lösung, Spray oder Gel, zum Beispiel bei Piercing-Händlern." },
         { typ: "tabelle", kopf: ["Pflegemittel", "Einsatz"], zeilen: [
           ["Prontolind (Polihexanid)", "Für alle Piercings geeignet, auch für Knorpel"],
           ["Octenisept (Octenidin)", "Nicht auf Knorpel anwenden: Es kann Knorpelzellen schädigen"],

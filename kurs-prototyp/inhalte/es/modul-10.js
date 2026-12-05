@@ -34,7 +34,7 @@ KURS.module.push({
       titel: "Los productos de cuidado adecuados",
       seite: "S. 48",
       inhalt: [
-        { typ: "text", text: "Prontolind es un producto de cuidado listo para usar con el principio activo polihexanida; se vende en farmacias como solución o como espray." },
+        { typ: "text", text: "Prontolind es un producto de cuidado listo para usar con el principio activo polihexanida; existe como solución, espray o gel, por ejemplo en tiendas de piercing." },
         { typ: "tabelle", kopf: ["Producto de cuidado", "Uso"], zeilen: [
           ["Prontolind (polihexanida)", "Adecuado para todos los piercings, también para cartílago"],
           ["Octenisept (octenidina)", "No aplicar en cartílago: puede dañar las células del cartílago"],

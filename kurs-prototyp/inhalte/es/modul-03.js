@@ -88,7 +88,7 @@ KURS.module.push({
       titel: "Reconocer vasos, evitar los cuerpos cavernosos",
       seite: "S. 73, 90, 104",
       inhalt: [
-        { typ: "text", text: "Con una linterna de luz verde puedes, por ejemplo, iluminar la oreja por transparencia y así reconocer los vasos sanguíneos. Nunca perfores a través de un vaso sanguíneo; de lo contrario, el cliente puede sangrar mucho." },
+        { typ: "text", text: "Con una linterna de luz verde puedes, por ejemplo, iluminar la oreja por transparencia y así reconocer los vasos sanguíneos. La luz verde es la ideal porque en ella las venas se ven con más claridad. Nunca perfores a través de un vaso sanguíneo; de lo contrario, el cliente puede sangrar mucho." },
         { typ: "liste", titel: "Otras zonas en las que debes tener especial cuidado", punkte: [
           "Lengua: no lesionar el frenillo lingual (pág. 90).",
           "Pene: nunca perforar a través de los cuerpos cavernosos. Hay riesgo de daños graves, incluso de que el cliente muera desangrado (pág. 104)."
