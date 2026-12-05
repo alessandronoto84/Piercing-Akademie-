@@ -746,6 +746,7 @@
     }).join("");
     var material = '<section class="k-lektion k-material" id="geschafft-material"><h2>' + tr("Deine Materialliste") + "</h2><p>" + esc(ta(A.materialEinleitung)) + "</p>" +
       (starter ? "<h3>" + tr("Starterpaket der Akademie") + "</h3>" + starter + "<h3>" + esc(ta(A.zusatzTitel || "")) + "</h3>" : "") +
+      ((A.shops || []).length ? "<h3>" + esc(ta(A.shopsTitel)) + "</h3><ul>" + A.shops.map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name) + "</a> – " + esc(ta(x.wofuer)) + "</li>"; }).join("") + "</ul>" : "") +
       A.material.map(function (g) { return "<h4>" + esc(ta(g.gruppe)) + "</h4><ul>" + g.punkte.map(function (x) { return "<li>" + esc(ta(x)) + "</li>"; }).join("") + "</ul>"; }).join("") +
       '<p class="k-nicht-drucken"><button type="button" class="btn ghost small" id="g-drucken">' + tr("Materialliste drucken oder als PDF speichern") + "</button></p></section>";
     var angebot = !ziele.length ? "" :

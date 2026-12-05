@@ -32,6 +32,11 @@ KURS.abschluss = {
       ["Silber 1,2 × 3 mm", "20"], ["Silber 1,6 × 4 mm", "10"], ["Silber 1,6 × 5 mm", "10"], ["Silber Glitzer 1,2 × 3 mm (2,5 mm)", ""], ["Gold Glitzer 1,2 × 3 mm (2,5 mm)", ""]
     ] }
   ],
+  // Empfohlene Shops der Akademie (zweiter Shop folgt, sobald Name und Adresse feststehen)
+  shopsTitel: "Hier kaufen wir ein",
+  shops: [
+    { name: "Murostar", url: "https://www.murostar.com", wofuer: "Kanülen, Werkzeug, Hygienebedarf und Schmuck" }
+  ],
   zusatzTitel: "Außerdem brauchst du für dein Studio",
   material: [
     { gruppe: "Klemmen und Instrumente", punkte: [
