@@ -102,7 +102,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Werkzeug", "Wofür"], zeilen: [
           ["Einführhilfe", "Spitzer, langsam breiter werdender Stab; abgeheilte Stichkanäle vorsichtig dehnen oder verklebte Kanäle freischieben"],
           ["Klemmzange", "Hält den eingesetzten Schmuck, während die Kugel aufgedreht wird"],
-          ["Schere", "Schneidet nach dem Stich den grünen Ansatz der Kanüle ab, sodass nur das transparente Röhrchen im Stichkanal bleibt"],
+          ["Schere", "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht"],
           ["Kugelgreifer", "Hält Piercingkugeln und erleichtert das Aufschrauben"],
           ["Messschieber", "Misst Schmuck und justiert die Position des Piercings"],
           ["Ringöffnungs- und Ringschließzange", "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel"],
@@ -114,7 +114,7 @@ KURS.module.push({
         { typ: "galerie", titel: "Die Hilfswerkzeuge", bilder: [["einfuehrhilfe", "Einführhilfe"], ["klemmzange", "Klemmzange"], ["schere", "Schere"], ["kugelgreifer", "Kugelgreifer"], ["messschieber", "Messschieber"], ["ringoeffnungszange", "Ringöffnungszange"], ["ringschliesszange", "Ringschließzange"], ["taschenlampe", "Taschenlampe (mit Grünlicht-Modus bzw. -Aufsatz)"], ["seitenschneider", "Mini-Seitenschneider"]] }
       ],
       fragen: [
-        ["Wofür ist die Schere beim Piercen da?", ["Zum Abschneiden des grünen Kanülenansatzes nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "Nur das transparente Röhrchen bleibt im Stichkanal; in das Röhrchen wird der Schmuck gesteckt.", "S. 67"],
+        ["Wofür ist die Schere beim Piercen da?", ["Zum Abschneiden des Kanülenansatzes nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "Nur das transparente Röhrchen bleibt im Stichkanal; in das Röhrchen wird der Schmuck gesteckt.", "S. 67"],
         ["Worauf achtest du bei der Einführhilfe?", ["Sehr vorsichtig vorgehen, um Verletzungen zu vermeiden", "Sie nur bei frischen Stichkanälen verwenden", "Sie mit Druck drehen, bis sie durchgeht", "Sie ohne Gleitmittel verwenden"], "Abgeheilte Kanäle vorsichtig dehnen.", "S. 66"],
         ["Womit trennst du Schmuck auf, dessen Kugel sich nicht löst?", ["Mit dem Mini-Seitenschneider", "Mit der Ringöffnungszange", "Mit dem Kugelgreifer", "Mit der Schere"], "Der Schmuck wird dabei zerstört.", "S. 73"],
       ]

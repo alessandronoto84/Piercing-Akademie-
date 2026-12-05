@@ -942,7 +942,7 @@ KURS.lektionsfragen = {
   [
    "What do you need the scissors for when piercing?",
    [
-    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
+    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
     "Measures jewelry and adjusts the position of the piercing",
     "Shines through the ear, for example, to identify blood vessels",
     "Holds piercing balls and makes screwing them on easier"
@@ -966,7 +966,7 @@ KURS.lektionsfragen = {
    [
     "Measures jewelry and adjusts the position of the piercing",
     "Cuts through jewelry when a ball can no longer be loosened",
-    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
+    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
     "Shines through the ear, for example, to identify blood vessels"
    ],
    "Tool table: Caliper.",
@@ -976,7 +976,7 @@ KURS.lektionsfragen = {
    "What are the ring opening and ring closing pliers for?",
    [
     "Spreads or closes ball closure rings (BCR) to remove or insert the ball",
-    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
+    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
     "Shines through the ear, for example, to identify blood vessels",
     "Measures jewelry and adjusts the position of the piercing"
    ],
@@ -998,7 +998,7 @@ KURS.lektionsfragen = {
    "What is the mini side cutter for?",
    [
     "Cuts through jewelry when a ball can no longer be loosened",
-    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
+    "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
     "Shines through the ear, for example, to identify blood vessels",
     "Measures jewelry and adjusts the position of the piercing"
    ],
@@ -1114,7 +1114,7 @@ KURS.lektionsfragen = {
     "Mark the entry and exit points of the cannula with the single-use marker",
     "Have the client fill in the consent form",
     "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 9: Mark the entry and exit points of the cannula with the single-use marker.",
    "S. 111"
@@ -1124,7 +1124,7 @@ KURS.lektionsfragen = {
    [
     "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time",
     "Disinfect the area (alcohol swab)",
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "The client enters the piercing room"
    ],
    "Step 9a: Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time.",
@@ -1171,7 +1171,7 @@ KURS.lektionsfragen = {
     "Pull out the cannula; the plastic sheath stays in the piercing channel",
     "Carefully pull the tube off the jewelry",
     "Disinfect the area (alcohol swab)",
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 13: Pull out the cannula; the plastic sheath stays in the piercing channel.",
    "S. 112"
@@ -1182,7 +1182,7 @@ KURS.lektionsfragen = {
     "Drop the steel needle straight into the sharps container",
     "Push it through the piercing channel",
     "Pierce, ideally always into the visible side – with a labret",
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 13a: Drop the steel needle straight into the sharps container.",
    "Ergänzung"
@@ -1190,16 +1190,16 @@ KURS.lektionsfragen = {
   [
    "Procedure, step 13a: “Drop the steel needle straight into the sharps container”. What comes next?",
    [
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Mark the entry and exit points of the cannula with the single-use marker",
     "Pull out the cannula; the plastic sheath stays in the piercing channel",
     "Pierce, ideally always into the visible side – with a labret"
    ],
-   "Step 14: Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel.",
+   "Step 14: Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors, because it adds weight; only the transparent tube (the plastic sheath) stays in the piercing channel. If the jewelry is hard to insert, shorten the tube slightly with the scissors if needed.",
    "S. 112"
   ],
   [
-   "Procedure, step 14: “Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel”. What comes next?",
+   "Procedure, step 14: “Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel”. What comes next?",
    [
     "Insert the initial jewelry into the plastic sheath",
     "Carefully pull the tube off the jewelry",
@@ -1239,7 +1239,7 @@ KURS.lektionsfragen = {
     "Pick up the ball",
     "Hold the jewelry with the holding pliers and screw the ball on firmly",
     "Drop the steel needle straight into the sharps container",
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 18: Pick up the ball.",
    "S. 112"
@@ -1249,7 +1249,7 @@ KURS.lektionsfragen = {
    [
     "Hold the jewelry with the holding pliers and screw the ball on firmly",
     "Spray again with Kodan",
-    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
+    "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Hand over the aftercare product and explain the aftercare instructions verbally"
    ],
    "Step 19: Hold the jewelry with the holding pliers and screw the ball on firmly.",

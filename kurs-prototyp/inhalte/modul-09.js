@@ -63,7 +63,7 @@ KURS.module.push({
           "Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Sauber und kontrolliert stechen.",
           "Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal.",
           { nr: "13a", text: "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen." },
-          "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt.",
+          "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, denn er hat Gewicht; im Stichkanal bleibt nur das transparente Röhrchen (der Kunststoffüberzug). Geht der Schmuck schwer hinein, das Röhrchen bei Bedarf mit der Schere leicht kürzen.",
           "Ersteinsatz nur 2–3 mm in den Kunststoffüberzug stecken. Der Schmuck schiebt das Röhrchen dann vor sich her durch den Stichkanal. Von welcher Seite der Schmuck eingesetzt wird, hängt vom Schmuck ab.",
           "Durch den Stichkanal drücken, nicht ziehen, sonst kann der Schmuck abrutschen. Das ist schmerzhaft: den Kunden dabei ausatmen lassen."
         ] },
@@ -73,7 +73,7 @@ KURS.module.push({
       fragen: [
         ["Wohin stichst du im Idealfall?", ["In die sichtbare Seite, beim Labret dort, wo die Kugel sitzt", "Immer von der Innenseite nach außen", "Immer von hinten nach vorn", "Dorthin, wo die Platte sitzt"], "Schritt 12.", "S. 112"],
         ["Was gilt für die Geschwindigkeit des Stichs?", ["Sauber und kontrolliert stechen", "So schnell wie möglich, dann tut es weniger weh", "Langsam stechen, damit das Gewebe nachgibt", "Schnell nur bei Knorpel, sonst langsam"], "Schritt 12: Als Anfänger stichst du immer sauber und kontrolliert.", "S. 112"],
-        ["Was schneidest du in Schritt 14 mit der Schere ab?", ["Den grünen Ansatz der Kanüle, sodass nur das transparente Röhrchen im Stichkanal bleibt", "Das transparente Röhrchen direkt an der Haut", "Die Spitze der Stahlnadel", "Ein Stück vom Ersteinsatz"], "Schritt 14: Danach wird der Schmuck in das Röhrchen gesteckt.", "S. 112"],
+        ["Was schneidest du in Schritt 14 mit der Schere ab?", ["Den Ansatz der Kanüle, sodass nur das transparente Röhrchen im Stichkanal bleibt", "Das transparente Röhrchen direkt an der Haut", "Die Spitze der Stahlnadel", "Ein Stück vom Ersteinsatz"], "Schritt 14: Danach wird der Schmuck in das Röhrchen gesteckt.", "S. 112"],
         ["Was lässt du den Kunden beim Durchdrücken des Schmucks tun?", ["Ausatmen", "Einatmen und die Luft anhalten", "Laut zählen", "Die Augen schließen und schlucken"], "Schritt 16.", "S. 112"]
       ]
     },

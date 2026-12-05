@@ -102,7 +102,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Tool", "What for"], zeilen: [
           ["Insertion taper", "Pointed bar that gradually widens; used to carefully stretch healed piercing channels or to reopen channels that have closed up"],
           ["Holding pliers", "Holds the inserted jewelry while the ball is screwed on"],
-          ["Scissors", "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel"],
+          ["Scissors", "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in"],
           ["Ball grabber", "Holds piercing balls and makes screwing them on easier"],
           ["Caliper", "Measures jewelry and adjusts the position of the piercing"],
           ["Ring opening and ring closing pliers", "Spreads or closes ball closure rings (BCR) to remove or insert the ball"],
@@ -114,7 +114,7 @@ KURS.module.push({
         { typ: "galerie", titel: "The auxiliary tools", bilder: [["einfuehrhilfe", "Insertion taper"], ["klemmzange", "Holding pliers"], ["schere", "Scissors"], ["kugelgreifer", "Ball grabber"], ["messschieber", "Caliper"], ["ringoeffnungszange", "Ring opening pliers"], ["ringschliesszange", "Ring closing pliers"], ["taschenlampe", "Flashlight (with green-light mode or attachment)"], ["seitenschneider", "Mini side cutter"]] }
       ],
       fragen: [
-        ["What are the scissors for when piercing?", ["For cutting off the green cannula hub after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "Only the transparent tube stays in the piercing channel; the jewelry is inserted into the tube.", "S. 67"],
+        ["What are the scissors for when piercing?", ["For cutting off the cannula hub after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "Only the transparent tube stays in the piercing channel; the jewelry is inserted into the tube.", "S. 67"],
         ["What do you pay attention to with the insertion taper?", ["Proceed very carefully to avoid injuries", "Use it only on fresh piercing channels", "Twist it with pressure until it goes through", "Use it without lubricant"], "Carefully stretch healed channels.", "S. 66"],
         ["What do you use to cut through jewelry whose ball will not loosen?", ["The mini side cutter", "The ring opening pliers", "The ball grabber", "The scissors"], "The jewelry is destroyed in the process.", "S. 73"],
       ]

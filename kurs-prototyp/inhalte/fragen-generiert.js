@@ -942,7 +942,7 @@ KURS.lektionsfragen = {
   [
    "Wozu brauchst du beim Piercen die Schere?",
    [
-    "Schneidet nach dem Stich den grünen Ansatz der Kanüle ab, sodass nur das transparente Röhrchen im Stichkanal bleibt",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
     "Misst Schmuck und justiert die Position des Piercings",
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
     "Hält Piercingkugeln und erleichtert das Aufschrauben"
@@ -966,7 +966,7 @@ KURS.lektionsfragen = {
    [
     "Misst Schmuck und justiert die Position des Piercings",
     "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt",
-    "Schneidet nach dem Stich den grünen Ansatz der Kanüle ab, sodass nur das transparente Röhrchen im Stichkanal bleibt",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen"
    ],
    "Werkzeugtabelle: Messschieber.",
@@ -976,7 +976,7 @@ KURS.lektionsfragen = {
    "Wozu dient die Ringöffnungs- und Ringschließzange?",
    [
     "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel",
-    "Schneidet nach dem Stich den grünen Ansatz der Kanüle ab, sodass nur das transparente Röhrchen im Stichkanal bleibt",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
     "Misst Schmuck und justiert die Position des Piercings"
    ],
@@ -998,7 +998,7 @@ KURS.lektionsfragen = {
    "Wozu dient der Mini-Seitenschneider?",
    [
     "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt",
-    "Schneidet nach dem Stich den grünen Ansatz der Kanüle ab, sodass nur das transparente Röhrchen im Stichkanal bleibt",
+    "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
     "Misst Schmuck und justiert die Position des Piercings"
    ],
@@ -1114,7 +1114,7 @@ KURS.lektionsfragen = {
     "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
     "Einverständniserklärung ausfüllen lassen",
     "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
    ],
    "Schritt 9: Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren.",
    "S. 111"
@@ -1124,7 +1124,7 @@ KURS.lektionsfragen = {
    [
     "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren",
     "Die Stelle desinfizieren (Alkoholtupfer)",
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Der Kunde betritt den Piercingraum"
    ],
    "Schritt 9a: Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten.",
@@ -1171,7 +1171,7 @@ KURS.lektionsfragen = {
     "Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
     "Röhrchen vorsichtig vom Schmuck abziehen",
     "Die Stelle desinfizieren (Alkoholtupfer)",
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
    ],
    "Schritt 13: Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal.",
    "S. 112"
@@ -1182,7 +1182,7 @@ KURS.lektionsfragen = {
     "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
     "Durch den Stichkanal drücken",
     "Stechen, im Idealfall immer in die sichtbare Seite",
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
    ],
    "Schritt 13a: Die Stahlnadel sofort in den Nadelabwurfbehälter werfen.",
    "Ergänzung"
@@ -1190,16 +1190,16 @@ KURS.lektionsfragen = {
   [
    "Ablauf, Schritt 13a: „Die Stahlnadel sofort in den Nadelabwurfbehälter werfen“. Was kommt als Nächstes?",
    [
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
     "Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
     "Stechen, im Idealfall immer in die sichtbare Seite"
    ],
-   "Schritt 14: Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt.",
+   "Schritt 14: Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, denn er hat Gewicht; im Stichkanal bleibt nur das transparente Röhrchen (der Kunststoffüberzug). Geht der Schmuck schwer hinein, das Röhrchen bei Bedarf mit der Schere leicht kürzen.",
    "S. 112"
   ],
   [
-   "Ablauf, Schritt 14: „Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 14: „Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt“. Was kommt als Nächstes?",
    [
     "Ersteinsatz in den Kunststoffüberzug stecken",
     "Röhrchen vorsichtig vom Schmuck abziehen",
@@ -1239,7 +1239,7 @@ KURS.lektionsfragen = {
     "Kugel greifen",
     "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen",
     "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
    ],
    "Schritt 18: Kugel greifen.",
    "S. 112"
@@ -1249,7 +1249,7 @@ KURS.lektionsfragen = {
    [
     "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen",
     "Nochmals mit Kodan einsprühen",
-    "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
+    "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Pflegemittel mitgeben und Pflegehinweise mündlich erklären"
    ],
    "Schritt 19: Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen.",

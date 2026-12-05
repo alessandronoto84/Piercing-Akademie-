@@ -1291,9 +1291,9 @@ window.KURS = window.KURS || { module: [] };
       abwurf: { de: "Snaptile abnehmen und die Stahlnadel nach unten herausziehen. Das Röhrchen bleibt im Stichkanal.",
         en: "Take off the Snaptile and pull the steel needle out downwards. The tube stays in the channel.",
         es: "Quita el Snaptile y saca la aguja de acero hacia abajo. El tubo se queda en el canal." },
-      ansatz: { de: "Unten den grünen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
-        en: "Underneath, cut off the green hub with scissors so only the tube is left.",
-        es: "Por debajo, corta el cono verde con las tijeras para que solo quede el tubo." },
+      ansatz: { de: "Unten den grauen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
+        en: "Underneath, cut off the grey hub with scissors so only the tube is left.",
+        es: "Por debajo, corta el cono gris con las tijeras para que solo quede el tubo." },
       einsetzen: { de: "Den Barbell nehmen, immer mindestens 19 mm lang. Unten ist schon eine Kugel drauf. Das freie Ende nur 2–3 mm von unten in das Röhrchen stecken.",
         en: "Take the barbell, always at least 19 mm long. The lower ball is already on. Insert the free end only 2–3 mm into the tube from below.",
         es: "Toma el barbell, siempre de al menos 19 mm. La bola de abajo ya está puesta. Introduce el extremo libre solo 2–3 mm en el tubo desde abajo." },
@@ -1366,9 +1366,9 @@ window.KURS = window.KURS || { module: [] };
       abwurf: { de: "Gazeklemme abnehmen und die Stahlnadel nach oben herausziehen. Das Röhrchen bleibt im Stichkanal.",
         en: "Take off the gauze clamp and pull the steel needle out at the top. The tube stays in the channel.",
         es: "Quita la pinza de gasa y saca la aguja de acero por arriba. El tubo se queda en el canal." },
-      ansatz: { de: "Oben den grünen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
-        en: "At the top, cut off the green hub with scissors so only the tube is left.",
-        es: "Arriba, corta el cono verde con las tijeras para que solo quede el tubo." },
+      ansatz: { de: "Oben den grauen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
+        en: "At the top, cut off the grey hub with scissors so only the tube is left.",
+        es: "Arriba, corta el cono gris con las tijeras para que solo quede el tubo." },
       einsetzen: { de: "Die Banane nur 2–3 mm von unten, aus dem Nabel, in das Röhrchen stecken. Die untere Kugel ist schon drauf.",
         en: "Insert the curved barbell only 2–3 mm into the tube from below, from the navel. The lower ball is already on.",
         es: "Introduce la banana solo 2–3 mm en el tubo desde abajo, desde el ombligo. La bola de abajo ya está puesta." },
@@ -1432,9 +1432,9 @@ window.KURS = window.KURS || { module: [] };
       abwurf: { de: "Klemme abnehmen und die Stahlnadel zur Einstichseite herausziehen. Das Röhrchen bleibt im Stichkanal.",
         en: "Take off the clamp and pull the steel needle out on the entry side. The tube stays in the channel.",
         es: "Quita la pinza y saca la aguja de acero por el lado de entrada. El tubo se queda en el canal." },
-      ansatz: { de: "Auf der Einstichseite den grünen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
-        en: "On the entry side, cut off the green hub with scissors so only the tube is left.",
-        es: "En el lado de entrada, corta el cono verde con las tijeras para que solo quede el tubo." },
+      ansatz: { de: "Auf der Einstichseite den grauen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
+        en: "On the entry side, cut off the grey hub with scissors so only the tube is left.",
+        es: "En el lado de entrada, corta el cono gris con las tijeras para que solo quede el tubo." },
       einsetzen: { de: "Den Barbell nur 2–3 mm von der Austrittsseite in das Röhrchen stecken. Auf dieser Seite ist die Kugel schon drauf.",
         en: "Insert the barbell only 2–3 mm into the tube from the exit side. The ball on that side is already on.",
         es: "Introduce el barbell solo 2–3 mm en el tubo por el lado de salida. La bola de ese lado ya está puesta." },
@@ -1498,9 +1498,9 @@ window.KURS = window.KURS || { module: [] };
       abwurf: { de: "Klemme abnehmen und die Stahlnadel nach oben herausziehen. Das Röhrchen bleibt im Stichkanal.",
         en: "Take off the clamp and pull the steel needle out at the top. The tube stays in the channel.",
         es: "Quita la pinza y saca la aguja de acero por arriba. El tubo se queda en el canal." },
-      ansatz: { de: "Oben den grünen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
-        en: "At the top, cut off the green hub with scissors so only the tube is left.",
-        es: "Arriba, corta el cono verde con las tijeras para que solo quede el tubo." },
+      ansatz: { de: "Oben den Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
+        en: "At the top, cut off the hub with scissors so only the tube is left.",
+        es: "Arriba, corta el cono con las tijeras para que solo quede el tubo." },
       einsetzen: { de: "Eine normale Banane nehmen, keine Bauchnabel-Banane. Nur 2–3 mm von unten in das Röhrchen stecken, die untere Kugel ist schon drauf.",
         en: "Use a normal curved barbell, not a navel banana. Insert it only 2–3 mm into the tube from below; the lower ball is already on.",
         es: "Usa una banana normal, no una de ombligo. Introdúcela solo 2–3 mm en el tubo desde abajo; la bola de abajo ya está puesta." },
@@ -1797,6 +1797,10 @@ window.KURS = window.KURS || { module: [] };
     // Brustwarze: Tupfer nach dem Freimachen des Oberkörpers
     if (k === "labor-brustwarze") A.schritte = rahmen([liste[0]].concat([{ text: TUPFER_TEXT, svg: RAHMEN[k] }], liste.slice(1)), null);
     else A.schritte = rahmen(liste, RAHMEN[k]);
+  });
+  // 16G-Kanülen haben einen grauen Ansatz (18G grün)
+  ["labor-zunge", "labor-bauchnabel", "labor-brustwarze", "labor-industrial"].forEach(function (k) {
+    KURS.animationen[k].schritte.forEach(function (st) { if (st.svg) st.svg = st.svg.split("url(#aAnsatz)").join("url(#aGrau)").split("#1F6E40").join("#4A5157"); });
   });
   Object.keys(KURS.animationen).forEach(function (k) { KURS.animationen[k].uebung = UEBUNG[k.replace("labor-", "")] || "Silikonohr"; });
 })();

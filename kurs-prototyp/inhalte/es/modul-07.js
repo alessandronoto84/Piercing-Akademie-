@@ -102,7 +102,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Herramienta", "Para qué"], zeilen: [
           ["Cónico de inserción", "Barra puntiaguda que se ensancha poco a poco; dilatar con cuidado canales ya cicatrizados o abrir canales que se han cerrado"],
           ["Pinza de sujeción", "Sujeta la joya colocada mientras se enrosca la bola"],
-          ["Tijeras", "Cortan el cono verde de la cánula tras la perforación, de modo que solo el tubito transparente quede en el canal"],
+          ["Tijeras", "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya"],
           ["Pinza para bolas", "Sujeta las bolas del piercing y facilita enroscarlas"],
           ["Calibre", "Mide las joyas y ajusta la posición del piercing"],
           ["Pinza para abrir aros y pinza para cerrar aros", "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola"],
@@ -114,7 +114,7 @@ KURS.module.push({
         { typ: "galerie", titel: "Las herramientas auxiliares", bilder: [["einfuehrhilfe", "Cónico de inserción"], ["klemmzange", "Pinza de sujeción"], ["schere", "Tijeras"], ["kugelgreifer", "Pinza para bolas"], ["messschieber", "Calibre"], ["ringoeffnungszange", "Pinza para abrir aros"], ["ringschliesszange", "Pinza para cerrar aros"], ["taschenlampe", "Linterna (con modo o accesorio de luz verde)"], ["seitenschneider", "Alicate de corte mini"]] }
       ],
       fragen: [
-        ["¿Para qué sirven las tijeras al perforar?", ["Para cortar el cono verde de la cánula tras la perforación", "Para acortar la joya inicial", "Para cortar el vello en la zona de perforación", "Para abrir el envase estéril"], "Solo el tubito transparente queda en el canal; en él se introduce la joya.", "S. 67"],
+        ["¿Para qué sirven las tijeras al perforar?", ["Para cortar el cono de la cánula tras la perforación", "Para acortar la joya inicial", "Para cortar el vello en la zona de perforación", "Para abrir el envase estéril"], "Solo el tubito transparente queda en el canal; en él se introduce la joya.", "S. 67"],
         ["¿Qué tienes en cuenta con el cónico de inserción?", ["Proceder con mucho cuidado para evitar lesiones", "Usarlo solo en canales recién hechos", "Girarlo con presión hasta que pase", "Usarlo sin lubricante"], "Dilatar con cuidado canales cicatrizados.", "S. 66"],
         ["¿Con qué cortas una joya cuya bola no se suelta?", ["Con el alicate de corte mini", "Con la pinza para abrir aros", "Con la pinza para bolas", "Con las tijeras"], "La joya queda inutilizada.", "S. 73"],
       ]
