@@ -138,14 +138,15 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 87, 90",
         inhalt: [
           db("Lippenbändchen (Smiley)", "Durch das Frenulum, das die Oberlippe in der Mitte mit dem Zahnfleisch verbindet; nur beim Lächeln sichtbar.", "Hufeisen, BCR", "18G", "Septum-Zange, Freihand", "", "S. 87"),
-          db("Zunge", "Vertikal in der Mitte der Zunge. Das Zungenbändchen nicht verletzen, von unten nach oben stechen, sofort mit Eiswürfel kühlen (Eiswürfel aus Kamillentee empfehlen), kein PTFE verwenden, auf mögliche Zahnschäden hinweisen.", "20 mm Barbell (nach 10 Tagen ggf. kürzer)", "16G", "Snaptile, Gazeklemme, Zungenklemme", "Kürzen nur durch den Piercer, steril und mit Ersteinsatz-Material (siehe Modul 10).", "S. 90"),
+          db("Zunge", "Vertikal in der Mitte der Zunge. Das Zungenbändchen nicht verletzen, von unten nach oben stechen, sofort mit Eiswürfel kühlen (Eiswürfel aus Kamillentee empfehlen), kein PTFE verwenden, auf mögliche Zahnschäden hinweisen.", "Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer)", "16G", "Snaptile, Gazeklemme, Zungenklemme", "Kürzen nur durch den Piercer, steril und mit Ersteinsatz-Material (siehe Modul 10).", "S. 90"),
           { typ: "animation", id: "labor-zunge" }
         ],
         fragen: [
           ["Warum heißt das Lippenbändchen-Piercing auch Smiley?", ["Weil es nur beim Lächeln sichtbar ist", "Weil es ein Lächeln formt", "Weil es durch die Mundwinkel geht", "Weil es ein Labret mit Smiley-Kugel ist"], "Durch das Frenulum.", "S. 87"],
           ["In welche Richtung wird die Zunge gestochen?", ["Von unten nach oben", "Von oben nach unten", "Seitlich von links", "Schräg von vorn"], "Datenblatt Zunge.", "S. 90"],
           ["Womit kühlt der Kunde nach dem Zungenpiercing?", ["Mit Eiswürfeln, am besten aus Kamillentee", "Mit Eisspray direkt auf die Zunge", "Mit kalter Milch oder Joghurt", "Mit Lidocain-Spray aus der Apotheke"], "Sofort nach dem Stechen.", "S. 90"],
-          ["Wann kann der Barbell beim Zungenpiercing gekürzt werden?", ["Nach etwa 10 Tagen", "Nach 2 Tagen", "Nach 3 Monaten", "Nie, die Länge bleibt"], "Ersteinsatz 20 mm Barbell. Gekürzt wird nur durch den Piercer, steril.", "S. 90"]
+          ["Wann kann der Barbell beim Zungenpiercing gekürzt werden?", ["Nach etwa 10 Tagen", "Nach 2 Tagen", "Nach 3 Monaten", "Nie, die Länge bleibt"], "Ersteinsatz: Barbell, mindestens 19 mm, wir nehmen 20 mm. Gekürzt wird nur durch den Piercer, steril.", "S. 90"],
+          ["Wie lang ist der Barbell beim Zungenpiercing?", ["Mindestens 19 mm; die Akademie nimmt 20 mm", "Mindestens 12 mm; die Akademie nimmt 14 mm", "Genau 16 mm", "Mindestens 38 mm"], "Datenblatt Zunge: Die Zunge schwillt an, deshalb braucht der Barbell Überlänge.", "S. 90"]
         ]
       },
       {

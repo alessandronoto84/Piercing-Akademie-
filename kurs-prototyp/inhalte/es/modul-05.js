@@ -11,7 +11,7 @@ KURS.module.push({
       seite: "S. 16",
       inhalt: [
         { typ: "liste", titel: "Forman parte de las medidas de higiene", punkte: [
-          "Guantes desechables (estériles), mascarilla desechable y gafas de protección",
+          "Guantes desechables estériles (nuevos para cada cliente), mascarilla desechable y gafas de protección",
           "Desinfectantes para superficies y equipos",
           "Lavado de manos antes de empezar a trabajar y cuando estén sucias, con jabón líquido suave para la piel; secado con toallas desechables",
           "Desinfección de manos con un producto específico (al menos 30 segundos) desde un dispensador adecuado",
@@ -28,7 +28,8 @@ KURS.module.push({
         ["¿Qué herramientas deben ser estériles o desechables?", ["Todo lo que toca la piel, el canal o la joya inicial, también las tijeras", "Solo las agujas; las pinzas se desinfectan", "Solo las joyas iniciales; todo lo demás se desinfecta", "Solo los instrumentos con sangre visible"], "Es decir, también pinzas, pinzas para bolas y pinza de sujeción. Tocan la vaina, la bola o la joya inicial.", "Ergänzung"],
         ["¿Dónde se lava el instrumental médico?", ["Separado de la sala de piercing", "En el lavamanos de la zona de trabajo", "Directamente en la bandeja de instrumental", "En el baño de ultrasonidos junto a la camilla"], "Lista de medidas de higiene.", "S. 16"],
         ["¿Con qué se lava la ropa de trabajo?", ["Con agua muy caliente y detergente", "A 40 °C con desinfectante para la ropa", "A 60 °C sin detergente", "En frío con desinfectante"], "Si está manchada, al menos a 90 °C.", "S. 16, 39"],
-        ["¿Con qué te secas las manos después de lavarlas?", ["Con toallas desechables", "Con una toalla de tela cambiada a diario", "Con el secador de manos", "Dejándolas secar al aire"], "Las toallas de tela se usan varias veces y propagan gérmenes; las desechables, no.", "S. 16"]
+        ["¿Con qué te secas las manos después de lavarlas?", ["Con toallas desechables", "Con una toalla de tela cambiada a diario", "Con el secador de manos", "Dejándolas secar al aire"], "Las toallas de tela se usan varias veces y propagan gérmenes; las desechables, no.", "S. 16"],
+        ["¿Qué guantes llevas al perforar?", ["Guantes estériles nuevos para cada cliente", "Un par de guantes desechables para toda la jornada", "Guantes reutilizables desinfectados", "Ninguno, basta con las manos desinfectadas"], "Los guantes no sustituyen la desinfección de manos: primero desinfectar las manos y después ponerse guantes estériles nuevos.", "Akademie"]
       ]
     },
     {

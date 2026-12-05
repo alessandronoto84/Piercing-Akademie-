@@ -11,7 +11,7 @@ KURS.module.push({
       seite: "S. 16",
       inhalt: [
         { typ: "liste", titel: "Das gehört zu den Hygienemaßnahmen", punkte: [
-          "(Sterile) Einmalhandschuhe, Einmal-Mundschutz und Schutzbrille",
+          "Sterile Einmalhandschuhe (vor jedem Kunden frische), Einmal-Mundschutz und Schutzbrille",
           "Flächen- und Gerätedesinfektionsmittel",
           "Händewaschen vor Dienstbeginn und bei Verschmutzung, mit hautfreundlicher Waschlotion; Abtrocknen mit Einmalhandtüchern",
           "Händedesinfektion mit speziellem Mittel (mindestens 30 Sekunden) aus einem geeigneten Spender",
@@ -28,7 +28,8 @@ KURS.module.push({
         ["Welche Werkzeuge müssen steril bzw. Einwegmaterial sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt, auch Schere", "Nur die Nadeln; Zangen und Klemmen werden desinfiziert", "Nur die Ersteinsätze, alles andere wird desinfiziert", "Nur Instrumente, an denen sichtbar Blut klebt"], "Also auch Klemmen, Kugelgreifer und Klemmzange. Sie berühren Überzug, Kugel oder Ersteinsatz.", "Ergänzung"],
         ["Wo werden medizinische Instrumente gespült?", ["Getrennt vom Piercingraum", "Am Handwaschbecken im Arbeitsbereich", "Direkt in der Instrumentenschale", "Im Ultraschallbad neben der Liege"], "Liste der Hygienemaßnahmen.", "S. 16"],
         ["Womit wird die Arbeitskleidung gewaschen?", ["Mit kochheißem Wasser und Waschmittel", "Bei 40 °C mit Hygienespüler", "Bei 60 °C ohne Waschmittel", "Kalt mit Desinfektionsmittel"], "Bei Verunreinigung mindestens 90 °C.", "S. 16, 39"],
-        ["Womit trocknest du die Hände nach dem Waschen?", ["Mit Einmalhandtüchern", "Mit einem täglich gewechselten Stoffhandtuch", "Mit dem Händetrockner", "Lufttrocknen lassen"], "Stoffhandtücher werden mehrfach benutzt und verbreiten Keime, Einmalhandtücher nicht.", "S. 16"]
+        ["Womit trocknest du die Hände nach dem Waschen?", ["Mit Einmalhandtüchern", "Mit einem täglich gewechselten Stoffhandtuch", "Mit dem Händetrockner", "Lufttrocknen lassen"], "Stoffhandtücher werden mehrfach benutzt und verbreiten Keime, Einmalhandtücher nicht.", "S. 16"],
+        ["Welche Handschuhe trägst du beim Piercen?", ["Vor jedem Kunden frische, sterile Handschuhe", "Ein Paar Einmalhandschuhe für den ganzen Arbeitstag", "Desinfizierte, wiederverwendbare Handschuhe", "Keine, desinfizierte Hände genügen"], "Handschuhe ersetzen die Händedesinfektion nicht: erst Hände desinfizieren, dann frische, sterile Handschuhe anziehen.", "Akademie"]
       ]
     },
     {

@@ -511,7 +511,7 @@ KURS.lektionsfragen = {
     "BCR (ball closure ring)",
     "Curved barbell (banana)"
    ],
-   "Tongue data sheet: initial jewelry 20 mm barbell (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
+   "Tongue data sheet: initial jewelry Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
    "S. 90"
   ],
   [
@@ -522,7 +522,7 @@ KURS.lektionsfragen = {
     "12G cannula",
     "14G cannula"
    ],
-   "Tongue data sheet: initial jewelry 20 mm barbell (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
+   "Tongue data sheet: initial jewelry Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
    "S. 90"
   ],
   [
@@ -533,7 +533,7 @@ KURS.lektionsfragen = {
     "Tragus forceps",
     "Septum forceps"
    ],
-   "Tongue data sheet: initial jewelry 20 mm barbell (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
+   "Tongue data sheet: initial jewelry Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
    "S. 90"
   ]
  ],
@@ -1010,12 +1010,12 @@ KURS.lektionsfragen = {
   [
    "Procedure, step 7: “Examine the area and choose suitable initial jewelry (extra length!)”. What comes next?",
    [
-    "Disinfect your hands and put on gloves",
+    "Disinfect your hands and put on fresh, sterile gloves for every client",
     "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
     "Apply the clamp or receiving tube",
     "Pierce, ideally always into the visible side – with a labret"
    ],
-   "Step 7a: Disinfect your hands and put on gloves.",
+   "Step 7a: Disinfect your hands and put on fresh, sterile gloves for every client.",
    "Ergänzung"
   ],
   [
@@ -1032,7 +1032,7 @@ KURS.lektionsfragen = {
  ],
  "9-2": [
   [
-   "Procedure, step 13: “Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel”. What comes next?",
+   "Procedure, step 13: “Pull the steel needle out by its grip, then remove the clamp; the plastic sheath stays in the piercing channel”. What comes next?",
    [
     "Drop the steel needle straight into the sharps container",
     "Push it through the piercing channel",
@@ -1047,7 +1047,7 @@ KURS.lektionsfragen = {
    [
     "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Mark the entry and exit points of the cannula with the single-use marker",
-    "Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel",
+    "Pull the steel needle out by its grip, then remove the clamp; the plastic sheath stays in the piercing channel",
     "Pierce, ideally always into the visible side – with a labret"
    ],
    "Step 14: Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors, because it adds weight; only the transparent tube (the plastic sheath) stays in the piercing channel. If the jewelry is hard to insert, shorten the tube slightly with the scissors if needed.",

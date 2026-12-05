@@ -83,7 +83,7 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Piercing clamp, IV cannula (“Braunüle”), receiving tube and ball grabber on a sterile drape.", schleife: true },
-        { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8)." },
+        { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8). You only remove the clamp once the steel needle has been pulled out (module 9, step 13)." },
         { typ: "merke", text: "Single-use or reusable: the Snaptile is a single-use tool and is thrown away after the client. The gauze clamp is reusable: it is sterilised after every client and used again. Both hold the spot equally well, so you can use either." },
         { typ: "text", text: "Some piercings cannot be done with a clamp. For piercings in the inner part of the ear, for example Rook and Daith, you use the receiving tube. It prevents the cannula from injuring the surrounding tissue." },
         { typ: "galerie", titel: "Clamps and receiving tube", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]] },
@@ -127,7 +127,7 @@ KURS.module.push({
           "Single-use skin marker (surgical marker): mark the entry and exit points before piercing",
           "Alcohol swab: disinfect the area to be pierced",
           "Disposable razor: remove hair from the area where possible, because hair always carries germs and can impair healing",
-          "Disposable gloves: always work on the client with disinfected hands and (sterile) disposable gloves",
+          "Disposable gloves: always work on the client with disinfected hands and fresh, sterile disposable gloves",
           "Face mask: for your own safety and the client’s safety",
           "Disposable underpads: single-use mats as a base at the workstation"
         ] },
@@ -139,7 +139,7 @@ KURS.module.push({
         ["Why is hair removed from the piercing site?", ["Hair carries germs and can impair healing", "So the skin marker holds better", "So the client feels less pain", "Because otherwise the clamp slips"], "That is what disposable razors are for.", "S. 70"],
         ["What do you use to mark the entry and exit points?", ["A single-use skin marker", "A disinfected ballpoint pen", "A kohl pencil", "Iodine solution"], "Surgical marker.", "S. 69"],
         ["What do you use to disinfect the area to be pierced?", ["An alcohol swab", "Saline solution", "Octenisept for every piercing", "Surface disinfectant"], "See single-use materials.", "S. 70"],
-        ["How do you work on the client?", ["Always with disinfected hands and (sterile) disposable gloves", "With disposable gloves; hands need not be disinfected", "With disinfected hands, without gloves", "With reusable, disinfected gloves"], "Gloves do not replace hand disinfection: disinfect first, then put on gloves.", "S. 71"]
+        ["How do you work on the client?", ["Always with disinfected hands and fresh, sterile disposable gloves", "With disposable gloves; hands need not be disinfected", "With disinfected hands, without gloves", "With reusable, disinfected gloves"], "Gloves do not replace hand disinfection: disinfect first, then put on gloves.", "S. 71"]
       ]
     },
     {

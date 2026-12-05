@@ -118,7 +118,7 @@ KURS.checklisten = [
     "Couch wiped down or disposable couch cover",
     "Sterile goods checked: packaging undamaged, indicator changed color, storage period not exceeded",
     "Cannula, clamp or receiving tube, initial jewelry with extra length laid out",
-    "Alcohol swabs, single-use skin marker, disposable razor, gloves, face mask",
+    "Alcohol swabs, single-use skin marker, disposable razor, sterile gloves, face mask",
     "Skin antiseptic (for example Kodan) and plasters",
     "Scissors, ball grabber and holding pliers in sterile packaging",
     "Sharps container within reach",
@@ -155,7 +155,7 @@ KURS.checklisten = [
     "Come back if there are problems; see a doctor if there is fever or spreading redness"
   ] },
   { titel: "The piercing (procedure from Module 9, to print and keep next to the couch)", modul: 9, punkte: [
-    "Disinfect your hands, put on gloves",
+    "Disinfect your hands, put on fresh, sterile gloves for every client",
     "Disinfect the area with an alcohol swab",
     "Shave if necessary (disposable razor), then disinfect again",
     "Mark the entry and exit points with the single-use marker",
@@ -163,7 +163,7 @@ KURS.checklisten = [
     "Let the client check: is the marking right?",
     "Apply the clamp or receiving tube",
     "Pierce cleanly and in a controlled way, ideally into the visible side",
-    "Pull out the steel needle; the plastic sheath stays in the piercing channel",
+    "Pull out the steel needle, then remove the clamp; the plastic sheath stays in the piercing channel",
     "Drop the steel needle straight into the sharps container",
     "Cut off the cannula hub (18G green, 16G grey) with scissors; shorten the tube slightly if needed",
     "Insert the initial jewelry 2–3 mm into the tube (which side depends on the piercing)",

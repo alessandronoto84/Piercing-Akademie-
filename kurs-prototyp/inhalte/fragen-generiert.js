@@ -511,7 +511,7 @@ KURS.lektionsfragen = {
     "BCR (Klemmkugelring)",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Zunge: Ersteinsatz 20 mm Barbell (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
+   "Datenblatt Zunge: Ersteinsatz Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
    "S. 90"
   ],
   [
@@ -522,7 +522,7 @@ KURS.lektionsfragen = {
     "12G-Kanüle",
     "14G-Kanüle"
    ],
-   "Datenblatt Zunge: Ersteinsatz 20 mm Barbell (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
+   "Datenblatt Zunge: Ersteinsatz Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
    "S. 90"
   ],
   [
@@ -533,7 +533,7 @@ KURS.lektionsfragen = {
     "Traguszange",
     "Septum-Zange"
    ],
-   "Datenblatt Zunge: Ersteinsatz 20 mm Barbell (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
+   "Datenblatt Zunge: Ersteinsatz Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
    "S. 90"
   ]
  ],
@@ -1010,12 +1010,12 @@ KURS.lektionsfragen = {
   [
    "Ablauf, Schritt 7: „Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)“. Was kommt als Nächstes?",
    [
-    "Hände desinfizieren und Handschuhe anziehen",
+    "Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen",
     "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
     "Klemme bzw. Nadelauffangrohr anlegen",
     "Stechen, im Idealfall immer in die sichtbare Seite"
    ],
-   "Schritt 7a: Hände desinfizieren und Handschuhe anziehen.",
+   "Schritt 7a: Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen.",
    "Ergänzung"
   ],
   [
@@ -1032,7 +1032,7 @@ KURS.lektionsfragen = {
  ],
  "9-2": [
   [
-   "Ablauf, Schritt 13: „Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 13: „Stahlnadel am Griff herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal“. Was kommt als Nächstes?",
    [
     "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
     "Durch den Stichkanal drücken",
@@ -1047,7 +1047,7 @@ KURS.lektionsfragen = {
    [
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
-    "Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
+    "Stahlnadel am Griff herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal",
     "Stechen, im Idealfall immer in die sichtbare Seite"
    ],
    "Schritt 14: Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, denn er hat Gewicht; im Stichkanal bleibt nur das transparente Röhrchen (der Kunststoffüberzug). Geht der Schmuck schwer hinein, das Röhrchen bei Bedarf mit der Schere leicht kürzen.",

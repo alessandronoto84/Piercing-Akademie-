@@ -94,7 +94,7 @@ KURS.module.push({
           "Cannulas, clamps and consumables from specialist suppliers of medical or studio supplies."
         ] },
         { typ: "merke", text: "Only buy from suppliers who provide the proof listed above: material certificates for initial jewelry, VAH listing for disinfectants, sterile individual packaging for cannulas." },
-        { typ: "praxis", text: "You will find a ready-made materials list with quantities (the Academy starter pack and silicone practice models) on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) and Murostar (cannulas, tools, hygiene supplies and jewelry, www.murostar.com)." }
+        { typ: "praxis", text: "You will find a ready-made materials list with quantities (the Academy starter pack and silicone practice models) on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. You buy instrument trays and saline solution elsewhere. With the silicone practice models, you practice until you feel confident." }
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],

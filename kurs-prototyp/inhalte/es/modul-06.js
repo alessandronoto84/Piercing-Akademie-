@@ -108,7 +108,7 @@ KURS.module.push({
         { typ: "text", text: "«Titanio» o «acero quirúrgico» en la etiqueta dice poco. Lo decisivo es si el material cumple una norma para implantes y si el fabricante lo acredita con un certificado." },
         { typ: "tabelle", kopf: ["Material", "Clasificación en este curso"], zeilen: [
           ["Titanio G23 de calidad para implantes", "Estándar para la joya inicial"],
-          ["Titanio puro (sin alear) de calidad para implantes", "también apto para implantes y libre de níquel"],
+          ["Titanio puro (sin alear) de calidad para implantes", "apto para implantes y libre de níquel; en la Academia no se usa como joya inicial"],
           ["Acero para implantes 316LVM", "contiene níquel; en la Academia no se usa como joya inicial"],
           ["Oro: macizo, mínimo 14 quilates, sin níquel ni cadmio", "admitido por asociaciones profesionales; en la Academia no se usa como joya inicial"],
           ["PTFE de calidad médica", "joya inicial, no en la lengua"]
@@ -155,7 +155,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Joya", "Cómo se cierra"], zeilen: [
           ["Aro segmento", "Dos piezas: un segmento con pernos se inserta con una pinza en los huecos del aro; así se forma un aro continuo."],
           ["Aro clicker", "Dos piezas unidas de forma fija con una bisagra; se abre y se cierra sin herramientas con un «clic»."],
-          ["BCR (aro de bola cautiva)", "También llamado ball closure ring o captive ring. La bola tiene dos pequeñas hendiduras y encaja en la abertura del aro. Para colocarlo, el aro se abre con cuidado con una pinza para abrir aros."],
+          ["BCR (aro de bola cautiva)", "También llamado ball closure ring o captive ring. La bola tiene dos pequeñas hendiduras y encaja en la abertura del aro. Para colocarlo, el aro se abre con cuidado con una pinza para abrir aros. Después la bola queda sujeta por la tensión del aro; para esto no necesitas la pinza para cerrar aros."],
           ["Herradura (circular barbell)", "Aro abierto con rosca en ambos extremos para bolas, puntas y otros cierres."]
         ] },
         { typ: "grafik", id: "ringe" },

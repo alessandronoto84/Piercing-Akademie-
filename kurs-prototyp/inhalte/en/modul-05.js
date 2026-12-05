@@ -11,7 +11,7 @@ KURS.module.push({
       seite: "S. 16",
       inhalt: [
         { typ: "liste", titel: "Hygiene measures include", punkte: [
-          "(Sterile) disposable gloves, disposable face mask and safety goggles",
+          "Sterile disposable gloves (fresh ones for every client), disposable face mask and safety goggles",
           "Surface and equipment disinfectants",
           "Hand washing before starting work and when hands are dirty, with skin-friendly liquid soap; drying with disposable towels",
           "Hand disinfection with a special product (at least 30 seconds) from a suitable dispenser",
@@ -28,7 +28,8 @@ KURS.module.push({
         ["Which tools must be sterile or single-use?", ["Everything that touches skin, channel or initial jewelry, incl. scissors", "Only the needles; forceps and clamps are disinfected", "Only the initial jewelry; everything else is disinfected", "Only instruments with visible blood on them"], "So clamps, ball grabbers and holding pliers too. They touch the sheath, the ball or the initial jewelry.", "Ergänzung"],
         ["Where are medical instruments rinsed?", ["Separately from the piercing room", "At the hand-wash basin in the work area", "Directly in the instrument tray", "In the ultrasonic bath next to the couch"], "List of hygiene measures.", "S. 16"],
         ["What are work clothes washed with?", ["A very hot wash with detergent", "At 40 °C with a laundry sanitizer", "At 60 °C without detergent", "Cold with disinfectant"], "If soiled, at least 90 °C.", "S. 16, 39"],
-        ["What do you dry your hands with after washing?", ["Disposable towels", "A cloth towel changed daily", "The hand dryer", "Let them air-dry"], "Cloth towels are used several times and spread germs; disposable towels don’t.", "S. 16"]
+        ["What do you dry your hands with after washing?", ["Disposable towels", "A cloth towel changed daily", "The hand dryer", "Let them air-dry"], "Cloth towels are used several times and spread germs; disposable towels don’t.", "S. 16"],
+        ["Which gloves do you wear when piercing?", ["Fresh, sterile gloves for every client", "One pair of disposable gloves for the whole working day", "Disinfected, reusable gloves", "None, disinfected hands are enough"], "Gloves do not replace hand disinfection: disinfect your hands first, then put on fresh, sterile gloves.", "Akademie"]
       ]
     },
     {

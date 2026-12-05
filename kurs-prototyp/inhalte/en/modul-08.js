@@ -138,14 +138,15 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 87, 90",
         inhalt: [
           db("Lip frenulum (Smiley)", "Through the frenulum that connects the middle of the upper lip to the gum; only visible when smiling.", "horseshoe (circular barbell), BCR", "18G", "septum forceps, freehand", "", "S. 87"),
-          db("Tongue", "Vertically in the middle of the tongue. Do not injure the tongue frenulum, pierce from below upwards, cool with ice cubes immediately (recommend ice cubes made from chamomile tea), do not use PTFE, point out possible dental damage.", "20 mm barbell (shorter after 10 days if needed)", "16G", "Snaptile, gauze clamp, tongue forceps", "Only the piercer shortens it, under sterile conditions and with initial-jewelry material (see module 10).", "S. 90"),
+          db("Tongue", "Vertically in the middle of the tongue. Do not injure the tongue frenulum, pierce from below upwards, cool with ice cubes immediately (recommend ice cubes made from chamomile tea), do not use PTFE, point out possible dental damage.", "Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed)", "16G", "Snaptile, gauze clamp, tongue forceps", "Only the piercer shortens it, under sterile conditions and with initial-jewelry material (see module 10).", "S. 90"),
           { typ: "animation", id: "labor-zunge" }
         ],
         fragen: [
           ["Why is the lip frenulum piercing also called Smiley?", ["Because it is only visible when smiling", "Because it forms a smile", "Because it goes through the corners of the mouth", "Because it is a labret with a smiley ball"], "Through the frenulum.", "S. 87"],
           ["In which direction is the tongue pierced?", ["From below upwards", "From above downwards", "Sideways from the left", "Diagonally from the front"], "Tongue data sheet.", "S. 90"],
           ["What does the client use to cool the area after a tongue piercing?", ["Ice cubes, ideally made from chamomile tea", "Cold spray directly on the tongue", "Cold milk or yogurt", "Lidocaine spray from the pharmacy"], "Immediately after piercing.", "S. 90"],
-          ["When can the barbell in a tongue piercing be shortened?", ["After about 10 days", "After 2 days", "After 3 months", "Never, the length stays the same"], "Initial jewelry 20 mm barbell. Only the piercer shortens it, under sterile conditions.", "S. 90"]
+          ["When can the barbell in a tongue piercing be shortened?", ["After about 10 days", "After 2 days", "After 3 months", "Never, the length stays the same"], "Initial jewelry: barbell, at least 19 mm, we use 20 mm. Only the piercer shortens it, under sterile conditions.", "S. 90"],
+          ["How long is the barbell for a tongue piercing?", ["At least 19 mm; the Academy uses 20 mm", "At least 12 mm; the Academy uses 14 mm", "Exactly 16 mm", "At least 38 mm"], "Tongue data sheet: the tongue swells, so the barbell needs extra length.", "S. 90"]
         ]
       },
       {

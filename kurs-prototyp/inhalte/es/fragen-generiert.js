@@ -511,7 +511,7 @@ KURS.lektionsfragen = {
     "BCR (aro de bola cautiva)",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Lengua: joya inicial barbell de 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
+   "Ficha técnica Lengua: joya inicial Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
    "S. 90"
   ],
   [
@@ -522,7 +522,7 @@ KURS.lektionsfragen = {
     "Cánula 12G",
     "Cánula 14G"
    ],
-   "Ficha técnica Lengua: joya inicial barbell de 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
+   "Ficha técnica Lengua: joya inicial Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
    "S. 90"
   ],
   [
@@ -533,7 +533,7 @@ KURS.lektionsfragen = {
     "Pinza para tragus",
     "Pinza para septum"
    ],
-   "Ficha técnica Lengua: joya inicial barbell de 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
+   "Ficha técnica Lengua: joya inicial Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
    "S. 90"
   ]
  ],
@@ -1010,12 +1010,12 @@ KURS.lektionsfragen = {
   [
    "Procedimiento, paso 7: «Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!)». ¿Qué viene después?",
    [
-    "Desinfectarse las manos y ponerse los guantes",
+    "Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente",
     "Mientras tanto, preparar el puesto de trabajo y dejar todos los instrumentos a mano",
     "Colocar la pinza o el tubo receptor",
     "Perforar, idealmente siempre hacia el lado visible; en el labret"
    ],
-   "Paso 7a: Desinfectarse las manos y ponerse los guantes.",
+   "Paso 7a: Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente.",
    "Ergänzung"
   ],
   [
@@ -1032,7 +1032,7 @@ KURS.lektionsfragen = {
  ],
  "9-2": [
   [
-   "Procedimiento, paso 13: «Retirar la aguja de acero por el mango; la vaina de plástico se queda en el canal de la perforación». ¿Qué viene después?",
+   "Procedimiento, paso 13: «Retirar la aguja de acero por el mango y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación». ¿Qué viene después?",
    [
     "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
     "Empujarla a través del canal de la perforación",
@@ -1047,7 +1047,7 @@ KURS.lektionsfragen = {
    [
     "Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación",
     "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable",
-    "Retirar la aguja de acero por el mango; la vaina de plástico se queda en el canal de la perforación",
+    "Retirar la aguja de acero por el mango y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación",
     "Perforar, idealmente siempre hacia el lado visible; en el labret"
    ],
    "Paso 14: Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), porque pesa; en el canal solo queda el tubito transparente (la vaina de plástico). Si la joya entra con dificultad, acorta un poco el tubito con las tijeras si hace falta.",

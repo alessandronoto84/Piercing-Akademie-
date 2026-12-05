@@ -83,7 +83,7 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Pinza de piercing, cánula intravenosa («Braunüle»), tubo receptor y pinza para bolas sobre un campo estéril.", schleife: true },
-        { typ: "text", text: "Las pinzas de piercing sujetan la zona que se va a perforar para que la piel se mantenga en posición durante la perforación. Hay distintas pinzas para distintos piercings, por ejemplo Snaptile, pinza de gasa, pinza para septum, pinza para tragus o pinza para lengua. Cuál es la adecuada lo indica la ficha técnica correspondiente (módulo 8)." },
+        { typ: "text", text: "Las pinzas de piercing sujetan la zona que se va a perforar para que la piel se mantenga en posición durante la perforación. Hay distintas pinzas para distintos piercings, por ejemplo Snaptile, pinza de gasa, pinza para septum, pinza para tragus o pinza para lengua. Cuál es la adecuada lo indica la ficha técnica correspondiente (módulo 8). La pinza solo se quita cuando ya se ha retirado la aguja de acero (módulo 9, paso 13)." },
         { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es de un solo uso y se desecha tras el cliente. La pinza de gasa es reutilizable: se esteriliza tras cada cliente y se vuelve a usar. Las dos sujetan la zona igual de bien, puedes usar cualquiera." },
         { typ: "text", text: "Algunos piercings no se pueden hacer con pinza. En los piercings del interior de la oreja, por ejemplo Rook y Daith, se utiliza el tubo receptor (receiving tube). Evita que la cánula lesione el tejido circundante." },
         { typ: "galerie", titel: "Pinzas y tubo receptor", bilder: [["piercingzange", "Pinzas de piercing"], ["nadelauffangrohr", "Tubo receptor"]] },
@@ -127,7 +127,7 @@ KURS.module.push({
           "Marcador cutáneo desechable (rotulador quirúrgico): marcar los puntos de entrada y salida antes de perforar",
           "Toallita con alcohol: desinfectar la zona que se va a perforar",
           "Maquinilla de afeitar desechable: eliminar en lo posible el vello de la zona, porque el vello siempre contiene gérmenes y puede perjudicar la cicatrización",
-          "Guantes desechables: trabajar siempre con el cliente con las manos desinfectadas y guantes desechables (estériles)",
+          "Guantes desechables: trabajar siempre con el cliente con las manos desinfectadas y guantes desechables estériles nuevos",
           "Mascarilla: por tu propia seguridad y la del cliente",
           "Empapadores desechables: protectores de un solo uso como base en el puesto de trabajo"
         ] },
@@ -139,7 +139,7 @@ KURS.module.push({
         ["¿Por qué se elimina el vello de la zona de perforación?", ["El vello contiene gérmenes y puede perjudicar la cicatrización", "Para que el marcador se adhiera mejor", "Para que el cliente sienta menos dolor", "Porque si no la pinza resbala"], "Para eso están las maquinillas desechables.", "S. 70"],
         ["¿Con qué marcas los puntos de entrada y salida?", ["Con un marcador cutáneo desechable", "Con un bolígrafo desinfectado", "Con un lápiz kohl", "Con solución yodada"], "Rotulador quirúrgico.", "S. 69"],
         ["¿Con qué desinfectas la zona que se va a perforar?", ["Con una toallita con alcohol", "Con solución salina", "Con Octenisept en cada piercing", "Con desinfectante de superficies"], "Ver material desechable.", "S. 70"],
-        ["¿Cómo trabajas con el cliente?", ["Siempre con manos desinfectadas y guantes desechables (estériles)", "Con guantes desechables, sin necesidad de desinfectar las manos", "Con manos desinfectadas, sin guantes", "Con guantes reutilizables desinfectados"], "Los guantes no sustituyen la desinfección de manos: primero desinfectar, luego ponerse los guantes.", "S. 71"]
+        ["¿Cómo trabajas con el cliente?", ["Siempre con manos desinfectadas y guantes desechables estériles nuevos", "Con guantes desechables, sin necesidad de desinfectar las manos", "Con manos desinfectadas, sin guantes", "Con guantes reutilizables desinfectados"], "Los guantes no sustituyen la desinfección de manos: primero desinfectar, luego ponerse los guantes.", "S. 71"]
       ]
     },
     {

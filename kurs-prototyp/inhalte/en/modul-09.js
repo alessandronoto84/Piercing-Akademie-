@@ -33,7 +33,7 @@ KURS.module.push({
           "Meanwhile, prepare the workstation and lay out all instruments ready to hand.",
           "The client enters the piercing room: create a pleasant atmosphere and ease the client’s anxiety.",
           "Examine the area and choose suitable initial jewelry (extra length!).",
-          { nr: "7a", text: "Disinfect your hands and put on gloves." },
+          { nr: "7a", text: "Disinfect your hands and put on fresh, sterile gloves for every client." },
           "Disinfect the area (alcohol swab).",
           { nr: "8a", text: "Shave if necessary (disposable razor) and disinfect again afterwards." },
           "Mark the entry and exit points of the cannula with the single-use marker.",
@@ -41,7 +41,7 @@ KURS.module.push({
           "Let the client check whether it looks right."
         ] },
         { typ: "merke", text: "Step 10 is your safety net: the client sees the marking before the piercing is done. Anything that isn’t right can still be changed now." },
-        { typ: "achtung", text: "Hand disinfection and gloves (7a), shaving if necessary (8a), skin antisepsis after marking (9a) and disposing of the needle immediately (13a) are mandatory. Never skip any of these steps." }
+        { typ: "achtung", text: "Hand disinfection and fresh, sterile gloves (7a), shaving if necessary (8a), skin antisepsis after marking (9a) and disposing of the needle immediately (13a) are mandatory. Never skip any of these steps." }
       ],
       fragen: [
         ["When do you prepare the workstation and instruments?", ["While the client fills in the consent form", "Before the client enters the studio, for the whole day", "After marking", "When the client is already lying on the couch"], "Step 5.", "S. 111"],
@@ -49,7 +49,7 @@ KURS.module.push({
         ["What do you use to disinfect the area in step 8?", ["An alcohol swab", "Saline solution", "Kodan, only after piercing", "Chlorhexamed"], "Procedure, step 8.", "S. 111"],
         ["What do you use to mark the entry and exit points?", ["The single-use marker", "A disinfected ballpoint pen", "The tip of the cannula", "A kohl pencil"], "Step 9.", "S. 111"],
         ["Why do you let the client look after marking?", ["So the client can check whether it looks right", "So the client gets used to the needle", "So the disinfectant can take effect", "So the client sees the aftercare instructions"], "Step 10.", "S. 111"],
-        ["What do you do before disinfecting and marking the area?", ["Disinfect your hands and put on gloves", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 7a.", "Ergänzung"],
+        ["What do you do before disinfecting and marking the area?", ["Disinfect your hands and put on fresh, sterile gloves for every client", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 7a.", "Ergänzung"],
         ["What do you do after marking, before piercing?", ["Disinfect with skin antiseptic without wiping off the marking", "Trace the marking again with alcohol so it lasts", "Pierce right away while the marking is fresh", "Cover the area with a plaster"], "Step 9a: wait for the contact time.", "Ergänzung"]
       ]
     },
@@ -61,12 +61,13 @@ KURS.module.push({
         { typ: "schritte", start: 11, punkte: [
           "Apply the clamp or receiving tube.",
           "Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Exceptions: the tongue from below, the septum from the side (see data sheet and animation in module 8). Pierce cleanly and in a controlled way.",
-          "Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel.",
+          "Pull the steel needle out by its grip, then remove the clamp; the plastic sheath stays in the piercing channel.",
           { nr: "13a", text: "Drop the steel needle straight into the sharps container." },
           "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors, because it adds weight; only the transparent tube (the plastic sheath) stays in the piercing channel. If the jewelry is hard to insert, shorten the tube slightly with the scissors if needed.",
           "Insert the initial jewelry only 2–3 mm into the plastic sheath. The jewelry then pushes the tube ahead of it through the channel. Which side the jewelry is inserted from depends on the piercing (see the animations in module 8 and in the practice lab).",
           "Push it through the piercing channel, don’t pull, or the jewelry may slip off. This is painful: have the client breathe out while you do it."
         ] },
+        { typ: "merke", text: "The clamp (Snaptile, gauze clamp, septum forceps) or the receiving tube stays in place while you pierce. You only remove it once the steel needle has been pulled out (step 13)." },
         { typ: "merke", text: "Good to know: where there is nothing behind the piercing site that you could accidentally pierce (for example lobe, helix or conch), experienced piercers pierce briskly. The more briskly, the less the client feels. As a beginner, however, you always pierce cleanly and in a controlled way." },
         { typ: "grafik", id: "stich" }
       ],
@@ -74,7 +75,8 @@ KURS.module.push({
         ["Which side do you ideally pierce into?", ["The visible side – with a labret, where the ball sits", "Always from the inside out", "Always from back to front", "Where the disc sits"], "Step 12. Exceptions: the tongue from below, the septum from the side.", "S. 112"],
         ["What is true of the speed of the piercing?", ["Pierce cleanly and in a controlled way", "As fast as possible, then it hurts less", "Pierce slowly so the tissue gives way", "Fast only for cartilage, otherwise slowly"], "Step 12: As a beginner, you always pierce cleanly and in a controlled way.", "S. 112"],
         ["What do you cut off with the scissors in step 14?", ["The hub of the cannula, so that only the transparent tube stays in the piercing channel", "The transparent tube right at the skin", "The tip of the steel needle", "A piece of the initial jewelry"], "Step 14: The jewelry is then inserted into the tube.", "S. 112"],
-        ["What do you have the client do while you push the jewelry through?", ["Breathe out", "Breathe in and hold their breath", "Count out loud", "Close their eyes and swallow"], "Step 16.", "S. 112"]
+        ["What do you have the client do while you push the jewelry through?", ["Breathe out", "Breathe in and hold their breath", "Count out loud", "Close their eyes and swallow"], "Step 16.", "S. 112"],
+        ["When do you remove the clamp or receiving tube?", ["After you have pulled out the steel needle", "Right after piercing, while the needle is still in", "Only once the jewelry is inserted", "Before piercing, as soon as the marking is in the window"], "Step 13: first pull out the steel needle, then remove the clamp. The plastic sheath stays in the piercing channel.", "Akademie"]
       ]
     },
     {

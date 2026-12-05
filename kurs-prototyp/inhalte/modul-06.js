@@ -108,7 +108,7 @@ KURS.module.push({
         { typ: "text", text: "„Titan“ oder „Chirurgenstahl“ auf dem Etikett sagt wenig. Entscheidend ist, ob das Material einer Norm für Implantate entspricht und ob der Hersteller das mit einem Zertifikat belegt." },
         { typ: "tabelle", kopf: ["Material", "Einordnung in diesem Kurs"], zeilen: [
           ["Titan G23 in Implantatqualität", "Standard für den Ersteinsatz"],
-          ["Reintitan (unlegiert) in Implantatqualität", "ebenfalls implantattauglich und nickelfrei"],
+          ["Reintitan (unlegiert) in Implantatqualität", "implantattauglich und nickelfrei; in der Akademie kein Ersteinsatz"],
           ["Implantatstahl 316LVM", "enthält Nickel; in der Akademie kein Ersteinsatz"],
           ["Gold: massiv, mindestens 14 Karat, nickel- und cadmiumfrei", "von Fachverbänden zugelassen; in der Akademie kein Ersteinsatz"],
           ["PTFE in medizinischer Qualität", "Ersteinsatz, nicht bei der Zunge"]
@@ -155,7 +155,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Schmuck", "Wie er schließt"], zeilen: [
           ["Segmentring", "Zwei Teile: Ein Segment mit Stiften wird mit einer Zange in die Vertiefungen des Rings eingesetzt; so entsteht ein durchlaufender Ring."],
           ["Clicker-Ring", "Zwei Teile, mit Scharnier fest verbunden; öffnet und schließt ohne Werkzeug mit einem „Klick“."],
-          ["Ball Closure Ring (BCR)", "Auch Klemmkugelring oder Captive Ring. Die Kugel hat zwei kleine Einbuchtungen und rastet in die Ringöffnung ein. Zum Einsetzen wird der Ring vorsichtig mit einer Spreizzange gedehnt."],
+          ["Ball Closure Ring (BCR)", "Auch Klemmkugelring oder Captive Ring. Die Kugel hat zwei kleine Einbuchtungen und rastet in die Ringöffnung ein. Zum Einsetzen wird der Ring vorsichtig mit einer Spreizzange gedehnt. Danach sitzt die Kugel auf Spannung; eine Ringschließzange brauchst du dafür nicht."],
           ["Threaded Ring (Hufeisen)", "Offener Ring mit Gewinde an beiden Enden für Kugeln, Spitzen und andere Verschlüsse."]
         ] },
         { typ: "grafik", id: "ringe" },

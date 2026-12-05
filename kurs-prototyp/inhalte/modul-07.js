@@ -83,7 +83,7 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Piercingzange, Braunüle, Nadelauffangrohr und Kugelgreifer auf steriler Abdeckung.", schleife: true },
-        { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septum-Zange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8)." },
+        { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septum-Zange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8). Die Klemme nimmst du erst ab, wenn die Stahlnadel herausgezogen ist (Modul 9, Schritt 13)." },
         { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ein Dauerwerkzeug: Sie wird nach jedem Kunden sterilisiert und wiederverwendet. Beide halten die Stelle gleich gut, du kannst sie austauschen." },
         { typ: "text", text: "Einige Piercings lassen sich nicht mit einer Zange stechen. Bei Piercings in der inneren Ohrmuschel, zum Beispiel Rook und Daith, nutzt man das Nadelauffangrohr (Receiving Tube). Es verhindert, dass die Kanüle das umliegende Gewebe verletzt." },
         { typ: "galerie", titel: "Zangen und Nadelauffangrohr", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]] },
@@ -127,7 +127,7 @@ KURS.module.push({
           "Einmal-Hautmarker (Chirurgenstift): Ein- und Ausstichpunkt vor dem Stechen markieren",
           "Alkoholtupfer: die zu piercende Stelle desinfizieren",
           "Einmalrasierer: Haare an der Stelle möglichst entfernen, denn Haare enthalten stets Keime und können die Heilung beeinträchtigen",
-          "Einmalhandschuhe: die Arbeit am Kunden stets mit desinfizierten Händen und (sterilen) Einmalhandschuhen durchführen",
+          "Einmalhandschuhe: die Arbeit am Kunden stets mit desinfizierten Händen und frischen, sterilen Einmalhandschuhen durchführen",
           "Mund-Nasen-Schutz: zur eigenen Sicherheit und zur Sicherheit des Kunden",
           "Einmalunterlagen: Einweg-Matten als Unterlage am Arbeitsplatz"
         ] },
@@ -139,7 +139,7 @@ KURS.module.push({
         ["Warum werden Haare an der Stichstelle entfernt?", ["Haare enthalten Keime und können die Heilung stören", "Damit der Hautmarker besser hält", "Damit der Kunde weniger Schmerz spürt", "Weil die Klemme sonst abrutscht"], "Dafür gibt es Einmalrasierer.", "S. 70"],
         ["Womit markierst du Ein- und Ausstichpunkt?", ["Mit einem Einmal-Hautmarker", "Mit einem desinfizierten Kugelschreiber", "Mit einem Kajalstift", "Mit Jodlösung"], "Chirurgenstift.", "S. 69"],
         ["Womit desinfizierst du die zu piercende Stelle?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Octenisept bei jedem Piercing", "Mit Flächendesinfektionsmittel"], "Siehe Einmalmaterial.", "S. 70"],
-        ["Wie arbeitest du am Kunden?", ["Stets mit desinfizierten Händen und (sterilen) Einmalhandschuhen", "Mit Einmalhandschuhen, die Hände müssen nicht desinfiziert sein", "Mit desinfizierten Händen ohne Handschuhe", "Mit wiederverwendbaren, desinfizierten Handschuhen"], "Handschuhe ersetzen die Händedesinfektion nicht: erst desinfizieren, dann Handschuhe anziehen.", "S. 71"]
+        ["Wie arbeitest du am Kunden?", ["Stets mit desinfizierten Händen und frischen, sterilen Einmalhandschuhen", "Mit Einmalhandschuhen, die Hände müssen nicht desinfiziert sein", "Mit desinfizierten Händen ohne Handschuhe", "Mit wiederverwendbaren, desinfizierten Handschuhen"], "Handschuhe ersetzen die Händedesinfektion nicht: erst desinfizieren, dann Handschuhe anziehen.", "S. 71"]
       ]
     },
     {

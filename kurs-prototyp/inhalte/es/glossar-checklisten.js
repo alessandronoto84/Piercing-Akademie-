@@ -118,7 +118,7 @@ KURS.checklisten = [
     "Camilla limpiada o funda desechable para camilla",
     "Material estéril revisado: envase intacto, indicador virado, plazo de almacenamiento respetado",
     "Cánula, pinza o tubo receptor, joya inicial con longitud extra preparados",
-    "Toallitas con alcohol, marcador cutáneo desechable, cuchilla de afeitar desechable, guantes, mascarilla",
+    "Toallitas con alcohol, marcador cutáneo desechable, cuchilla de afeitar desechable, guantes estériles, mascarilla",
     "Antiséptico cutáneo (por ejemplo, Kodan) y tiritas",
     "Tijeras, pinza para bolas y pinza de sujeción en envase estéril",
     "Contenedor para objetos punzantes al alcance",
@@ -155,7 +155,7 @@ KURS.checklisten = [
     "Volver si hay problemas; ir al médico si hay fiebre o enrojecimiento que se extiende"
   ] },
   { titel: "La perforación (procedimiento del módulo 9, para imprimir y tener junto a la camilla)", modul: 9, punkte: [
-    "Desinfectarse las manos, ponerse los guantes",
+    "Desinfectarse las manos, ponerse guantes estériles nuevos para cada cliente",
     "Desinfectar la zona con una toallita con alcohol",
     "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar",
     "Marcar los puntos de entrada y de salida con el marcador desechable",
@@ -163,7 +163,7 @@ KURS.checklisten = [
     "Dejar que el cliente compruebe: ¿está bien la marca?",
     "Colocar la pinza o el tubo receptor",
     "Perforar de forma limpia y controlada, idealmente hacia el lado visible",
-    "Retirar la aguja de acero; la vaina de plástico se queda en el canal de la perforación",
+    "Retirar la aguja de acero y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación",
     "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
     "Cortar con tijeras el cono de la cánula (18G verde, 16G gris); acortar un poco el tubito si hace falta",
     "Introducir la joya inicial 2–3 mm en el tubito (por qué lado depende del piercing)",

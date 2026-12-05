@@ -4,9 +4,9 @@
 window.KURS = window.KURS || { module: [] };
 KURS.abschluss = {
   pakete: {
-    basis: { cent: 9900, name: "Paket Basis", inhalt: "Online-Kurs" },
-    praxis: { cent: 99900, name: "Paket Praxis", inhalt: "Online-Kurs + 1 Praxistag im Studio" },
-    komplett: { cent: 249000, name: "Paket Komplett", inhalt: "Online-Kurs, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause" }
+    basis: { cent: 9900, name: "Paket Basis", inhalt: "Online-Kurs mit Kursbuch" },
+    praxis: { cent: 99900, name: "Paket Praxis", inhalt: "Online-Kurs mit Kursbuch + 1 Praxistag im Studio" },
+    komplett: { cent: 249000, name: "Paket Komplett", inhalt: "Online-Kurs mit Kursbuch, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause" }
   },
   reihenfolge: ["basis", "praxis", "komplett"],
   materialEinleitung: "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst.",
@@ -19,7 +19,7 @@ KURS.abschluss = {
       ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächen- und Instrumentendesinfektion", "1"], ["Kochsalzlösung", "20"],
       ["Nadelabwurfbehälter", "1"], ["Sterile Pflaster 5 × 7 cm", ""], ["Haargummis und Haarklammern", ""], ["Einmal-Instrumententrays", "50"], ["Handspiegel", ""]
     ] },
-    { gruppe: "Ersteinsätze, steril (immer Titan)", punkte: [
+    { gruppe: "Ersteinsätze, steril (Titan oder PTFE)", punkte: [
       ["Labret 1,2 × 7 mm", "5"], ["Labret 1,2 × 8 mm", "10"], ["Labret 1,2 × 9 mm", "5"], ["Labret 1,2 × 10 mm", "5"], ["Labret 1,2 × 12 mm", "3"],
       ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell 1,6 × 20 mm", "4"], ["Barbell 1,6 × 38 mm", "4"],
       ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane Bioplast 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzer 1,6 × 14 mm", "3"],
@@ -35,8 +35,8 @@ KURS.abschluss = {
   // Empfohlene Shops der Akademie
   shopsTitel: "Hier kaufen wir ein",
   shops: [
-    { name: "Youlindo", url: "https://www.youlindo.de", wofuer: "Partner-Shop der Akademie" },
-    { name: "Murostar", url: "https://www.murostar.com", wofuer: "Kanülen, Werkzeug, Hygienebedarf und Schmuck" }
+    { name: "Youlindo", url: "https://www.youlindo.de", wofuer: "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen gibt es bei Murostar, Instrumententrays und Kochsalzlösung kaufst du woanders." },
+    { name: "Murostar", url: "https://www.murostar.com", wofuer: "Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays" }
   ],
   zusatzTitel: "Außerdem brauchst du für dein Studio",
   material: [
@@ -131,14 +131,14 @@ KURS.abschluss = {
   "Jetzt aufsteigen: dein bisheriger Preis wird voll angerechnet": "Move up now: your previous price is fully credited",
   "Du hast den Online-Teil geschafft. Wenn du jetzt unter Anleitung im Studio üben möchtest, steigst du auf ein größeres Paket um. Was du schon bezahlt hast, ziehen wir vom Preis ab. Du zahlst nur den Unterschied.": "You have completed the online part. If you now want to practise under guidance in the studio, switch to a larger package. We deduct what you have already paid. You only pay the difference.",
   "Den Termin für deinen Praxistag stimmen wir nach dem Kauf mit dir ab. Gestochen wird am Praxistag unter Aufsicht.": "We will arrange the date of your practice day with you after your purchase. On the practice day you pierce under supervision.",
-  "Online-Kurs": "Online course",
-  "Online-Kurs + 1 Praxistag im Studio": "Online course + 1 practice day in the studio",
-  "Online-Kurs, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause": "Online course, 2 practice days, 1:1 coaching and practice set for home",
+  "Online-Kurs mit Kursbuch": "Online course with course book",
+  "Online-Kurs mit Kursbuch + 1 Praxistag im Studio": "Online course with course book + 1 practice day in the studio",
+  "Online-Kurs mit Kursbuch, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause": "Online course with course book, 2 practice days, 1:1 coaching and practice set for home",
   "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst.": "This is what you need to work as a piercer. First the Academy's starter kit with quantities, below it what you also need for your studio.",
   "Außerdem brauchst du für dein Studio": "You also need for your studio",
   "Hier kaufen wir ein": "Where we shop",
-  "Partner-Shop der Akademie": "The Academy's partner shop",
-  "Kanülen, Werkzeug, Hygienebedarf und Schmuck": "Cannulas, tools, hygiene supplies and jewellery",
+  "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen gibt es bei Murostar, Instrumententrays und Kochsalzlösung kaufst du woanders.": "The Academy's partner shop, for almost everything. Exceptions: needles/cannulas come from Murostar; you buy instrument trays and saline solution elsewhere.",
+  "Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays": "Needles/cannulas, jewellery and jewellery displays",
   "Werkzeuge und Hilfsmittel": "Tools and supplies",
   "Kanülen 18G": "18G cannulas",
   "Kanülen 16G": "16G cannulas",
@@ -166,7 +166,7 @@ KURS.abschluss = {
   "Haargummis und Haarklammern": "Hair ties and hair clips",
   "Einmal-Instrumententrays": "Disposable instrument trays",
   "Handspiegel": "Hand mirror",
-  "Ersteinsätze, steril (immer Titan)": "Starter jewellery, sterile (always titanium)",
+  "Ersteinsätze, steril (Titan oder PTFE)": "Starter jewellery, sterile (titanium or PTFE)",
   "Silikon-Übungsmodelle (Set)": "Silicone practice models (set)",
   "Silikon-Ohr": "Silicone ear",
   "Silikon-Nase": "Silicone nose",
@@ -259,14 +259,14 @@ KURS.abschluss = {
   "Jetzt aufsteigen: dein bisheriger Preis wird voll angerechnet": "Sube de nivel ahora: te descontamos íntegramente lo que ya pagaste",
   "Du hast den Online-Teil geschafft. Wenn du jetzt unter Anleitung im Studio üben möchtest, steigst du auf ein größeres Paket um. Was du schon bezahlt hast, ziehen wir vom Preis ab. Du zahlst nur den Unterschied.": "Has completado la parte online. Si ahora quieres practicar con guía en el estudio, cámbiate a un paquete mayor. Descontamos del precio lo que ya pagaste. Solo pagas la diferencia.",
   "Den Termin für deinen Praxistag stimmen wir nach dem Kauf mit dir ab. Gestochen wird am Praxistag unter Aufsicht.": "Acordamos contigo la fecha de tu día de práctica después de la compra. En el día de práctica perforas bajo supervisión.",
-  "Online-Kurs": "Curso online",
-  "Online-Kurs + 1 Praxistag im Studio": "Curso online + 1 día de práctica en el estudio",
-  "Online-Kurs, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause": "Curso online, 2 días de práctica, mentoría 1:1 y set de práctica para casa",
+  "Online-Kurs mit Kursbuch": "Curso online con libro del curso",
+  "Online-Kurs mit Kursbuch + 1 Praxistag im Studio": "Curso online con libro del curso + 1 día de práctica en el estudio",
+  "Online-Kurs mit Kursbuch, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause": "Curso online con libro del curso, 2 días de práctica, mentoría 1:1 y set de práctica para casa",
   "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst.": "Esto es lo que necesitas para trabajar como piercer. Primero el paquete inicial de la Academia con cantidades y, debajo, lo que necesitas además para tu estudio.",
   "Außerdem brauchst du für dein Studio": "Además necesitas para tu estudio",
   "Hier kaufen wir ein": "Dónde compramos",
-  "Partner-Shop der Akademie": "Tienda colaboradora de la Academia",
-  "Kanülen, Werkzeug, Hygienebedarf und Schmuck": "Cánulas, herramientas, material de higiene y joyas",
+  "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen gibt es bei Murostar, Instrumententrays und Kochsalzlösung kaufst du woanders.": "Tienda colaboradora de la Academia, para casi todo. Excepciones: las agujas o cánulas, en Murostar; las bandejas de instrumental y la solución salina las compras en otro sitio.",
+  "Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays": "Agujas o cánulas, joyas y expositores de joyas",
   "Werkzeuge und Hilfsmittel": "Herramientas y material",
   "Kanülen 18G": "Cánulas 18G",
   "Kanülen 16G": "Cánulas 16G",
@@ -294,7 +294,7 @@ KURS.abschluss = {
   "Haargummis und Haarklammern": "Gomas y pinzas para el pelo",
   "Einmal-Instrumententrays": "Bandejas de instrumentos desechables",
   "Handspiegel": "Espejo de mano",
-  "Ersteinsätze, steril (immer Titan)": "Joyas iniciales, estériles (siempre de titanio)",
+  "Ersteinsätze, steril (Titan oder PTFE)": "Joyas iniciales, estériles (titanio o PTFE)",
   "Silikon-Übungsmodelle (Set)": "Modelos de práctica de silicona (set)",
   "Silikon-Ohr": "Oreja de silicona",
   "Silikon-Nase": "Nariz de silicona",

@@ -108,7 +108,7 @@ KURS.module.push({
         { typ: "text", text: "“Titanium” or “surgical steel” on the label says little. What matters is whether the material meets an implant standard and whether the manufacturer proves this with a certificate." },
         { typ: "tabelle", kopf: ["Material", "How this course rates it"], zeilen: [
           ["Implant-grade titanium G23", "Standard for initial jewelry"],
-          ["Implant-grade commercially pure titanium (unalloyed)", "also implant-grade and nickel-free"],
+          ["Implant-grade commercially pure titanium (unalloyed)", "implant-grade and nickel-free; not used as initial jewelry at the Academy"],
           ["Implant steel 316LVM", "contains nickel; not used as initial jewelry at the Academy"],
           ["Gold: solid, at least 14 carat, nickel- and cadmium-free", "accepted by professional associations; not used as initial jewelry at the Academy"],
           ["Medical-grade PTFE", "initial jewelry, not for the tongue"]
@@ -155,7 +155,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Jewelry", "How it closes"], zeilen: [
           ["Segment ring", "Two parts: a segment with pins is inserted into the recesses of the ring with pliers, creating a continuous ring."],
           ["Clicker ring", "Two parts permanently joined by a hinge; opens and closes without tools with a “click”."],
-          ["Ball closure ring (BCR)", "Also called a captive bead ring. The ball has two small dimples and snaps into the ring opening. For insertion, the ring is carefully spread with ring opening pliers."],
+          ["Ball closure ring (BCR)", "Also called a captive bead ring. The ball has two small dimples and snaps into the ring opening. For insertion, the ring is carefully spread with ring opening pliers. The ball is then held in place by the ring’s tension; you do not need ring closing pliers for this."],
           ["Threaded ring (horseshoe)", "Open ring with a thread at both ends for balls, spikes and other closures."]
         ] },
         { typ: "grafik", id: "ringe" },

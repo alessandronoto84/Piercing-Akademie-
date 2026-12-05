@@ -118,7 +118,7 @@ KURS.checklisten = [
     "Liege abgewischt bzw. Einweg-Liegenbezug",
     "Sterilgut geprüft: Verpackung unbeschädigt, Indikator umgeschlagen, Lagerfrist eingehalten",
     "Kanüle, Klemme oder Nadelauffangrohr, Ersteinsatz mit Überlänge bereitgelegt",
-    "Alkoholtupfer, Einmal-Hautmarker, Einmalrasierer, Handschuhe, Mundschutz",
+    "Alkoholtupfer, Einmal-Hautmarker, Einmalrasierer, sterile Handschuhe, Mundschutz",
     "Hautantiseptikum (zum Beispiel Kodan) und Pflaster",
     "Schere, Kugelgreifer und Klemmzange steril verpackt",
     "Nadelabwurfbehälter in Reichweite",
@@ -155,7 +155,7 @@ KURS.checklisten = [
     "Bei Problemen wiederkommen; bei Fieber oder sich ausbreitender Rötung zum Arzt"
   ] },
   { titel: "Der Stich (Ablauf aus Modul 9, zum Ausdrucken neben der Liege)", modul: 9, punkte: [
-    "Hände desinfizieren, Handschuhe anziehen",
+    "Hände desinfizieren, vor jedem Kunden frische, sterile Handschuhe anziehen",
     "Stelle mit dem Alkoholtupfer desinfizieren",
     "Bei Bedarf rasieren (Einmalrasierer), danach erneut desinfizieren",
     "Ein- und Austrittsstelle mit dem Einmalstift markieren",
@@ -163,7 +163,7 @@ KURS.checklisten = [
     "Kunden schauen lassen: Passt die Markierung?",
     "Klemme bzw. Nadelauffangrohr anlegen",
     "Sauber und kontrolliert stechen, im Idealfall in die sichtbare Seite",
-    "Stahlnadel herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
+    "Stahlnadel herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal",
     "Stahlnadel sofort in den Nadelabwurfbehälter",
     "Kanülenansatz (18G grün, 16G grau) mit der Schere abschneiden; Röhrchen bei Bedarf leicht kürzen",
     "Ersteinsatz 2–3 mm ins Röhrchen stecken (von welcher Seite, hängt vom Piercing ab)",

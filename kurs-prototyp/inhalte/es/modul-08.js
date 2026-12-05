@@ -138,14 +138,15 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 87, 90",
         inhalt: [
           db("Frenillo labial (Smiley)", "A través del frenillo que une el centro del labio superior con la encía; solo se ve al sonreír.", "herradura (circular barbell), BCR", "18G", "pinza para septum, a mano alzada", "", "S. 87"),
-          db("Lengua", "En vertical en el centro de la lengua. No lesionar el frenillo lingual, perforar de abajo hacia arriba, enfriar de inmediato con cubitos de hielo (recomendar cubitos de manzanilla), no usar PTFE, advertir de posibles daños dentales.", "barbell de 20 mm (más corto tras 10 días si es necesario)", "16G", "Snaptile, pinza de gasa, pinza para lengua", "Solo el piercer lo acorta, en condiciones estériles y con material de joya inicial (ver módulo 10).", "S. 90"),
+          db("Lengua", "En vertical en el centro de la lengua. No lesionar el frenillo lingual, perforar de abajo hacia arriba, enfriar de inmediato con cubitos de hielo (recomendar cubitos de manzanilla), no usar PTFE, advertir de posibles daños dentales.", "Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario)", "16G", "Snaptile, pinza de gasa, pinza para lengua", "Solo el piercer lo acorta, en condiciones estériles y con material de joya inicial (ver módulo 10).", "S. 90"),
           { typ: "animation", id: "labor-zunge" }
         ],
         fragen: [
           ["¿Por qué el piercing del frenillo labial se llama también Smiley?", ["Porque solo se ve al sonreír", "Porque forma una sonrisa", "Porque pasa por las comisuras", "Porque es un labret con bola sonriente"], "A través del frenillo.", "S. 87"],
           ["¿En qué dirección se perfora la lengua?", ["De abajo hacia arriba", "De arriba hacia abajo", "De lado, desde la izquierda", "En diagonal desde delante"], "Ficha técnica de la lengua.", "S. 90"],
           ["¿Con qué se enfría el cliente tras el piercing de lengua?", ["Con cubitos de hielo, mejor de manzanilla", "Con espray de frío directamente en la lengua", "Con leche fría o yogur", "Con espray de lidocaína de la farmacia"], "Justo después de perforar.", "S. 90"],
-          ["¿Cuándo se puede acortar el barbell del piercing de lengua?", ["Tras unos 10 días", "Tras 2 días", "Tras 3 meses", "Nunca, la longitud se mantiene"], "Joya inicial: barbell de 20 mm. Solo el piercer lo acorta, en condiciones estériles.", "S. 90"]
+          ["¿Cuándo se puede acortar el barbell del piercing de lengua?", ["Tras unos 10 días", "Tras 2 días", "Tras 3 meses", "Nunca, la longitud se mantiene"], "Joya inicial: barbell de al menos 19 mm, nosotros usamos 20 mm. Solo el piercer lo acorta, en condiciones estériles.", "S. 90"],
+          ["¿Qué longitud tiene el barbell en un piercing de lengua?", ["Al menos 19 mm; la Academia usa 20 mm", "Al menos 12 mm; la Academia usa 14 mm", "Exactamente 16 mm", "Al menos 38 mm"], "Ficha técnica Lengua: la lengua se hincha, por eso el barbell necesita longitud extra.", "S. 90"]
         ]
       },
       {
