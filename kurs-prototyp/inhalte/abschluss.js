@@ -9,37 +9,41 @@ KURS.abschluss = {
     komplett: { cent: 249000, name: "Paket Komplett", inhalt: "Online-Kurs, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause" }
   },
   reihenfolge: ["basis", "praxis", "komplett"],
-  materialEinleitung: "Das brauchst du, um als Piercer zu arbeiten. Die Liste fasst zusammen, was im Kurs vorkommt (vor allem Modul 5, 7, 8 und 10). Welche Marken und Mengen sinnvoll sind, besprechen wir am Praxistag.",
-  material: [
-    { gruppe: "Zum Stechen", punkte: [
-      "Venenverweilkanülen 18G und 16G, steril und einzeln verpackt",
-      "Nadelabwurfbehälter, immer in Reichweite der Arbeitshand"
+  materialEinleitung: "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst.",
+  // Starterpaket der Akademie (Liste von Alessandro): [Artikel, Menge]
+  starterpaket: [
+    { gruppe: "Werkzeuge und Hilfsmittel", punkte: [
+      ["Kanülen 18G", "50"], ["Kanülen 16G", "50"], ["Snaptiles", "30"], ["Nadelauffangrohr", "1"], ["Klemmzangen", "2"], ["Schere", "1"],
+      ["Einmalhandschuhe", "100"], ["Chirurgenstifte (Einmal-Hautmarker)", "5"], ["Einführhilfen", "1,2 mm und 1,6 mm"], ["Kugelgreifer", "2, 3, 4 und 5 mm"],
+      ["Messschieber", "1"], ["Ringöffnungszange und Ringschließzange", "je 1"], ["Alkoholtupfer", "1 Packung"], ["Einmalunterlagen", "1 Packung"],
+      ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächen- und Instrumentendesinfektion", "1"], ["Kochsalzlösung", "20"],
+      ["Nadelabwurfbehälter", "1"], ["Sterile Pflaster 5 × 7 cm", ""], ["Haargummis und Haarklammern", ""], ["Einmal-Instrumententrays", "50"], ["Handspiegel", ""]
     ] },
+    { gruppe: "Ersteinsätze, steril (immer Titan)", punkte: [
+      ["Labret 1,2 × 7 mm", "5"], ["Labret 1,2 × 8 mm", "10"], ["Labret 1,2 × 9 mm", "5"], ["Labret 1,2 × 10 mm", "5"], ["Labret 1,2 × 12 mm", "3"],
+      ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell 1,6 × 20 mm", "4"], ["Barbell 1,6 × 38 mm", "4"],
+      ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane Bioplast 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzer 1,6 × 14 mm", "3"],
+      ["Hufeisen 1,2 × 6 mm", "4"], ["Hufeisen 1,2 × 8 mm", "4"], ["Hufeisen 1,2 × 9 mm", "4"]
+    ] },
+    { gruppe: "Silikon-Übungsmodelle (Set)", punkte: [
+      ["Silikon-Ohr", "1"], ["Silikon-Nase", "1"], ["Silikon-Mund", "1"], ["Silikon-Zunge", "1"], ["Silikon-Bauchnabel", "1"]
+    ] },
+    { gruppe: "Kugeln aus Titan", punkte: [
+      ["Silber 1,2 × 3 mm", "20"], ["Silber 1,6 × 4 mm", "10"], ["Silber 1,6 × 5 mm", "10"], ["Silber Glitzer 1,2 × 3 mm (2,5 mm)", ""], ["Gold Glitzer 1,2 × 3 mm (2,5 mm)", ""]
+    ] }
+  ],
+  zusatzTitel: "Außerdem brauchst du für dein Studio",
+  material: [
     { gruppe: "Klemmen und Instrumente", punkte: [
-      "Snaptiles (Einmalwerkzeug)",
       "Gazeklemme (wird nach jedem Kunden sterilisiert und wiederverwendet)",
       "Septumzange",
-      "Nadelauffangrohr (zum Beispiel für den Rook)",
-      "Klemmzange und Kugelgreifer zum Aufdrehen der Kugeln",
-      "Ringöffnungszange und Pinzette für Klemmkugelringe",
-      "Schere zum Abschneiden des Kanülenansatzes",
-      "Messschieber zum Nachmessen der Abstände",
-      "Instrumentenschale"
+      "Pinzette für Klemmkugelringe",
+      "Klemmkugelringe aus Titan (zum Beispiel für die Helix)"
     ] },
-    { gruppe: "Einmalmaterial bei jedem Kunden", punkte: [
-      "Einmal-Hautmarker (Chirurgenstift)",
-      "Alkoholtupfer",
-      "Einmalrasierer",
-      "Einmalhandschuhe in deiner Größe",
-      "Mund-Nasen-Schutz",
-      "Einmalunterlagen bzw. Folie für die Arbeitsfläche, Einweg-Liegenbezug",
-      "Sterile Pflaster (zum Beispiel für Bauchnabel und Brustwarze)",
-      "Papiertücher (zum Beispiel zum Trockentupfen der Zunge)"
-    ] },
-    { gruppe: "Desinfektion", punkte: [
+    { gruppe: "Hygiene", punkte: [
       "Händedesinfektionsmittel",
-      "Hautantiseptikum, zum Beispiel Kodan",
-      "Flächendesinfektionsmittel",
+      "Mund-Nasen-Schutz",
+      "Einmalrasierer",
       "Chlorhexamed zum Spülen vor Zungen- und Mundpiercings"
     ] },
     { gruppe: "Aufbereitung wiederverwendbarer Instrumente", punkte: [
@@ -48,24 +52,13 @@ KURS.abschluss = {
       "Sterilisationsbeutel mit Indikatorstreifen",
       "Schutzbrille für die Aufbereitung"
     ] },
-    { gruppe: "Ersteinsätze aus G23-Titan oder PTFE, immer mit Überlänge", punkte: [
-      "Labrets (Lobe, Tragus, Nostril, Labret)",
-      "Barbells, für die Zunge mindestens 19 mm",
-      "Bananen (Rook, Bauchnabel, Christina)",
-      "Klemmkugelringe (Helix)",
-      "Hufeisen (Septum)",
-      "Industrial-Stab, 38 mm",
-      "PTFE-Ersteinsätze als Alternative zu Titan (nicht für die Zunge)"
-    ] },
     { gruppe: "Für den Kunden", punkte: [
       "Einverständniserklärungen",
       "Schriftliche Pflegehinweise zum Mitgeben",
       "Pflegemittel: Kochsalzlösung oder Prontolind, Chlorhexamed für den Mundbereich",
-      "Handspiegel zum Abstimmen der Stelle",
       "Erste-Hilfe-Kasten, Traubenzucker und ein Getränk"
     ] },
     { gruppe: "Zum Üben", punkte: [
-      "Silikon-Übungsmodell (zum Beispiel ein Silikonohr)",
       "Übungsvorlage zum Ausdrucken (kostenlos im Praxislabor)"
     ] }
   ],

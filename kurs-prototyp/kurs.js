@@ -740,7 +740,12 @@
     var paket = KONTO && !KONTO.admin ? KONTO.paket : null;
     var bisher = paket && A.pakete[paket] ? paket : (KONTO ? null : "basis"); // im Prototyp wie Paket Basis zeigen
     var ziele = bisher ? R.slice(R.indexOf(bisher) + 1) : [];
+    var starter = (A.starterpaket || []).map(function (g) {
+      return "<h4>" + esc(ta(g.gruppe)) + '</h4><table class="k-tabelle k-starter"><thead><tr><th>' + tr("Artikel") + "</th><th>" + tr("Menge") + "</th></tr></thead><tbody>" +
+        g.punkte.map(function (x) { return "<tr><td>" + esc(ta(x[0])) + "</td><td>" + esc(ta(x[1]) || "–") + "</td></tr>"; }).join("") + "</tbody></table></div>";
+    }).join("");
     var material = '<section class="k-lektion k-material" id="geschafft-material"><h2>' + tr("Deine Materialliste") + "</h2><p>" + esc(ta(A.materialEinleitung)) + "</p>" +
+      (starter ? "<h3>" + tr("Starterpaket der Akademie") + "</h3>" + starter + "<h3>" + esc(ta(A.zusatzTitel || "")) + "</h3>" : "") +
       A.material.map(function (g) { return "<h4>" + esc(ta(g.gruppe)) + "</h4><ul>" + g.punkte.map(function (x) { return "<li>" + esc(ta(x)) + "</li>"; }).join("") + "</ul>"; }).join("") +
       '<p class="k-nicht-drucken"><button type="button" class="btn ghost small" id="g-drucken">' + tr("Materialliste drucken oder als PDF speichern") + "</button></p></section>";
     var angebot = !ziele.length ? "" :
