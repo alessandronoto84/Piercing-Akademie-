@@ -956,7 +956,7 @@ KURS.lektionsfragen = {
     "Holds piercing balls and makes screwing them on easier",
     "Measures jewelry and adjusts the position of the piercing",
     "Shines through the ear, for example, to identify blood vessels",
-    "Spreads or closes ball closure rings (BCR) to remove or insert the ball"
+    "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process"
    ],
    "Tool table: Ball grabber.",
    "S. 66–73"
@@ -975,7 +975,7 @@ KURS.lektionsfragen = {
   [
    "What are the ring opening and ring closing pliers for?",
    [
-    "Spreads or closes ball closure rings (BCR) to remove or insert the ball",
+    "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process",
     "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in",
     "Shines through the ear, for example, to identify blood vessels",
     "Measures jewelry and adjusts the position of the piercing"
@@ -987,7 +987,7 @@ KURS.lektionsfragen = {
    "What is the flashlight with green light for?",
    [
     "Shines through the ear, for example, to identify blood vessels",
-    "Spreads or closes ball closure rings (BCR) to remove or insert the ball",
+    "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process",
     "Measures jewelry and adjusts the position of the piercing",
     "Cuts through jewelry when a ball can no longer be loosened"
    ],

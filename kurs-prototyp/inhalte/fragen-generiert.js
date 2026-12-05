@@ -956,7 +956,7 @@ KURS.lektionsfragen = {
     "Hält Piercingkugeln und erleichtert das Aufschrauben",
     "Misst Schmuck und justiert die Position des Piercings",
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel"
+    "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde"
    ],
    "Werkzeugtabelle: Kugelgreifer.",
    "S. 66–73"
@@ -975,7 +975,7 @@ KURS.lektionsfragen = {
   [
    "Wozu dient die Ringöffnungs- und Ringschließzange?",
    [
-    "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel",
+    "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde",
     "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht",
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
     "Misst Schmuck und justiert die Position des Piercings"
@@ -987,7 +987,7 @@ KURS.lektionsfragen = {
    "Wozu dient die Taschenlampe mit grünem Licht?",
    [
     "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen",
-    "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel",
+    "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde",
     "Misst Schmuck und justiert die Position des Piercings",
     "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt"
    ],

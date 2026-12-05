@@ -44,16 +44,22 @@ KURS.module.push({
       titel: "Age and minors",
       seite: "S. 2, 114",
       inhalt: [
-        { typ: "text", text: "Make absolutely sure that the client has reached the age of 18. If the client is under 18, the consent of the parents or legal guardians must be obtained." },
+        { typ: "text", text: "Always check the client’s age carefully. If the client is under 18, you only pierce with the written consent of the parents or legal guardians." },
+        { typ: "liste", titel: "Minimum age: the Academy’s recommendation", punkte: ["Ear lobes (lobe): from age 10", "Other piercings: from age 14", "Cartilage piercings: from age 18", "Nipple and intimate piercings: from age 18", "Under 18 always only with the written consent of the parents or legal guardians"] },
+        { typ: "merke", text: "You decide for your own studio from what age you pierce. The age limits above are the Academy’s recommendation." },
         { typ: "text", text: "The consent form therefore asks for the date of birth and ID number. For minors and for adults under legal guardianship, the parent or guardian, or the court-appointed legal representative, also signs." },
         { typ: "ergaenzung", text: "At the Piercing Akademie, the rule is: participants are at least 18 years old, and all models on the practice day are adults." }
       ],
       fragen: [
-        ["From what age may clients be pierced without their parents’ consent?", ["From their 18th birthday", "From age 16", "From age 16 for ear piercings", "From age 14 with ID"], "This must be strictly observed.", "S. 2"],
-        ["What applies to clients under 18?", ["The consent of the parents or legal guardians is obtained", "From age 16, the client’s own signature is enough", "A copy of the student ID is enough as proof", "The same rules apply as for adult clients"], "The parents also sign.", "S. 2"],
+        ["From what age may clients be pierced without their parents’ consent?", ["From their 18th birthday", "From age 16", "From age 16 for ear piercings", "From age 14 with ID"], "Under 18 you only pierce with the written consent of the parents or legal guardians.", "S. 2"],
+        ["What applies to clients under 18?", ["The parents or legal guardians give written consent", "From age 16, the client’s own signature is enough", "A copy of the student ID is enough as proof", "The same rules apply as for adult clients"], "The parents or legal guardians also sign.", "S. 2"],
         ["Who also signs for adults under legal guardianship?", ["The court-appointed legal representative", "An adult family member", "The family doctor", "Nobody, adults sign alone"], "That is what the sample form provides for.", "S. 114"],
         ["Why does the form ask for the ID number?", ["For identification and as proof of age", "For billing the health insurer", "Because the trade office requires it", "To contact the client later"], "Personal details with date of birth and ID number.", "S. 114"],
-        ["Case: A client says he is 18 but has no ID with him. What do you do?", ["I don’t pierce until his age has been proven", "He ticks “at least 18”, that is enough", "I pierce and have him bring the ID later", "I only pierce an earlobe"], "The age must be established.", "S. 114"]
+        ["Case: A client says he is 18 but has no ID with him. What do you do?", ["I don’t pierce until his age has been proven", "He ticks “at least 18”, that is enough", "I pierce and have him bring the ID later", "I only pierce an earlobe"], "The age must be established.", "S. 114"],
+        ["From what age does the Academy recommend ear lobe piercings (lobe)?", ["From age 10", "From age 14", "From age 16", "From age 6"], "The Academy’s recommendation; under 18 always only with the written consent of the parents or legal guardians.", "Akademie"],
+        ["From what age does the Academy recommend cartilage piercings as well as nipple and intimate piercings?", ["From age 18", "From age 10", "From age 14", "From age 16"], "The Academy recommends other piercings from age 14 and ear lobes (lobe) from age 10.", "Akademie"],
+        ["Who decides from what age piercings are done in your studio?", ["You do; the age limits in the course are the Academy’s recommendation", "The Academy; its age limits are binding for every studio", "The client", "The jewelry retailer"], "The Academy recommends: lobe from 10, other piercings from 14, cartilage, nipple and intimate from 18.", "Akademie"],
+        ["Case: A 12-year-old girl comes in with her mother and wants a navel piercing. What does the Academy recommend?", ["Don’t pierce: the Academy recommends piercings other than ear lobes only from age 14", "Pierce, because her mother is there", "Pierce if the mother agrees verbally", "Pierce if the daughter signs herself"], "Ear lobes (lobe) from 10, other piercings from 14; under 18 always with the written consent of the parents or legal guardians.", "Akademie"]
       ]
     },
     {

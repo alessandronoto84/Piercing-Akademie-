@@ -155,7 +155,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Jewelry", "How it closes"], zeilen: [
           ["Segment ring", "Two parts: a segment with pins is inserted into the recesses of the ring with pliers, creating a continuous ring."],
           ["Clicker ring", "Two parts permanently joined by a hinge; opens and closes without tools with a “click”."],
-          ["Ball closure ring (BCR)", "Also called a captive bead ring. The ball has two small dimples and snaps into the ring opening. For insertion, the ring is carefully spread with ring opening pliers. The ball is then held in place by the ring’s tension; you do not need ring closing pliers for this."],
+          ["Ball closure ring (BCR)", "Also called a captive bead ring. The ball has two small dimples and snaps into the ring opening. For insertion, the ring is carefully spread with ring opening pliers. The ball is then held in place by the ring’s tension; you do not need ring closing pliers for this. You only need them to bend back a ring that was opened too far and bent."],
           ["Threaded ring (horseshoe)", "Open ring with a thread at both ends for balls, spikes and other closures."]
         ] },
         { typ: "grafik", id: "ringe" },

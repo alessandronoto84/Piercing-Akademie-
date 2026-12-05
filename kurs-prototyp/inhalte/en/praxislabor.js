@@ -11,7 +11,7 @@ window.KURS.labor = {
     "In the dry exercises (part 1), only use cannulas with the protective cap on. Used or uncapped cannulas go straight into the sharps container.",
     "The online course and the practice lab do not replace hands-on supervision."
   ],
-  material: "Silicone practice model (e.g. a silicone or rubber ear or practice skin from a specialist supplier of piercing and tattoo supplies; a practice set is included in the Complete package), single-use skin marker, ruler with millimeter markings, clamp, cannula with protective cap, disposable underpad, gloves, the practice template to print out.",
+  material: "Silicone practice model (e.g. a silicone or rubber ear or practice skin from a specialist supplier of piercing and tattoo supplies; a practice set is included in the Complete package, with silicone models of ear, nose, mouth, tongue and navel), single-use skin marker, ruler with millimeter markings, clamp, cannula with protective cap, disposable underpad, gloves, the practice template to print out.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -340,7 +340,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "IV cannulas 18G and 16G, sterile (for all piercing exercises on the silicone ear at least 8 × 18G and 2 × 16G)",
+      "name": "IV cannulas 18G and 16G, sterile (for all piercing exercises on the silicone model at least 20 × 18G and 10 × 16G)",
       "wofuer": "Handling the cannula (dry exercise with the cap on) and piercing the silicone ear in the piercing exercises, never people",
       "module": [
         1,
@@ -404,7 +404,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Ring opening and ring closing pliers",
-      "wofuer": "Open ball closure rings slightly to insert the ball (you don’t need the ring closing pliers for this)",
+      "wofuer": "Ring opening pliers: open a ball closure ring slightly so the ball can go in or come out. Ring closing pliers: only needed if a ring was opened too far and bent in the process; then you bend it back with them",
       "module": [
         6,
         7
@@ -484,12 +484,12 @@ window.KURS.labor.einkauf = {
       "vorlage": true
     },
     {
-      "name": "Silicone nose, mouth, tongue and navel (optional)",
-      "wofuer": "Optional piercing exercises nostril, labret, tongue and navel; you don’t have to buy them, the animation shows you the procedure",
+      "name": "Silicone nose, mouth, tongue and navel",
+      "wofuer": "Piercing exercises nostril, labret, tongue and navel: in the practice set with the Complete package, otherwise optional to buy yourself; the animation shows you the procedure in any case",
       "module": [
         8
       ],
-      "imSet": false
+      "imSet": true
     }
   ]
 };
@@ -501,7 +501,7 @@ window.KURS.labor.einkauf = {
    Shot list for the clips: CLIPS-PRAXISLABOR.md in the main folder. */
 window.KURS.labor.stich = {
   pakete: ["basis", "praxis", "komplett"],
-  einleitung: "Now you pierce yourself: only into the silicone or rubber ear (practice model), never into people, following the procedure from module 9 and the data sheets from module 8. With the Complete package, you use your practice set; with the Basic and Practice packages, the materials from the materials list. Watch the clip first, then practice. On the silicone model, you practice until you feel confident. At the end you will find optional exercises for the nose, mouth, tongue and navel on the matching silicone model: if you have the silicone set. You don’t have to buy it; you can watch the procedure in the animation in any case. If you have booked a practice day, bring your pierced silicone ear and the practice log with you: we’ll look at your piercing channels together there.",
+  einleitung: "Now you pierce yourself: only into the silicone or rubber ear (practice model), never into people, following the procedure from module 9 and the data sheets from module 8. With the Complete package, you use your practice set; with the Basic and Practice packages, the materials from the materials list. Watch the clip first, then practice. On the silicone model, you practice until you feel confident. At the end you will find exercises for the nose, mouth, tongue and navel on the matching silicone model: with the Complete package these models are in your practice set; otherwise the exercises are optional and you buy the models yourself. You can watch the procedure in the animation in any case. If you have booked a practice day, bring your pierced silicone ear and the practice log with you: we’ll look at your piercing channels together there.",
   zuschauen: "In these clips you see how piercing is done: on the silicone ear, step by step, following the procedure from module 9 and the data sheets from module 8. Watch closely and say the steps along with the clip. You yourself only pierce the silicone or rubber ear, never people; you only learn to pierce people on the practice day under supervision.",
   sicherheit: [
     "Only pierce the silicone or rubber ear (practice model), in every package. Never yourself, other people or animals, not even “just to try it out”.",
@@ -509,7 +509,7 @@ window.KURS.labor.stich = {
     "Work with gloves on a disposable underpad, without distractions and out of reach of children. Keep cannulas and the sharps container locked away.",
     "If you do prick yourself, the checklist “After a needlestick injury” from module 5 applies."
   ],
-  set: ["Silicone ear", "IV cannulas: at least 8 × 18G and 2 × 16G", "Small sharps container", "Clamp (Snaptile or gauze clamp)", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: three labrets, ball closure ring (BCR), barbell 38 mm", "Scissors for the cannula hub", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers", "Tweezers"],
+  set: ["Silicone ear", "Silicone models of nose, mouth, tongue and navel", "IV cannulas: at least 20 × 18G and 10 × 16G", "Small sharps container", "Clamp (Snaptile or gauze clamp)", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: three labrets, ball closure ring (BCR), barbell 38 mm", "Scissors for the cannula hub", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers", "Tweezers"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -655,7 +655,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-nostril",
       clipText: "Nostril on the silicone nose: mark, Snaptile or gauze clamp, pierce with 18G from the outside, needle out, clamp off, cut off the cannula hub, push the labret through from the inside, screw on the ball on the outside.",
-      material: ["Optional: if you have the silicone set. You don’t have to buy it; you can watch the procedure in the animation in any case.", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab, then mark the spot on the side of the nostril (nostril data sheet, module 8) and check the marking (steps 8 to 10).",
         "Apply the Snaptile or gauze clamp with the window over the marking; use it to bend the side of the nostril slightly upwards (step 11).",
@@ -678,7 +678,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-labret",
       clipText: "Labret on the silicone mouth: mark centred below the lower lip, Snaptile or gauze clamp, pierce with 18G from the outside into the mouth, needle out, clamp off, push the labret with about 4 mm of extra length through from the inside, screw on the ball on the outside.",
-      material: ["Optional: if you have the silicone set. You don’t have to buy it; you can watch the procedure in the animation in any case.", "Silicone mouth", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret with about 4 mm of extra length", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone mouth", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret with about 4 mm of extra length", "Ball grabber", "Holding pliers"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab, then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), and check the marking (steps 8 to 10).",
         "Apply the Snaptile or gauze clamp with the window over the marking (step 11).",
@@ -701,7 +701,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-zunge",
       clipText: "Tongue on the silicone model: mark a dot in the middle, Snaptile or gauze clamp, pierce with 16G from below next to the frenulum, needle out, clamp off, push the barbell (at least 19 mm, we use 20 mm) through from below, screw on the ball on top.",
-      material: ["Optional: if you have the silicone set. You don’t have to buy it; you can watch the procedure in the animation in any case.", "Silicone tongue", "Gloves", "Paper towel", "16G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Barbell, at least 19 mm, we use 20 mm", "Ball grabber"],
+      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone tongue", "Gloves", "Paper towel", "16G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Barbell, at least 19 mm, we use 20 mm", "Ball grabber"],
       schritte: [
         "With a client, they first rinse with Chlorhexamed; on the model you just pat the tongue dry with the paper towel. Then draw a dot in the middle of the tongue (tongue data sheet, module 8) and check the marking (steps 9 and 10).",
         "Apply the Snaptile or gauze clamp over the dot, centred on top and underneath (step 11).",
@@ -724,7 +724,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-bauchnabel",
       clipText: "Navel on the silicone model: mark two dots, gauze clamp or Snaptile, pierce with 16G from the top down, needle out, clamp off, push the curved barbell through from below, screw on the upper ball, cover with a plaster.",
-      material: ["Optional: if you have the silicone set. You don’t have to buy it; you can watch the procedure in the animation in any case.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp or Snaptile", "Skin marker", "Ruler", "Scissors", "Curved barbell", "Ball grabber", "Holding pliers", "Sterile plaster"],
+      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp or Snaptile", "Skin marker", "Ruler", "Scissors", "Curved barbell", "Ball grabber", "Holding pliers", "Sterile plaster"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), and check the marking (steps 8 to 10). With a client, you mark while they are standing and pierce while they are lying down.",
         "Apply the gauze clamp or Snaptile over both dots (step 11).",

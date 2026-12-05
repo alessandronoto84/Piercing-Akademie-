@@ -105,7 +105,7 @@ KURS.module.push({
           ["Scissors", "Cuts off the hub of the cannula after piercing (it adds weight) so that only the transparent tube stays in the piercing channel; if needed, shortens the tube slightly so the jewelry goes in"],
           ["Ball grabber", "Holds piercing balls and makes screwing them on easier"],
           ["Caliper", "Measures jewelry and adjusts the position of the piercing"],
-          ["Ring opening and ring closing pliers", "Spreads or closes ball closure rings (BCR) to remove or insert the ball"],
+          ["Ring opening and ring closing pliers", "Ring opening pliers: open the ball closure ring (BCR) slightly so the ball can go in or come out. Ring closing pliers: bend back a ring that was opened too far and bent in the process"],
           ["Tweezers", "Insert small parts, for example the ball into the opening of a ball closure ring (BCR)"],
           ["Flashlight (green light)", "Shines through the ear, for example, to identify blood vessels"],
           ["Mini side cutter", "Cuts through jewelry when a ball can no longer be loosened"]
@@ -117,6 +117,7 @@ KURS.module.push({
         ["What are the scissors for when piercing?", ["For cutting off the cannula hub after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "Only the transparent tube stays in the piercing channel; the jewelry is inserted into the tube.", "S. 67"],
         ["What do you pay attention to with the insertion taper?", ["Proceed very carefully to avoid injuries", "Use it only on fresh piercing channels", "Twist it with pressure until it goes through", "Use it without lubricant"], "Carefully stretch healed channels.", "S. 66"],
         ["What do you use to cut through jewelry whose ball will not loosen?", ["The mini side cutter", "The ring opening pliers", "The ball grabber", "The scissors"], "The jewelry is destroyed in the process.", "S. 73"],
+        ["When do you need the ring closing pliers?", ["When a ball closure ring was opened too far and bent in the process: they bend it back", "For every ball closure ring, to insert the ball", "To open a clicker ring", "To screw the ball onto a labret"], "To insert the ball, you open the ring only slightly with the ring opening pliers; the ball is then held by the ring’s tension.", "S. 66–73"],
       ]
     },
     {

@@ -77,6 +77,8 @@ KURS.glossar = [
   ["Messschieber", "Messwerkzeug: misst Schmuck und hilft, die Position des Piercings zu justieren.", 7],
   ["Kugelgreifer", "Hält Piercingkugeln und erleichtert das Aufschrauben.", 7],
   ["Pinzette", "Setzt kleine Teile ein, zum Beispiel die Kugel in die Öffnung eines Klemmkugelrings (BCR).", 7],
+  ["Ringöffnungszange", "Öffnet einen Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt.", 7],
+  ["Ringschließzange", "Biegt einen Klemmkugelring zurück, der zu weit geöffnet und dabei verbogen wurde. Zum Einsetzen der Kugel brauchst du sie nicht.", 7],
   ["Prontolind", "Pflegemittel mit dem Wirkstoff Polihexanid; für alle Piercings geeignet, auch für Knorpel.", 10],
   ["Keloid", "Wulstige, überschießende Narbe, die über die ursprüngliche Wunde hinauswächst; mögliche Komplikation eines Piercings.", 2],
   ["Antihelix", "Knorpelsteg innen in der Ohrmuschel, der die Ohrmuschelhöhle nach hinten umrandet; dort sitzt der Rook.", 8],
@@ -126,7 +128,7 @@ KURS.checklisten = [
   ] },
   { titel: "Einverständniserklärung vollständig?", modul: 2, punkte: [
     "Personalien mit Geburtsdatum und Ausweisnummer",
-    "Volljährigkeit bestätigt (bei unter 18: Unterschrift der Erziehungsberechtigten)",
+    "Alter geprüft; bei unter 18: schriftliche Einwilligung und Unterschrift der Erziehungsberechtigten (Mindestalter laut Empfehlung der Akademie, Modul 2)",
     "Krankheiten, Allergien, Medikamente angegeben (auch ASS in den letzten 10 Tagen)",
     "Gegessen und getrunken, in den letzten 2 Tagen kein Alkohol und keine Drogen",
     "Art und Körperstelle des Piercings, Datum",

@@ -22,7 +22,7 @@ KURS.abschluss = {
     { gruppe: "Ersteinsätze, steril (Titan oder PTFE)", punkte: [
       ["Labret 1,2 × 7 mm", "5"], ["Labret 1,2 × 8 mm", "10"], ["Labret 1,2 × 9 mm", "5"], ["Labret 1,2 × 10 mm", "5"], ["Labret 1,2 × 12 mm", "3"],
       ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell 1,6 × 20 mm", "4"], ["Barbell 1,6 × 38 mm", "4"],
-      ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane Bioplast 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzer 1,6 × 14 mm", "3"],
+      ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane PTFE 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzer 1,6 × 14 mm", "3"],
       ["Hufeisen 1,2 × 6 mm", "4"], ["Hufeisen 1,2 × 8 mm", "4"], ["Hufeisen 1,2 × 9 mm", "4"]
     ] },
     { gruppe: "Silikon-Übungsmodelle (Set)", punkte: [
@@ -191,7 +191,7 @@ KURS.abschluss = {
   "Banane 1,2 × 8 mm": "Curved barbell 1.2 × 8 mm",
   "Banane 1,2 × 10 mm": "Curved barbell 1.2 × 10 mm",
   "Banane 1,2 × 12 mm": "Curved barbell 1.2 × 12 mm",
-  "Banane Bioplast 1,6 × 14 mm": "Bioplast curved barbell 1.6 × 14 mm",
+  "Banane PTFE 1,6 × 14 mm": "PTFE curved barbell 1.6 × 14 mm",
   "Bauchnabel-Banane mit Glitzer 1,6 × 14 mm": "Navel curved barbell with glitter 1.6 × 14 mm",
   "Hufeisen 1,2 × 6 mm": "Horseshoe 1.2 × 6 mm",
   "Hufeisen 1,2 × 8 mm": "Horseshoe 1.2 × 8 mm",
@@ -319,7 +319,7 @@ KURS.abschluss = {
   "Banane 1,2 × 8 mm": "Banana 1,2 × 8 mm",
   "Banane 1,2 × 10 mm": "Banana 1,2 × 10 mm",
   "Banane 1,2 × 12 mm": "Banana 1,2 × 12 mm",
-  "Banane Bioplast 1,6 × 14 mm": "Banana de Bioplast 1,6 × 14 mm",
+  "Banane PTFE 1,6 × 14 mm": "Banana de PTFE 1,6 × 14 mm",
   "Bauchnabel-Banane mit Glitzer 1,6 × 14 mm": "Banana de ombligo con brillo 1,6 × 14 mm",
   "Hufeisen 1,2 × 6 mm": "Herradura 1,2 × 6 mm",
   "Hufeisen 1,2 × 8 mm": "Herradura 1,2 × 8 mm",

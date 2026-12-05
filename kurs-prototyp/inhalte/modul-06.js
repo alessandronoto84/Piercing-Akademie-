@@ -155,7 +155,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Schmuck", "Wie er schließt"], zeilen: [
           ["Segmentring", "Zwei Teile: Ein Segment mit Stiften wird mit einer Zange in die Vertiefungen des Rings eingesetzt; so entsteht ein durchlaufender Ring."],
           ["Clicker-Ring", "Zwei Teile, mit Scharnier fest verbunden; öffnet und schließt ohne Werkzeug mit einem „Klick“."],
-          ["Ball Closure Ring (BCR)", "Auch Klemmkugelring oder Captive Ring. Die Kugel hat zwei kleine Einbuchtungen und rastet in die Ringöffnung ein. Zum Einsetzen wird der Ring vorsichtig mit einer Spreizzange gedehnt. Danach sitzt die Kugel auf Spannung; eine Ringschließzange brauchst du dafür nicht."],
+          ["Ball Closure Ring (BCR)", "Auch Klemmkugelring oder Captive Ring. Die Kugel hat zwei kleine Einbuchtungen und rastet in die Ringöffnung ein. Zum Einsetzen wird der Ring vorsichtig mit einer Spreizzange gedehnt. Danach sitzt die Kugel auf Spannung; eine Ringschließzange brauchst du dafür nicht. Die brauchst du nur, um einen zu weit geöffneten, verbogenen Ring zurückzubiegen."],
           ["Threaded Ring (Hufeisen)", "Offener Ring mit Gewinde an beiden Enden für Kugeln, Spitzen und andere Verschlüsse."]
         ] },
         { typ: "grafik", id: "ringe" },

@@ -18,6 +18,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           { typ: "text", text: "Zu jedem Piercing gibt es ein Datenblatt mit vier Angaben: wo es sitzt, welcher Ersteinsatz passt, welche Kanülenstärke (oder Stanze) du nimmst und womit du die Stelle hältst (Klemme, Nadelauffangrohr oder freihand)." },
           { typ: "achtung", text: "Der Ersteinsatz braucht stets eine Überlänge von etwa 4 mm, weil der frische Stichkanal anschwellen kann. Er darf während der Heilung nie durch Kugeln oder Plättchen eingeengt werden. Das gilt für Stäbe; bei Ringen (zum Beispiel Helix, Septum, Prinz Albert) kommt es auf einen ausreichend großen Innendurchmesser an." },
+          { typ: "text", text: "Mindestalter (Empfehlung der Akademie, Modul 2): Ohrlöcher (Lobe) ab 10 Jahren, andere Piercings ab 14, Knorpelpiercings sowie Brust und Intim ab 18. Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst." },
           { typ: "merke", text: "In den folgenden Lektionen lernst du jedes Piercing einzeln. Nach jeder Lektion fragt der Kurs die Datenblätter ab: Ersteinsatz, Kanüle und Klemme." }
         ],
         fragen: [

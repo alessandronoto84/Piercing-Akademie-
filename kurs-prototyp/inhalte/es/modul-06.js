@@ -155,7 +155,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Joya", "Cómo se cierra"], zeilen: [
           ["Aro segmento", "Dos piezas: un segmento con pernos se inserta con una pinza en los huecos del aro; así se forma un aro continuo."],
           ["Aro clicker", "Dos piezas unidas de forma fija con una bisagra; se abre y se cierra sin herramientas con un «clic»."],
-          ["BCR (aro de bola cautiva)", "También llamado ball closure ring o captive ring. La bola tiene dos pequeñas hendiduras y encaja en la abertura del aro. Para colocarlo, el aro se abre con cuidado con una pinza para abrir aros. Después la bola queda sujeta por la tensión del aro; para esto no necesitas la pinza para cerrar aros."],
+          ["BCR (aro de bola cautiva)", "También llamado ball closure ring o captive ring. La bola tiene dos pequeñas hendiduras y encaja en la abertura del aro. Para colocarlo, el aro se abre con cuidado con una pinza para abrir aros. Después la bola queda sujeta por la tensión del aro; para esto no necesitas la pinza para cerrar aros. Solo la necesitas para enderezar un aro que se abrió demasiado y se deformó."],
           ["Herradura (circular barbell)", "Aro abierto con rosca en ambos extremos para bolas, puntas y otros cierres."]
         ] },
         { typ: "grafik", id: "ringe" },

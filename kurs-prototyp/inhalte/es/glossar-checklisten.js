@@ -77,6 +77,8 @@ KURS.glossar = [
   ["Calibre", "Herramienta de medición: mide las joyas y ayuda a ajustar la posición del piercing.", 7],
   ["Pinza para bolas", "Sujeta las bolas del piercing y facilita enroscarlas.", 7],
   ["Pinzas", "Colocan piezas pequeñas, por ejemplo la bola en la abertura de un aro de bola cautiva (BCR).", 7],
+  ["Pinza para abrir aros", "Abre ligeramente un aro de bola cautiva (BCR) para que la bola pueda entrar o salir.", 7],
+  ["Pinza para cerrar aros", "Endereza un aro de bola cautiva que se abrió demasiado y se deformó. Para colocar la bola no la necesitas.", 7],
   ["Prontolind", "Producto de cuidado con el principio activo polihexanida; apto para todos los piercings, también de cartílago.", 10],
   ["Queloide", "Cicatriz abultada y excesiva que crece más allá de la herida original; posible complicación de un piercing.", 2],
   ["Antehélix", "Pliegue de cartílago dentro de la oreja que rodea por detrás la concha; ahí se sitúa el rook.", 8],
@@ -126,7 +128,7 @@ KURS.checklisten = [
   ] },
   { titel: "¿Formulario de consentimiento completo?", modul: 2, punkte: [
     "Datos personales con fecha de nacimiento y número de documento de identidad",
-    "Mayoría de edad confirmada (menores de 18: firma de los padres o tutores legales)",
+    "Edad comprobada; menores de 18: consentimiento por escrito y firma de los padres o tutores legales (edad mínima según la recomendación de la Academia, módulo 2)",
     "Enfermedades, alergias, medicamentos indicados (también AAS en los últimos 10 días)",
     "Ha comido y bebido, sin alcohol ni drogas en los últimos 2 días",
     "Tipo y zona del cuerpo del piercing, fecha",

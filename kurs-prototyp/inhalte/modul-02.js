@@ -44,16 +44,22 @@ KURS.module.push({
       titel: "Alter und Minderjährige",
       seite: "S. 2, 114",
       inhalt: [
-        { typ: "text", text: "Achte dringend darauf, dass der Kunde das 18. Lebensjahr vollendet hat. Ist der Kunde unter 18, muss das Einverständnis der Eltern bzw. der Erziehungsberechtigten eingeholt werden." },
+        { typ: "text", text: "Achte dringend auf das Alter des Kunden. Ist der Kunde unter 18, stichst du nur mit schriftlicher Einwilligung der Eltern bzw. der Erziehungsberechtigten." },
+        { typ: "liste", titel: "Mindestalter: Empfehlung der Akademie", punkte: ["Ohrlöcher (Lobe): ab 10 Jahren", "Andere Piercings: ab 14 Jahren", "Knorpelpiercings: ab 18 Jahren", "Brust- und Intimpiercings: ab 18 Jahren", "Unter 18 immer nur mit schriftlicher Einwilligung der Erziehungsberechtigten"] },
+        { typ: "merke", text: "Ab welchem Alter du stichst, entscheidest du für dein Studio selbst. Die Altersgrenzen oben sind die Empfehlung der Akademie." },
         { typ: "text", text: "Die Einverständniserklärung fragt deshalb Geburtsdatum und Ausweisnummer ab. Bei Minderjährigen und bei Volljährigen unter gesetzlicher Betreuung unterschreibt zusätzlich die erziehungsberechtigte Person bzw. der rechtliche Betreuer." },
         { typ: "ergaenzung", text: "In der Piercing Akademie gilt: Teilnehmende sind mindestens 18 Jahre alt, und alle Modelle am Praxistag sind volljährig." }
       ],
       fragen: [
-        ["Ab welchem Alter dürfen Kunden ohne Einverständnis der Eltern gepierct werden?", ["Ab vollendetem 18. Lebensjahr", "Ab 16 Jahren", "Ab 16 Jahren bei Ohrpiercings", "Ab 14 Jahren mit Ausweis"], "Darauf ist dringend zu achten.", "S. 2"],
-        ["Was gilt bei Kunden unter 18?", ["Das Einverständnis der Eltern bzw. Erziehungsberechtigten wird eingeholt", "Ab 16 Jahren genügt die eigene Unterschrift des Kunden", "Eine Kopie des Schülerausweises reicht als Nachweis", "Es gilt dasselbe wie bei volljährigen Kunden"], "Die Eltern unterschreiben zusätzlich.", "S. 2"],
+        ["Ab welchem Alter dürfen Kunden ohne Einverständnis der Eltern gepierct werden?", ["Ab vollendetem 18. Lebensjahr", "Ab 16 Jahren", "Ab 16 Jahren bei Ohrpiercings", "Ab 14 Jahren mit Ausweis"], "Unter 18 stichst du nur mit schriftlicher Einwilligung der Erziehungsberechtigten.", "S. 2"],
+        ["Was gilt bei Kunden unter 18?", ["Die Eltern bzw. Erziehungsberechtigten willigen schriftlich ein", "Ab 16 Jahren genügt die eigene Unterschrift des Kunden", "Eine Kopie des Schülerausweises reicht als Nachweis", "Es gilt dasselbe wie bei volljährigen Kunden"], "Die Eltern bzw. Erziehungsberechtigten unterschreiben zusätzlich.", "S. 2"],
         ["Wer unterschreibt bei Volljährigen unter gesetzlicher Betreuung zusätzlich?", ["Der rechtliche Betreuer", "Ein volljähriges Familienmitglied", "Der Hausarzt", "Niemand, Volljährige unterschreiben allein"], "So sieht es die Beispiel-Erklärung vor.", "S. 114"],
         ["Warum fragt die Erklärung die Ausweisnummer ab?", ["Zur Identifikation und zum Nachweis des Alters", "Für die Abrechnung mit der Krankenkasse", "Weil das Gewerbeamt sie verlangt", "Um den Kunden später anzuschreiben"], "Personalien mit Geburtsdatum und Ausweisnummer.", "S. 114"],
-        ["Fall: Ein Kunde sagt, er sei 18, hat aber keinen Ausweis dabei. Was tust du?", ["Ich steche nicht, bis das Alter nachgewiesen ist", "Er kreuzt „mindestens 18“ an, das genügt", "Ich steche und lasse den Ausweis später nachreichen", "Ich steche nur ein Ohrläppchen"], "Das Alter muss feststehen.", "S. 114"]
+        ["Fall: Ein Kunde sagt, er sei 18, hat aber keinen Ausweis dabei. Was tust du?", ["Ich steche nicht, bis das Alter nachgewiesen ist", "Er kreuzt „mindestens 18“ an, das genügt", "Ich steche und lasse den Ausweis später nachreichen", "Ich steche nur ein Ohrläppchen"], "Das Alter muss feststehen.", "S. 114"],
+        ["Ab welchem Alter empfiehlt die Akademie Ohrlöcher (Lobe)?", ["Ab 10 Jahren", "Ab 14 Jahren", "Ab 16 Jahren", "Ab 6 Jahren"], "Empfehlung der Akademie; unter 18 immer nur mit schriftlicher Einwilligung der Erziehungsberechtigten.", "Akademie"],
+        ["Ab welchem Alter empfiehlt die Akademie Knorpelpiercings sowie Brust- und Intimpiercings?", ["Ab 18 Jahren", "Ab 10 Jahren", "Ab 14 Jahren", "Ab 16 Jahren"], "Andere Piercings empfiehlt die Akademie ab 14 Jahren, Ohrlöcher (Lobe) ab 10.", "Akademie"],
+        ["Wer entscheidet, ab welchem Alter in deinem Studio gestochen wird?", ["Du selbst; die Altersgrenzen im Kurs sind die Empfehlung der Akademie", "Die Akademie; ihre Altersgrenzen sind für jedes Studio verbindlich", "Der Kunde selbst", "Der Schmuckhändler"], "Die Akademie empfiehlt: Lobe ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18.", "Akademie"],
+        ["Fall: Eine 12-Jährige kommt mit ihrer Mutter und möchte ein Bauchnabelpiercing. Was empfiehlt die Akademie?", ["Nicht stechen: Andere Piercings als Ohrlöcher empfiehlt die Akademie erst ab 14", "Stechen, weil die Mutter dabei ist", "Stechen, wenn die Mutter mündlich zustimmt", "Stechen, wenn die Tochter selbst unterschreibt"], "Ohrlöcher (Lobe) ab 10, andere Piercings ab 14; unter 18 immer mit schriftlicher Einwilligung der Erziehungsberechtigten.", "Akademie"]
       ]
     },
     {

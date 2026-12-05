@@ -18,6 +18,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           { typ: "text", text: "Every piercing has a data sheet with four details: where it is placed, which initial jewelry fits, which cannula size (or punch) you use and what you hold the area with (clamp, receiving tube or freehand)." },
           { typ: "achtung", text: "Initial jewelry always needs an extra length of about 4 mm, because the fresh piercing channel can swell. During healing it must never be constricted by balls or discs. This applies to bars; for rings (for example helix, septum, Prince Albert), what matters is a sufficiently large inner diameter." },
+          { typ: "text", text: "Minimum age (the Academy’s recommendation, module 2): ear lobes (lobe) from age 10, other piercings from 14, cartilage piercings as well as nipple and intimate piercings from 18. Under 18 only with the written consent of the parents or legal guardians. You decide for your own studio from what age you pierce." },
           { typ: "merke", text: "In the following lessons you learn each piercing individually. After each lesson, the course tests you on the data sheets: initial jewelry, cannula and clamp." }
         ],
         fragen: [

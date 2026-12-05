@@ -108,7 +108,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Antes de cada piercing, un formulario de consentimiento por escrito (módulo 2).",
-          "Comprobar la edad: menores de 18 solo con el consentimiento de los padres o tutores legales; mejor, nunca.",
+          "Comprobar la edad (módulo 2): la Academia recomienda los agujeros en el lóbulo (lobe) a partir de los 10 años, los demás piercings a partir de los 14 y los de cartílago, pezón e íntimos a partir de los 18; a los menores de 18, solo con el consentimiento por escrito de los padres o tutores legales. A partir de qué edad perforas lo decides tú para tu estudio.",
           "Ninguna promesa de curación, tampoco en la publicidad.",
           "Rechazas los piercings que no dominas con seguridad; los piercings marcados con «No realizar» no los realizas nunca (módulo 8).",
           "Si hay complicaciones, remites al cliente a un médico."
@@ -119,7 +119,7 @@ KURS.module.push({
         ["¿Qué haces con los piercings marcados con «No realizar»?", ["No los realizo nunca", "Solo los realizo a clientes habituales", "Los realizo con anestesia", "Los realizo tras un consentimiento por escrito"], "Riesgo de daño grave.", "S. 103–110"],
         ["¿El certificado de la Academia sustituye a una autorización oficial?", ["No, es un justificante de participación y formación práctica", "Sí, en Niedersachsen", "Sí, junto con el registro comercial", "Sí, está reconocido por el Estado"], "Deciden la oficina de comercio y la oficina local de salud pública.", "Akademie"],
         ["¿Cuándo publicas fotos de piercings de clientes?", ["Solo tras un consentimiento por escrito", "Enseguida, si no se ve la cara", "Tras un consentimiento verbal", "Al terminar el plazo de desistimiento"], "Ver módulo 2.", "S. 1"],
-        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["Sin el consentimiento de los padres o tutores legales no perforas; mejor, nunca", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento de los padres o tutores legales; mejor, nunca.", "Modul 2 und 8"]
+        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["Sin el consentimiento por escrito de los padres o tutores legales no perforas", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales; la Academia recomienda los piercings de cartílago, pezón e íntimos solo a partir de los 18 (módulo 2).", "Modul 2 und 8"]
       ]
     }
   ],

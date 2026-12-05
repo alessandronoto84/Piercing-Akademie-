@@ -11,7 +11,7 @@ window.KURS.labor = {
     "En los ejercicios en seco (parte 1), usa las cánulas solo con el capuchón protector puesto. Las cánulas usadas o destapadas van de inmediato al contenedor para objetos punzantes.",
     "El curso online y el laboratorio de práctica no sustituyen la formación práctica supervisada."
   ],
-  material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona o de goma, o piel de práctica de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica), marcador cutáneo desechable, regla con escala milimétrica, pinza, cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
+  material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona o de goma, o piel de práctica de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica, con modelos de silicona de oreja, nariz, boca, lengua y ombligo), marcador cutáneo desechable, regla con escala milimétrica, pinza, cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -340,7 +340,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Cánulas intravenosas 18G y 16G, estériles (para todos los ejercicios de perforación en la oreja de silicona, al menos 8 × 18G y 2 × 16G)",
+      "name": "Cánulas intravenosas 18G y 16G, estériles (para todos los ejercicios de perforación en el modelo de silicona, al menos 20 × 18G y 10 × 16G)",
       "wofuer": "Manejar la cánula (ejercicio en seco con el capuchón puesto) y perforar la oreja de silicona en los ejercicios de perforación, nunca a personas",
       "module": [
         1,
@@ -404,7 +404,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Pinzas para abrir y cerrar aros",
-      "wofuer": "Abrir un poco los aros de bola cautiva para colocar la bola (para esto no necesitas la pinza para cerrar aros)",
+      "wofuer": "Pinza para abrir aros: abrir un poco el aro de bola cautiva para que la bola pueda entrar o salir. Pinza para cerrar aros: solo hace falta si un aro se abrió demasiado y se deformó; con ella lo enderezas",
       "module": [
         6,
         7
@@ -484,12 +484,12 @@ window.KURS.labor.einkauf = {
       "vorlage": true
     },
     {
-      "name": "Nariz, boca, lengua y ombligo de silicona (opcional)",
-      "wofuer": "Ejercicios de perforación opcionales nostril, labret, lengua y ombligo; no tienes que comprarlos, la animación te muestra el procedimiento",
+      "name": "Nariz, boca, lengua y ombligo de silicona",
+      "wofuer": "Ejercicios de perforación nostril, labret, lengua y ombligo: con el paquete Completo, en el kit de práctica; si no, opcional comprarlos tú mismo; la animación te muestra el procedimiento en cualquier caso",
       "module": [
         8
       ],
-      "imSet": false
+      "imSet": true
     }
   ]
 };
@@ -501,7 +501,7 @@ window.KURS.labor.einkauf = {
    Lista de rodaje de los clips: CLIPS-PRAXISLABOR.md en la carpeta principal. */
 window.KURS.labor.stich = {
   pakete: ["basis", "praxis", "komplett"],
-  einleitung: "Ahora perforas tú mismo: solo en la oreja de silicona o de goma (modelo de práctica), nunca a personas, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Con el paquete Completo usas tu kit de práctica; con los paquetes Básico y Práctica, el material de la lista de materiales. Mira primero el clip y después practica. En el modelo de silicona practicas hasta que te sientas seguro. Al final encontrarás ejercicios opcionales para nariz, boca, lengua y ombligo en el modelo de silicona correspondiente: si tienes el set de silicona. No tienes que comprarlo; el procedimiento puedes verlo en cualquier caso en la animación. Si has reservado un día de práctica, lleva tu oreja de silicona perforada y el registro de práctica: allí revisaremos juntos tus canales de perforación.",
+  einleitung: "Ahora perforas tú mismo: solo en la oreja de silicona o de goma (modelo de práctica), nunca a personas, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Con el paquete Completo usas tu kit de práctica; con los paquetes Básico y Práctica, el material de la lista de materiales. Mira primero el clip y después practica. En el modelo de silicona practicas hasta que te sientas seguro. Al final encontrarás ejercicios para nariz, boca, lengua y ombligo en el modelo de silicona correspondiente: con el paquete Completo, estos modelos están en tu kit de práctica; si no, los ejercicios son opcionales y compras los modelos tú mismo. El procedimiento puedes verlo en cualquier caso en la animación. Si has reservado un día de práctica, lleva tu oreja de silicona perforada y el registro de práctica: allí revisaremos juntos tus canales de perforación.",
   zuschauen: "En estos clips ves cómo se perfora: en la oreja de silicona, paso a paso, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Fíjate bien y repite los pasos en voz alta. Tú mismo solo perforas la oreja de silicona o de goma, nunca a personas; a perforar personas aprendes el día de práctica bajo supervisión.",
   sicherheit: [
     "Solo se perfora en la oreja de silicona o de goma (modelo de práctica), en todos los paquetes. Nunca en ti, en otras personas ni en animales, ni siquiera «solo para probar».",
@@ -509,7 +509,7 @@ window.KURS.labor.stich = {
     "Trabaja con guantes sobre un empapador desechable, sin distracciones y fuera del alcance de los niños. Guarda las cánulas y el contenedor bajo llave.",
     "Si a pesar de todo te pinchas, se aplica la lista de control «Tras un pinchazo con aguja» del módulo 5."
   ],
-  set: ["Oreja de silicona", "Cánulas intravenosas: al menos 8 × 18G y 2 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros", "Pinzas de precisión"],
+  set: ["Oreja de silicona", "Modelos de silicona de nariz, boca, lengua y ombligo", "Cánulas intravenosas: al menos 20 × 18G y 10 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros", "Pinzas de precisión"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -655,7 +655,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-nostril",
       clipText: "Nostril en la nariz de silicona: marcar, Snaptile o pinza de gasa, perforar con 18G desde fuera, retirar la aguja, quitar la pinza, cortar el cono de la cánula, empujar el labret desde dentro, enroscar la bola por fuera.",
-      material: ["Opcional: si tienes el set de silicona. No tienes que comprarlo; el procedimiento puedes verlo en cualquier caso en la animación.", "Nariz de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
+      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Nariz de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el ala de la nariz (ficha técnica Nostril, módulo 8) y comprobar la marca (pasos 8 a 10).",
         "Colocar el Snaptile o la pinza de gasa con la ventana sobre la marca; con ella, doblar el ala un poco hacia arriba (paso 11).",
@@ -678,7 +678,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-labret",
       clipText: "Labret en la boca de silicona: marcar centrado bajo el labio inferior, Snaptile o pinza de gasa, perforar con 18G desde fuera hacia la boca, retirar la aguja, quitar la pinza, empujar desde dentro el labret con unos 4 mm de longitud extra, enroscar la bola por fuera.",
-      material: ["Opcional: si tienes el set de silicona. No tienes que comprarlo; el procedimiento puedes verlo en cualquier caso en la animación.", "Boca de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret con unos 4 mm de longitud extra", "Pinza para bolas", "Pinza de sujeción"],
+      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Boca de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret con unos 4 mm de longitud extra", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto centrado bajo el labio inferior, a más de 3 mm del rojo del labio (ficha técnica Labret, módulo 8), y comprobar la marca (pasos 8 a 10).",
         "Colocar el Snaptile o la pinza de gasa con la ventana sobre la marca (paso 11).",
@@ -701,7 +701,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-zunge",
       clipText: "Lengua en el modelo de silicona: marcar un punto en el centro, Snaptile o pinza de gasa, perforar con 16G desde abajo junto al frenillo, retirar la aguja, quitar la pinza, empujar desde abajo el barbell (al menos 19 mm, nosotros usamos 20 mm), enroscar la bola de arriba.",
-      material: ["Opcional: si tienes el set de silicona. No tienes que comprarlo; el procedimiento puedes verlo en cualquier caso en la animación.", "Lengua de silicona", "Guantes", "Papel", "Cánula 16G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Barbell de al menos 19 mm, nosotros usamos 20 mm", "Pinza para bolas"],
+      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Lengua de silicona", "Guantes", "Papel", "Cánula 16G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Barbell de al menos 19 mm, nosotros usamos 20 mm", "Pinza para bolas"],
       schritte: [
         "Con un cliente, primero se enjuaga con Chlorhexamed; en el modelo solo secas la lengua con el papel. Después dibujar un punto en el centro de la lengua (ficha técnica Lengua, módulo 8) y comprobar la marca (pasos 9 y 10).",
         "Colocar el Snaptile o la pinza de gasa sobre el punto, centrado arriba y abajo (paso 11).",
@@ -724,7 +724,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-bauchnabel",
       clipText: "Ombligo en el modelo de silicona: marcar dos puntos, pinza de gasa o Snaptile, perforar con 16G de arriba abajo, retirar la aguja, quitar la pinza, empujar la banana desde abajo, enroscar la bola de arriba, cubrir con un apósito.",
-      material: ["Opcional: si tienes el set de silicona. No tienes que comprarlo; el procedimiento puedes verlo en cualquier caso en la animación.", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa o Snaptile", "Marcador cutáneo", "Regla", "Tijeras", "Banana", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
+      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa o Snaptile", "Marcador cutáneo", "Regla", "Tijeras", "Banana", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Marcar un punto arriba dentro del ombligo y otro 1 cm por encima, recto sobre la línea media del cuerpo (ficha técnica Ombligo, módulo 8), y comprobar la marca (pasos 8 a 10). Con un cliente, marcas con él de pie y perforas con él tumbado.",
         "Colocar la pinza de gasa o el Snaptile sobre los dos puntos (paso 11).",

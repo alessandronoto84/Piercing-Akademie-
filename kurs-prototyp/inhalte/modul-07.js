@@ -105,7 +105,7 @@ KURS.module.push({
           ["Schere", "Schneidet nach dem Stich den Ansatz der Kanüle ab (er hat Gewicht), sodass nur das transparente Röhrchen im Stichkanal bleibt; bei Bedarf kürzt sie das Röhrchen leicht, damit der Schmuck hineingeht"],
           ["Kugelgreifer", "Hält Piercingkugeln und erleichtert das Aufschrauben"],
           ["Messschieber", "Misst Schmuck und justiert die Position des Piercings"],
-          ["Ringöffnungs- und Ringschließzange", "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel"],
+          ["Ringöffnungs- und Ringschließzange", "Ringöffnungszange: öffnet den Klemmkugelring (BCR) leicht, damit die Kugel hinein- oder herauskommt. Ringschließzange: biegt einen Ring zurück, der zu weit geöffnet und dabei verbogen wurde"],
           ["Pinzette", "Setzt kleine Teile ein, zum Beispiel die Kugel in die Öffnung eines Klemmkugelrings (BCR)"],
           ["Taschenlampe (grünes Licht)", "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen"],
           ["Mini-Seitenschneider", "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt"]
@@ -117,6 +117,7 @@ KURS.module.push({
         ["Wofür ist die Schere beim Piercen da?", ["Zum Abschneiden des Kanülenansatzes nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "Nur das transparente Röhrchen bleibt im Stichkanal; in das Röhrchen wird der Schmuck gesteckt.", "S. 67"],
         ["Worauf achtest du bei der Einführhilfe?", ["Sehr vorsichtig vorgehen, um Verletzungen zu vermeiden", "Sie nur bei frischen Stichkanälen verwenden", "Sie mit Druck drehen, bis sie durchgeht", "Sie ohne Gleitmittel verwenden"], "Abgeheilte Kanäle vorsichtig dehnen.", "S. 66"],
         ["Womit trennst du Schmuck auf, dessen Kugel sich nicht löst?", ["Mit dem Mini-Seitenschneider", "Mit der Ringöffnungszange", "Mit dem Kugelgreifer", "Mit der Schere"], "Der Schmuck wird dabei zerstört.", "S. 73"],
+        ["Wann brauchst du die Ringschließzange?", ["Wenn ein Klemmkugelring zu weit geöffnet und dabei verbogen wurde: Sie biegt ihn zurück", "Bei jedem Klemmkugelring, um die Kugel einzusetzen", "Zum Öffnen eines Clicker-Rings", "Zum Aufschrauben der Kugel auf ein Labret"], "Zum Einsetzen der Kugel öffnest du den Ring mit der Ringöffnungszange nur leicht; die Kugel hält dann durch die Spannung des Rings.", "S. 66–73"],
       ]
     },
     {

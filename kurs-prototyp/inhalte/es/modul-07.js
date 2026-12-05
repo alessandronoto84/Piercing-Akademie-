@@ -105,7 +105,7 @@ KURS.module.push({
           ["Tijeras", "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya"],
           ["Pinza para bolas", "Sujeta las bolas del piercing y facilita enroscarlas"],
           ["Calibre", "Mide las joyas y ajusta la posición del piercing"],
-          ["Pinza para abrir aros y pinza para cerrar aros", "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola"],
+          ["Pinza para abrir aros y pinza para cerrar aros", "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó"],
           ["Pinzas", "Colocan piezas pequeñas, por ejemplo la bola en la abertura de un aro de bola cautiva (BCR)"],
           ["Linterna (luz verde)", "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos"],
           ["Alicate de corte mini", "Corta la joya cuando una bola ya no se puede desenroscar"]
@@ -117,6 +117,7 @@ KURS.module.push({
         ["¿Para qué sirven las tijeras al perforar?", ["Para cortar el cono de la cánula tras la perforación", "Para acortar la joya inicial", "Para cortar el vello en la zona de perforación", "Para abrir el envase estéril"], "Solo el tubito transparente queda en el canal; en él se introduce la joya.", "S. 67"],
         ["¿Qué tienes en cuenta con el cónico de inserción?", ["Proceder con mucho cuidado para evitar lesiones", "Usarlo solo en canales recién hechos", "Girarlo con presión hasta que pase", "Usarlo sin lubricante"], "Dilatar con cuidado canales cicatrizados.", "S. 66"],
         ["¿Con qué cortas una joya cuya bola no se suelta?", ["Con el alicate de corte mini", "Con la pinza para abrir aros", "Con la pinza para bolas", "Con las tijeras"], "La joya queda inutilizada.", "S. 73"],
+        ["¿Cuándo necesitas la pinza para cerrar aros?", ["Cuando un aro de bola cautiva se abrió demasiado y se deformó: con ella lo enderezas", "Con cada aro de bola cautiva, para colocar la bola", "Para abrir un aro clicker", "Para enroscar la bola en un labret"], "Para colocar la bola, abres el aro solo ligeramente con la pinza para abrir aros; la bola queda sujeta por la tensión del aro.", "S. 66–73"],
       ]
     },
     {

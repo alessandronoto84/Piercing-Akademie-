@@ -18,6 +18,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           { typ: "text", text: "Cada piercing tiene una ficha técnica con cuatro datos: dónde se ubica, qué joya inicial corresponde, qué calibre de cánula (o punch) usas y con qué sujetas la zona (pinza, tubo receptor o a mano alzada)." },
           { typ: "achtung", text: "La joya inicial necesita siempre una longitud extra de unos 4 mm, porque el canal de la perforación recién hecho puede hincharse. Durante la cicatrización nunca debe quedar oprimido por bolas o discos. Esto vale para las barras; en los aros (por ejemplo helix, septum, Príncipe Alberto) lo que importa es un diámetro interior suficientemente grande." },
+          { typ: "text", text: "Edad mínima (recomendación de la Academia, módulo 2): agujeros en el lóbulo (lobe) a partir de los 10 años, otros piercings a partir de los 14, piercings de cartílago, de pezón e íntimos a partir de los 18. Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales. A partir de qué edad perforas lo decides tú para tu estudio." },
           { typ: "merke", text: "En las siguientes lecciones aprendes cada piercing por separado. Después de cada lección, el curso te pregunta por las fichas técnicas: joya inicial, cánula y pinza." }
         ],
         fragen: [

@@ -77,6 +77,8 @@ KURS.glossar = [
   ["Caliper", "Measuring tool: measures jewelry and helps adjust the position of the piercing.", 7],
   ["Ball grabber", "Holds piercing balls and makes screwing them on easier.", 7],
   ["Tweezers", "Insert small parts, for example the ball into the opening of a ball closure ring (BCR).", 7],
+  ["Ring opening pliers", "Open a ball closure ring (BCR) slightly so the ball can go in or come out.", 7],
+  ["Ring closing pliers", "Bend back a ball closure ring that was opened too far and bent in the process. You don’t need them to insert the ball.", 7],
   ["Prontolind", "Aftercare product with the active ingredient polihexanide; suitable for all piercings, including cartilage.", 10],
   ["Keloid", "Raised, overgrown scar that extends beyond the original wound; a possible complication of a piercing.", 2],
   ["Antihelix", "Cartilage ridge inside the ear that borders the bowl of the ear at the back; this is where the rook sits.", 8],
@@ -126,7 +128,7 @@ KURS.checklisten = [
   ] },
   { titel: "Consent form complete?", modul: 2, punkte: [
     "Personal details with date of birth and ID number",
-    "Legal age confirmed (under 18: signature of parents or legal guardians)",
+    "Age checked; under 18: written consent and signature of the parents or legal guardians (minimum age as recommended by the Academy, module 2)",
     "Illnesses, allergies, medication stated (including ASA in the last 10 days)",
     "Has eaten and had something to drink, no alcohol and no drugs in the last 2 days",
     "Type and body location of the piercing, date",

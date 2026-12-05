@@ -956,7 +956,7 @@ KURS.lektionsfragen = {
     "Sujeta las bolas del piercing y facilita enroscarlas",
     "Mide las joyas y ajusta la posición del piercing",
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola"
+    "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó"
    ],
    "Tabla de herramientas: Pinza para bolas.",
    "S. 66–73"
@@ -975,7 +975,7 @@ KURS.lektionsfragen = {
   [
    "¿Para qué sirven las pinzas para abrir y cerrar aros?",
    [
-    "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola",
+    "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó",
     "Cortan el cono de la cánula tras la perforación (pesa), de modo que solo el tubito transparente quede en el canal; si hace falta, acortan un poco el tubito para que entre la joya",
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
     "Mide las joyas y ajusta la posición del piercing"
@@ -987,7 +987,7 @@ KURS.lektionsfragen = {
    "¿Para qué sirve la linterna de luz verde?",
    [
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
-    "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola",
+    "Pinza para abrir aros: abre ligeramente el aro de bola cautiva (BCR) para que la bola pueda entrar o salir. Pinza para cerrar aros: endereza un aro que se abrió demasiado y se deformó",
     "Mide las joyas y ajusta la posición del piercing",
     "Corta la joya cuando una bola ya no se puede desenroscar"
    ],

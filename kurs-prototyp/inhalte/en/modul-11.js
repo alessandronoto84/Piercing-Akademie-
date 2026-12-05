@@ -108,7 +108,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "A written consent form before every piercing (module 2).",
-          "Check age: under 18 only with the consent of the parents or legal guardians, better not at all.",
+          "Check age (module 2): the Academy recommends ear lobes (lobe) from 10, other piercings from 14, cartilage, nipple and intimate piercings from 18; under 18 only with the written consent of the parents or legal guardians. You decide for your own studio from what age you pierce.",
           "No health claims, and no advertising based on them.",
           "You turn down piercings you have not safely mastered; you never perform piercings marked “Do not perform” (module 8).",
           "If complications occur, you refer the client to a doctor."
@@ -119,7 +119,7 @@ KURS.module.push({
         ["What do you do with piercings marked “Do not perform”?", ["I never perform them", "I perform them only for regular clients", "I perform them with anesthesia", "I perform them after written consent"], "Risk of serious harm.", "S. 103–110"],
         ["Does the Academy’s certificate replace an official permit?", ["No, it is proof of participation and training", "Yes, in Niedersachsen", "Yes, together with the business registration", "Yes, it is state-recognized"], "The trade office and the local public health office decide.", "Akademie"],
         ["When do you publish photos of clients’ piercings?", ["Only after written consent", "Immediately, if the face can’t be seen", "After verbal agreement", "After the withdrawal period has expired"], "See module 2.", "S. 1"],
-        ["Case: A 16-year-old comes in alone and wants a piercing. What do you do?", ["Without the consent of the parents or legal guardians you don’t pierce; better not at all", "You pierce if he shows his ID", "You pierce a lobe, that is always allowed", "You pierce if he signs the consent form himself"], "Under 18 only with the consent of the parents or legal guardians, better not at all.", "Modul 2 und 8"]
+        ["Case: A 16-year-old comes in alone and wants a piercing. What do you do?", ["Without the written consent of the parents or legal guardians you don’t pierce", "You pierce if he shows his ID", "You pierce a lobe, that is always allowed", "You pierce if he signs the consent form himself"], "Under 18 only with the written consent of the parents or legal guardians; the Academy recommends cartilage, nipple and intimate piercings only from 18 (module 2).", "Modul 2 und 8"]
       ]
     }
   ],

@@ -108,7 +108,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Vor jedem Piercing eine schriftliche Einverständniserklärung (Modul 2).",
-          "Alter prüfen: unter 18 nur mit Einverständnis der Erziehungsberechtigten, besser gar nicht.",
+          "Alter prüfen (Modul 2): Die Akademie empfiehlt Ohrlöcher (Lobe) ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18 Jahren; unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst.",
           "Keine Heilversprechen und keine Werbung damit.",
           "Piercings, die du nicht sicher beherrschst, lehnst du ab; Piercings mit „Nicht durchführen“ stichst du nie (Modul 8).",
           "Bei Komplikationen verweist du den Kunden an einen Arzt."
@@ -119,7 +119,7 @@ KURS.module.push({
         ["Was machst du mit Piercings, die mit „Nicht durchführen“ markiert sind?", ["Ich steche sie nie", "Ich steche sie nur bei Stammkunden", "Ich steche sie mit Betäubung", "Ich steche sie nach schriftlicher Einwilligung"], "Gefahr einer ernsthaften Schädigung.", "S. 103–110"],
         ["Ersetzt das Zertifikat der Akademie eine behördliche Erlaubnis?", ["Nein, es ist ein Teilnahme- und Trainingsnachweis", "Ja, in Niedersachsen", "Ja, zusammen mit der Gewerbeanmeldung", "Ja, es ist staatlich anerkannt"], "Gewerbeamt und Gesundheitsamt entscheiden.", "Akademie"],
         ["Wann veröffentlichst du Fotos von Kundenpiercings?", ["Erst nach schriftlicher Einwilligung", "Sofort, wenn das Gesicht nicht zu sehen ist", "Nach mündlicher Zustimmung", "Nach Ablauf der Widerrufsfrist"], "Siehe Modul 2.", "S. 1"],
-        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Ohne Einverständnis der Erziehungsberechtigten stichst du nicht; besser gar nicht", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit Einverständnis der Erziehungsberechtigten, besser gar nicht.", "Modul 2 und 8"]
+        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Ohne schriftliche Einwilligung der Erziehungsberechtigten stichst du nicht", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten; Knorpel, Brust und Intim empfiehlt die Akademie erst ab 18 (Modul 2).", "Modul 2 und 8"]
       ]
     }
   ],
