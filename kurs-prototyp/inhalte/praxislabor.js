@@ -1,17 +1,17 @@
 /* Praxislabor: Übungsaufgaben am Silikon-Übungsmodell mit Selbstkontrolle.
    Grundlage: Ablauf aus Modul 9 (Schritte 1–26, Kursbuch S. 111–112), Checklisten aus Modul 5 und die Übung aus Modul 8
    („Übe am Silikon-Ohr: Stelle anzeichnen, Klemme setzen, Kanüle ansetzen (ohne zu stechen)“).
-   Bei den Trockenübungen wird nicht gestochen; ins Silikonohr sticht nur, wer das Übungsset (Paket Komplett) hat (siehe labor.stich); in Menschen nie.
+   Bei den Trockenübungen wird nicht gestochen; in den Stichübungen (labor.stich) wird in jedem Paket, auch im Paket Basis, nur ins Übungsmodell (Silikon- bzw. Gummiohr) gestochen; in Menschen nie.
    Format: { id, titel, modul (Bezug), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Hier übst du die Handgriffe, die du am Praxistag brauchst. Teil 1 sind Trockenübungen ohne Stechen: am Silikon-Übungsmodell, auf Papier und am Arbeitsplatz. In Teil 2 zeigen dir Clips, wie gestochen wird; im Paket Komplett stichst du dort mit dem Übungsset selbst ins Silikonohr. Jede Aufgabe hat eine Selbstkontrolle. Hake nur ab, was du wirklich geschafft hast. Bring die ausgefüllte Übungsvorlage zum Praxistag mit.",
+  einleitung: "Hier übst du die Handgriffe, die du am Praxistag brauchst. Teil 1 sind Trockenübungen ohne Stechen: am Silikon-Übungsmodell, auf Papier und am Arbeitsplatz. In Teil 2 zeigen dir Clips, wie gestochen wird, und du stichst selbst, aber nur ins Übungsmodell (Silikon- oder Gummiohr), nie in Menschen. Das gilt auch im Paket Basis. Jede Aufgabe hat eine Selbstkontrolle. Hake nur ab, was du wirklich geschafft hast. Bring die ausgefüllte Übungsvorlage zum Praxistag mit.",
   sicherheit: [
-    "Bei den Trockenübungen wird nicht gestochen. Ins Silikonohr stichst du nur mit dem Übungsset aus dem Paket Komplett. In Menschen oder Tiere stichst du nie; das lernst du am Praxistag unter Anleitung.",
+    "Bei den Trockenübungen wird nicht gestochen. In den Stichübungen (Teil 2) stichst du nur ins Übungsmodell, also ins Silikon- oder Gummiohr; das gilt in jedem Paket, auch im Paket Basis. In Menschen oder Tiere stichst du nie; das lernst du am Praxistag unter Anleitung.",
     "Benutze Kanülen nur als Trockenübung mit aufgesetzter Schutzkappe. Gebrauchte oder offene Kanülen gehören sofort in den Nadelabwurfbehälter.",
     "Der Online-Kurs und das Praxislabor ersetzen keine praktische Anleitung."
   ],
-  material: "Silikon-Übungsmodell (z. B. Silikon-Ohr oder Übungshaut aus dem Fachhandel für Piercing- und Tattoobedarf; im Paket Komplett ist ein Übungsset dabei), Einmal-Hautmarker, Lineal mit Millimetereinteilung, Klemme, Kanüle mit Schutzkappe, Einmalunterlage, Handschuhe, die Übungsvorlage zum Ausdrucken.",
+  material: "Silikon-Übungsmodell (z. B. Silikon- oder Gummiohr oder Übungshaut aus dem Fachhandel für Piercing- und Tattoobedarf; im Paket Komplett ist ein Übungsset dabei), Einmal-Hautmarker, Lineal mit Millimetereinteilung, Klemme, Kanüle mit Schutzkappe, Einmalunterlage, Handschuhe, die Übungsvorlage zum Ausdrucken.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -324,13 +324,13 @@ window.KURS.labor.einkauf = {
     "url": "https://www.youlindo.de"
   },
   "komplett": "Im Paket Komplett schicken wir dir das Übungsset per Post. Was mit „im Übungsset“ markiert ist, ist darin enthalten; den Rest besorgst du dir selbst.",
-  "selbst": "In den Paketen Basis und Praxis besorgst du das Material selbst. Schmuck und Zubehör findest du bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke.",
-  "prototyp": "Im Paket Komplett schicken wir dir das Übungsset per Post. In den Paketen Basis und Praxis besorgst du das Material selbst, zum Beispiel bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke.",
+  "selbst": "In den Paketen Basis und Praxis besorgst du das Material selbst. Damit stichst du in den Stichübungen ins Silikon- oder Gummiohr (Übungsmodell), nie in Menschen. Schmuck und Zubehör findest du bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke.",
+  "prototyp": "Im Paket Komplett schicken wir dir das Übungsset per Post. In den Paketen Basis und Praxis besorgst du das Material selbst (gestochen wird damit nur ins Silikon- oder Gummiohr, nie in Menschen), zum Beispiel bei unserem Partner Youlindo; was es dort nicht gibt, bekommst du im Fachhandel für Piercing- und Tattoobedarf oder in der Apotheke.",
   "knopf": "Zum Shop von Youlindo",
   "liste": [
     {
       "name": "Silikon-Übungsohr oder Übungshaut",
-      "wofuer": "Anzeichnen, Klemme setzen, Kanüle ansetzen",
+      "wofuer": "Anzeichnen, Klemme setzen und in den Stichübungen hineinstechen",
       "module": [
         3,
         8
@@ -338,8 +338,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Venenverweilkanülen 18G und 16G, steril (für alle Stichübungen mindestens 8 × 18G und 2 × 16G)",
-      "wofuer": "Kanüle handhaben (Trockenübung mit Schutzkappe)",
+      "name": "Venenverweilkanülen 18G und 16G, steril (für alle Stichübungen am Silikonohr mindestens 8 × 18G und 2 × 16G)",
+      "wofuer": "Kanüle handhaben (Trockenübung mit Schutzkappe) und in den Stichübungen ins Silikonohr stechen, nie in Menschen",
       "module": [
         1,
         7,
@@ -366,8 +366,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Schere (für den Kunststoffüberzug)",
-      "wofuer": "Überzug nach dem Stich kürzen",
+      "name": "Schere (für den Kanülenansatz)",
+      "wofuer": "Den grünen Kanülenansatz nach dem Stich abschneiden",
       "module": [
         7,
         9
@@ -476,22 +476,22 @@ window.KURS.labor.einkauf = {
   ]
 };
 
-/* Stichübungen am Silikonohr: selbst gestochen wird nur im Paket Komplett (Übungsset der Akademie).
-   Alle anderen sehen dieselben Übungen als „Zuschauen“: Clip und Ablauf, ohne Selbstkontrolle.
+/* Stichübungen am Silikonohr: selbst gestochen wird in jedem Paket, auch im Paket Basis (Entscheidung des Ausbilders), aber nur ins Silikon- bzw. Gummiohr.
+   Komplett mit dem Übungsset der Akademie, Basis und Praxis mit selbst gekauftem Material. Wer nicht in pakete steht, sieht die Übungen als „Zuschauen“.
    Gestochen wird ausschließlich ins Silikon. Ablauf nach Kursbuch S. 111–112 (Schritte 9–19), Werte aus den Datenblättern (Modul 8).
    clip: Id eines Clips in inhalte/clips.js. Fehlt der Clip noch, sehen Teilnehmer nichts; im Prüfmodus erscheint ein Hinweis.
    Drehliste für die Clips: CLIPS-PRAXISLABOR.md im Hauptordner. */
 window.KURS.labor.stich = {
-  pakete: ["komplett"],
-  einleitung: "Mit deinem Übungsset stichst du jetzt selbst: ins Silikonohr, nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Schau dir zuerst den Clip an, dann übst du. Bring dein gestochenes Silikonohr und das Übungsprotokoll zum Praxistag mit: Dort schauen wir uns deine Stichkanäle gemeinsam an.",
-  zuschauen: "In diesen Clips siehst du, wie gestochen wird: am Silikonohr, Schritt für Schritt nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Schau genau hin und sprich die Schritte mit. Selbst stechen lernst du am Praxistag unter Anleitung; im Paket Komplett übst du vorher zu Hause mit dem Übungsset.",
+  pakete: ["basis", "praxis", "komplett"],
+  einleitung: "Jetzt stichst du selbst: nur ins Silikon- oder Gummiohr (Übungsmodell), nie in Menschen, nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Im Paket Komplett nimmst du dein Übungsset, in den Paketen Basis und Praxis das Material aus der Materialliste. Schau dir zuerst den Clip an, dann übst du. Hast du einen Praxistag gebucht, bring dein gestochenes Silikonohr und das Übungsprotokoll mit: Dort schauen wir uns deine Stichkanäle gemeinsam an.",
+  zuschauen: "In diesen Clips siehst du, wie gestochen wird: am Silikonohr, Schritt für Schritt nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Schau genau hin und sprich die Schritte mit. Selbst stichst du nur ins Silikon- oder Gummiohr, nie in Menschen; am Menschen stechen lernst du erst am Praxistag unter Anleitung.",
   sicherheit: [
-    "Gestochen wird nur ins Silikonohr. Nie in dich, in andere Menschen oder in Tiere, auch nicht „nur zum Ausprobieren“.",
+    "Gestochen wird nur ins Silikon- oder Gummiohr (Übungsmodell), in jedem Paket. Nie in dich, in andere Menschen oder in Tiere, auch nicht „nur zum Ausprobieren“.",
     "Kanülen nie zurück in die Schutzkappe stecken. Die Stahlnadel kommt direkt nach dem Herausziehen in den Nadelabwurfbehälter; der volle Behälter wird fest verschlossen im Restmüll entsorgt.",
     "Arbeite mit Handschuhen auf einer Einmalunterlage, ohne Ablenkung und außer Reichweite von Kindern. Kanülen und Abwurfbehälter bewahrst du verschlossen auf.",
     "Stichst du dich doch einmal, gilt die Checkliste „Nach einer Nadelstichverletzung“ aus Modul 5."
   ],
-  set: ["Silikonohr", "Venenverweilkanülen: mindestens 8 × 18G und 2 × 16G", "kleiner Nadelabwurfbehälter", "Klemme (Snaptile oder Gazeklemme)", "Einmal-Hautmarker", "Einmalhandschuhe und Einmalunterlage", "Übungsschmuck: drei Labrets, Klemmkugelring (BCR), Barbell 38 mm", "Schere für den Kunststoffüberzug", "Klemmzange", "Kugelgreifer", "Ringöffnungs- und Ringschließzange"],
+  set: ["Silikonohr", "Venenverweilkanülen: mindestens 8 × 18G und 2 × 16G", "kleiner Nadelabwurfbehälter", "Klemme (Snaptile oder Gazeklemme)", "Einmal-Hautmarker", "Einmalhandschuhe und Einmalunterlage", "Übungsschmuck: drei Labrets, Klemmkugelring (BCR), Barbell 38 mm", "Schere für den Kanülenansatz", "Klemmzange", "Kugelgreifer", "Ringöffnungs- und Ringschließzange"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -518,14 +518,14 @@ window.KURS.labor.stich = {
       titel: "Lobe stechen und Labret einsetzen",
       modul: 9,
       clip: "labor-lobe",
-      clipText: "Lobe am Silikonohr: anzeichnen, Klemme, 18G stechen, Nadel heraus, Überzug kürzen, Labret durchdrücken, Kugel aufdrehen.",
+      clipText: "Lobe am Silikonohr: anzeichnen, Klemme, 18G stechen, Nadel heraus, Kanülenansatz abschneiden, Labret durchdrücken, Kugel aufdrehen.",
       material: ["Silikonohr", "18G-Kanüle", "Klemme", "Hautmarker", "Schere", "Labret", "Klemmzange"],
       schritte: [
         "Ein- und Austrittsstelle am Ohrläppchen markieren (Schritt 9) und die Markierung prüfen (Schritt 10).",
         "Klemme anlegen, die Markierung liegt im Fenster (Schritt 11).",
-        "Zügig in die sichtbare Seite stechen, also von vorn, wo später die Kugel sitzt (Schritt 12).",
+        "Sauber und kontrolliert in die sichtbare Seite stechen, also von vorn, wo später die Kugel sitzt (Schritt 12).",
         "Stahlnadel herausziehen und entsorgen; der Kunststoffüberzug bleibt im Stichkanal (Schritte 13 und 13a).",
-        "Überzug mit der Schere leicht kürzen und den Labret nur 2–3 mm hineinstecken (Schritte 14 und 15).",
+        "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen im Stichkanal bleibt, und den Labret nur 2–3 mm hineinstecken (Schritte 14 und 15).",
         "Den Labret durch den Stichkanal drücken, nicht ziehen (Schritt 16). Röhrchen vorsichtig abziehen (Schritt 17).",
         "Kugel greifen, Schmuck mit der Klemmzange halten und die Kugel fest aufdrehen (Schritte 18 und 19).",
         "Dreimal an verschiedenen Stellen des Ohrläppchens wiederholen."
@@ -564,7 +564,7 @@ window.KURS.labor.stich = {
       material: ["Silikonohr", "18G-Kanüle", "Klemme", "Hautmarker", "Schere", "Klemmkugelring (BCR)", "Ringöffnungs- und Ringschließzange"],
       schritte: [
         "Stelle an der Ohrkante anzeichnen (Datenblatt Helix, Modul 8) und mit der Klemme fixieren.",
-        "Stechen, Nadel heraus und entsorgen, Überzug kürzen.",
+        "Stechen, Nadel heraus und entsorgen, Kanülenansatz abschneiden.",
         "Ring mit der Ringöffnungszange vorsichtig öffnen, ein Ende in den Überzug stecken und durch den Stichkanal schieben.",
         "Röhrchen abziehen, Kugel einsetzen und den Ring mit der Ringschließzange so schließen, dass die Kugel fest einrastet."
       ],

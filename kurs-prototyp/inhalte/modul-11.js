@@ -90,7 +90,7 @@ KURS.module.push({
           "Desinfektionsmittel aus der VAH-Liste mit nachgewiesener Wirksamkeit.",
           "Kanülen, Klemmen und Verbrauchsmaterial aus dem Fachhandel für medizinischen bzw. Studiobedarf."
         ] },
-        { typ: "ergaenzung", text: "Welche Händler sich bewährt haben, ergänzt die Piercing Akademie an dieser Stelle aus eigener Erfahrung." }
+        { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." }
       ],
       fragen: [
         ["Welche Ersteinsätze kaufst du ein?", ["G23-Titan oder PTFE mit Materialnachweis", "316L, weil er günstiger ist", "Zirkon-Gold-Titan", "303er Stahl"], "Siehe Modul 6.", "S. 56"],

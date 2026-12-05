@@ -133,22 +133,22 @@ KURS.module.push({
       titel: "Preparación del cliente",
       seite: "S. 6",
       inhalt: [
-        { typ: "text", text: "Durante las 24 horas previas a la perforación, el cliente no debe consumir alcohol, drogas, cafeína ni medicamentos anticoagulantes (por ejemplo, aspirina/AAS). Estas sustancias pueden afectar a la circulación y a la coagulación de la sangre." },
-        { typ: "ergaenzung", text: "El AAS (aspirina) inhibe las plaquetas de forma permanente: tras una sola pastilla, el efecto dura unos 7 a 10 días, hasta que se forman plaquetas nuevas. Por tanto, una pausa de 24 horas no elimina el efecto. Quien haya tomado AAS en la semana anterior a la cita puede sangrar más." },
+        { typ: "text", text: "Antes de la perforación, el cliente no debe consumir alcohol ni drogas durante dos días (48 horas), cafeína durante 24 horas, ni medicamentos anticoagulantes como la aspirina/AAS durante 10 días (para los anticoagulantes recetados, ver abajo). Estas sustancias pueden afectar a la circulación y a la coagulación de la sangre." },
+        { typ: "ergaenzung", text: "El AAS (aspirina) inhibe las plaquetas de forma permanente: tras una sola pastilla, el efecto dura unos 7 a 10 días, hasta que se forman plaquetas nuevas. Por eso, para el AAS rige el plazo más largo de 10 días; una pausa de uno o dos días no elimina el efecto. Quien haya tomado AAS en los 10 días anteriores a la cita puede sangrar más." },
         { typ: "ergaenzung", text: "El cliente no debe dejar por su cuenta los anticoagulantes recetados por el médico (por ejemplo, Marcumar o Xarelto). Quien tome estos medicamentos debe consultar antes el piercing con su médico. En caso de duda, no se perfora." },
         { typ: "praxis", text: "Díselo ya al dar la cita. Así el cliente llega preparado y no tienes que mandar a nadie de vuelta a casa." }
       ],
       fragen: [
-        ["¿Qué debe evitar el cliente durante las 24 horas previas a la perforación?", ["Alcohol, drogas, cafeína y medicamentos anticoagulantes", "Alcohol y deporte; la cafeína está permitida", "Solo alcohol y drogas", "Alimentos sólidos y bebidas"], "Estas sustancias influyen en la circulación y la coagulación.", "S. 6"],
+        ["¿Qué debe evitar el cliente antes de la perforación?", ["Alcohol, drogas, cafeína y medicamentos anticoagulantes", "Alcohol y deporte; la cafeína está permitida", "Solo alcohol y drogas", "Alimentos sólidos y bebidas"], "Alcohol y drogas 2 días antes, cafeína 24 horas antes, anticoagulantes como el AAS 10 días antes. Influyen en la circulación y la coagulación.", "S. 6"],
         ["¿Cuál de estos es un anticoagulante?", ["Aspirina (AAS)", "Paracetamol", "Magnesio", "Vitamina C"], "Los anticoagulantes afectan a la coagulación.", "S. 6"],
-        ["¿Cuánto tiempo antes de la perforación debe el cliente renunciar a la cafeína?", ["24 horas", "2 horas", "48 horas", "1 semana"], "Igual que al alcohol, las drogas y los anticoagulantes.", "S. 6"],
-        ["Caso: Un cliente toma a diario un anticoagulante recetado por su médico. ¿Qué haces?", ["Que consulte antes el piercing con su médico; en caso de duda, no perforo", "Que deje el medicamento sin más 24 horas antes de la cita", "Perforo con una cánula más fina para que sangre menos", "Perforo como siempre y después presiono un poco más de tiempo"], "Nunca dejar por cuenta propia un medicamento recetado.", "Ergänzung"]
+        ["¿Cuánto tiempo antes de la perforación debe el cliente renunciar a la cafeína?", ["24 horas", "2 horas", "48 horas", "1 semana"], "Al alcohol y las drogas renuncia 2 días antes, a los anticoagulantes como el AAS 10 días antes.", "S. 6"],
+        ["Caso: Un cliente toma a diario un anticoagulante recetado por su médico. ¿Qué haces?", ["Que consulte antes el piercing con su médico; en caso de duda, no perforo", "Que deje el medicamento sin más unos días antes de la cita", "Perforo con una cánula más fina para que sangre menos", "Perforo como siempre y después presiono un poco más de tiempo"], "Nunca dejar por cuenta propia un medicamento recetado.", "Ergänzung"]
       ]
     }
   ],
   uebung: [
     "Explica a una amiga en dos frases qué significa la palabra «piercing».",
     "Enumera tres motivos por los que en el estudio no se usa pistola de perforar orejas.",
-    "Anota qué debe evitar un cliente durante las 24 horas previas a la cita."
+    "Anota qué debe evitar un cliente antes de la cita y durante cuánto tiempo."
   ]
 });

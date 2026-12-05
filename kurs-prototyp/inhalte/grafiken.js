@@ -431,11 +431,11 @@ window.KURS = window.KURS || { module: [] };
     }
     var klemme = r(20, 98, 48, 10, "fmet s1", 3) + r(92, 98, 48, 10, "fmet s1", 3) + r(20, 146, 48, 10, "fmet s1", 3) + r(92, 146, 48, 10, "fmet s1", 3);
     G.stich = { w: 640, h: 244,
-      alt: "Vier Schritte des Stichs: Klemme mit Fenster anlegen; mit der Kanüle zügig durchstechen; Stahlnadel herausziehen, der Kunststoffüberzug bleibt; Schmuck in den Überzug stecken und durch den Stichkanal drücken.",
+      alt: "Vier Schritte des Stichs: Klemme mit Fenster anlegen; mit der Kanüle sauber und kontrolliert durchstechen; Stahlnadel herausziehen, der Kunststoffüberzug bleibt; Schmuck in den Überzug stecken und durch den Stichkanal drücken.",
       text: "Der Stich in vier Bildern (Schritte 11 bis 16 im Ablauf). Der Kunststoffüberzug ist die Brücke: Er hält den Kanal offen, bis der Schmuck sitzt. Drücken, nicht ziehen.",
       svg: [
         feld(0, "1", "Klemme", ["Fenster über der", "Markierung"], klemme + c(80, 112, 3, "fa")),
-        feld(160, "2", "Stechen", ["zügig, in die", "sichtbare Seite"], klemme + '<g class="anim-stechen">' + r(76, 50, 8, 120, "fplast s1", 2) + '<polygon points="76,170 84,170 80,186" class="fmet s1"/>' + l(80, 52, 80, 170, "met b2") + "</g>" + pfeil(110, 60, 110, 96, "a b2")),
+        feld(160, "2", "Stechen", ["sauber, kontrolliert,", "in die sichtbare Seite"], klemme + '<g class="anim-stechen">' + r(76, 50, 8, 120, "fplast s1", 2) + '<polygon points="76,170 84,170 80,186" class="fmet s1"/>' + l(80, 52, 80, 170, "met b2") + "</g>" + pfeil(110, 60, 110, 96, "a b2")),
         feld(320, "3", "Nadel heraus", ["Kunststoffüberzug", "bleibt im Kanal"], r(76, 96, 8, 70, "fplast s1", 2) + '<g class="anim-raus">' + l(80, 36, 80, 84, "met b2 dash") + "</g>" + pfeil(110, 92, 110, 50, "a b2")),
         feld(480, "4", "Schmuck rein", ["drücken, nicht ziehen;", "Kunde atmet aus"], r(76, 120, 8, 64, "fplast s1", 2) + '<g class="anim-schieben">' + l(80, 54, 80, 128, "met b4") + kugel(80, 50, 7) + "</g>" + pfeil(110, 70, 110, 110, "a b2"))
       ].join("") };
@@ -606,17 +606,19 @@ window.KURS = window.KURS || { module: [] };
   // ---------- Modul 9: Der Stich in vier Bildern, schattiert ----------
   (function () {
     var D = "<defs>" + metallDefs("sx") + gruenVerlauf("sxg") + plastikVerlauf("sxk") + '<linearGradient id="sxn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56626a"/><stop offset=".45" stop-color="#f3f5f6"/><stop offset="1" stop-color="#6f7a7f"/></linearGradient></defs>';
+    // Inhalt um 30 px nach unten versetzt: Kanülenansatz (Bild 2) und Kugel (Bild 4) bewegen sich in der Animation nach oben
+    // und dürfen die Überschrift nicht überdecken.
     function feld(ox, n, titel, sub, inhalt) {
-      return '<g transform="translate(' + ox + ' 0)">' + r(4, 4, 152, 236, "fsurf s1", 10) + nr(24, 26, n) + t(40, 30, titel, "tb") +
-        e(84, 192, 60, 5, "schatten") + band3d(16, 136, 120, 30, 10, -10) + inhalt + t(80, 214, sub[0], "tm", "middle") + t(80, 228, sub[1] || "", "tm", "middle") + "</g>";
+      return '<g transform="translate(' + ox + ' 0)">' + r(4, 4, 152, 266, "fsurf s1", 10) + nr(24, 26, n) + t(40, 30, titel, "tb") +
+        '<g transform="translate(0 30)">' + e(84, 192, 60, 5, "schatten") + band3d(16, 136, 120, 30, 10, -10) + inhalt + t(80, 214, sub[0], "tm", "middle") + t(80, 228, sub[1] || "", "tm", "middle") + "</g></g>";
     }
     var klemme = zangenbacke("sx", 18, 104, 50, 11) + zangenbacke("sx", 92, 104, 50, 11) + zangenbacke("sx", 18, 155, 50, 11) + zangenbacke("sx", 92, 155, 50, 11);
     var markierung = e(80, 120, 4, 2, "fa");
     var kanuele = function (y1) { return '<rect x="76" y="62" width="8" height="' + (y1 - 62) + '" rx="2" fill="url(#sxk)" class="s1"/>' + '<rect x="78.5" y="56" width="3" height="' + (y1 - 52) + '" fill="url(#sxn)"/>' + '<polygon points="78.5,' + (y1 + 4) + ' 81.5,' + (y1 + 4) + ' 80,' + (y1 + 16) + '" fill="url(#sxn)"/>' + '<rect x="71" y="46" width="18" height="16" rx="3" fill="url(#sxg)"/>'; };
-    G.stich = { w: 640, h: 244, alt: G.stich.alt, text: G.stich.text,
+    G.stich = { w: 640, h: 274, alt: G.stich.alt, text: G.stich.text,
       svg: D + [
         feld(0, "1", "Klemme", ["Fenster über der", "Markierung"], klemme + markierung),
-        feld(160, "2", "Stechen", ["zügig, in die", "sichtbare Seite"], klemme + '<g class="anim-stechen">' + kanuele(168) + "</g>" + pfeil(114, 66, 114, 100, "a b2")),
+        feld(160, "2", "Stechen", ["sauber, kontrolliert,", "in die sichtbare Seite"], klemme + '<g class="anim-stechen">' + kanuele(168) + "</g>" + pfeil(114, 66, 114, 100, "a b2")),
         feld(320, "3", "Nadel heraus", ["Kunststoffüberzug", "bleibt im Kanal"], '<rect x="76" y="100" width="8" height="66" rx="2" fill="url(#sxk)" class="s1"/>' + '<g class="anim-raus"><rect x="78.5" y="58" width="3" height="38" fill="url(#sxn)"/><rect x="71" y="46" width="18" height="14" rx="3" fill="url(#sxg)"/></g>' + pfeil(114, 100, 114, 62, "a b2")),
         feld(480, "4", "Schmuck rein", ["drücken, nicht ziehen;", "Kunde atmet aus"], '<rect x="76" y="126" width="8" height="54" rx="2" fill="url(#sxk)" class="s1"/>' + '<g class="anim-schieben">' + '<rect x="77" y="58" width="6" height="74" rx="3" fill="url(#sxp)"/>' + kugel3d("sx", 80, 52, 8) + "</g>" + pfeil(114, 66, 114, 106, "a b2"))
       ].join("") };

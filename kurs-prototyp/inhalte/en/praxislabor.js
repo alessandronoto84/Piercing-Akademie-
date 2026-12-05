@@ -1,17 +1,17 @@
 /* Practice lab: exercises on the silicone practice model with self-check.
    Basis: procedure from module 9 (steps 1–26, course book pp. 111–112), checklists from module 5 and the exercise from module 8
    (“Practice on the silicone ear: mark the area, apply the clamp, position the cannula (without piercing)”).
-   No piercing in the dry exercises; only those with the practice kit (Complete package) pierce the silicone ear (see labor.stich); never a person.
+   No piercing in the dry exercises; in the piercing exercises (labor.stich), every package, including the Basic package, pierces only the practice model (silicone or rubber ear); never a person.
    Format: { id, titel, modul (reference), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Here you practice the hand movements you will need on the practice day. Part 1 consists of dry exercises without piercing: on the silicone practice model, on paper and at the workstation. In part 2, clips show you how piercing is done; with the Complete package, you pierce the silicone ear yourself there using the practice set. Every exercise has a self-check. Only tick off what you have really managed. Bring the completed practice template with you to the practice day.",
+  einleitung: "Here you practice the hand movements you will need on the practice day. Part 1 consists of dry exercises without piercing: on the silicone practice model, on paper and at the workstation. In part 2, clips show you how piercing is done, and you pierce yourself, but only into the practice model (silicone or rubber ear), never into people. This also applies to the Basic package. Every exercise has a self-check. Only tick off what you have really managed. Bring the completed practice template with you to the practice day.",
   sicherheit: [
-    "No piercing is done in the dry exercises. You only pierce the silicone ear with the practice set from the Complete package. You never pierce people or animals; you learn that on the practice day under supervision.",
+    "No piercing is done in the dry exercises. In the piercing exercises (part 2), you only pierce the practice model, i.e. the silicone or rubber ear; this applies to every package, including the Basic package. You never pierce people or animals; you learn that on the practice day under supervision.",
     "Only use cannulas as a dry exercise with the protective cap on. Used or uncapped cannulas go straight into the sharps container.",
     "The online course and the practice lab do not replace hands-on supervision."
   ],
-  material: "Silicone practice model (e.g. a silicone ear or practice skin from a specialist supplier of piercing and tattoo supplies; a practice set is included in the Complete package), single-use skin marker, ruler with millimeter markings, clamp, cannula with protective cap, disposable underpad, gloves, the practice template to print out.",
+  material: "Silicone practice model (e.g. a silicone or rubber ear or practice skin from a specialist supplier of piercing and tattoo supplies; a practice set is included in the Complete package), single-use skin marker, ruler with millimeter markings, clamp, cannula with protective cap, disposable underpad, gloves, the practice template to print out.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -324,13 +324,13 @@ window.KURS.labor.einkauf = {
     "url": "https://www.youlindo.de"
   },
   "komplett": "With the Complete package, we mail you the practice set. Items marked “in the practice set” are included; you get the rest yourself.",
-  "selbst": "With the Basic and Practice packages, you get the materials yourself. You will find jewelry and accessories at our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy.",
-  "prototyp": "With the Complete package, we mail you the practice set. With the Basic and Practice packages, you get the materials yourself, for example from our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy.",
+  "selbst": "With the Basic and Practice packages, you get the materials yourself. You use them to pierce the silicone or rubber ear (practice model) in the piercing exercises, never people. You will find jewelry and accessories at our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy.",
+  "prototyp": "With the Complete package, we mail you the practice set. With the Basic and Practice packages, you get the materials yourself (you only use them to pierce the silicone or rubber ear, never people), for example from our partner Youlindo; anything they don't carry is available from specialist piercing and tattoo suppliers or at a pharmacy.",
   "knopf": "Go to the Youlindo shop",
   "liste": [
     {
       "name": "Silicone practice ear or practice skin",
-      "wofuer": "Marking, applying the clamp, positioning the cannula",
+      "wofuer": "Marking, applying the clamp and piercing it in the piercing exercises",
       "module": [
         3,
         8
@@ -338,8 +338,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "IV cannulas 18G and 16G, sterile (for all piercing exercises at least 8 × 18G and 2 × 16G)",
-      "wofuer": "Handling the cannula (dry exercise with the cap on)",
+      "name": "IV cannulas 18G and 16G, sterile (for all piercing exercises on the silicone ear at least 8 × 18G and 2 × 16G)",
+      "wofuer": "Handling the cannula (dry exercise with the cap on) and piercing the silicone ear in the piercing exercises, never people",
       "module": [
         1,
         7,
@@ -366,8 +366,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Scissors (for the plastic sheath)",
-      "wofuer": "Shorten the sheath after piercing",
+      "name": "Scissors (for the cannula hub)",
+      "wofuer": "Cut off the green cannula hub after piercing",
       "module": [
         7,
         9
@@ -476,22 +476,22 @@ window.KURS.labor.einkauf = {
   ]
 };
 
-/* Piercing exercises on the silicone ear: you only pierce yourself with the Complete package (the Academy’s practice set).
-   Everyone else sees the same exercises as “watch only”: clip and procedure, without self-check.
+/* Piercing exercises on the silicone ear: every package pierces, including the Basic package (instructor’s decision), but only into the silicone or rubber ear.
+   Complete with the Academy’s practice set, Basic and Practice with materials bought themselves. Anyone not listed in pakete sees the exercises as “watch only”.
    Piercing is done exclusively into silicone. Procedure according to course book pp. 111–112 (steps 9–19), values from the data sheets (module 8).
    clip: id of a clip in inhalte/clips.js. If the clip is still missing, participants see nothing; in review mode a notice appears.
    Shot list for the clips: CLIPS-PRAXISLABOR.md in the main folder. */
 window.KURS.labor.stich = {
-  pakete: ["komplett"],
-  einleitung: "With your practice set, you now pierce yourself: into the silicone ear, following the procedure from module 9 and the data sheets from module 8. Watch the clip first, then practice. Bring your pierced silicone ear and the practice log with you to the practice day: we’ll look at your piercing channels together there.",
-  zuschauen: "In these clips you see how piercing is done: on the silicone ear, step by step, following the procedure from module 9 and the data sheets from module 8. Watch closely and say the steps along with the clip. You learn to pierce yourself on the practice day under supervision; with the Complete package, you practice at home beforehand with the practice set.",
+  pakete: ["basis", "praxis", "komplett"],
+  einleitung: "Now you pierce yourself: only into the silicone or rubber ear (practice model), never into people, following the procedure from module 9 and the data sheets from module 8. With the Complete package, you use your practice set; with the Basic and Practice packages, the materials from the materials list. Watch the clip first, then practice. If you have booked a practice day, bring your pierced silicone ear and the practice log with you: we’ll look at your piercing channels together there.",
+  zuschauen: "In these clips you see how piercing is done: on the silicone ear, step by step, following the procedure from module 9 and the data sheets from module 8. Watch closely and say the steps along with the clip. You yourself only pierce the silicone or rubber ear, never people; you only learn to pierce people on the practice day under supervision.",
   sicherheit: [
-    "Only pierce the silicone ear. Never yourself, other people or animals, not even “just to try it out”.",
+    "Only pierce the silicone or rubber ear (practice model), in every package. Never yourself, other people or animals, not even “just to try it out”.",
     "Never put cannulas back into the protective cap. The steel needle goes straight into the sharps container after you pull it out; the full container is closed tightly and disposed of with regular trash.",
     "Work with gloves on a disposable underpad, without distractions and out of reach of children. Keep cannulas and the sharps container locked away.",
     "If you do prick yourself, the checklist “After a needlestick injury” from module 5 applies."
   ],
-  set: ["Silicone ear", "IV cannulas: at least 8 × 18G and 2 × 16G", "Small sharps container", "Clamp (Snaptile or gauze clamp)", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: three labrets, ball closure ring (BCR), barbell 38 mm", "Scissors for the plastic sheath", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers"],
+  set: ["Silicone ear", "IV cannulas: at least 8 × 18G and 2 × 16G", "Small sharps container", "Clamp (Snaptile or gauze clamp)", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: three labrets, ball closure ring (BCR), barbell 38 mm", "Scissors for the cannula hub", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -518,14 +518,14 @@ window.KURS.labor.stich = {
       titel: "Piercing a lobe and inserting a labret",
       modul: 9,
       clip: "labor-lobe",
-      clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out, trim the sheath, push the labret through, screw on the ball.",
+      clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out, cut off the cannula hub, push the labret through, screw on the ball.",
       material: ["Silicone ear", "18G cannula", "Clamp", "Skin marker", "Scissors", "Labret", "Holding pliers"],
       schritte: [
         "Mark the entry and exit points on the earlobe (step 9) and check the marking (step 10).",
         "Apply the clamp, with the marking in the window (step 11).",
-        "Pierce swiftly into the visible side, i.e. from the front, where the ball will later sit (step 12).",
+        "Pierce cleanly and in a controlled way into the visible side, i.e. from the front, where the ball will later sit (step 12).",
         "Pull out the steel needle and dispose of it; the plastic sheath stays in the piercing channel (steps 13 and 13a).",
-        "Trim the sheath slightly with the scissors and insert the labret only 2–3 mm into it (steps 14 and 15).",
+        "Cut off the green hub of the cannula with the scissors so that only the transparent tube stays in the channel, and insert the labret only 2–3 mm into it (steps 14 and 15).",
         "Push the labret through the piercing channel, don’t pull (step 16). Carefully pull off the tube (step 17).",
         "Pick up the ball, hold the jewelry with the holding pliers and screw the ball on firmly (steps 18 and 19).",
         "Repeat three times at different points on the earlobe."
@@ -564,7 +564,7 @@ window.KURS.labor.stich = {
       material: ["Silicone ear", "18G cannula", "Clamp", "Skin marker", "Scissors", "Ball closure ring (BCR)", "Ring opening pliers and ring closing pliers"],
       schritte: [
         "Mark the spot on the rim of the ear (helix data sheet, module 8) and fix it with the clamp.",
-        "Pierce, take the needle out and dispose of it, trim the sheath.",
+        "Pierce, take the needle out and dispose of it, cut off the cannula hub.",
         "Carefully open the ring with the ring opening pliers, insert one end into the sheath and push it through the piercing channel.",
         "Pull off the tube, insert the ball and close the ring with the ring closing pliers so that the ball snaps firmly into place."
       ],

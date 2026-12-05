@@ -72,7 +72,7 @@ KURS.module.push({
         { typ: "grafik", id: "schmerzleitung" },
         { typ: "text", text: "En la médula espinal, los reflejos desencadenan un movimiento de huida antes de que el dolor se perciba de forma consciente, por ejemplo retirar la mano antes de reconocer que la placa de la cocina está caliente." },
         { typ: "text", text: "La información llega al cerebro a través del cordón anterolateral (tracto espinotalámico). En la corteza cerebral el dolor se vuelve consciente; en el sistema límbico se valora emocionalmente. Para cada zona de la piel existe un área correspondiente en la corteza sensitiva (homúnculo sensitivo). La localización precisa es un proceso de aprendizaje." },
-        { typ: "praxis", text: "Si un cliente se sobresalta durante la perforación, a menudo se trata del reflejo medular, que es más rápido que cualquier intención. Por eso la pinza sujeta la zona y tú perforas con rapidez." }
+        { typ: "praxis", text: "Si un cliente se sobresalta durante la perforación, a menudo se trata del reflejo medular, que es más rápido que cualquier intención. Por eso la pinza sujeta la zona y tú perforas de forma limpia y controlada." }
       ],
       fragen: [
         ["¿Qué fibras nerviosas conducen el dolor rápidamente (unos 20 m/s)?", ["Fibras A-delta", "Fibras C", "Fibras motoras", "Fibras vegetativas"], "Las fibras C conducen hasta unos 2,5 m/s.", "S. 10"],
@@ -93,7 +93,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Procedimiento", "Efecto", "Quién"], zeilen: [
           ["Anestesia general", "Actúa sobre el cerebro", "Solo un médico especialista (anestesiólogo)"],
           ["Anestesia regional", "Inhibe durante un tiempo limitado partes de la médula espinal, plexos nerviosos o nervios individuales", "Solo un médico"],
-          ["Anestesia local en sentido amplio", "Bloquea la transmisión de una pequeña superficie directamente en las terminaciones nerviosas", "Piercer, con productos permitidos"]
+          ["Anestesia local en sentido amplio", "Bloquea la transmisión de una pequeña superficie directamente en las terminaciones nerviosas, es decir, en el sistema nervioso periférico (los nervios fuera del cerebro y la médula espinal)", "Piercer, con productos permitidos"]
         ] },
         { typ: "text", text: "Además de aliviar el dolor, un anestesiólogo se asegura de que se mantengan las funciones vitales y de que el organismo esté protegido de factores de estrés, como el ir y venir de personas, el teléfono o el timbre." },
         { typ: "merke", text: "También por eso, y no solo por la higiene, trabajas exclusivamente en una sala separada y tranquila a la que solo tienen acceso el cliente y tú. En ese momento, nada es tan importante como para interrumpir esa calma." }
@@ -102,7 +102,7 @@ KURS.module.push({
         ["¿Qué sustancias propias del cuerpo atenúan el dolor en la médula espinal?", ["Endorfinas", "Histaminas", "Prostaglandinas", "Bradicininas"], "Aquí actúan los opiáceos.", "S. 11"],
         ["¿Pueden los piercers usar anestésicos o analgésicos con receta, como los opiáceos?", ["No", "Sí, con consentimiento por escrito", "Solo en piercings íntimos", "Sí, si un médico los ha recetado"], "Poco habitual y prohibido en Alemania.", "S. 11"],
         ["¿Qué anestesia solo puede realizar un médico?", ["La anestesia regional de nervios, plexos nerviosos o médula espinal", "El enfriamiento con espray de frío", "La aplicación de una pomada sin receta", "El enfriamiento con cubitos de hielo"], "Ver cap. 4.", "S. 11"],
-        ["¿En qué se basa la anestesia local?", ["En actuar sobre el sistema nervioso periférico", "En actuar sobre el cerebro", "En bloquear la médula espinal", "En estrechar los vasos sanguíneos"], "Bloquea la transmisión en las terminaciones nerviosas.", "S. 11–12"],
+        ["¿En qué se basa la anestesia local?", ["En actuar sobre el sistema nervioso periférico", "En actuar sobre el cerebro", "En bloquear la médula espinal", "En estrechar los vasos sanguíneos"], "Bloquea la transmisión en las terminaciones nerviosas, es decir, en el sistema nervioso periférico: los nervios fuera del cerebro y la médula espinal.", "S. 11–12"],
         ["¿Por qué trabajas en una sala separada y tranquila?", ["Por la higiene y para protegerte de factores de estrés", "Porque lo exige la oficina de comercio", "Para poder trabajar más rápido", "Solo por el ruido del autoclave"], "El teléfono, el timbre y el ir y venir de personas molestan.", "S. 12"],
         ["Caso: Durante la perforación suena el teléfono del estudio. ¿Qué haces?", ["Lo dejo sonar y me quedo con el cliente", "Contesto un momento y después me desinfecto las manos", "Le pido al cliente que espere un momento", "Contesto con los guantes puestos"], "Nada puede interrumpir la calma en ese momento.", "S. 12"]
       ]

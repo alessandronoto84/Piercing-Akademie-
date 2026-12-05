@@ -196,7 +196,7 @@ KURS.module.push({
         { typ: "achtung", text: "Initial jewelry must always have an extra length of about 4 mm. The fresh piercing channel can swell and must never be closed off or constricted by balls or discs during the healing phase. This applies to bars; for rings (for example helix, septum, Prince Albert), what matters is a sufficiently large inner diameter." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Measure the area with the caliper and plan the extra length before you take the initial jewelry out of its sterile packaging. After healing, shorter second jewelry can follow." }
+        { typ: "praxis", text: "Measure the area with the caliper (a measuring tool that measures jewelry and distances to the millimeter; more on this in module 7) and plan the extra length before you take the initial jewelry out of its sterile packaging. After healing, shorter second jewelry can follow." }
       ],
       fragen: [
         ["How much extra length does initial jewelry need?", ["About 4 mm", "About 1 mm", "About 8 mm", "About 1 cm"], "The fresh piercing channel can swell.", "S. 74"],

@@ -88,7 +88,7 @@ KURS.module.push({
         { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ein Dauerwerkzeug: Sie wird nach jedem Kunden sterilisiert und wiederverwendet. Beide halten die Stelle gleich gut, du kannst sie austauschen." },
         { typ: "text", text: "Einige Piercings lassen sich nicht mit einer Zange stechen. Bei Piercings in der inneren Ohrmuschel, zum Beispiel Rook und Daith, nutzt man das Nadelauffangrohr (Receiving Tube). Es verhindert, dass die Kanüle das umliegende Gewebe verletzt." },
         { typ: "galerie", titel: "Aus dem Kursbuch", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]], text: "Kursbuch S. 65 und 68." },
-        { typ: "praxis", text: "Manche Piercings, etwa Helix oder Bauchnabel, können auch freihand gestochen werden. Das setzt eine sichere Hand voraus; als Anfänger arbeitest du besser mit Klemme." }
+        { typ: "praxis", text: "Manche Piercings, etwa Helix oder Bauchnabel, können auch freihand gestochen werden. Bei anderen, zum Beispiel dem Industrial, nennt das Datenblatt keine Klemme: Dort stichst du freihand, auch als Anfänger. Das setzt eine sichere Hand voraus, deshalb übst du das Freihandstechen am Übungsmodell (Silikonohr), bevor du es am Kunden machst." }
       ],
       fragen: [
         ["Wozu dient eine Piercing-Zange bzw. Klemme?", ["Sie hält die Stelle, damit die Haut beim Stechen in Position bleibt", "Sie hält den Schmuck beim Aufdrehen der Kugel", "Sie fängt die Kanüle bei Rook und Daith auf", "Sie spreizt Klemmkugelringe"], "Es gibt viele Zangen für verschiedene Piercings.", "S. 65"],
@@ -103,10 +103,11 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Werkzeug", "Wofür"], zeilen: [
           ["Einführhilfe", "Spitzer, langsam breiter werdender Stab; abgeheilte Stichkanäle vorsichtig dehnen oder verklebte Kanäle freischieben"],
           ["Klemmzange", "Hält den eingesetzten Schmuck, während die Kugel aufgedreht wird"],
-          ["Schere", "Kürzt das Kunststoffröhrchen der Kanüle nach dem Stich, damit der Schmuck leichter hineingeht"],
+          ["Schere", "Schneidet nach dem Stich den grünen Ansatz der Kanüle ab, sodass nur das transparente Röhrchen im Stichkanal bleibt"],
           ["Kugelgreifer", "Hält Piercingkugeln und erleichtert das Aufschrauben"],
           ["Messschieber", "Misst Schmuck und justiert die Position des Piercings"],
           ["Ringöffnungs- und Ringschließzange", "Spreizt oder schließt Klemmkugelringe (BCR) zum Entfernen oder Einsetzen der Kugel"],
+          ["Pinzette", "Setzt kleine Teile ein, zum Beispiel die Kugel in die Öffnung eines Klemmkugelrings (BCR)"],
           ["Taschenlampe (grünes Licht)", "Durchleuchtet zum Beispiel das Ohr, um Blutgefäße zu erkennen"],
           ["Mini-Seitenschneider", "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt"]
         ] },
@@ -114,7 +115,7 @@ KURS.module.push({
         { typ: "galerie", titel: "Die Hilfswerkzeuge", bilder: [["einfuehrhilfe", "Einführhilfe"], ["klemmzange", "Klemmzange"], ["schere", "Schere"], ["kugelgreifer", "Kugelgreifer"], ["messschieber", "Messschieber"], ["ringoeffnungszange", "Ringöffnungszange"], ["ringschliesszange", "Ringschließzange"], ["taschenlampe", "Taschenlampe (mit Grünlicht-Modus bzw. -Aufsatz)"], ["seitenschneider", "Mini-Seitenschneider"]], text: "Kursbuch S. 66–69 und 73." }
       ],
       fragen: [
-        ["Wofür ist die Schere beim Piercen da?", ["Zum Kürzen des Kunststoffröhrchens nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "So lässt sich der Schmuck leichter einführen.", "S. 67"],
+        ["Wofür ist die Schere beim Piercen da?", ["Zum Abschneiden des grünen Kanülenansatzes nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "Nur das transparente Röhrchen bleibt im Stichkanal; in das Röhrchen wird der Schmuck gesteckt.", "S. 67"],
         ["Worauf achtest du bei der Einführhilfe?", ["Sehr vorsichtig vorgehen, um Verletzungen zu vermeiden", "Sie nur bei frischen Stichkanälen verwenden", "Sie mit Druck drehen, bis sie durchgeht", "Sie ohne Gleitmittel verwenden"], "Abgeheilte Kanäle vorsichtig dehnen.", "S. 66"],
         ["Womit trennst du Schmuck auf, dessen Kugel sich nicht löst?", ["Mit dem Mini-Seitenschneider", "Mit der Ringöffnungszange", "Mit dem Kugelgreifer", "Mit der Schere"], "Der Schmuck wird dabei zerstört.", "S. 73"],
       ]
@@ -148,7 +149,7 @@ KURS.module.push({
       inhalt: [
         { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert." },
         { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe oder der Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
-        { typ: "ergaenzung", text: "Laut Kursbuch (S. 35) werden Kugelgreifer, Klemme und Schere als Werkzeuge ohne direkten Hautkontakt nur desinfiziert. Die Akademie verlangt für sie steriles Material: Die Schere kürzt den Überzug im frischen Stichkanal, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
+        { typ: "ergaenzung", text: "Laut Kursbuch (S. 35) werden Kugelgreifer, Klemme und Schere als Werkzeuge ohne direkten Hautkontakt nur desinfiziert. Die Akademie verlangt für sie steriles Material: Die Schere schneidet den Kanülenansatz direkt am Überzug ab, der im frischen Stichkanal steckt, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
       ],
       fragen: [
         ["Was muss steril sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt", "Nur die Kanülen, alles andere wird desinfiziert", "Nur Nadeln und Klemmen, nicht Schere und Kugelgreifer", "Nur die Ersteinsätze und ihre Kugeln"], "Also auch Schere, Kugelgreifer und Klemmzange. Nur Gegenstände ohne Kontakt zum Sterilfeld werden desinfiziert.", "Ergänzung"],

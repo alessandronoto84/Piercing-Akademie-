@@ -90,7 +90,7 @@ KURS.module.push({
           "Desinfectantes de la lista VAH (Asociación alemana de Higiene Aplicada) con eficacia demostrada.",
           "Cánulas, pinzas y material fungible de proveedores especializados en material médico o para estudios."
         ] },
-        { typ: "ergaenzung", text: "Qué proveedores han dado buen resultado lo añadirá aquí la Piercing Akademie a partir de su propia experiencia." }
+        { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." }
       ],
       fragen: [
         ["¿Qué joyas iniciales compras?", ["Titanio G23 o PTFE con certificado de material", "316L, porque es más barato", "Titanio oro circonio", "Acero 303"], "Ver módulo 6.", "S. 56"],

@@ -1,17 +1,17 @@
 /* Laboratorio de práctica: ejercicios en el modelo de práctica de silicona con autocontrol.
    Base: procedimiento del módulo 9 (pasos 1–26, libro del curso págs. 111–112), listas de control del módulo 5 y el ejercicio del módulo 8
    («Practica en la oreja de silicona: marcar la zona, colocar la pinza, posicionar la cánula (sin perforar)»).
-   En los ejercicios en seco no se perfora; solo quien tiene el kit de práctica (paquete Completo) perfora la oreja de silicona (ver labor.stich); nunca a personas.
+   En los ejercicios en seco no se perfora; en los ejercicios de perforación (labor.stich), en todos los paquetes, también el Básico, solo se perfora el modelo de práctica (oreja de silicona o de goma); nunca a personas.
    Formato: { id, titel, modul (referencia), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Aquí practicas los movimientos que necesitarás el día de práctica. La parte 1 son ejercicios en seco sin perforar: en el modelo de práctica de silicona, en papel y en el puesto de trabajo. En la parte 2, unos clips te muestran cómo se perfora; con el paquete Completo, allí perforas tú mismo la oreja de silicona con el kit de práctica. Cada ejercicio tiene un autocontrol. Marca solo lo que de verdad hayas conseguido. Lleva la plantilla de práctica rellenada al día de práctica.",
+  einleitung: "Aquí practicas los movimientos que necesitarás el día de práctica. La parte 1 son ejercicios en seco sin perforar: en el modelo de práctica de silicona, en papel y en el puesto de trabajo. En la parte 2, unos clips te muestran cómo se perfora y perforas tú mismo, pero solo en el modelo de práctica (oreja de silicona o de goma), nunca a personas. Esto también vale para el paquete Básico. Cada ejercicio tiene un autocontrol. Marca solo lo que de verdad hayas conseguido. Lleva la plantilla de práctica rellenada al día de práctica.",
   sicherheit: [
-    "En los ejercicios en seco no se perfora. Solo perforas la oreja de silicona con el kit de práctica del paquete Completo. Nunca perforas a personas ni a animales; eso lo aprendes el día de práctica bajo supervisión.",
+    "En los ejercicios en seco no se perfora. En los ejercicios de perforación (parte 2) solo perforas el modelo de práctica, es decir, la oreja de silicona o de goma; esto vale para todos los paquetes, también el Básico. Nunca perforas a personas ni a animales; eso lo aprendes el día de práctica bajo supervisión.",
     "Usa las cánulas solo como ejercicio en seco, con el capuchón protector puesto. Las cánulas usadas o destapadas van de inmediato al contenedor para objetos punzantes.",
     "El curso online y el laboratorio de práctica no sustituyen la formación práctica supervisada."
   ],
-  material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona o piel de práctica de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica), marcador cutáneo desechable, regla con escala milimétrica, pinza, cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
+  material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona o de goma, o piel de práctica de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica), marcador cutáneo desechable, regla con escala milimétrica, pinza, cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -324,13 +324,13 @@ window.KURS.labor.einkauf = {
     "url": "https://www.youlindo.de"
   },
   "komplett": "Con el paquete Completo te enviamos el set de práctica por correo. Lo marcado con «en el set de práctica» viene incluido; el resto lo consigues tú.",
-  "selbst": "Con los paquetes Básico y Práctica, el material lo consigues tú. Las joyas y los accesorios los encuentras en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia.",
-  "prototyp": "Con el paquete Completo te enviamos el set de práctica por correo. Con los paquetes Básico y Práctica, el material lo consigues tú, por ejemplo en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia.",
+  "selbst": "Con los paquetes Básico y Práctica, el material lo consigues tú. Con él perforas la oreja de silicona o de goma (modelo de práctica) en los ejercicios de perforación, nunca a personas. Las joyas y los accesorios los encuentras en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia.",
+  "prototyp": "Con el paquete Completo te enviamos el set de práctica por correo. Con los paquetes Básico y Práctica, el material lo consigues tú (con él solo perforas la oreja de silicona o de goma, nunca a personas), por ejemplo en nuestro socio Youlindo; lo que no tengan, lo consigues en tiendas especializadas en material de piercing y tatuaje o en la farmacia.",
   "knopf": "Ir a la tienda de Youlindo",
   "liste": [
     {
       "name": "Oreja de silicona de práctica o piel de práctica",
-      "wofuer": "Marcar, colocar la pinza, apoyar la cánula",
+      "wofuer": "Marcar, colocar la pinza y perforarla en los ejercicios de perforación",
       "module": [
         3,
         8
@@ -338,8 +338,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Cánulas intravenosas 18G y 16G, estériles (para todos los ejercicios de perforación, al menos 8 × 18G y 2 × 16G)",
-      "wofuer": "Manejar la cánula (ejercicio en seco con el capuchón puesto)",
+      "name": "Cánulas intravenosas 18G y 16G, estériles (para todos los ejercicios de perforación en la oreja de silicona, al menos 8 × 18G y 2 × 16G)",
+      "wofuer": "Manejar la cánula (ejercicio en seco con el capuchón puesto) y perforar la oreja de silicona en los ejercicios de perforación, nunca a personas",
       "module": [
         1,
         7,
@@ -366,8 +366,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Tijeras (para la vaina de plástico)",
-      "wofuer": "Acortar la vaina tras la perforación",
+      "name": "Tijeras (para el cono de la cánula)",
+      "wofuer": "Cortar el cono verde de la cánula tras la perforación",
       "module": [
         7,
         9
@@ -476,22 +476,22 @@ window.KURS.labor.einkauf = {
   ]
 };
 
-/* Ejercicios de perforación en la oreja de silicona: solo se perfora uno mismo con el paquete Completo (kit de práctica de la Academia).
-   Todos los demás ven los mismos ejercicios en modo «solo mirar»: clip y procedimiento, sin autocontrol.
+/* Ejercicios de perforación en la oreja de silicona: se perfora en todos los paquetes, también el Básico (decisión del instructor), pero solo en la oreja de silicona o de goma.
+   Completo con el kit de práctica de la Academia, Básico y Práctica con material comprado por uno mismo. Quien no figure en pakete ve los ejercicios en modo «solo mirar».
    Se perfora exclusivamente en silicona. Procedimiento según el libro del curso págs. 111–112 (pasos 9–19), valores de las fichas técnicas (módulo 8).
    clip: id de un clip en inhalte/clips.js. Si el clip todavía falta, los participantes no ven nada; en el modo de revisión aparece un aviso.
    Lista de rodaje de los clips: CLIPS-PRAXISLABOR.md en la carpeta principal. */
 window.KURS.labor.stich = {
-  pakete: ["komplett"],
-  einleitung: "Con tu kit de práctica, ahora perforas tú mismo: en la oreja de silicona, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Mira primero el clip y después practica. Lleva tu oreja de silicona perforada y el registro de práctica al día de práctica: allí revisaremos juntos tus canales de perforación.",
-  zuschauen: "En estos clips ves cómo se perfora: en la oreja de silicona, paso a paso, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Fíjate bien y repite los pasos en voz alta. A perforar tú mismo aprendes el día de práctica bajo supervisión; con el paquete Completo practicas antes en casa con el kit de práctica.",
+  pakete: ["basis", "praxis", "komplett"],
+  einleitung: "Ahora perforas tú mismo: solo en la oreja de silicona o de goma (modelo de práctica), nunca a personas, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Con el paquete Completo usas tu kit de práctica; con los paquetes Básico y Práctica, el material de la lista de materiales. Mira primero el clip y después practica. Si has reservado un día de práctica, lleva tu oreja de silicona perforada y el registro de práctica: allí revisaremos juntos tus canales de perforación.",
+  zuschauen: "En estos clips ves cómo se perfora: en la oreja de silicona, paso a paso, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Fíjate bien y repite los pasos en voz alta. Tú mismo solo perforas la oreja de silicona o de goma, nunca a personas; a perforar personas aprendes el día de práctica bajo supervisión.",
   sicherheit: [
-    "Solo se perfora en la oreja de silicona. Nunca en ti, en otras personas ni en animales, ni siquiera «solo para probar».",
+    "Solo se perfora en la oreja de silicona o de goma (modelo de práctica), en todos los paquetes. Nunca en ti, en otras personas ni en animales, ni siquiera «solo para probar».",
     "Nunca vuelvas a meter las cánulas en el capuchón protector. La aguja de acero va directamente al contenedor para objetos punzantes después de retirarla; el contenedor lleno se cierra bien y se desecha con los residuos generales.",
     "Trabaja con guantes sobre un empapador desechable, sin distracciones y fuera del alcance de los niños. Guarda las cánulas y el contenedor bajo llave.",
     "Si a pesar de todo te pinchas, se aplica la lista de control «Tras un pinchazo con aguja» del módulo 5."
   ],
-  set: ["Oreja de silicona", "Cánulas intravenosas: al menos 8 × 18G y 2 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para la vaina de plástico", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros"],
+  set: ["Oreja de silicona", "Cánulas intravenosas: al menos 8 × 18G y 2 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -518,14 +518,14 @@ window.KURS.labor.stich = {
       titel: "Perforar un lobe y colocar un labret",
       modul: 9,
       clip: "labor-lobe",
-      clipText: "Lobe en la oreja de silicona: marcar, pinza, perforar con 18G, retirar la aguja, recortar la vaina, empujar el labret, enroscar la bola.",
+      clipText: "Lobe en la oreja de silicona: marcar, pinza, perforar con 18G, retirar la aguja, cortar el cono de la cánula, empujar el labret, enroscar la bola.",
       material: ["Oreja de silicona", "Cánula 18G", "Pinza", "Marcador cutáneo", "Tijeras", "Labret", "Pinza de sujeción"],
       schritte: [
         "Marcar los puntos de entrada y de salida en el lóbulo (paso 9) y comprobar la marca (paso 10).",
         "Colocar la pinza; la marca queda en la ventana (paso 11).",
-        "Perforar con decisión hacia el lado visible, es decir, desde delante, donde después irá la bola (paso 12).",
+        "Perforar de forma limpia y controlada hacia el lado visible, es decir, desde delante, donde después irá la bola (paso 12).",
         "Retirar la aguja de acero y desecharla; la vaina de plástico se queda en el canal de la perforación (pasos 13 y 13a).",
-        "Recortar un poco la vaina con las tijeras e introducir el labret solo 2–3 mm en ella (pasos 14 y 15).",
+        "Cortar con las tijeras el cono verde de la cánula, de modo que solo el tubito transparente quede en el canal, e introducir el labret solo 2–3 mm en él (pasos 14 y 15).",
         "Empujar el labret a través del canal de la perforación, no tirar (paso 16). Retirar con cuidado el tubito (paso 17).",
         "Tomar la bola, sujetar la joya con la pinza de sujeción y enroscar la bola firmemente (pasos 18 y 19).",
         "Repetir tres veces en distintos puntos del lóbulo."
@@ -564,7 +564,7 @@ window.KURS.labor.stich = {
       material: ["Oreja de silicona", "Cánula 18G", "Pinza", "Marcador cutáneo", "Tijeras", "BCR (aro de bola cautiva)", "Pinza para abrir aros y pinza para cerrar aros"],
       schritte: [
         "Marcar el punto en el borde de la oreja (ficha técnica Helix, módulo 8) y fijarlo con la pinza.",
-        "Perforar, retirar la aguja y desecharla, recortar la vaina.",
+        "Perforar, retirar la aguja y desecharla, cortar el cono de la cánula.",
         "Abrir el aro con cuidado con la pinza para abrir aros, introducir un extremo en la vaina y empujarlo a través del canal de la perforación.",
         "Retirar el tubito, colocar la bola y cerrar el aro con la pinza para cerrar aros de modo que la bola encaje firmemente."
       ],

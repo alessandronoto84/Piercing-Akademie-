@@ -196,7 +196,7 @@ KURS.module.push({
         { typ: "achtung", text: "La joya inicial debe tener siempre una longitud extra de unos 4 mm. El canal de la perforación recién hecho puede hincharse y nunca debe quedar cerrado ni oprimido por bolas o discos durante la fase de cicatrización. Esto vale para las barras; en los aros (por ejemplo helix, septum, Príncipe Alberto) lo que importa es un diámetro interior suficientemente grande." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Mide la zona con el calibre y planifica la longitud extra antes de sacar la joya inicial de su envase estéril. Tras la cicatrización puede colocarse una segunda joya más corta." }
+        { typ: "praxis", text: "Mide la zona con el calibre (una herramienta que mide joyas y distancias al milímetro; más en el módulo 7) y planifica la longitud extra antes de sacar la joya inicial de su envase estéril. Tras la cicatrización puede colocarse una segunda joya más corta." }
       ],
       fragen: [
         ["¿Cuánta longitud extra necesita una joya inicial?", ["Unos 4 mm", "Aproximadamente 1 mm", "Unos 8 mm", "Aproximadamente 1 cm"], "El canal recién hecho puede hincharse.", "S. 74"],

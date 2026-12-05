@@ -60,19 +60,19 @@ KURS.module.push({
         { typ: "foto", id: "stechen", text: "Working on the ear with gloves and a clamp. Course book p. 111." },
         { typ: "schritte", start: 11, punkte: [
           "Apply the clamp or receiving tube.",
-          "Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. The faster you pierce, the less pain.",
+          "Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Pierce cleanly and in a controlled way.",
           "Pull out the cannula; the plastic sheath stays in the piercing channel.",
           { nr: "13a", text: "Drop the steel needle straight into the sharps container." },
-          "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily.",
-          "Insert the initial jewelry only 2–3 mm into the plastic sheath. The jewelry then pushes the tube ahead of it through the channel.",
+          "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel.",
+          "Insert the initial jewelry only 2–3 mm into the plastic sheath. The jewelry then pushes the tube ahead of it through the channel. Which side the jewelry is inserted from depends on the jewelry.",
           "Push it through the piercing channel, don’t pull, or the jewelry may slip off. This is painful: have the client breathe out while you do it."
         ] },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
         ["Which side do you ideally pierce into?", ["The visible side – with a labret, where the ball sits", "Always from the inside out", "Always from back to front", "Where the disc sits"], "Step 12.", "S. 112"],
-        ["What is true of the speed of the piercing?", ["The faster you pierce, the less pain", "Pierce slowly so the tissue gives way", "Speed makes no difference", "Fast only for cartilage, otherwise slowly"], "Step 12.", "S. 112"],
-        ["Why do you trim the plastic sheath?", ["So the jewelry goes in more easily", "So it doesn’t stay in the channel", "So the needle comes out more easily", "So less blood escapes"], "Step 14.", "S. 112"],
+        ["What is true of the speed of the piercing?", ["Pierce cleanly and in a controlled way", "As fast as possible, then it hurts less", "Pierce slowly so the tissue gives way", "Fast only for cartilage, otherwise slowly"], "Step 12: Speed is not what matters. You always pierce cleanly and in a controlled way.", "S. 112"],
+        ["What do you cut off with the scissors in step 14?", ["The green hub of the cannula, so that only the transparent tube stays in the piercing channel", "The transparent tube right at the skin", "The tip of the steel needle", "A piece of the initial jewelry"], "Step 14: The jewelry is then inserted into the tube.", "S. 112"],
         ["What do you have the client do while you push the jewelry through?", ["Breathe out", "Breathe in and hold their breath", "Count out loud", "Close their eyes and swallow"], "Step 16.", "S. 112"]
       ]
     },

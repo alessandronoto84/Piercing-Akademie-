@@ -60,19 +60,19 @@ KURS.module.push({
         { typ: "foto", id: "stechen", text: "Trabajo en la oreja con guantes y pinza. Libro del curso pág. 111." },
         { typ: "schritte", start: 11, punkte: [
           "Colocar la pinza o el tubo receptor.",
-          "Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Cuanto más rápido se perfora, menos dolor.",
+          "Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Perforar de forma limpia y controlada.",
           "Retirar la cánula; la vaina de plástico se queda en el canal de la perforación.",
           { nr: "13a", text: "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes." },
-          "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor.",
-          "Introducir la joya inicial solo 2–3 mm en la vaina de plástico. Después la joya empuja el tubo por delante a través del canal.",
+          "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación.",
+          "Introducir la joya inicial solo 2–3 mm en la vaina de plástico. Después la joya empuja el tubo por delante a través del canal. Por qué lado se introduce la joya depende de la joya.",
           "Empujarla a través del canal de la perforación, no tirar de ella; si no, la joya puede salirse. Es doloroso: pide al cliente que exhale mientras tanto."
         ] },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
         ["¿Hacia dónde perforas idealmente?", ["Hacia el lado visible; en el labret, donde va la bola", "Siempre de dentro hacia fuera", "Siempre de atrás hacia delante", "Hacia donde va la placa"], "Paso 12.", "S. 112"],
-        ["¿Qué es cierto sobre la velocidad de la perforación?", ["Cuanto más rápido se perfora, menos dolor", "Perforar despacio para que el tejido ceda", "La velocidad no influye", "Rápido solo en cartílago, si no, despacio"], "Paso 12.", "S. 112"],
-        ["¿Por qué recortas la vaina de plástico?", ["Para que la joya entre mejor", "Para que no se quede en el canal", "Para que la aguja salga más fácilmente", "Para que salga menos sangre"], "Paso 14.", "S. 112"],
+        ["¿Qué es cierto sobre la velocidad de la perforación?", ["Perforar de forma limpia y controlada", "Lo más rápido posible, así duele menos", "Perforar despacio para que el tejido ceda", "Rápido solo en cartílago, si no, despacio"], "Paso 12: Lo importante no es la velocidad. Siempre perforas de forma limpia y controlada.", "S. 112"],
+        ["¿Qué cortas con las tijeras en el paso 14?", ["El cono verde de la cánula, de modo que solo el tubito transparente quede en el canal", "El tubito transparente justo a ras de la piel", "La punta de la aguja de acero", "Un trozo de la joya inicial"], "Paso 14: Después se introduce la joya en el tubito.", "S. 112"],
         ["¿Qué le pides al cliente mientras empujas la joya?", ["Que exhale", "Que inhale y aguante la respiración", "Que cuente en voz alta", "Que cierre los ojos y trague"], "Paso 16.", "S. 112"]
       ]
     },

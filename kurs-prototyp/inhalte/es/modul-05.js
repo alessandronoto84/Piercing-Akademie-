@@ -418,7 +418,7 @@ KURS.module.push({
           "Indicadores físicos: termómetros, medidores de presión y temporizadores en la cámara",
           "Control continuo con indicadores químicos en los envases o tiras adhesivas (tiras Sponti) que cambian de color, normalmente a marrón",
           "Cada seis meses o tras 400 lotes: pasar indicadores biológicos (pruebas de esporas) por el autoclave y hacerlos analizar en un laboratorio certificado",
-          "En aparatos con prevacío, el test de Bowie-Dick a diario (según el aparato, como test Helix)"
+          "En aparatos con prevacío, el test de Bowie-Dick a diario (según el aparato, como test Helix: un dispositivo de prueba para el autoclave que no tiene nada que ver con el piercing Helix)"
         ] },
         { typ: "merke", text: "Estas pruebas se pueden solicitar a la oficina de salud pública competente y deben presentarse a las autoridades locales cuando las pidan." }
       ],

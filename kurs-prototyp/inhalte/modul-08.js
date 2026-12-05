@@ -43,7 +43,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Tragus und Anti-Tragus",
         seite: "S. 76–77",
         inhalt: [
-          db("Tragus", "Knorpelfortsatz am Gehöreingang.", "Labret, BCR, Barbell", "Punch, 18G, 16G", "Traguszange, Nadelauffangrohr", "", "S. 76"),
+          db("Tragus", "Knorpelfortsatz am Gehöreingang.", "Labret, BCR, Barbell", "Punch, 18G, 16G", "Traguszange oder Snaptile, Nadelauffangrohr", "", "S. 76"),
           { typ: "animation", id: "labor-tragus" },
           db("Anti-Tragus", "Der dem Tragus gegenüberliegende Knorpelfortsatz.", "Hufeisen, Banane, BCR", "18G", "Nadelauffangrohr", "", "S. 77")
         ],
@@ -164,7 +164,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Bauchnabel",
         seite: "S. 94",
         inhalt: [
-          db("Bauchnabel", "Vertikal oberhalb oder unterhalb des Nabels, etwa 1 cm Stichkanallänge. Im Liegen stechen: Das erleichtert die Arbeit und beugt Kreislaufproblemen vor. Die Markierung vorher im Stehen kontrollieren, weil sich der Nabel im Liegen verschiebt (Ergänzung der Akademie). Mit sterilem Pflaster abkleben und Pflaster für die nächsten 3 Tage empfehlen.", "Banane, BCR", "16G", "Snaptile, Freihand", "", "S. 94"),
+          db("Bauchnabel", "Vertikal oberhalb oder unterhalb des Nabels, etwa 1 cm Stichkanallänge. Im Liegen stechen: Das erleichtert die Arbeit und beugt Kreislaufproblemen vor. Die Markierung vorher im Stehen kontrollieren, weil sich der Nabel im Liegen verschiebt (Ergänzung der Akademie). Mit sterilem Pflaster abkleben und Pflaster für die nächsten 3 Tage empfehlen.", "Banane, BCR", "16G", "Gazeklemme oder Snaptile, Freihand", "", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [

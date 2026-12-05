@@ -136,7 +136,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Un piercing nuevo es una herida. Cicatriza en fases que se solapan entre sí." },
         { typ: "schritte", punkte: [
-          "Fase inflamatoria o de limpieza (primeros días): enrojecimiento, ligera hinchazón, calor y algo de secreción clara son normales. Por eso la joya inicial necesita longitud extra.",
+          "Fase inflamatoria o de limpieza (primeros días): enrojecimiento, ligera hinchazón, calor y algo de secreción clara son normales. Por eso la joya inicial (la primera joya en el canal recién perforado) necesita longitud extra, es decir, una barra algo más larga (más en el módulo 6).",
           "Fase proliferativa o de granulación: un tejido nuevo, delicado y húmedo (tejido de granulación) rellena el canal de la perforación.",
           "Epitelización (fase de regeneración): desde el borde de la herida migran células epiteliales que cubren la herida; debajo, el tejido de granulación madura hasta convertirse en tejido cicatricial seco y firme. La herida se hace cada vez más pequeña."
         ] },
@@ -147,7 +147,7 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Qué es normal en los primeros días tras la perforación?", ["Ligero enrojecimiento, hinchazón, calor y algo de secreción clara", "Pus amarillo y fiebre", "Un enrojecimiento que se extiende por todo el pabellón auricular", "Ausencia total de dolor y nada de hinchazón"], "Fase inflamatoria o de limpieza.", "Entwurf"],
-        ["¿Por qué la joya inicial necesita longitud extra?", ["Porque el canal recién perforado puede hincharse", "Para que el cliente pueda cambiar la joya más fácilmente", "Para que el canal de la perforación se dilate", "Porque las barras cortas se expulsan antes"], "Unos 4 mm de longitud extra.", "S. 74"],
+        ["¿Por qué la joya inicial (la primera joya en el canal recién perforado) necesita longitud extra, es decir, una barra algo más larga?", ["Porque el canal recién perforado puede hincharse", "Para que el cliente pueda cambiar la joya más fácilmente", "Para que el canal de la perforación se dilate", "Porque las barras cortas se expulsan antes"], "Unos 4 mm de longitud extra.", "S. 74"],
         ["¿Cómo se llama el tejido nuevo y delicado del canal de la perforación?", ["Tejido de granulación", "Tejido epitelial", "Tejido cicatricial", "Tejido cartilaginoso"], "Más tarde se convierte en tejido cicatricial.", "S. 50"],
         ["¿Qué es la epitelización?", ["Las células migran desde el borde de la herida y esta se hace más pequeña", "La fase inflamatoria con enrojecimiento y secreción", "La formación de hipergranulación", "La joya incrustándose en el tejido"], "También se llama fase de regeneración.", "S. 50"],
         ["¿Cuándo debe ir el cliente al médico si no hay epitelización?", ["Pasados entre 10 y 14 días", "Pasados entre 3 y 4 días", "Pasadas entre 4 y 6 semanas", "No antes de 3 meses"], "Si pasados entre 10 y 14 días no hay epitelización, algo va mal en la cicatrización. Debe valorarlo un médico.", "S. 50"],

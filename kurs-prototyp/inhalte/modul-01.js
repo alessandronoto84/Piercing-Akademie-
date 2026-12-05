@@ -133,22 +133,22 @@ KURS.module.push({
       titel: "Vorbereitung des Kunden",
       seite: "S. 6",
       inhalt: [
-        { typ: "text", text: "24 Stunden vor dem Piercen darf der Kunde keinen Alkohol, keine Drogen, kein Koffein und keine blutverdünnenden Mittel (zum Beispiel Aspirin/ASS) zu sich nehmen. Diese Mittel können den Kreislauf und die Blutgerinnung beeinträchtigen." },
-        { typ: "ergaenzung", text: "ASS (Aspirin) hemmt die Blutplättchen dauerhaft: Die Wirkung hält nach einer Tablette etwa 7 bis 10 Tage an, so lange, bis neue Blutplättchen gebildet sind. 24 Stunden Pause beseitigen die Wirkung also nicht. Wer in der Woche vor dem Termin ASS genommen hat, kann stärker bluten." },
+        { typ: "text", text: "Vor dem Piercen soll der Kunde zwei Tage (48 Stunden) lang keinen Alkohol und keine Drogen zu sich nehmen, 24 Stunden lang kein Koffein und 10 Tage lang keine blutverdünnenden Mittel wie Aspirin/ASS (ärztlich verordnete Blutverdünner siehe unten). Diese Mittel können den Kreislauf und die Blutgerinnung beeinträchtigen." },
+        { typ: "ergaenzung", text: "ASS (Aspirin) hemmt die Blutplättchen dauerhaft: Die Wirkung hält nach einer Tablette etwa 7 bis 10 Tage an, so lange, bis neue Blutplättchen gebildet sind. Deshalb gilt für ASS die längere Frist von 10 Tagen; ein oder zwei Tage Pause beseitigen die Wirkung nicht. Wer in den 10 Tagen vor dem Termin ASS genommen hat, kann stärker bluten." },
         { typ: "ergaenzung", text: "Ärztlich verordnete Blutverdünner (zum Beispiel Marcumar oder Xarelto) darf der Kunde nicht eigenmächtig absetzen. Wer solche Medikamente nimmt, klärt das Piercing vorher mit seinem Arzt. Im Zweifel wird nicht gestochen." },
         { typ: "praxis", text: "Sag das schon bei der Terminvergabe. So kommt der Kunde vorbereitet und du musst niemanden wieder nach Hause schicken." }
       ],
       fragen: [
-        ["Was soll der Kunde 24 Stunden vor dem Piercen meiden?", ["Alkohol, Drogen, Koffein und blutverdünnende Mittel", "Alkohol und Sport, Koffein ist erlaubt", "Nur Alkohol und Drogen", "Feste Nahrung und Getränke"], "Diese Mittel beeinflussen Kreislauf und Blutgerinnung.", "S. 6"],
+        ["Was soll der Kunde vor dem Piercen meiden?", ["Alkohol, Drogen, Koffein und blutverdünnende Mittel", "Alkohol und Sport, Koffein ist erlaubt", "Nur Alkohol und Drogen", "Feste Nahrung und Getränke"], "Alkohol und Drogen 2 Tage vorher, Koffein 24 Stunden vorher, blutverdünnende Mittel wie ASS 10 Tage vorher. Sie beeinflussen Kreislauf und Blutgerinnung.", "S. 6"],
         ["Welches Mittel zählt zu den Blutverdünnern?", ["Aspirin (ASS)", "Paracetamol", "Magnesium", "Vitamin C"], "Blutverdünner beeinträchtigen die Gerinnung.", "S. 6"],
-        ["Wie lange vor dem Piercen soll der Kunde auf Koffein verzichten?", ["24 Stunden", "2 Stunden", "48 Stunden", "1 Woche"], "Ebenso auf Alkohol, Drogen und Blutverdünner.", "S. 6"],
-        ["Fall: Ein Kunde nimmt täglich ein vom Arzt verordnetes Blutverdünnungsmittel. Was tust du?", ["Er klärt das Piercing vorher mit seinem Arzt; im Zweifel steche ich nicht", "Er setzt das Mittel einfach 24 Stunden vor dem Termin ab", "Ich steche mit einer dünneren Kanüle, dann blutet es weniger", "Ich steche wie immer und drücke danach etwas länger ab"], "Verordnete Medikamente nie eigenmächtig absetzen.", "Ergänzung"]
+        ["Wie lange vor dem Piercen soll der Kunde auf Koffein verzichten?", ["24 Stunden", "2 Stunden", "48 Stunden", "1 Woche"], "Auf Alkohol und Drogen verzichtet er 2 Tage vorher, auf blutverdünnende Mittel wie ASS 10 Tage vorher.", "S. 6"],
+        ["Fall: Ein Kunde nimmt täglich ein vom Arzt verordnetes Blutverdünnungsmittel. Was tust du?", ["Er klärt das Piercing vorher mit seinem Arzt; im Zweifel steche ich nicht", "Er setzt das Mittel einfach ein paar Tage vor dem Termin ab", "Ich steche mit einer dünneren Kanüle, dann blutet es weniger", "Ich steche wie immer und drücke danach etwas länger ab"], "Verordnete Medikamente nie eigenmächtig absetzen.", "Ergänzung"]
       ]
     }
   ],
   uebung: [
     "Erkläre einer Freundin in zwei Sätzen, was das Wort „Piercing“ bedeutet.",
     "Zähle drei Gründe auf, warum im Studio keine Ohrlochpistole verwendet wird.",
-    "Schreibe auf, was ein Kunde 24 Stunden vor dem Termin meiden sollte."
+    "Schreibe auf, was ein Kunde vor dem Termin meiden sollte und wie lange vorher."
   ]
 });

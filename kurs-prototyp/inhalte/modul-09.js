@@ -60,19 +60,19 @@ KURS.module.push({
         { typ: "foto", id: "stechen", text: "Arbeit mit Handschuhen und Klemme am Ohr. Kursbuch S. 111." },
         { typ: "schritte", start: 11, punkte: [
           "Klemme bzw. Nadelauffangrohr anlegen.",
-          "Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Je schneller gestochen wird, desto weniger Schmerzen.",
+          "Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Sauber und kontrolliert stechen.",
           "Kanüle herausziehen; der Kunststoffüberzug bleibt im Stichkanal.",
           { nr: "13a", text: "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen." },
-          "Kunststoffüberzug mit der Schere leicht kürzen, damit der Schmuck besser hineingeht.",
-          "Ersteinsatz nur 2–3 mm in den Kunststoffüberzug stecken. Der Schmuck schiebt das Röhrchen dann vor sich her durch den Stichkanal.",
+          "Den grünen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt.",
+          "Ersteinsatz nur 2–3 mm in den Kunststoffüberzug stecken. Der Schmuck schiebt das Röhrchen dann vor sich her durch den Stichkanal. Von welcher Seite der Schmuck eingesetzt wird, hängt vom Schmuck ab.",
           "Durch den Stichkanal drücken, nicht ziehen, sonst kann der Schmuck abrutschen. Das ist schmerzhaft: den Kunden dabei ausatmen lassen."
         ] },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
         ["Wohin stichst du im Idealfall?", ["In die sichtbare Seite, beim Labret dort, wo die Kugel sitzt", "Immer von der Innenseite nach außen", "Immer von hinten nach vorn", "Dorthin, wo die Platte sitzt"], "Schritt 12.", "S. 112"],
-        ["Was gilt für die Geschwindigkeit des Stichs?", ["Je schneller gestochen wird, desto weniger Schmerzen", "Langsam stechen, damit das Gewebe nachgibt", "Die Geschwindigkeit hat keinen Einfluss", "Schnell nur bei Knorpel, sonst langsam"], "Schritt 12.", "S. 112"],
-        ["Warum kürzt du den Kunststoffüberzug?", ["Damit der Schmuck besser hineingeht", "Damit er nicht im Kanal bleibt", "Damit die Nadel leichter herauskommt", "Damit weniger Blut austritt"], "Schritt 14.", "S. 112"],
+        ["Was gilt für die Geschwindigkeit des Stichs?", ["Sauber und kontrolliert stechen", "So schnell wie möglich, dann tut es weniger weh", "Langsam stechen, damit das Gewebe nachgibt", "Schnell nur bei Knorpel, sonst langsam"], "Schritt 12: Es kommt nicht auf das Tempo an. Du stichst immer sauber und kontrolliert.", "S. 112"],
+        ["Was schneidest du in Schritt 14 mit der Schere ab?", ["Den grünen Ansatz der Kanüle, sodass nur das transparente Röhrchen im Stichkanal bleibt", "Das transparente Röhrchen direkt an der Haut", "Die Spitze der Stahlnadel", "Ein Stück vom Ersteinsatz"], "Schritt 14: Danach wird der Schmuck in das Röhrchen gesteckt.", "S. 112"],
         ["Was lässt du den Kunden beim Durchdrücken des Schmucks tun?", ["Ausatmen", "Einatmen und die Luft anhalten", "Laut zählen", "Die Augen schließen und schlucken"], "Schritt 16.", "S. 112"]
       ]
     },

@@ -133,22 +133,22 @@ KURS.module.push({
       titel: "Preparing the client",
       seite: "S. 6",
       inhalt: [
-        { typ: "text", text: "For 24 hours before the piercing, the client must not consume alcohol, drugs, caffeine or blood-thinning agents (for example aspirin/ASA). These substances can affect circulation and blood clotting." },
-        { typ: "ergaenzung", text: "ASA (aspirin) inhibits the platelets permanently: after one tablet, the effect lasts about 7 to 10 days, until new platelets have been formed. So a 24-hour break does not eliminate the effect. Anyone who has taken ASA in the week before the appointment may bleed more heavily." },
+        { typ: "text", text: "Before the piercing, the client must not consume alcohol or drugs for two days (48 hours), caffeine for 24 hours, or blood-thinning agents such as aspirin/ASA for 10 days (for prescribed blood thinners, see below). These substances can affect circulation and blood clotting." },
+        { typ: "ergaenzung", text: "ASA (aspirin) inhibits the platelets permanently: after one tablet, the effect lasts about 7 to 10 days, until new platelets have been formed. That is why the longer period of 10 days applies to ASA; a break of one or two days does not eliminate the effect. Anyone who has taken ASA in the 10 days before the appointment may bleed more heavily." },
         { typ: "ergaenzung", text: "The client must not stop taking prescribed blood thinners (for example Marcumar or Xarelto) on their own. Anyone taking such medication must clear the piercing with their doctor beforehand. If in doubt, do not pierce." },
         { typ: "praxis", text: "Tell clients this when they book the appointment. That way the client arrives prepared and you don’t have to send anyone home again." }
       ],
       fragen: [
-        ["What should the client avoid for 24 hours before the piercing?", ["Alcohol, drugs, caffeine and blood-thinning agents", "Alcohol and sport; caffeine is allowed", "Only alcohol and drugs", "Solid food and drinks"], "These substances affect circulation and blood clotting.", "S. 6"],
+        ["What should the client avoid before the piercing?", ["Alcohol, drugs, caffeine and blood-thinning agents", "Alcohol and sport; caffeine is allowed", "Only alcohol and drugs", "Solid food and drinks"], "Alcohol and drugs for 2 days, caffeine for 24 hours, blood-thinning agents such as ASA for 10 days beforehand. They affect circulation and blood clotting.", "S. 6"],
         ["Which of these is a blood thinner?", ["Aspirin (ASA)", "Paracetamol", "Magnesium", "Vitamin C"], "Blood thinners impair clotting.", "S. 6"],
-        ["How long before the piercing should the client avoid caffeine?", ["24 hours", "2 hours", "48 hours", "1 week"], "Likewise alcohol, drugs and blood thinners.", "S. 6"],
-        ["Case: A client takes a blood thinner prescribed by his doctor every day. What do you do?", ["He clears the piercing with his doctor first; if in doubt, I don’t pierce", "He simply stops taking it 24 hours before the appointment", "I pierce with a thinner cannula so it bleeds less", "I pierce as usual and apply pressure a little longer afterwards"], "Never stop prescribed medication on your own.", "Ergänzung"]
+        ["How long before the piercing should the client avoid caffeine?", ["24 hours", "2 hours", "48 hours", "1 week"], "Alcohol and drugs are avoided for 2 days beforehand, blood-thinning agents such as ASA for 10 days.", "S. 6"],
+        ["Case: A client takes a blood thinner prescribed by his doctor every day. What do you do?", ["He clears the piercing with his doctor first; if in doubt, I don’t pierce", "He simply stops taking it a few days before the appointment", "I pierce with a thinner cannula so it bleeds less", "I pierce as usual and apply pressure a little longer afterwards"], "Never stop prescribed medication on your own.", "Ergänzung"]
       ]
     }
   ],
   uebung: [
     "Explain to a friend in two sentences what the word “piercing” means.",
     "List three reasons why no ear-piercing gun is used in the studio.",
-    "Write down what a client should avoid in the 24 hours before the appointment."
+    "Write down what a client should avoid before the appointment and for how long."
   ]
 });

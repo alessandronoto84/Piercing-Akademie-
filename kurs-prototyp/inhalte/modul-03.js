@@ -136,7 +136,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Ein frisches Piercing ist eine Wunde. Sie heilt in Phasen, die ineinander übergehen." },
         { typ: "schritte", punkte: [
-          "Entzündungs- oder Reinigungsphase (erste Tage): Rötung, leichte Schwellung, Wärme und etwas klares Wundsekret sind normal. Deshalb braucht der Ersteinsatz Überlänge.",
+          "Entzündungs- oder Reinigungsphase (erste Tage): Rötung, leichte Schwellung, Wärme und etwas klares Wundsekret sind normal. Deshalb braucht der Ersteinsatz (der erste Schmuck im frischen Stichkanal) Überlänge, also einen etwas längeren Stab (mehr dazu in Modul 6).",
           "Aufbau- oder Granulationsphase: Neues, zartes, feuchtes Gewebe (Granulationsgewebe) füllt den Stichkanal.",
           "Epithelisierung (Regenerationsphase): Vom Wundrand wandern Epithelzellen ein und decken die Wunde ab; darunter reift das Granulationsgewebe zu trockenem, festem Narbengewebe. Die Wunde wird immer kleiner."
         ] },
@@ -147,7 +147,7 @@ KURS.module.push({
       ],
       fragen: [
         ["Was ist in den ersten Tagen nach dem Stich normal?", ["Leichte Rötung, Schwellung, Wärme und etwas klares Sekret", "Gelber Eiter und Fieber", "Eine sich ausbreitende Rötung über die ganze Ohrmuschel", "Völlige Schmerzfreiheit und keine Schwellung"], "Entzündungs- bzw. Reinigungsphase.", "Entwurf"],
-        ["Warum braucht der Ersteinsatz Überlänge?", ["Weil der frische Stichkanal anschwellen kann", "Damit der Kunde den Schmuck leichter wechseln kann", "Damit sich der Stichkanal dehnt", "Weil kurze Stäbe schneller herauswachsen"], "Etwa 4 mm Überlänge.", "S. 74"],
+        ["Warum braucht der Ersteinsatz (der erste Schmuck im frischen Stichkanal) Überlänge, also einen etwas längeren Stab?", ["Weil der frische Stichkanal anschwellen kann", "Damit der Kunde den Schmuck leichter wechseln kann", "Damit sich der Stichkanal dehnt", "Weil kurze Stäbe schneller herauswachsen"], "Etwa 4 mm Überlänge.", "S. 74"],
         ["Wie heißt das zarte neue Gewebe im Stichkanal?", ["Granulationsgewebe", "Epithelgewebe", "Narbengewebe", "Knorpelgewebe"], "Es wird später zu Narbengewebe.", "S. 50"],
         ["Was ist die Epithelisierung?", ["Zellen wandern vom Wundrand ein, die Wunde wird kleiner", "Die Entzündungsphase mit Rötung und Sekret", "Die Bildung von wildem Fleisch", "Das Einwachsen des Schmucks ins Gewebe"], "Auch Regenerationsphase genannt.", "S. 50"],
         ["Wann soll der Kunde bei fehlender Epithelisierung zum Arzt?", ["Nach 10 bis 14 Tagen", "Nach 3 bis 4 Tagen", "Nach 4 bis 6 Wochen", "Erst nach 3 Monaten"], "Bleibt die Epithelisierung nach 10 bis 14 Tagen aus, stimmt etwas mit der Heilung nicht. Das gehört ärztlich abgeklärt.", "S. 50"],

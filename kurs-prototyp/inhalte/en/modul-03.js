@@ -136,7 +136,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "A fresh piercing is a wound. It heals in phases that merge into one another." },
         { typ: "schritte", punkte: [
-          "Inflammatory or cleansing phase (first few days): redness, slight swelling, warmth and a little clear wound fluid are normal. That is why the initial jewelry needs extra length.",
+          "Inflammatory or cleansing phase (first few days): redness, slight swelling, warmth and a little clear wound fluid are normal. That is why the initial jewelry (the first jewelry in the fresh piercing channel) needs extra length, i.e. a slightly longer bar (more on this in module 6).",
           "Proliferative or granulation phase: new, delicate, moist tissue (granulation tissue) fills the piercing channel.",
           "Epithelialization (regeneration phase): epithelial cells migrate in from the wound edge and cover the wound; underneath, the granulation tissue matures into dry, firm scar tissue. The wound keeps getting smaller."
         ] },
@@ -147,7 +147,7 @@ KURS.module.push({
       ],
       fragen: [
         ["What is normal in the first few days after piercing?", ["Slight redness, swelling, warmth and a little clear fluid", "Yellow pus and fever", "Redness spreading over the whole outer ear", "Complete absence of pain and no swelling"], "Inflammatory or cleansing phase.", "Entwurf"],
-        ["Why does the initial jewelry need extra length?", ["Because the fresh piercing channel can swell", "So that the client can change the jewelry more easily", "So that the piercing channel stretches", "Because short bars grow out faster"], "About 4 mm of extra length.", "S. 74"],
+        ["Why does the initial jewelry (the first jewelry in the fresh piercing channel) need extra length, i.e. a slightly longer bar?", ["Because the fresh piercing channel can swell", "So that the client can change the jewelry more easily", "So that the piercing channel stretches", "Because short bars grow out faster"], "About 4 mm of extra length.", "S. 74"],
         ["What is the delicate new tissue in the piercing channel called?", ["Granulation tissue", "Epithelial tissue", "Scar tissue", "Cartilage tissue"], "It later becomes scar tissue.", "S. 50"],
         ["What is epithelialization?", ["Cells migrate in from the wound edge and the wound gets smaller", "The inflammatory phase with redness and fluid", "The formation of hypergranulation", "The jewelry growing into the tissue"], "Also called the regeneration phase.", "S. 50"],
         ["When should the client see a doctor if epithelialization does not occur?", ["After 10 to 14 days", "After 3 to 4 days", "After 4 to 6 weeks", "Only after 3 months"], "If epithelialization has not occurred after 10 to 14 days, something is wrong with the healing. This needs to be checked by a doctor.", "S. 50"],

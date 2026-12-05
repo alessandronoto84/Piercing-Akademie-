@@ -46,18 +46,18 @@ KURS.lektionsfragen = {
     "Dermal anchor",
     "Surface bar"
    ],
-   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps, receiving tube.",
+   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps or Snaptile, receiving tube.",
    "S. 76"
   ],
   [
    "What does the “Tragus” data sheet say you pierce with?",
    [
-    "Biopsy punch",
+    "18G cannula",
     "20G cannula",
     "12G cannula",
     "14G cannula"
    ],
-   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps, receiving tube.",
+   "Tragus data sheet: cannula biopsy punch, 18G, 16G. The Academy standard is the 18G cannula (module 7); the biopsy punch is mainly intended for dermal anchors, tunnels and conch.",
    "S. 76"
   ],
   [
@@ -68,7 +68,7 @@ KURS.lektionsfragen = {
     "Gauze clamp",
     "Tongue forceps"
    ],
-   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps, receiving tube.",
+   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps or Snaptile, receiving tube.",
    "S. 76"
   ],
   [
@@ -570,7 +570,7 @@ KURS.lektionsfragen = {
     "Surface bar",
     "Barbell"
    ],
-   "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; Snaptile, freehand.",
+   "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; gauze clamp or Snaptile, freehand.",
    "S. 94"
   ],
   [
@@ -581,7 +581,7 @@ KURS.lektionsfragen = {
     "20G cannula",
     "Biopsy punch"
    ],
-   "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; Snaptile, freehand.",
+   "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; gauze clamp or Snaptile, freehand.",
    "S. 94"
   ]
  ],
@@ -942,7 +942,7 @@ KURS.lektionsfragen = {
   [
    "What do you need the scissors for when piercing?",
    [
-    "Shortens the plastic tube of the cannula after piercing so the jewelry goes in more easily",
+    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
     "Measures jewelry and adjusts the position of the piercing",
     "Shines through the ear, for example, to identify blood vessels",
     "Holds piercing balls and makes screwing them on easier"
@@ -966,7 +966,7 @@ KURS.lektionsfragen = {
    [
     "Measures jewelry and adjusts the position of the piercing",
     "Cuts through jewelry when a ball can no longer be loosened",
-    "Shortens the plastic tube of the cannula after piercing so the jewelry goes in more easily",
+    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
     "Shines through the ear, for example, to identify blood vessels"
    ],
    "Tool table: Caliper.",
@@ -976,7 +976,7 @@ KURS.lektionsfragen = {
    "What are the ring opening and ring closing pliers for?",
    [
     "Spreads or closes ball closure rings (BCR) to remove or insert the ball",
-    "Shortens the plastic tube of the cannula after piercing so the jewelry goes in more easily",
+    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
     "Shines through the ear, for example, to identify blood vessels",
     "Measures jewelry and adjusts the position of the piercing"
    ],
@@ -998,7 +998,7 @@ KURS.lektionsfragen = {
    "What is the mini side cutter for?",
    [
     "Cuts through jewelry when a ball can no longer be loosened",
-    "Shortens the plastic tube of the cannula after piercing so the jewelry goes in more easily",
+    "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel",
     "Shines through the ear, for example, to identify blood vessels",
     "Measures jewelry and adjusts the position of the piercing"
    ],
@@ -1114,7 +1114,7 @@ KURS.lektionsfragen = {
     "Mark the entry and exit points of the cannula with the single-use marker",
     "Have the client fill in the consent form",
     "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily"
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 9: Mark the entry and exit points of the cannula with the single-use marker.",
    "S. 111"
@@ -1124,7 +1124,7 @@ KURS.lektionsfragen = {
    [
     "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time",
     "Disinfect the area (alcohol swab)",
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily",
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "The client enters the piercing room"
    ],
    "Step 9a: Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time.",
@@ -1162,16 +1162,16 @@ KURS.lektionsfragen = {
     "Drop the steel needle straight into the sharps container",
     "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time"
    ],
-   "Step 12: Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. The faster you pierce, the less pain.",
+   "Step 12: Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Pierce cleanly and in a controlled way.",
    "S. 112"
   ],
   [
-   "Procedure, step 12: “Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. The faster you pierce, the less pain”. What comes next?",
+   "Procedure, step 12: “Pierce, ideally always into the visible side – with a labret, for example, where the ball will sit. Pierce cleanly and in a controlled way”. What comes next?",
    [
     "Pull out the cannula; the plastic sheath stays in the piercing channel",
     "Carefully pull the tube off the jewelry",
     "Disinfect the area (alcohol swab)",
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily"
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 13: Pull out the cannula; the plastic sheath stays in the piercing channel.",
    "S. 112"
@@ -1182,7 +1182,7 @@ KURS.lektionsfragen = {
     "Drop the steel needle straight into the sharps container",
     "Push it through the piercing channel",
     "Pierce, ideally always into the visible side – with a labret",
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily"
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 13a: Drop the steel needle straight into the sharps container.",
    "Ergänzung"
@@ -1190,16 +1190,16 @@ KURS.lektionsfragen = {
   [
    "Procedure, step 13a: “Drop the steel needle straight into the sharps container”. What comes next?",
    [
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily",
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Mark the entry and exit points of the cannula with the single-use marker",
     "Pull out the cannula; the plastic sheath stays in the piercing channel",
     "Pierce, ideally always into the visible side – with a labret"
    ],
-   "Step 14: Trim the plastic sheath slightly with scissors so the jewelry goes in more easily.",
+   "Step 14: Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel.",
    "S. 112"
   ],
   [
-   "Procedure, step 14: “Trim the plastic sheath slightly with scissors so the jewelry goes in more easily”. What comes next?",
+   "Procedure, step 14: “Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel”. What comes next?",
    [
     "Insert the initial jewelry into the plastic sheath",
     "Carefully pull the tube off the jewelry",
@@ -1239,7 +1239,7 @@ KURS.lektionsfragen = {
     "Pick up the ball",
     "Hold the jewelry with the holding pliers and screw the ball on firmly",
     "Drop the steel needle straight into the sharps container",
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily"
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
    "Step 18: Pick up the ball.",
    "S. 112"
@@ -1249,7 +1249,7 @@ KURS.lektionsfragen = {
    [
     "Hold the jewelry with the holding pliers and screw the ball on firmly",
     "Spray again with Kodan",
-    "Trim the plastic sheath slightly with scissors so the jewelry goes in more easily",
+    "Cut off the green hub of the cannula with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Hand over the aftercare product and explain the aftercare instructions verbally"
    ],
    "Step 19: Hold the jewelry with the holding pliers and screw the ball on firmly.",

@@ -90,7 +90,7 @@ KURS.module.push({
           "Disinfectants from the VAH list (German Association for Applied Hygiene) with proven efficacy.",
           "Cannulas, clamps and consumables from specialist suppliers of medical or studio supplies."
         ] },
-        { typ: "ergaenzung", text: "Which suppliers have proven themselves will be added here by the Piercing Akademie from its own experience." }
+        { typ: "merke", text: "Only buy from suppliers who provide the proof listed above: material certificates for initial jewelry, VAH listing for disinfectants, sterile individual packaging for cannulas." }
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],

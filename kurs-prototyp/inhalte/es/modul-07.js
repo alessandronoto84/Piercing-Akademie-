@@ -88,7 +88,7 @@ KURS.module.push({
         { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es de un solo uso y se desecha tras el cliente. La pinza de gasa es reutilizable: se esteriliza tras cada cliente y se vuelve a usar. Las dos sujetan la zona igual de bien, puedes usar cualquiera." },
         { typ: "text", text: "Algunos piercings no se pueden hacer con pinza. En los piercings del interior de la oreja, por ejemplo Rook y Daith, se utiliza el tubo receptor (receiving tube). Evita que la cánula lesione el tejido circundante." },
         { typ: "galerie", titel: "Del libro del curso", bilder: [["piercingzange", "Pinzas de piercing"], ["nadelauffangrohr", "Tubo receptor"]], text: "Libro del curso págs. 65 y 68." },
-        { typ: "praxis", text: "Algunos piercings, como el Helix o el ombligo, también pueden hacerse a mano alzada. Eso requiere una mano segura; como principiante, es mejor que trabajes con pinza." }
+        { typ: "praxis", text: "Algunos piercings, como el Helix o el ombligo, también pueden hacerse a mano alzada. En otros, por ejemplo el Industrial, la ficha técnica no indica ninguna pinza: ahí perforas a mano alzada, también como principiante. Eso requiere una mano segura; por eso practicas la perforación a mano alzada en el modelo de práctica (oreja de silicona) antes de hacerlo con un cliente." }
       ],
       fragen: [
         ["¿Para qué sirve una pinza de piercing?", ["Sujeta la zona para que la piel se mantenga en posición al perforar", "Sujeta la joya mientras se enrosca la bola", "Recibe la cánula en Rook y Daith", "Abre los aros de bola cautiva"], "Hay muchas pinzas para distintos piercings.", "S. 65"],
@@ -103,10 +103,11 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Herramienta", "Para qué"], zeilen: [
           ["Cónico de inserción", "Barra puntiaguda que se ensancha poco a poco; dilatar con cuidado canales ya cicatrizados o abrir canales que se han cerrado"],
           ["Pinza de sujeción", "Sujeta la joya colocada mientras se enrosca la bola"],
-          ["Tijeras", "Acortan el tubito de plástico de la cánula tras la perforación para que la joya entre con más facilidad"],
+          ["Tijeras", "Cortan el cono verde de la cánula tras la perforación, de modo que solo el tubito transparente quede en el canal"],
           ["Pinza para bolas", "Sujeta las bolas del piercing y facilita enroscarlas"],
           ["Calibre", "Mide las joyas y ajusta la posición del piercing"],
           ["Pinza para abrir aros y pinza para cerrar aros", "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola"],
+          ["Pinzas", "Colocan piezas pequeñas, por ejemplo la bola en la abertura de un aro de bola cautiva (BCR)"],
           ["Linterna (luz verde)", "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos"],
           ["Alicate de corte mini", "Corta la joya cuando una bola ya no se puede desenroscar"]
         ] },
@@ -114,7 +115,7 @@ KURS.module.push({
         { typ: "galerie", titel: "Las herramientas auxiliares", bilder: [["einfuehrhilfe", "Cónico de inserción"], ["klemmzange", "Pinza de sujeción"], ["schere", "Tijeras"], ["kugelgreifer", "Pinza para bolas"], ["messschieber", "Calibre"], ["ringoeffnungszange", "Pinza para abrir aros"], ["ringschliesszange", "Pinza para cerrar aros"], ["taschenlampe", "Linterna (con modo o accesorio de luz verde)"], ["seitenschneider", "Alicate de corte mini"]], text: "Libro del curso págs. 66–69 y 73." }
       ],
       fragen: [
-        ["¿Para qué sirven las tijeras al perforar?", ["Para acortar el tubito de plástico tras la perforación", "Para acortar la joya inicial", "Para cortar el vello en la zona de perforación", "Para abrir el envase estéril"], "Así la joya entra con más facilidad.", "S. 67"],
+        ["¿Para qué sirven las tijeras al perforar?", ["Para cortar el cono verde de la cánula tras la perforación", "Para acortar la joya inicial", "Para cortar el vello en la zona de perforación", "Para abrir el envase estéril"], "Solo el tubito transparente queda en el canal; en él se introduce la joya.", "S. 67"],
         ["¿Qué tienes en cuenta con el cónico de inserción?", ["Proceder con mucho cuidado para evitar lesiones", "Usarlo solo en canales recién hechos", "Girarlo con presión hasta que pase", "Usarlo sin lubricante"], "Dilatar con cuidado canales cicatrizados.", "S. 66"],
         ["¿Con qué cortas una joya cuya bola no se suelta?", ["Con el alicate de corte mini", "Con la pinza para abrir aros", "Con la pinza para bolas", "Con las tijeras"], "La joya queda inutilizada.", "S. 73"],
       ]
@@ -148,7 +149,7 @@ KURS.module.push({
       inhalt: [
         { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave." },
         { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
-        { typ: "ergaenzung", text: "Según el libro del curso (pág. 35), la pinza para bolas, la pinza y las tijeras, como herramientas sin contacto directo con la piel, solo se desinfectan. La Academia exige instrumental estéril: las tijeras acortan la vaina dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
+        { typ: "ergaenzung", text: "Según el libro del curso (pág. 35), la pinza para bolas, la pinza y las tijeras, como herramientas sin contacto directo con la piel, solo se desinfectan. La Academia exige instrumental estéril: las tijeras cortan el cono de la cánula justo en la vaina que está dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
       ],
       fragen: [
         ["¿Qué debe ser estéril?", ["Todo lo que toca la piel, el canal o la joya inicial", "Solo las cánulas; todo lo demás se desinfecta", "Solo agujas y pinzas, no tijeras ni pinza para bolas", "Solo las joyas iniciales y sus bolas"], "Es decir, también las tijeras, la pinza para bolas y la pinza de sujeción. Solo se desinfectan los objetos sin contacto con el campo estéril.", "Ergänzung"],

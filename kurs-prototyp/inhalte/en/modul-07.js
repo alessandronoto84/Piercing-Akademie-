@@ -88,7 +88,7 @@ KURS.module.push({
         { typ: "merke", text: "Single-use or reusable: the Snaptile is a single-use tool and is thrown away after the client. The gauze clamp is reusable: it is sterilised after every client and used again. Both hold the spot equally well, so you can use either." },
         { typ: "text", text: "Some piercings cannot be done with a clamp. For piercings in the inner part of the ear, for example Rook and Daith, you use the receiving tube. It prevents the cannula from injuring the surrounding tissue." },
         { typ: "galerie", titel: "From the course book", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]], text: "Course book pp. 65 and 68." },
-        { typ: "praxis", text: "Some piercings, such as Helix or navel, can also be done freehand. That requires a steady hand; as a beginner, you are better off working with a clamp." }
+        { typ: "praxis", text: "Some piercings, such as Helix or navel, can also be done freehand. For others, such as the Industrial, the data sheet lists no clamp: you pierce them freehand, even as a beginner. That requires a steady hand, so you practice freehand piercing on the practice model (silicone ear) before you do it on a client." }
       ],
       fragen: [
         ["What is a piercing clamp for?", ["It holds the area so the skin stays in position while piercing", "It holds the jewelry while the ball is screwed on", "It catches the cannula for Rook and Daith", "It spreads ball closure rings"], "There are many clamps for different piercings.", "S. 65"],
@@ -103,10 +103,11 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Tool", "What for"], zeilen: [
           ["Insertion taper", "Pointed bar that gradually widens; used to carefully stretch healed piercing channels or to reopen channels that have closed up"],
           ["Holding pliers", "Holds the inserted jewelry while the ball is screwed on"],
-          ["Scissors", "Shortens the plastic tube of the cannula after piercing so the jewelry goes in more easily"],
+          ["Scissors", "Cuts off the green hub of the cannula after piercing so that only the transparent tube stays in the piercing channel"],
           ["Ball grabber", "Holds piercing balls and makes screwing them on easier"],
           ["Caliper", "Measures jewelry and adjusts the position of the piercing"],
           ["Ring opening and ring closing pliers", "Spreads or closes ball closure rings (BCR) to remove or insert the ball"],
+          ["Tweezers", "Insert small parts, for example the ball into the opening of a ball closure ring (BCR)"],
           ["Flashlight (green light)", "Shines through the ear, for example, to identify blood vessels"],
           ["Mini side cutter", "Cuts through jewelry when a ball can no longer be loosened"]
         ] },
@@ -114,7 +115,7 @@ KURS.module.push({
         { typ: "galerie", titel: "The auxiliary tools", bilder: [["einfuehrhilfe", "Insertion taper"], ["klemmzange", "Holding pliers"], ["schere", "Scissors"], ["kugelgreifer", "Ball grabber"], ["messschieber", "Caliper"], ["ringoeffnungszange", "Ring opening pliers"], ["ringschliesszange", "Ring closing pliers"], ["taschenlampe", "Flashlight (with green-light mode or attachment)"], ["seitenschneider", "Mini side cutter"]], text: "Course book pp. 66–69 and 73." }
       ],
       fragen: [
-        ["What are the scissors for when piercing?", ["For shortening the plastic tube after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "This makes it easier to insert the jewelry.", "S. 67"],
+        ["What are the scissors for when piercing?", ["For cutting off the green cannula hub after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "Only the transparent tube stays in the piercing channel; the jewelry is inserted into the tube.", "S. 67"],
         ["What do you pay attention to with the insertion taper?", ["Proceed very carefully to avoid injuries", "Use it only on fresh piercing channels", "Twist it with pressure until it goes through", "Use it without lubricant"], "Carefully stretch healed channels.", "S. 66"],
         ["What do you use to cut through jewelry whose ball will not loosen?", ["The mini side cutter", "The ring opening pliers", "The ball grabber", "The scissors"], "The jewelry is destroyed in the process.", "S. 73"],
       ]
@@ -148,7 +149,7 @@ KURS.module.push({
       inhalt: [
         { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave." },
         { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight or a caliper used outside the sterile field, are cleaned and disinfected. Used cannula needles go straight into the sharps container." },
-        { typ: "ergaenzung", text: "According to the course book (p. 35), the ball grabber, clamp and scissors are only disinfected as tools without direct skin contact. The Academy requires sterile instruments here: the scissors shorten the sheath in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
+        { typ: "ergaenzung", text: "According to the course book (p. 35), the ball grabber, clamp and scissors are only disinfected as tools without direct skin contact. The Academy requires sterile instruments here: the scissors cut off the cannula hub right at the sheath that sits in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
       ],
       fragen: [
         ["What must be sterile?", ["Everything that touches skin, piercing channel or initial jewelry", "Only the cannulas; everything else is disinfected", "Only needles and clamps, not scissors and ball grabber", "Only the initial jewelry and its balls"], "So scissors, ball grabber and holding pliers too. Only items without contact with the sterile field are disinfected.", "Ergänzung"],

@@ -72,7 +72,7 @@ KURS.module.push({
         { typ: "grafik", id: "schmerzleitung" },
         { typ: "text", text: "In the spinal cord, reflexes trigger an escape movement before the pain is consciously perceived, for example pulling your hand back before you realize the stove is hot." },
         { typ: "text", text: "The information reaches the brain via the anterolateral tract (spinothalamic tract). In the cerebral cortex the pain becomes conscious; in the limbic system it is evaluated emotionally. For every area of skin there is a corresponding area in the sensory cortex (sensory homunculus). Precise localization is a learning process." },
-        { typ: "praxis", text: "If a client flinches during the piercing, this is often the spinal reflex, which is faster than any intention. That’s why the clamp holds the spot in place and you pierce swiftly." }
+        { typ: "praxis", text: "If a client flinches during the piercing, this is often the spinal reflex, which is faster than any intention. That’s why the clamp holds the spot in place and you pierce cleanly and in a controlled way." }
       ],
       fragen: [
         ["Which nerve fibers conduct pain quickly (about 20 m/s)?", ["A-delta fibers", "C fibers", "Motor fibers", "Autonomic fibers"], "C fibers conduct at up to about 2.5 m/s.", "S. 10"],
@@ -93,7 +93,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Procedure", "Effect", "Who"], zeilen: [
           ["General anesthesia", "Affects the brain", "Only a specialist doctor (anesthesiologist)"],
           ["Regional anesthesia", "Inhibits parts of the spinal cord, nerve plexuses or individual nerves for a limited time", "Only a doctor"],
-          ["Local anesthesia in the broadest sense", "Blocks transmission from a small area directly at the nerve endings", "Piercer, with permitted products"]
+          ["Local anesthesia in the broadest sense", "Blocks transmission from a small area directly at the nerve endings, i.e. in the peripheral nervous system (the nerves outside the brain and spinal cord)", "Piercer, with permitted products"]
         ] },
         { typ: "text", text: "In addition to relieving pain, an anesthesiologist makes sure that the vital functions are maintained and that the body is protected from stress factors, such as people coming and going, the telephone or the doorbell." },
         { typ: "merke", text: "This is another reason, not just hygiene, why you only ever work in a separate, quiet room that only the client and you have access to. In that moment, nothing is important enough to disturb this calm." }
@@ -102,7 +102,7 @@ KURS.module.push({
         ["Which of the body’s own substances dampen pain in the spinal cord?", ["Endorphins", "Histamines", "Prostaglandins", "Bradykinins"], "Opiates act here.", "S. 11"],
         ["Are piercers allowed to use prescription anesthetics or painkillers such as opiates?", ["No", "Yes, with written consent", "Only for intimate piercings", "Yes, if a doctor has prescribed them"], "Unusual and prohibited in Germany.", "S. 11"],
         ["Which anesthesia may only be performed by a doctor?", ["Regional anesthesia of nerves, nerve plexuses or spinal cord", "Cooling with ice spray", "Applying an over-the-counter ointment", "Cooling with ice cubes"], "See ch. 4.", "S. 11"],
-        ["What is local anesthesia based on?", ["On acting on the peripheral nervous system", "On acting on the brain", "On blocking the spinal cord", "On constricting the blood vessels"], "It blocks transmission at the nerve endings.", "S. 11–12"],
+        ["What is local anesthesia based on?", ["On acting on the peripheral nervous system", "On acting on the brain", "On blocking the spinal cord", "On constricting the blood vessels"], "It blocks transmission at the nerve endings, i.e. in the peripheral nervous system: the nerves outside the brain and spinal cord.", "S. 11–12"],
         ["Why do you work in a separate, quiet room?", ["For hygiene and to protect against stress factors", "Because the trade office requires it", "So that you can work faster", "Only because of how loud the autoclave is"], "Telephone, doorbell and people coming and going are disruptive.", "S. 12"],
         ["Case: The studio phone rings during the piercing. What do you do?", ["I let it ring and stay with the client", "I answer briefly and disinfect my hands afterwards", "I ask the client to wait a moment", "I answer it with my gloves on"], "Nothing may disturb the calm at this moment.", "S. 12"]
       ]

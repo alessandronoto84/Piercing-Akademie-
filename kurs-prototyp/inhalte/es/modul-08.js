@@ -43,7 +43,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Tragus y Anti-Tragus",
         seite: "S. 76–77",
         inhalt: [
-          db("Tragus", "Saliente de cartílago a la entrada del conducto auditivo.", "labret, BCR, barbell", "punch de biopsia, 18G, 16G", "pinza para tragus, tubo receptor", "", "S. 76"),
+          db("Tragus", "Saliente de cartílago a la entrada del conducto auditivo.", "labret, BCR, barbell", "punch de biopsia, 18G, 16G", "pinza para tragus o Snaptile, tubo receptor", "", "S. 76"),
           { typ: "animation", id: "labor-tragus" },
           db("Anti-Tragus", "El saliente de cartílago opuesto al Tragus.", "herradura (circular barbell), barbell curvo (banana), BCR", "18G", "tubo receptor", "", "S. 77")
         ],
@@ -164,7 +164,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Ombligo",
         seite: "S. 94",
         inhalt: [
-          db("Ombligo", "En vertical por encima o por debajo del ombligo, canal de aproximadamente 1 cm de longitud. Perforar con el cliente tumbado: facilita el trabajo y previene problemas circulatorios. Comprobar antes la marca con el cliente de pie, porque el ombligo se desplaza al tumbarse (nota de la Academia). Cubrir con un apósito estéril y recomendar apósitos durante los 3 días siguientes.", "barbell curvo (banana), BCR", "16G", "Snaptile, a mano alzada", "", "S. 94"),
+          db("Ombligo", "En vertical por encima o por debajo del ombligo, canal de aproximadamente 1 cm de longitud. Perforar con el cliente tumbado: facilita el trabajo y previene problemas circulatorios. Comprobar antes la marca con el cliente de pie, porque el ombligo se desplaza al tumbarse (nota de la Academia). Cubrir con un apósito estéril y recomendar apósitos durante los 3 días siguientes.", "barbell curvo (banana), BCR", "16G", "pinza de gasa o Snaptile, a mano alzada", "", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [

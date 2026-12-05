@@ -72,7 +72,7 @@ KURS.module.push({
         { typ: "grafik", id: "schmerzleitung" },
         { typ: "text", text: "Im Rückenmark lösen Reflexe eine Fluchtbewegung aus, bevor der Schmerz bewusst wahrgenommen wird, zum Beispiel das Zurückziehen der Hand, bevor die Herdplatte als heiß erkannt wird." },
         { typ: "text", text: "Über den Vorderseitenstrang (Tractus spinothalamicus) gelangt die Information ins Gehirn. In der Großhirnrinde (Kortex) wird der Schmerz bewusst, im limbischen System emotional bewertet. Für jedes Hautareal gibt es im sensiblen Cortex ein zuständiges Areal (sensibler Homunculus). Die genaue Lokalisation ist ein Lernprozess." },
-        { typ: "praxis", text: "Zuckt ein Kunde beim Stich, ist das oft der Rückenmarksreflex, der schneller ist als jede Absicht. Deshalb hält die Klemme die Stelle fest, und du stichst zügig." }
+        { typ: "praxis", text: "Zuckt ein Kunde beim Stich, ist das oft der Rückenmarksreflex, der schneller ist als jede Absicht. Deshalb hält die Klemme die Stelle fest, und du stichst sauber und kontrolliert." }
       ],
       fragen: [
         ["Welche Nervenfasern leiten Schmerz schnell (etwa 20 m/s)?", ["A-Delta-Fasern", "C-Fasern", "Motorische Fasern", "Vegetative Fasern"], "C-Fasern leiten bis etwa 2,5 m/s.", "S. 10"],
@@ -93,7 +93,7 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Verfahren", "Wirkung", "Wer"], zeilen: [
           ["Vollnarkose", "Beeinflusst das Gehirn", "Nur ein spezieller Arzt (Anästhesist)"],
           ["Teilbetäubung", "Hemmt für begrenzte Zeit Teile des Rückenmarks, Nervengeflechte oder einzelne Nerven", "Nur ein Arzt"],
-          ["Lokalanästhesie im weitesten Sinne", "Blockiert die Weiterleitung einer kleinen Fläche direkt an den Nervenenden", "Piercer, mit erlaubten Mitteln"]
+          ["Lokalanästhesie im weitesten Sinne", "Blockiert die Weiterleitung einer kleinen Fläche direkt an den Nervenenden, also im peripheren Nervensystem (den Nerven außerhalb von Gehirn und Rückenmark)", "Piercer, mit erlaubten Mitteln"]
         ] },
         { typ: "text", text: "Zusätzlich zur Schmerzlinderung achtet ein Anästhesist darauf, dass die Vitalfunktionen erhalten bleiben und der Organismus vor Stressfaktoren geschützt ist, etwa Publikumsverkehr, Telefon oder Klingel." },
         { typ: "merke", text: "Auch deshalb, nicht nur wegen der Hygiene, arbeitest du ausschließlich in einem abgegrenzten, ruhigen Raum, zu dem nur der Kunde und du Zutritt haben. In diesem Moment gibt es nichts Wichtigeres, was diese Ruhe stören darf." }
@@ -102,7 +102,7 @@ KURS.module.push({
         ["Welche körpereigenen Stoffe dämpfen den Schmerz im Rückenmark?", ["Endorphine", "Histamine", "Prostaglandine", "Bradykinine"], "Opiate setzen hier an.", "S. 11"],
         ["Dürfen Piercer verschreibungspflichtige Betäubungs- oder Schmerzmittel wie Opiate einsetzen?", ["Nein", "Ja, mit schriftlicher Einwilligung", "Nur bei Intimpiercings", "Ja, wenn ein Arzt sie verschrieben hat"], "Unüblich und in Deutschland verboten.", "S. 11"],
         ["Welche Betäubung darf nur ein Arzt durchführen?", ["Die Teilbetäubung von Nerven, Nervengeflechten oder Rückenmark", "Das Kühlen mit Eisspray", "Das Auftragen einer rezeptfreien Salbe", "Das Kühlen mit Eiswürfeln"], "Siehe Kap. 4.", "S. 11"],
-        ["Worauf beruht die Lokalanästhesie?", ["Auf der Beeinflussung des peripheren Nervensystems", "Auf der Beeinflussung des Gehirns", "Auf der Blockade des Rückenmarks", "Auf der Verengung der Blutgefäße"], "Sie blockiert die Weiterleitung an den Nervenenden.", "S. 11–12"],
+        ["Worauf beruht die Lokalanästhesie?", ["Auf der Beeinflussung des peripheren Nervensystems", "Auf der Beeinflussung des Gehirns", "Auf der Blockade des Rückenmarks", "Auf der Verengung der Blutgefäße"], "Sie blockiert die Weiterleitung an den Nervenenden, also im peripheren Nervensystem: den Nerven außerhalb von Gehirn und Rückenmark.", "S. 11–12"],
         ["Warum arbeitest du in einem abgegrenzten, ruhigen Raum?", ["Wegen der Hygiene und zum Schutz vor Stressfaktoren", "Weil das Gewerbeamt es vorschreibt", "Damit du schneller arbeiten kannst", "Nur wegen der Lautstärke des Autoklavs"], "Telefon, Klingel und Publikumsverkehr stören.", "S. 12"],
         ["Fall: Während des Stichs klingelt das Studiotelefon. Was tust du?", ["Ich lasse es klingeln und bleibe beim Kunden", "Ich gehe kurz ran und desinfiziere danach die Hände", "Ich bitte den Kunden, kurz zu warten", "Ich nehme mit Handschuhen ab"], "Nichts darf die Ruhe in diesem Moment stören.", "S. 12"]
       ]

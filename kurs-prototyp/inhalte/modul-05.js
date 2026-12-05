@@ -418,7 +418,7 @@ KURS.module.push({
           "Physikalische Indikatoren: Thermometer, Druckmessgeräte und Zeituhren in der Kammer",
           "Laufende Kontrolle mit chemischen Indikatoren auf Verpackungen oder Klebestreifen (Spontistreifen) mit Farbumschlag, meist braun",
           "Halbjährlich bzw. nach 400 Chargen: Erdsporenproben sterilisieren und im zertifizierten Labor auswerten lassen",
-          "Bei Geräten mit Vorvakuum täglich der Bowie-Dick-Test (je nach Gerät als Helix-Test)"
+          "Bei Geräten mit Vorvakuum täglich der Bowie-Dick-Test (je nach Gerät als Helix-Test: Das ist ein Prüfkörper für den Autoklav und hat nichts mit dem Helix-Piercing zu tun)"
         ] },
         { typ: "merke", text: "Diese Tests können beim zuständigen Gesundheitsamt angefordert werden und sind den örtlichen Behörden auf Verlangen vorzulegen." }
       ],

@@ -46,18 +46,18 @@ KURS.lektionsfragen = {
     "Dermal anchor",
     "Barra de superficie"
    ],
-   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus, tubo receptor.",
+   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus o Snaptile, tubo receptor.",
    "S. 76"
   ],
   [
    "Según la ficha técnica «Tragus», ¿con qué se perfora?",
    [
-    "Punch de biopsia",
+    "Cánula 18G",
     "Cánula 20G",
     "Cánula 12G",
     "Cánula 14G"
    ],
-   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus, tubo receptor.",
+   "Ficha técnica Tragus: cánula punch de biopsia, 18G, 16G. El estándar de la Academia es la cánula 18G (módulo 7); el punch de biopsia está pensado sobre todo para dermal anchor, túnel y conch.",
    "S. 76"
   ],
   [
@@ -68,7 +68,7 @@ KURS.lektionsfragen = {
     "Pinza de gasa",
     "Pinza para lengua"
    ],
-   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus, tubo receptor.",
+   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus o Snaptile, tubo receptor.",
    "S. 76"
   ],
   [
@@ -570,7 +570,7 @@ KURS.lektionsfragen = {
     "Barra de superficie",
     "Barbell"
    ],
-   "Ficha técnica Ombligo: joya inicial barbell curvo (banana), BCR; cánula 16G; Snaptile, a mano alzada.",
+   "Ficha técnica Ombligo: joya inicial barbell curvo (banana), BCR; cánula 16G; pinza de gasa o Snaptile, a mano alzada.",
    "S. 94"
   ],
   [
@@ -581,7 +581,7 @@ KURS.lektionsfragen = {
     "Cánula 20G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Ombligo: joya inicial barbell curvo (banana), BCR; cánula 16G; Snaptile, a mano alzada.",
+   "Ficha técnica Ombligo: joya inicial barbell curvo (banana), BCR; cánula 16G; pinza de gasa o Snaptile, a mano alzada.",
    "S. 94"
   ]
  ],
@@ -942,7 +942,7 @@ KURS.lektionsfragen = {
   [
    "¿Para qué necesitas las tijeras al perforar?",
    [
-    "Acortan el tubito de plástico de la cánula tras la perforación para que la joya entre con más facilidad",
+    "Cortan el cono verde de la cánula tras la perforación, de modo que solo el tubito transparente quede en el canal",
     "Mide las joyas y ajusta la posición del piercing",
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
     "Sujeta las bolas del piercing y facilita enroscarlas"
@@ -966,7 +966,7 @@ KURS.lektionsfragen = {
    [
     "Mide las joyas y ajusta la posición del piercing",
     "Corta la joya cuando una bola ya no se puede desenroscar",
-    "Acortan el tubito de plástico de la cánula tras la perforación para que la joya entre con más facilidad",
+    "Cortan el cono verde de la cánula tras la perforación, de modo que solo el tubito transparente quede en el canal",
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos"
    ],
    "Tabla de herramientas: Calibre.",
@@ -976,7 +976,7 @@ KURS.lektionsfragen = {
    "¿Para qué sirven las pinzas para abrir y cerrar aros?",
    [
     "Abren o cierran los aros de bola cautiva (BCR) para retirar o colocar la bola",
-    "Acortan el tubito de plástico de la cánula tras la perforación para que la joya entre con más facilidad",
+    "Cortan el cono verde de la cánula tras la perforación, de modo que solo el tubito transparente quede en el canal",
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
     "Mide las joyas y ajusta la posición del piercing"
    ],
@@ -998,7 +998,7 @@ KURS.lektionsfragen = {
    "¿Para qué sirve el alicate de corte mini?",
    [
     "Corta la joya cuando una bola ya no se puede desenroscar",
-    "Acortan el tubito de plástico de la cánula tras la perforación para que la joya entre con más facilidad",
+    "Cortan el cono verde de la cánula tras la perforación, de modo que solo el tubito transparente quede en el canal",
     "Ilumina por transparencia, por ejemplo, la oreja para ver los vasos sanguíneos",
     "Mide las joyas y ajusta la posición del piercing"
    ],
@@ -1114,7 +1114,7 @@ KURS.lektionsfragen = {
     "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable",
     "Pedirle que rellene el formulario de consentimiento",
     "Mientras tanto, preparar el puesto de trabajo y dejar todos los instrumentos a mano",
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor"
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación"
    ],
    "Paso 9: Marcar los puntos de entrada y de salida de la cánula con el marcador desechable.",
    "S. 111"
@@ -1124,7 +1124,7 @@ KURS.lektionsfragen = {
    [
     "Desinfectar la zona con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca y esperar el tiempo de actuación",
     "Desinfectar la zona (toallita con alcohol)",
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor",
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación",
     "El cliente entra a la sala de piercing"
    ],
    "Paso 9a: Desinfectar la zona con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca y esperar el tiempo de actuación.",
@@ -1162,16 +1162,16 @@ KURS.lektionsfragen = {
     "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
     "Desinfectar la zona con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca y esperar el tiempo de actuación"
    ],
-   "Paso 12: Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Cuanto más rápido se perfora, menos dolor.",
+   "Paso 12: Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Perforar de forma limpia y controlada.",
    "S. 112"
   ],
   [
-   "Procedimiento, paso 12: «Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Cuanto más rápido se perfora, menos dolor». ¿Qué viene después?",
+   "Procedimiento, paso 12: «Perforar, idealmente siempre hacia el lado visible; en el labret, por ejemplo, donde va la bola. Perforar de forma limpia y controlada». ¿Qué viene después?",
    [
     "Retirar la cánula; la vaina de plástico se queda en el canal de la perforación",
     "Retirar con cuidado el tubito de la joya",
     "Desinfectar la zona (toallita con alcohol)",
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor"
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación"
    ],
    "Paso 13: Retirar la cánula; la vaina de plástico se queda en el canal de la perforación.",
    "S. 112"
@@ -1182,7 +1182,7 @@ KURS.lektionsfragen = {
     "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
     "Empujarla a través del canal de la perforación",
     "Perforar, idealmente siempre hacia el lado visible; en el labret",
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor"
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación"
    ],
    "Paso 13a: Tirar la aguja de acero de inmediato al contenedor para objetos punzantes.",
    "Ergänzung"
@@ -1190,16 +1190,16 @@ KURS.lektionsfragen = {
   [
    "Procedimiento, paso 13a: «Tirar la aguja de acero de inmediato al contenedor para objetos punzantes». ¿Qué viene después?",
    [
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor",
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación",
     "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable",
     "Retirar la cánula; la vaina de plástico se queda en el canal de la perforación",
     "Perforar, idealmente siempre hacia el lado visible; en el labret"
    ],
-   "Paso 14: Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor.",
+   "Paso 14: Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación.",
    "S. 112"
   ],
   [
-   "Procedimiento, paso 14: «Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor». ¿Qué viene después?",
+   "Procedimiento, paso 14: «Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación». ¿Qué viene después?",
    [
     "Introducir la joya inicial en la vaina de plástico",
     "Retirar con cuidado el tubito de la joya",
@@ -1239,7 +1239,7 @@ KURS.lektionsfragen = {
     "Tomar la bola",
     "Sujetar la joya con la pinza de sujeción y enroscar la bola firmemente",
     "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor"
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación"
    ],
    "Paso 18: Tomar la bola.",
    "S. 112"
@@ -1249,7 +1249,7 @@ KURS.lektionsfragen = {
    [
     "Sujetar la joya con la pinza de sujeción y enroscar la bola firmemente",
     "Rociar de nuevo con Kodan",
-    "Recortar un poco la vaina de plástico con tijeras para que la joya entre mejor",
+    "Cortar con tijeras el cono verde de la cánula, de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación",
     "Entregar el producto de cuidado y explicar las instrucciones de cuidado de palabra"
    ],
    "Paso 19: Sujetar la joya con la pinza de sujeción y enroscar la bola firmemente.",

@@ -418,7 +418,7 @@ KURS.module.push({
           "Physical indicators: thermometers, pressure gauges and timers in the chamber",
           "Ongoing checks with chemical indicators on packaging or adhesive strips (Sponti strips) that change color, usually to brown",
           "Every six months or after 400 batches: run biological indicators (spore tests) through the autoclave and have them evaluated in a certified laboratory",
-          "For devices with pre-vacuum, the Bowie-Dick test daily (depending on the device, as a helix test)"
+          "For devices with pre-vacuum, the Bowie-Dick test daily (depending on the device, as a helix test: a test device for the autoclave that has nothing to do with the helix piercing)"
         ] },
         { typ: "merke", text: "These tests can be requested from the responsible public health office and must be presented to the local authorities on request." }
       ],

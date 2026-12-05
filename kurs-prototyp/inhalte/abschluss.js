@@ -48,13 +48,14 @@ KURS.abschluss = {
       "Sterilisationsbeutel mit Indikatorstreifen",
       "Schutzbrille für die Aufbereitung"
     ] },
-    { gruppe: "Ersteinsätze aus Titan, immer mit Überlänge", punkte: [
+    { gruppe: "Ersteinsätze aus G23-Titan oder PTFE, immer mit Überlänge", punkte: [
       "Labrets (Lobe, Tragus, Nostril, Labret)",
       "Barbells, für die Zunge mindestens 19 mm",
       "Bananen (Rook, Bauchnabel, Christina)",
       "Klemmkugelringe (Helix)",
       "Hufeisen (Septum)",
-      "Industrial-Stab, 38 mm"
+      "Industrial-Stab, 38 mm",
+      "PTFE-Ersteinsätze als Alternative zu Titan (nicht für die Zunge)"
     ] },
     { gruppe: "Für den Kunden", punkte: [
       "Einverständniserklärungen",
@@ -110,7 +111,8 @@ KURS.abschluss = {
   "Autoklav": "Autoclave",
   "Sterilisationsbeutel mit Indikatorstreifen": "Sterilisation pouches with indicator strips",
   "Schutzbrille für die Aufbereitung": "Safety goggles for reprocessing",
-  "Ersteinsätze aus Titan, immer mit Überlänge": "Titanium starter jewellery, always with extra length",
+  "Ersteinsätze aus G23-Titan oder PTFE, immer mit Überlänge": "Starter jewellery in G23 titanium or PTFE, always with extra length",
+  "PTFE-Ersteinsätze als Alternative zu Titan (nicht für die Zunge)": "PTFE starter jewellery as an alternative to titanium (not for the tongue)",
   "Labrets (Lobe, Tragus, Nostril, Labret)": "Labrets (lobe, tragus, nostril, labret)",
   "Barbells, für die Zunge mindestens 19 mm": "Barbells, at least 19 mm for the tongue",
   "Bananen (Rook, Bauchnabel, Christina)": "Curved barbells (rook, navel, Christina)",
@@ -170,7 +172,8 @@ KURS.abschluss = {
   "Autoklav": "Autoclave",
   "Sterilisationsbeutel mit Indikatorstreifen": "Bolsas de esterilización con tira indicadora",
   "Schutzbrille für die Aufbereitung": "Gafas de protección para el reprocesamiento",
-  "Ersteinsätze aus Titan, immer mit Überlänge": "Joyas iniciales de titanio, siempre con longitud extra",
+  "Ersteinsätze aus G23-Titan oder PTFE, immer mit Überlänge": "Joyas iniciales de titanio G23 o PTFE, siempre con longitud extra",
+  "PTFE-Ersteinsätze als Alternative zu Titan (nicht für die Zunge)": "Joyas iniciales de PTFE como alternativa al titanio (no para la lengua)",
   "Labrets (Lobe, Tragus, Nostril, Labret)": "Labrets (lóbulo, trago, nostril, labret)",
   "Barbells, für die Zunge mindestens 19 mm": "Barbells, para la lengua al menos 19 mm",
   "Bananen (Rook, Bauchnabel, Christina)": "Bananas (rook, ombligo, Christina)",
