@@ -243,7 +243,7 @@ window.KURS = window.KURS || { module: [] };
     snaptile: { de: "Snaptile", en: "Snaptile", es: "Snaptile" },
     ohrInnen: { de: "Ohr / Gehörgang", en: "ear / ear canal", es: "oreja / conducto" },
     wegbiegen: { de: "Tragus leicht wegbiegen", en: "bend the tragus slightly away", es: "separar un poco el trago" },
-    langsamKontrolliert: { de: "langsam und kontrolliert", en: "slowly and controlled", es: "despacio y con control" },
+    langsamKontrolliert: { de: "sauber und kontrolliert", en: "clean and controlled", es: "limpio y con control" },
     spitzeKnapp: { de: "Spitze tritt nur knapp aus", en: "tip only just comes out", es: "la punta apenas sale" },
     spitzeUnten: { de: "Spitze nach unten", en: "tip down", es: "punta hacia abajo" },
     abwurfBehaelter: { de: "Abwurfbehälter", en: "sharps container", es: "contenedor de agujas" },
@@ -252,7 +252,7 @@ window.KURS = window.KURS || { module: [] };
     untenRohr: { de: "unten: Auffangrohr", en: "bottom: receiving tube", es: "abajo: tubo receptor" },
     unterFalte: { de: "unter der Falte: Austritt", en: "under the fold: exit", es: "bajo el pliegue: salida" },
     nadelauffangrohr: { de: "Nadelauffangrohr", en: "receiving tube", es: "tubo receptor" },
-    vonObenLangsam: { de: "von oben, langsam", en: "from the top, slowly", es: "desde arriba, despacio" },
+    vonObenLangsam: { de: "von oben, kontrolliert", en: "from the top, controlled", es: "desde arriba, con control" },
     rohrWeg: { de: "Auffangrohr weg", en: "remove receiving tube", es: "retirar tubo receptor" },
     banane: { de: "Banane", en: "curved barbell", es: "banana" },
     nasenfluegel: { de: "Nasenflügel", en: "side of the nostril", es: "ala de la nariz" },
@@ -340,9 +340,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Entry and exit points are marked and disinfected. The Snaptile is put on so that the marks sit exactly in its two holes.",
         es: "Los puntos de entrada y salida están marcados y desinfectados. Se coloca el Snaptile de modo que las marcas queden justo en sus dos orificios." },
       svg: bild(lappen(false) + markierung() + bewegt(-60, 0, klemme())) },
-    { text: { de: "Gestochen wird von vorn, von der sichtbaren Seite aus: ein zügiger, gerader Stich durch die Löcher des Snaptiles und beide Markierungen.",
-        en: "You pierce from the front, from the visible side: one swift, straight motion through the Snaptile holes and both marks.",
-        es: "Se perfora desde delante, desde el lado visible: un movimiento rápido y recto a través de los orificios del Snaptile y de ambas marcas." },
+    { text: { de: "Gestochen wird von vorn, von der sichtbaren Seite aus: ein sauberer, kontrollierter, gerader Stich durch die Löcher des Snaptiles und beide Markierungen.",
+        en: "You pierce from the front, from the visible side: one clean, controlled, straight motion through the Snaptile holes and both marks.",
+        es: "Se perfora desde delante, desde el lado visible: un movimiento limpio, controlado y recto a través de los orificios del Snaptile y de ambas marcas." },
       svg: bild(lappen(false) + markierung() + klemme() + bewegt(-150, 0, kanuele(390, true)) + pfeil(200, 260, 140)) },
     { text: { de: "Die Stahlnadel wird nach vorn herausgezogen. Das transparente Kunststoffröhrchen bleibt im Stichkanal.",
         en: "The steel needle is pulled out towards the front. The clear plastic tube stays in the channel.",
@@ -469,9 +469,9 @@ window.KURS = window.KURS || { module: [] };
         en: "The ear rim in cross-section, with the cartilage inside. The spot is marked (Helix data sheet) and fixed with the Snaptile.",
         es: "El borde de la oreja en corte, con el cartílago dentro. El punto está marcado (ficha técnica Helix) y fijado con el Snaptile." },
       svg: bildRand(markierung() + bewegt(-60, 0, klemme())) },
-    { text: { de: "Mit der 18G-Kanüle zügig von vorn stechen, gerade durch beide Markierungen.",
-        en: "Pierce swiftly from the front with the 18G cannula, straight through both marks.",
-        es: "Perfora con rapidez desde delante con la cánula 18G, recto a través de ambas marcas." },
+    { text: { de: "Mit der 18G-Kanüle sauber und kontrolliert von vorn stechen, gerade durch beide Markierungen.",
+        en: "Pierce cleanly and under control from the front with the 18G cannula, straight through both marks.",
+        es: "Perfora con limpieza y control desde delante con la cánula 18G, recto a través de ambas marcas." },
       svg: bildRand(markierung() + klemme() + bewegt(-150, 0, kanuele(390, true)) + pfeil(200, 260, 140)) },
     { text: { de: "Nadel herausziehen und sofort in den Abwurfbehälter. Das transparente Röhrchen bleibt im Stichkanal.",
         en: "Pull the needle out and put it straight into the sharps container. The clear tube stays in the channel.",
@@ -666,9 +666,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Pull the protective cap off straight and put it aside. Not at an angle, or the tip bends.",
         es: "Retira el capuchón en línea recta y déjalo aparte. No en diagonal, o la punta se dobla." },
       svg: szene(kanuele(390, true) + bewegt(0, 150, schutzkappe(390)) + pfeil(420, 520, Y - 40) + hinweis(470, 290, 470, Y + 8, "geradeAb", 190) + abwurf(false)) },
-    { text: { de: "Die Kanüle am Griff halten und zügig ins Silikon stechen, irgendwo, nur um die Bewegung zu üben.",
-        en: "Hold the cannula by the grip and pierce the silicone swiftly, anywhere, just to practise the movement.",
-        es: "Sujeta la cánula por el mango y perfora la silicona con rapidez, en cualquier sitio, solo para practicar el movimiento." },
+    { text: { de: "Die Kanüle am Griff halten und sauber und kontrolliert ins Silikon stechen, irgendwo, nur um die Bewegung zu üben.",
+        en: "Hold the cannula by the grip and pierce the silicone cleanly and under control, anywhere, just to practise the movement.",
+        es: "Sujeta la cánula por el mango y perfora la silicona con limpieza y control, en cualquier sitio, solo para practicar el movimiento." },
       svg: bild(lappen(false) + bewegt(-150, 0, kanuele(390, true)) + pfeil(200, 260, 140) + hinweis(230, 300, 80, Y + 12, "griff", 140) + abwurf(false)) },
     { text: { de: "Die Stahlnadel am Griff herausziehen und sofort in den Abwurfbehälter. Der Kunststoffüberzug bleibt im Silikon.",
         en: "Pull the steel needle out by the grip and drop it straight into the sharps container. The plastic sheath stays in the silicone.",
@@ -732,9 +732,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Steps 9–10: mark entry and exit, disinfect with Kodan without wiping off the mark, and let the client check in the mirror.",
         es: "Pasos 9–10: marca la entrada y la salida, desinfecta con Kodan sin borrar la marca y deja que el cliente lo mire en el espejo." },
       svg: bildVorn('<g class="a-erscheinen">' + punkt(330, 306) + "</g>" + spiegel(540, 200) + hinweis(150, 300, 326, 306, "passtEs", 170)) },
-    { text: { de: "Schritte 11–12: Snaptile anlegen und zügig von der sichtbaren Seite stechen.",
-        en: "Steps 11–12: apply the Snaptile and pierce swiftly from the visible side.",
-        es: "Pasos 11–12: coloca el Snaptile y perfora con rapidez desde el lado visible." },
+    { text: { de: "Schritte 11–12: Snaptile anlegen und sauber und kontrolliert von der sichtbaren Seite stechen.",
+        en: "Steps 11–12: apply the Snaptile and pierce cleanly and under control from the visible side.",
+        es: "Pasos 11–12: coloca el Snaptile y perfora con limpieza y control desde el lado visible." },
       svg: lobe[1].svg },
     { text: { de: "Schritte 13–14: Nadel heraus und sofort in den Abwurf, dann den Ansatz vorn abschneiden.",
         en: "Steps 13–14: needle out and straight into the sharps container, then cut off the hub at the front.",
@@ -1076,9 +1076,9 @@ window.KURS = window.KURS || { module: [] };
         en: "On the whole ear: place the receiving tube from below under the cartilage fold, with its opening exactly on the lower mark. A clamp does not fit here.",
         es: "En toda la oreja: coloca el tubo receptor desde abajo bajo el pliegue de cartílago, con la abertura justo sobre la marca de abajo. Aquí no cabe una pinza." },
       svg: bildVorn(punkt(RK1[0], RK1[1]) + punkt(RK2[0], RK2[1]) + '<g class="a-erscheinen">' + rohrUnterFalte() + "</g>" + hinweis(530, 230, RK2[0] + 16, 180, "nadelauffangrohr", 210)) },
-    { text: { de: "Langsam und kontrolliert von oben stechen, durch die Falte hindurch genau in das Auffangrohr.",
-        en: "Pierce slowly and under control from the top, through the fold straight into the receiving tube.",
-        es: "Perfora despacio y con control desde arriba, a través del pliegue justo dentro del tubo receptor." },
+    { text: { de: "Sauber und kontrolliert von oben stechen, durch die Falte hindurch genau in das Auffangrohr.",
+        en: "Pierce cleanly and under control from the top, through the fold straight into the receiving tube.",
+        es: "Perfora con limpieza y control desde arriba, a través del pliegue justo dentro del tubo receptor." },
       svg: bildVorn(punkt(RK1[0], RK1[1]) + rohrUnterFalte() + kanueleAuf(RK2, 97, .62, true) + hinweis(150, 70, RK1[0] - 4, RK1[1], "vonObenLangsam", 210)) }
   ].concat(rookBasis.slice(2));
 
@@ -1146,9 +1146,9 @@ window.KURS = window.KURS || { module: [] };
         es: "Coloca el Snaptile en el ala de la nariz con la ventana sobre la marca. En lugar del Snaptile sirve también una pinza de gasa: el Snaptile es de un solo uso, la pinza de gasa se esteriliza tras cada cliente y se reutiliza. Con él, dobla el ala un poco hacia arriba." },
       svg: bildNase(true, punkt(NP[0], NP[1] - 7) + bewegt(-50, 0, klemmeAn([NP[0], NP[1] - 7], -40, 100)) +
         '<g transform="rotate(-90 222 200)">' + pfeil(200, 240, 200) + "</g>" + hinweis(140, 110, 222, 170, "nachObenBiegen", 210) + hinweis(150, 300, NP[0] - 30, 290, "snaptileOderGaze", 230)) },
-    { text: { de: "Von außen langsam und kontrolliert durch das Fenster stechen. Weil der Nasenflügel nach oben gebogen ist, kommt die Spitze unten aus dem Nasenloch heraus.",
-        en: "Pierce slowly and under control from the outside through the window. Because the nostril is bent upwards, the tip comes out at the bottom of the nostril.",
-        es: "Perfora despacio y con control desde fuera a través de la ventana. Como el ala está doblada hacia arriba, la punta sale por abajo del orificio nasal." },
+    { text: { de: "Von außen sauber und kontrolliert durch das Fenster stechen. Weil der Nasenflügel nach oben gebogen ist, kommt die Spitze unten aus dem Nasenloch heraus.",
+        en: "Pierce cleanly and under control from the outside through the window. Because the nostril is bent upwards, the tip comes out at the bottom of the nostril.",
+        es: "Perfora con limpieza y control desde fuera a través de la ventana. Como el ala está doblada hacia arriba, la punta sale por abajo del orificio nasal." },
       svg: bildNase(true, klemmeAn([NP[0], NP[1] - 7], -40, 100) + kanueleAuf(NAUS, 50, .55, true) + hinweis(480, 300, NAUS[0] + 2, NAUS[1] + 2, "spitzeUntenRaus", 290)) }
   ].concat(nostrilBasis.slice(2));
 
@@ -1192,9 +1192,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Apply the septum forceps straight into the sweet spot, with the window exactly over the thin area.",
         es: "Coloca la pinza de septum recta en el punto dulce, con la ventana justo sobre la zona fina." },
       svg: bildNase(false, punkt(SP[0], SP[1]) + '<g class="a-bewegt" style="--a-von:0px;--a-nach:0px">' + klemmeAn(SP, 0, 100) + "</g>" + hinweis(500, 120, SP[0] + 8, SP[1] - 8, "geradeAnlegen", 200) + hinweis(150, 300, SP[0] - 2, 330, "septumzange", 170)) },
-    { text: { de: "Langsam und kontrolliert von rechts nach links durch das Fenster stechen.",
-        en: "Pierce slowly and under control from right to left through the window.",
-        es: "Perfora despacio y con control de derecha a izquierda a través de la ventana." },
+    { text: { de: "Sauber und kontrolliert von rechts nach links durch das Fenster stechen.",
+        en: "Pierce cleanly and under control from right to left through the window.",
+        es: "Perfora con limpieza y control de derecha a izquierda a través de la ventana." },
       svg: bildNase(false, klemmeAn(SP, 0, 100) + kanueleAuf([SP[0] - 10, SP[1]], 180, .5, true) + hinweis(150, 120, SP[0] - 12, SP[1] - 6, "vonRechtsNachLinks", 230)) }
   ].concat(septumBasis.slice(2));
 
@@ -1249,9 +1249,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Apply the Snaptile with the window over the mark. A gauze clamp works instead: the Snaptile is single-use, the gauze clamp is sterilised after every client and reused.",
         es: "Coloca el Snaptile con la ventana sobre la marca. En lugar del Snaptile sirve también una pinza de gasa: el Snaptile es de un solo uso, la pinza de gasa se esteriliza tras cada cliente y se reutiliza." },
       svg: bildMund(punkt(LP[0], LP[1]) + bewegt(-50, 0, klemmeAn(LP, -60, 80)) + hinweis(150, 300, LP[0] - 40, 320, "snaptileOderGaze", 230)) },
-    { text: { de: "Langsam und kontrolliert von außen durch das Fenster in den Mund hinein stechen.",
-        en: "Pierce slowly and under control from the outside through the window into the mouth.",
-        es: "Perfora despacio y con control desde fuera a través de la ventana hacia la boca." },
+    { text: { de: "Sauber und kontrolliert von außen durch das Fenster in den Mund hinein stechen.",
+        en: "Pierce cleanly and under control from the outside through the window into the mouth.",
+        es: "Perfora con limpieza y control desde fuera a través de la ventana hacia la boca." },
       svg: bildMund(klemmeAn(LP, -60, 80) + kanueleAuf(LP, 30, .42, true) + hinweis(510, 270, LP[0] + 6, LP[1] + 2, "vonAussenInDenMund", 230)) }
   ].concat(labretBasis.slice(2));
 
@@ -1326,9 +1326,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Seen from below: the entry point sits just beside the frenulum. Do not injure the frenulum itself.",
         es: "Visto desde abajo: la entrada está justo al lado del frenillo. No lesiones el frenillo." },
       svg: bildZunge(true, '<g class="a-erscheinen">' + punkt(ZU[0], ZU[1]) + "</g>" + hinweis(510, 290, ZU[0] + 4, ZU[1] + 4, "nebenBaendchen", 220) + hinweis(150, 300, 318, 290, "zungenbaendchen", 180)) },
-    { text: { de: "Von unten langsam und kontrolliert leicht schräg nach oben stechen, sodass die Spitze oben genau auf dem Punkt herauskommt.",
-        en: "Pierce from below slowly and under control, angled slightly upwards, so the tip comes out exactly on the dot on top.",
-        es: "Perfora desde abajo despacio y con control, un poco inclinado hacia arriba, para que la punta salga justo en el punto de arriba." },
+    { text: { de: "Von unten sauber und kontrolliert leicht schräg nach oben stechen, sodass die Spitze oben genau auf dem Punkt herauskommt.",
+        en: "Pierce from below cleanly and under control, angled slightly upwards, so the tip comes out exactly on the dot on top.",
+        es: "Perfora desde abajo con limpieza y control, un poco inclinado hacia arriba, para que la punta salga justo en el punto de arriba." },
       svg: bildZunge(true, punkt(ZU[0], ZU[1]) + kanueleAuf(ZU, -72, .5, true) + hinweis(510, 120, ZU[0] + 4, ZU[1] - 6, "schraegNachOben", 220)) }
   ].concat(zungeBasis.slice(2));
 
@@ -1393,9 +1393,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Then the client lies down. Apply the gauze clamp over both dots. A Snaptile works too, it is single-use.",
         es: "Después el cliente se tumba. Coloca la pinza de gasa sobre los dos puntos. También sirve un Snaptile, que es de un solo uso." },
       svg: bildBauch(true, punkt(BN1[0], BN1[1]) + punkt(BN2[0], BN2[1]) + bewegt(-60, 0, gazeklemmeVorn()) + hinweis(150, 300, 220, 250, "gazeklemme", 170)) },
-    { text: { de: "Langsam und kontrolliert von oben nach unten stechen, durch beide Punkte, bis die Spitze im Nabel herauskommt.",
-        en: "Pierce slowly and under control from the top down, through both dots, until the tip comes out inside the navel.",
-        es: "Perfora despacio y con control de arriba abajo, por ambos puntos, hasta que la punta salga dentro del ombligo." },
+    { text: { de: "Sauber und kontrolliert von oben nach unten stechen, durch beide Punkte, bis die Spitze im Nabel herauskommt.",
+        en: "Pierce cleanly and under control from the top down, through both dots, until the tip comes out inside the navel.",
+        es: "Perfora con limpieza y control de arriba abajo, por ambos puntos, hasta que la punta salga dentro del ombligo." },
       svg: bildBauch(true, gazeklemmeVorn() + kanueleAuf(BN2, 90, .62, true) + hinweis(500, 150, BN1[0] + 6, BN1[1] + 10, "vonObenNachUnten", 200)) }
   ].concat(nabelBasis.slice(2)).concat([
     { text: { de: "Fertig: Mit einem sterilen Pflaster abkleben und dem Kunden Pflaster für die nächsten 3 Tage empfehlen.",
@@ -1463,9 +1463,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Apply the gauze clamp over both dots. A Snaptile works too, it is single-use.",
         es: "Coloca la pinza de gasa sobre los dos puntos. También sirve un Snaptile, que es de un solo uso." },
       svg: bildBrust(punkt(BW1[0], BW1[1]) + punkt(BW2[0], BW2[1]) + bewegt(-60, 0, klemmeFenster(BW1, BW2, -50, 110)) + hinweis(150, 300, 262, 300, "snaptileOderGaze", 230)) },
-    { text: { de: "Mit der 16G-Kanüle langsam und kontrolliert waagerecht durch beide Punkte stechen.",
-        en: "Pierce slowly and under control horizontally through both dots with the 16G cannula.",
-        es: "Perfora despacio y con control en horizontal por ambos puntos con la cánula 16G." },
+    { text: { de: "Mit der 16G-Kanüle sauber und kontrolliert waagerecht durch beide Punkte stechen.",
+        en: "Pierce cleanly and under control horizontally through both dots with the 16G cannula.",
+        es: "Perfora con limpieza y control en horizontal por ambos puntos con la cánula 16G." },
       svg: bildBrust(klemmeFenster(BW1, BW2, -50, 110) + kanueleAuf([BW2[0] + 8, BW2[1]], 0, .7, true) + hinweis(500, 300, BW2[0] - 4, BW2[1] + 6, "kan16", 140)) }
   ].concat(brustBasis.slice(2)).concat([
     { text: { de: "Mit einem sterilen Pflaster abkleben und dem Kunden Pflaster für die nächsten 3 Tage empfehlen.",
@@ -1525,9 +1525,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Apply the gauze clamp over both dots. A Snaptile works too, it is single-use.",
         es: "Coloca la pinza de gasa sobre los dos puntos. También sirve un Snaptile, que es de un solo uso." },
       svg: bildSchema(punkt(CH1[0], CH1[1]) + punkt(CH2[0], CH2[1]) + bewegt(-60, 0, klemmeFenster(CH1, CH2, -110, 60)) + hinweis(150, 300, 230, 280, "snaptileOderGaze", 230)) },
-    { text: { de: "Die Kanüle, 16G oder 18G, mit der Kundin absprechen. Dann langsam und kontrolliert von oben in den Spalt stechen, durch beide Punkte.",
-        en: "Agree on the cannula, 16G or 18G, with the client. Then pierce slowly and under control from the top into the cleft, through both dots.",
-        es: "Acuerda la cánula, 16G o 18G, con la clienta. Después perfora despacio y con control desde arriba hacia la hendidura, por ambos puntos." },
+    { text: { de: "Die Kanüle, 16G oder 18G, mit der Kundin absprechen. Dann sauber und kontrolliert von oben in den Spalt stechen, durch beide Punkte.",
+        en: "Agree on the cannula, 16G or 18G, with the client. Then pierce cleanly and under control from the top into the cleft, through both dots.",
+        es: "Acuerda la cánula, 16G o 18G, con la clienta. Después perfora con limpieza y control desde arriba hacia la hendidura, por ambos puntos." },
       svg: bildSchema(klemmeFenster(CH1, CH2, -110, 60) + kanueleAuf(CH2, 90, .62, true) + hinweis(500, 150, CH1[0] + 6, CH1[1] + 10, "vonObenNachUnten", 200) + hinweis(500, 230, CH2[0] + 6, CH2[1] + 4, "kan16oder18", 170)) }
   ].concat(christinaBasis.slice(2));
 
@@ -1548,7 +1548,7 @@ window.KURS = window.KURS || { module: [] };
   }
   var TH = function (x, y) { return hinweis(150, 300, x - 10, y + 10, "alkoholtupfer", 170); };
 
-  // Tragus: Snaptile, Tragus leicht vom Gehörgang wegbiegen, langsam und kontrolliert stechen
+  // Tragus: Snaptile, Tragus leicht vom Gehörgang wegbiegen, sauber und kontrolliert stechen
   var TP = [281, 232];
   function gehoergangVorn() { return '<ellipse cx="296" cy="226" rx="9" ry="13" fill="#B97F69" opacity=".75"/>'; }
   function tragusGebogen() { return '<g transform="translate(-7 0)"><path d="' + OHR.tragus + '" fill="#F3CDB8" stroke="' + F.hautRand + '" stroke-width="1.6"/></g>'; }
@@ -1603,9 +1603,9 @@ window.KURS = window.KURS || { module: [] };
         en: "On the whole ear: apply the Snaptile to the tragus with the window over the mark. Use it to bend the tragus slightly away from the ear canal.",
         es: "En toda la oreja: coloca el Snaptile en el trago con la ventana sobre la marca. Con él, separa un poco el trago del conducto auditivo." },
       svg: bildVorn(gehoergangVorn() + tragusGebogen() + punkt(TP[0] - 7, TP[1]) + bewegt(-50, 0, snaptileVorn()) + pfeil(262, 222, 196) + hinweis(150, 120, TP[0] - 12, TP[1] - 12, "wegbiegen", 220) + hinweis(150, 300, TP[0] - 14, 300, "snaptile", 140)) },
-    { text: { de: "Langsam und kontrolliert von vorn durch das Fenster stechen. Nur so weit, dass die Spitze hinten knapp austritt, damit die Nadel nicht ins Ohr sticht.",
-        en: "Pierce slowly and under control from the front through the window. Only far enough for the tip to just come out at the back, so the needle does not go into the ear.",
-        es: "Perfora despacio y con control desde delante a través de la ventana. Solo hasta que la punta salga apenas por detrás, para que la aguja no entre en el oído." },
+    { text: { de: "Sauber und kontrolliert von vorn durch das Fenster stechen. Nur so weit, dass die Spitze hinten knapp austritt, damit die Nadel nicht ins Ohr sticht.",
+        en: "Pierce cleanly and under control from the front through the window. Only far enough for the tip to just come out at the back, so the needle does not go into the ear.",
+        es: "Perfora con limpieza y control desde delante a través de la ventana. Solo hasta que la punta salga apenas por detrás, para que la aguja no entre en el oído." },
       svg: bildVorn(gehoergangVorn() + tragusGebogen() + snaptileVorn() + kanueleSchraeg(true) + hinweis(470, 300, TP[0] - 4, TP[1] + 8, "langsamKontrolliert", 230)) },
     { text: { de: "So sieht es im Querschnitt aus: Der Tragus ist vom Gehörgang weggebogen, die Nadelspitze tritt hinten nur knapp aus. Dahinter bleibt Abstand zum Ohr.",
         en: "This is how it looks in cross-section: the tragus is bent away from the ear canal and the tip only just comes out at the back. There is still space to the ear behind it.",
