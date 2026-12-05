@@ -31,7 +31,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 74–75",
         inhalt: [
           { typ: "grafik", id: "ohr" },
-          db("Lobe", "Ohrläppchen. Kann zu einem Tunnel gepuncht oder gedehnt werden: mit Gleitgel und Dehnstab bzw. Dehnschnecke den abgeheilten Stichkanal um 1 bis 2 mm pro Monat dehnen.", "Labret", "18G", "Snaptile, Gazeklemme", "Standard der Akademie: 18G. Nur wenn ein Tunnel gewünscht ist: 14G oder Punch (im Kursbuch 18G, 16G, 14G, Punch).", "S. 74"),
+          db("Lobe", "Ohrläppchen. Kann zu einem Tunnel gepuncht oder gedehnt werden: mit Gleitgel und Dehnstab bzw. Dehnschnecke den abgeheilten Stichkanal um 1 bis 2 mm pro Monat dehnen.", "Labret", "18G", "Snaptile, Gazeklemme", "Standard der Akademie: 18G. Nur wenn ein Tunnel gewünscht ist: 14G oder Punch.", "S. 74"),
           db("Upper Lobe", "Durch das obere Ohrläppchen. Neben dem herkömmlichen Ohrloch werden oft mehrere Upper Lobes in einer Reihe getragen.", "Labret", "18G, 16G", "Snaptile, Gazeklemme", "", "S. 75")
         ],
         fragen: [
@@ -81,12 +81,12 @@ window.KURS = window.KURS || { module: [] };
         titel: "Rook und Daith",
         seite: "S. 80–81",
         inhalt: [
-          db("Rook", "Senkrecht in der Antihelix, dem Knorpelsteg, der das Cavum conchae rückwärts umrandet.", "Hufeisen, Banane, BCR", "18G", "Nadelauffangrohr", "", "S. 80"),
+          db("Rook", "Senkrecht in der Antihelix, dem Knorpelsteg, der die Ohrmuschelhöhle nach hinten umrandet.", "Hufeisen, Banane, BCR", "18G", "Nadelauffangrohr", "", "S. 80"),
           { typ: "animation", id: "labor-rook" },
-          db("Daith", "Durch die Helixwurzel (Crus helicis), die Knorpelfalte direkt über dem Gehörgang. Die Wirkung gegen Migräne ist wissenschaftlich nicht belegt.", "Banane, BCR", "18G (evtl. biegen)", "Nadelauffangrohr", "Keine Heilversprechen geben oder damit werben.", "S. 81")
+          db("Daith", "Durch die Helixwurzel, die Knorpelfalte direkt über dem Gehörgang. Die Wirkung gegen Migräne ist wissenschaftlich nicht belegt.", "Banane, BCR", "18G (evtl. biegen)", "Nadelauffangrohr", "Keine Heilversprechen geben oder damit werben.", "S. 81")
         ],
         fragen: [
-          ["Wo sitzt der Rook?", ["Senkrecht in der Antihelix", "Waagerecht in der Helixwurzel", "Im Tragus", "In der inneren Conch"], "Knorpelsteg um das Cavum conchae.", "S. 80"],
+          ["Wo sitzt der Rook?", ["Senkrecht in der Antihelix", "Waagerecht in der Helixwurzel", "Im Tragus", "In der inneren Conch"], "Der Knorpelsteg um die Ohrmuschelhöhle.", "S. 80"],
           ["Warum werden Rook und Daith mit Nadelauffangrohr gestochen?", ["In der inneren Ohrmuschel passt keine Zange", "Weil sie besonders stark bluten", "Weil sie mit Punch gestochen werden", "Weil sie besonders dicke Kanülen brauchen"], "Das Rohr schützt das umliegende Gewebe.", "S. 68"],
           ["Darfst du das Daith als Mittel gegen Migräne bewerben?", ["Nein", "Ja, mit „kann helfen“", "Ja, wenn Studien zitiert werden", "Nur mündlich, nicht schriftlich"], "Keine Heilversprechen.", "S. 81"]
         ]
@@ -95,9 +95,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Nase: Nostril und Septum",
         seite: "S. 85, 88",
         inhalt: [
-          db("Nase (Nostril)", "Durch den Nasenflügel. Erstmals vor etwa 4000 Jahren im Mittleren Osten praktiziert; in Indien vorzugsweise am linken Nasenflügel getragen.", "Labret", "18G", "Gazeklemme, Snaptile", "", "S. 85"),
+          db("Nase (Nostril)", "Durch den Nasenflügel.", "Labret", "18G", "Gazeklemme, Snaptile", "", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "Durch das Bindegewebe unterhalb des Nasenscheidewandknorpels (lat. Septum nasi). Eines der ältesten Piercings. Dehnbar für größeren Schmuck.", "Hufeisen", "18G, 16G", "Septum-Zange", "", "S. 88"),
+          db("Septum", "Durch das Bindegewebe unterhalb des Nasenscheidewandknorpels. Dehnbar für größeren Schmuck.", "Hufeisen", "18G, 16G", "Septum-Zange", "", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -125,7 +125,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Labret", "Im engeren Sinn ein Piercing der Unterlippe; an der Oberlippe heißt es Medusa (mittig im Philtrum, der Rinne unter der Nase) bzw. Madonna oder Monroe (seitlich versetzt). Mehr als 3 mm Abstand zum Lippenrot.", "Labret, Hufeisen", "18G", "Snaptile, Gazeklemme", "", "S. 86"),
           { typ: "animation", id: "labor-labret" },
-          db("Vertikales Labret", "Im Kursbuch „Eskimo“. Senkrecht durch die Mitte der Unterlippe: ein Ende sitzt oben auf der Lippe, das andere unterhalb der Lippe. Falsch gestochen kann die Lippe einreißen oder dauerhaft einfallen.", "Barbell, Banane", "18G", "Snaptile, Gazeklemme, Freihand", "Nur für erfahrene Piercer. Als Lernender stichst du das vertikale Labret nicht und stichst nicht ins Lippenrot.", "S. 93")
+          db("Vertikales Labret", "Senkrecht durch die Mitte der Unterlippe: ein Ende sitzt oben auf der Lippe, das andere unterhalb der Lippe. Falsch gestochen kann die Lippe einreißen oder dauerhaft einfallen.", "Barbell, Banane", "18G", "Snaptile, Gazeklemme, Freihand", "Nur für erfahrene Piercer. Als Lernender stichst du das vertikale Labret nicht und stichst nicht ins Lippenrot.", "S. 93")
         ],
         fragen: [
           ["Wie viel Abstand hält ein Labret-Piercing zum Lippenrot?", ["Mehr als 3 mm", "Genau 1 mm", "Kein Abstand, direkt am Lippenrot", "Mehr als 1 cm"], "Datenblatt Labret.", "S. 86"],
@@ -164,7 +164,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Bauchnabel",
         seite: "S. 94",
         inhalt: [
-          db("Bauchnabel", "Vertikal oberhalb oder unterhalb des Nabels, etwa 1 cm Stichkanallänge. Im Liegen stechen: Das erleichtert die Arbeit und beugt Kreislaufproblemen vor. Die Markierung vorher im Stehen kontrollieren, weil sich der Nabel im Liegen verschiebt (Ergänzung der Akademie). Mit sterilem Pflaster abkleben und Pflaster für die nächsten 3 Tage empfehlen.", "Banane, BCR", "16G", "Gazeklemme oder Snaptile, Freihand", "", "S. 94"),
+          db("Bauchnabel", "Vertikal oberhalb oder unterhalb des Nabels, etwa 1 cm Stichkanallänge. Im Liegen stechen: Das erleichtert die Arbeit und beugt Kreislaufproblemen vor. Die Markierung vorher im Stehen kontrollieren, weil sich der Nabel im Liegen verschiebt. Mit sterilem Pflaster abkleben und Pflaster für die nächsten 3 Tage empfehlen.", "Banane, BCR", "16G", "Gazeklemme oder Snaptile, Freihand", "", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [
@@ -182,7 +182,7 @@ window.KURS = window.KURS || { module: [] };
         ],
         fragen: [
           ["Was muss zum Anzeichnen eines Brustwarzenpiercings geschehen?", ["Den Oberkörper komplett frei machen", "Nur die eine Seite frei machen", "Den Kunden hinlegen", "Die Brustwarze vorher kühlen"], "Datenblatt Brustwarze.", "S. 95"],
-          ["Wie lange heilt ein Brustwarzenpiercing laut Kursbuch?", ["3 bis 12 Monate", "1 bis 2 Monate", "4 bis 6 Monate", "Mindestens 3 Monate wie Knorpel"], "Datenblatt Brustwarze; alle Abheilzeiten in Modul 10.", "S. 49"]
+          ["Wie lange heilt ein Brustwarzenpiercing?", ["3 bis 12 Monate", "1 bis 2 Monate", "4 bis 6 Monate", "Mindestens 3 Monate wie Knorpel"], "Datenblatt Brustwarze; alle Abheilzeiten in Modul 10.", "S. 49"]
         ]
       },
       {
@@ -200,9 +200,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Intimbereich Männer (nur für Volljährige)",
         seite: "S. 97–102",
         inhalt: [
-          { typ: "text", text: "Diese Lektion behandelt die Intimpiercings beim Mann aus dem Kursbuch ohne Abbildungen." },
+          { typ: "text", text: "Diese Lektion behandelt die Intimpiercings beim Mann, ohne Abbildungen." },
           db("Frenulum", "Etwas unterhalb des Vorhautbändchens, damit das Bändchen nicht ausreißt. Heilt meist in vier bis acht Wochen; bei beschnittenen Männern nur möglich, wenn genug Bändchen vorhanden ist.", "Banane, Barbell", "16G, 18G", "Nadelauffangrohr, Freihand, Gazeklemme", "", "S. 97"),
-          db("Prinz Albert", "Von der Harnröhre bis zur Unterseite des Penis. Die Nadel zuerst etwas in die Kanüle zurückziehen, richtig platzieren, dann durch Vorschieben der Nadel stechen. Der Kunststoffüberzug darf nicht abknicken.", "BCR", "14G", "Freihand", "Standard der Akademie: 14G-Kanüle (im Kursbuch 14G oder 16G).", "S. 98"),
+          db("Prinz Albert", "Von der Harnröhre bis zur Unterseite des Penis. Die Nadel zuerst etwas in die Kanüle zurückziehen, richtig platzieren, dann durch Vorschieben der Nadel stechen. Der Kunststoffüberzug darf nicht abknicken.", "BCR", "14G", "Freihand", "Standard der Akademie: 14G-Kanüle.", "S. 98"),
           db("Dydoe", "Durch den Rand der Eichel, überwiegend bei beschnittenen Männern.", "Banane, Barbell", "16G, 18G", "Freihand", "", "S. 99"),
           db("Pubic", "Am Penisansatz, meist waagerecht genau an der Übergangsstelle. Oberflächenpiercing, neigt zum Herauswachsen; Schambehaarung vorher entfernen.", "BCR, Barbell, Bar, Banane", "16G, 18G", "Freihand, Gazeklemme", "", "S. 100"),
           db("Hafada", "Auch Scrotal. In der Haut des Hodensacks, nicht sehr tief; geringe Gefahr des Herauswachsens.", "BCR, Banane", "16G, 18G", "Freihand, Snaptile, Gazeklemme", "", "S. 101"),
@@ -218,7 +218,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Intimbereich Frauen (nur für Volljährige)",
         seite: "S. 105–107",
         inhalt: [
-          { typ: "text", text: "Diese Lektion behandelt die Intimpiercings bei der Frau aus dem Kursbuch ohne Abbildungen." },
+          { typ: "text", text: "Diese Lektion behandelt die Intimpiercings bei der Frau, ohne Abbildungen." },
           db("Christina", "Vertikal in die Falte der oben zusammenlaufenden großen Schamlippen, Austritt am Venushügel. Nicht bei jeder Frau anatomisch möglich.", "Banane, Barbell, BCR", "16G, 18G", "Freihand, Snaptile, Gazeklemme", "", "S. 105"),
           { typ: "animation", id: "labor-christina" },
           db("Klitorisvorhaut", "Durch die Klitorisvorhaut, vertikal oder horizontal; die Klitoris selbst wird nicht durchstochen.", "BCR, Banane, Barbell", "16G, 18G", "Freihand", "", "S. 106"),
@@ -233,7 +233,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Diese Piercings führst du nicht durch",
         seite: "S. 103–110",
         inhalt: [
-          { typ: "text", text: "Einige Intimpiercings sind im Kursbuch ausdrücklich mit „Nicht durchführen“ markiert. Du stichst sie nie, auch nicht auf ausdrücklichen Wunsch." },
+          { typ: "text", text: "Einige Intimpiercings sind ausdrücklich mit „Nicht durchführen“ markiert. Du stichst sie nie, auch nicht auf ausdrücklichen Wunsch." },
           db("Ampallang", "Horizontal durch die Eichel.", "–", "–", "–", NICHT, "S. 103"),
           db("Apadravya", "Vertikal durch die Eichel.", "–", "–", "–", NICHT + " Nie durch die Schwellkörper stechen: es drohen ernsthafte Schäden bis zum Verbluten.", "S. 104"),
           db("Klitoris direkt", "Durch die Klitoris selbst.", "–", "–", "–", "NICHT DURCHFÜHREN. Gefahr einer Schädigung der Libido.", "S. 108"),
@@ -243,7 +243,7 @@ window.KURS = window.KURS || { module: [] };
         fragen: [
           ["Welches Piercing führst du grundsätzlich nicht durch?", ["Ampallang", "Christina", "Frenulum", "Hafada"], "Gefahr einer ernsthaften Schädigung.", "S. 103"],
           ["Warum stichst du nie durch die Schwellkörper des Penis?", ["Es drohen ernsthafte Schäden bis zum Verbluten", "Es heilt nur langsamer", "Es verursacht eine Nickelallergie", "Es wächst sofort heraus"], "Hinweis beim Apadravya.", "S. 104"],
-          ["Was droht laut Kursbuch beim Piercing der Klitoris direkt?", ["Eine Schädigung der Libido", "Ein Herauswachsen", "Eine Perichondritis", "Nur eine längere Heilung"], "Nicht durchführen.", "S. 108"],
+          ["Was droht beim Piercing der Klitoris direkt?", ["Eine Schädigung der Libido", "Ein Herauswachsen", "Eine Perichondritis", "Nur eine längere Heilung"], "Nicht durchführen.", "S. 108"],
           ["Fall: Ein Kunde bietet dir viel Geld für ein Ampallang. Was tust du?", ["Ich lehne ab", "Ich steche es mit Betäubung", "Ich steche es, wenn er einen Haftungsausschluss unterschreibt", "Ich steche es mit dünnerer Kanüle"], "Nicht durchführen, auch nicht auf Wunsch.", "S. 103"]
         ]
       }

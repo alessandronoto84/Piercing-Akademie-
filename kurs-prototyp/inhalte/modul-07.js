@@ -15,8 +15,8 @@ KURS.module.push({
         { typ: "text", text: "Gestochen wird mit Venenverweilkanülen (Braunülen), hauptsächlich in drei Nadelstärken. Die Farbe des Ansatzes zeigt die Stärke. Je größer die Gauge-Zahl (G), desto dünner die Kanüle." },
         { typ: "grafik", id: "kanuele" },
         { typ: "tabelle", kopf: ["Stärke", "Außendurchmesser", "Farbe"], zeilen: [["18G", "1,3 mm", "Grün"], ["16G", "1,7 mm", "Grau"], ["14G", "2,2 mm", "Orange"]] },
-        { typ: "foto", id: "kanuelen", text: "Venenverweilkanülen in den Kennfarben. Kursbuch S. 64." },
-        { typ: "ergaenzung", text: "Die Durchmesser entsprechen der Herstellerangabe für Venenverweilkanülen. Im Kursbuch stehen 1,2 / 1,6 / 2,1 mm; 1,2 und 1,6 mm sind die Schmuckstärken, die die Akademie mit 18G bzw. 16G sticht (nächste Lektion)." }
+        { typ: "foto", id: "kanuelen", text: "Venenverweilkanülen in den Kennfarben." },
+        { typ: "merke", text: "Nicht verwechseln: 1,2 und 1,6 mm sind Schmuckstärken. Die Akademie sticht sie mit 18G bzw. 16G (nächste Lektion)." }
       ],
       fragen: [
         ["In wie vielen Stärken arbeitet man beim Piercen hauptsächlich?", ["In drei", "In zwei", "In fünf", "In einer"], "18G, 16G und 14G.", "S. 64"],
@@ -47,8 +47,7 @@ KURS.module.push({
           "Der Schmuck wird in den Kunststoffüberzug der Kanüle gesteckt. Die Kanüle ist deshalb etwas dicker als der Schmuck, der durch sie hindurchgeht.",
           "Verwechslungsgefahr beim Bestellen: Schmuck mit 1,2 mm heißt im Handel 16G, gestochen wird er aber mit der 18G-Kanüle."
         ] },
-        { typ: "praxis", text: "Probiere jede Kombination aus Kanüle und Ersteinsatz vorher am Übungsmodell aus, nicht erst am Kunden." },
-        { typ: "ergaenzung", text: "Schmuckstärken nach gängigen Händlertabellen, Kanülenmaße nach Herstellerangabe. Die Kombinationen sind der Standard der Piercing Akademie." }
+        { typ: "praxis", text: "Probiere jede Kombination aus Kanüle und Ersteinsatz vorher am Übungsmodell aus, nicht erst am Kunden." }
       ],
       fragen: [
         ["Welche Stabstärke hat Schmuck in 16G?", ["1,2 mm", "1,7 mm", "1,6 mm", "1,0 mm"], "Eine 16G-Kanüle hat dagegen 1,7 mm.", "Ergänzung"],
@@ -71,7 +70,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Biopsiestanzen (Biopsy Punch) für die Haut sind für die einmalige Stanzung konzipiert und in verschiedenen Größen bzw. Durchmessern erhältlich. Das Hautgewebe wird bei der Stanzung nur geringfügig traumatisiert, so dass eine schnelle Wundheilung möglich ist." },
         { typ: "text", text: "Eingesetzt werden sie hauptsächlich für Dermal Anchor, Tunnel und Conch." },
-        { typ: "foto", id: "biopsiestanze", text: "Biopsiestanze (Biopsy Punch). Kursbuch S. 65." }
+        { typ: "foto", id: "biopsiestanze", text: "Biopsiestanze (Biopsy Punch)." }
       ],
       fragen: [
         ["Wofür sind Biopsiestanzen konzipiert?", ["Für die einmalige Stanzung der Haut", "Für mehrfache Verwendung nach Autoklavieren", "Zum Dehnen abgeheilter Stichkanäle", "Zum Kürzen des Kunststoffüberzugs"], "In verschiedenen Durchmessern erhältlich.", "S. 65"],
@@ -87,7 +86,7 @@ KURS.module.push({
         { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septum-Zange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8)." },
         { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ein Dauerwerkzeug: Sie wird nach jedem Kunden sterilisiert und wiederverwendet. Beide halten die Stelle gleich gut, du kannst sie austauschen." },
         { typ: "text", text: "Einige Piercings lassen sich nicht mit einer Zange stechen. Bei Piercings in der inneren Ohrmuschel, zum Beispiel Rook und Daith, nutzt man das Nadelauffangrohr (Receiving Tube). Es verhindert, dass die Kanüle das umliegende Gewebe verletzt." },
-        { typ: "galerie", titel: "Aus dem Kursbuch", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]], text: "Kursbuch S. 65 und 68." },
+        { typ: "galerie", titel: "Zangen und Nadelauffangrohr", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]] },
         { typ: "praxis", text: "Manche Piercings, etwa Helix oder Bauchnabel, können auch freihand gestochen werden. Bei anderen, zum Beispiel dem Industrial, nennt das Datenblatt keine Klemme: Dort stichst du freihand, auch als Anfänger. Das setzt eine sichere Hand voraus, deshalb übst du das Freihandstechen am Übungsmodell (Silikonohr), bevor du es am Kunden machst." }
       ],
       fragen: [
@@ -112,7 +111,7 @@ KURS.module.push({
           ["Mini-Seitenschneider", "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt"]
         ] },
         { typ: "achtung", text: "Mit der Einführhilfe immer sehr vorsichtig vorgehen, um eine Verletzung zu vermeiden." },
-        { typ: "galerie", titel: "Die Hilfswerkzeuge", bilder: [["einfuehrhilfe", "Einführhilfe"], ["klemmzange", "Klemmzange"], ["schere", "Schere"], ["kugelgreifer", "Kugelgreifer"], ["messschieber", "Messschieber"], ["ringoeffnungszange", "Ringöffnungszange"], ["ringschliesszange", "Ringschließzange"], ["taschenlampe", "Taschenlampe (mit Grünlicht-Modus bzw. -Aufsatz)"], ["seitenschneider", "Mini-Seitenschneider"]], text: "Kursbuch S. 66–69 und 73." }
+        { typ: "galerie", titel: "Die Hilfswerkzeuge", bilder: [["einfuehrhilfe", "Einführhilfe"], ["klemmzange", "Klemmzange"], ["schere", "Schere"], ["kugelgreifer", "Kugelgreifer"], ["messschieber", "Messschieber"], ["ringoeffnungszange", "Ringöffnungszange"], ["ringschliesszange", "Ringschließzange"], ["taschenlampe", "Taschenlampe (mit Grünlicht-Modus bzw. -Aufsatz)"], ["seitenschneider", "Mini-Seitenschneider"]] }
       ],
       fragen: [
         ["Wofür ist die Schere beim Piercen da?", ["Zum Abschneiden des grünen Kanülenansatzes nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "Nur das transparente Röhrchen bleibt im Stichkanal; in das Röhrchen wird der Schmuck gesteckt.", "S. 67"],
@@ -133,8 +132,8 @@ KURS.module.push({
           "Einmalunterlagen: Einweg-Matten als Unterlage am Arbeitsplatz"
         ] },
         { typ: "text", text: "In der Instrumentenschale legst du dir Werkzeuge und Instrumente parat." },
-        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Instrumentenschale"]], text: "Kursbuch S. 69–72." },
-        { typ: "text", text: "Es gibt unzählige Werkzeuge, Hilfsmittel und Ausführungen; das Kursbuch zeigt einen Auszug der wichtigsten." }
+        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Instrumentenschale"]] },
+        { typ: "text", text: "Es gibt unzählige Werkzeuge, Hilfsmittel und Ausführungen; hier siehst du die wichtigsten." }
       ],
       fragen: [
         ["Warum werden Haare an der Stichstelle entfernt?", ["Haare enthalten Keime und können die Heilung stören", "Damit der Hautmarker besser hält", "Damit der Kunde weniger Schmerz spürt", "Weil die Klemme sonst abrutscht"], "Dafür gibt es Einmalrasierer.", "S. 70"],
@@ -149,11 +148,11 @@ KURS.module.push({
       inhalt: [
         { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert." },
         { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe oder der Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
-        { typ: "ergaenzung", text: "Laut Kursbuch (S. 35) werden Kugelgreifer, Klemme und Schere als Werkzeuge ohne direkten Hautkontakt nur desinfiziert. Die Akademie verlangt für sie steriles Material: Die Schere schneidet den Kanülenansatz direkt am Überzug ab, der im frischen Stichkanal steckt, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
+        { typ: "text", text: "Warum auch Schere, Kugelgreifer und Klemmzange steril sein müssen: Die Schere schneidet den Kanülenansatz direkt am Überzug ab, der im frischen Stichkanal steckt, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
       ],
       fragen: [
         ["Was muss steril sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt", "Nur die Kanülen, alles andere wird desinfiziert", "Nur Nadeln und Klemmen, nicht Schere und Kugelgreifer", "Nur die Ersteinsätze und ihre Kugeln"], "Also auch Schere, Kugelgreifer und Klemmzange. Nur Gegenstände ohne Kontakt zum Sterilfeld werden desinfiziert.", "Ergänzung"],
-        ["Wie wird ein Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt. Laut Kursbuch genügt Desinfizieren; die Akademie verlangt steril.", "Ergänzung"],
+        ["Wie wird ein Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt, deshalb muss er steril sein.", "Ergänzung"],
         ["Wohin kommt eine benutzte Kanülennadel?", ["In den Nadelabwurfbehälter", "In die Instrumentenschale zur Aufbereitung", "In den Trittmülleimer", "In die Schutzkappe und dann in den Müll"], "Direkt nach dem Stich.", "S. 27"]
       ]
     }

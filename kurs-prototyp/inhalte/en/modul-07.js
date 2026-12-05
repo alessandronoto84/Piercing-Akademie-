@@ -15,8 +15,8 @@ KURS.module.push({
         { typ: "text", text: "Piercings are done with IV cannulas (catheter needles, “Braunüle”), mainly in three needle sizes. The color of the hub shows the size. The higher the gauge number (G), the thinner the cannula." },
         { typ: "grafik", id: "kanuele" },
         { typ: "tabelle", kopf: ["Size", "Outer diameter", "Color"], zeilen: [["18G", "1.3 mm", "Green"], ["16G", "1.7 mm", "Gray"], ["14G", "2.2 mm", "Orange"]] },
-        { typ: "foto", id: "kanuelen", text: "IV cannulas in their identification colors. Course book p. 64." },
-        { typ: "ergaenzung", text: "The diameters correspond to the manufacturer’s specifications for IV cannulas. The course book gives 1.2 / 1.6 / 2.1 mm; 1.2 and 1.6 mm are the jewelry sizes the Academy pierces with 18G and 16G respectively (next lesson)." }
+        { typ: "foto", id: "kanuelen", text: "IV cannulas in their identification colors." },
+        { typ: "merke", text: "Do not mix them up: 1.2 and 1.6 mm are jewelry sizes. The Academy pierces them with 18G and 16G respectively (next lesson)." }
       ],
       fragen: [
         ["In how many sizes do you mainly work when piercing?", ["Three", "Two", "Five", "One"], "18G, 16G and 14G.", "S. 64"],
@@ -47,8 +47,7 @@ KURS.module.push({
           "The jewelry is inserted into the plastic sheath of the cannula. That is why the cannula is slightly thicker than the jewelry that passes through it.",
           "Risk of confusion when ordering: 1.2 mm jewelry is sold as 16G, but it is pierced with the 18G cannula."
         ] },
-        { typ: "praxis", text: "Try out every combination of cannula and initial jewelry on the practice model first, not on a client." },
-        { typ: "ergaenzung", text: "Jewelry sizes according to common supplier charts, cannula sizes according to manufacturer specifications. The combinations are the Piercing Akademie standard." }
+        { typ: "praxis", text: "Try out every combination of cannula and initial jewelry on the practice model first, not on a client." }
       ],
       fragen: [
         ["What bar thickness does 16G jewelry have?", ["1.2 mm", "1.7 mm", "1.6 mm", "1.0 mm"], "A 16G cannula, by contrast, is 1.7 mm.", "Ergänzung"],
@@ -71,7 +70,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Skin biopsy punches are designed for single use and are available in various sizes and diameters. Punching causes only minor trauma to the skin tissue, so the wound can heal quickly." },
         { typ: "text", text: "They are mainly used for dermal anchors, tunnels and Conch piercings." },
-        { typ: "foto", id: "biopsiestanze", text: "Biopsy punch. Course book p. 65." }
+        { typ: "foto", id: "biopsiestanze", text: "Biopsy punch." }
       ],
       fragen: [
         ["What are biopsy punches designed for?", ["For punching the skin once (single use)", "For repeated use after autoclaving", "For stretching healed piercing channels", "For shortening the plastic sheath"], "Available in various diameters.", "S. 65"],
@@ -87,7 +86,7 @@ KURS.module.push({
         { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8)." },
         { typ: "merke", text: "Single-use or reusable: the Snaptile is a single-use tool and is thrown away after the client. The gauze clamp is reusable: it is sterilised after every client and used again. Both hold the spot equally well, so you can use either." },
         { typ: "text", text: "Some piercings cannot be done with a clamp. For piercings in the inner part of the ear, for example Rook and Daith, you use the receiving tube. It prevents the cannula from injuring the surrounding tissue." },
-        { typ: "galerie", titel: "From the course book", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]], text: "Course book pp. 65 and 68." },
+        { typ: "galerie", titel: "Clamps and receiving tube", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]] },
         { typ: "praxis", text: "Some piercings, such as Helix or navel, can also be done freehand. For others, such as the Industrial, the data sheet lists no clamp: you pierce them freehand, even as a beginner. That requires a steady hand, so you practice freehand piercing on the practice model (silicone ear) before you do it on a client." }
       ],
       fragen: [
@@ -112,7 +111,7 @@ KURS.module.push({
           ["Mini side cutter", "Cuts through jewelry when a ball can no longer be loosened"]
         ] },
         { typ: "achtung", text: "Always proceed very carefully with the insertion taper to avoid injury." },
-        { typ: "galerie", titel: "The auxiliary tools", bilder: [["einfuehrhilfe", "Insertion taper"], ["klemmzange", "Holding pliers"], ["schere", "Scissors"], ["kugelgreifer", "Ball grabber"], ["messschieber", "Caliper"], ["ringoeffnungszange", "Ring opening pliers"], ["ringschliesszange", "Ring closing pliers"], ["taschenlampe", "Flashlight (with green-light mode or attachment)"], ["seitenschneider", "Mini side cutter"]], text: "Course book pp. 66–69 and 73." }
+        { typ: "galerie", titel: "The auxiliary tools", bilder: [["einfuehrhilfe", "Insertion taper"], ["klemmzange", "Holding pliers"], ["schere", "Scissors"], ["kugelgreifer", "Ball grabber"], ["messschieber", "Caliper"], ["ringoeffnungszange", "Ring opening pliers"], ["ringschliesszange", "Ring closing pliers"], ["taschenlampe", "Flashlight (with green-light mode or attachment)"], ["seitenschneider", "Mini side cutter"]] }
       ],
       fragen: [
         ["What are the scissors for when piercing?", ["For cutting off the green cannula hub after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "Only the transparent tube stays in the piercing channel; the jewelry is inserted into the tube.", "S. 67"],
@@ -133,8 +132,8 @@ KURS.module.push({
           "Disposable underpads: single-use mats as a base at the workstation"
         ] },
         { typ: "text", text: "You lay out your tools and instruments ready in the instrument tray." },
-        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Instrument tray"]], text: "Course book pp. 69–72." },
-        { typ: "text", text: "There are countless tools, aids and versions; the course book shows a selection of the most important ones." }
+        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Instrument tray"]] },
+        { typ: "text", text: "There are countless tools, aids and versions; here you see the most important ones." }
       ],
       fragen: [
         ["Why is hair removed from the piercing site?", ["Hair carries germs and can impair healing", "So the skin marker holds better", "So the client feels less pain", "Because otherwise the clamp slips"], "That is what disposable razors are for.", "S. 70"],
@@ -149,11 +148,11 @@ KURS.module.push({
       inhalt: [
         { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave." },
         { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight or a caliper used outside the sterile field, are cleaned and disinfected. Used cannula needles go straight into the sharps container." },
-        { typ: "ergaenzung", text: "According to the course book (p. 35), the ball grabber, clamp and scissors are only disinfected as tools without direct skin contact. The Academy requires sterile instruments here: the scissors cut off the cannula hub right at the sheath that sits in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
+        { typ: "text", text: "Why the scissors, ball grabber and holding pliers must be sterile too: the scissors cut off the cannula hub right at the sheath that sits in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
       ],
       fragen: [
         ["What must be sterile?", ["Everything that touches skin, piercing channel or initial jewelry", "Only the cannulas; everything else is disinfected", "Only needles and clamps, not scissors and ball grabber", "Only the initial jewelry and its balls"], "So scissors, ball grabber and holding pliers too. Only items without contact with the sterile field are disinfected.", "Ergänzung"],
-        ["How is a ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry. According to the course book, disinfection is enough; the Academy requires it to be sterile.", "Ergänzung"],
+        ["How is a ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry, so it must be sterile.", "Ergänzung"],
         ["Where does a used cannula needle go?", ["Into the sharps container", "Into the instrument tray for reprocessing", "Into the step trash can", "Into its protective cap, then into the trash"], "Right after piercing.", "S. 27"]
       ]
     }

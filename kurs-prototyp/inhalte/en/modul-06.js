@@ -11,9 +11,8 @@ KURS.module.push({
       titel: "Titanium G23",
       seite: "S. 52–53",
       inhalt: [
-        { typ: "text", text: "Titanium is a high-tech metal with many special properties. It is used for medical implants such as bone screws, artificial joints and pacemaker housings. Producing one metric ton of titanium takes 16 times more energy than producing one metric ton of steel." },
-        { typ: "text", text: "Not every titanium alloy is suitable for body piercing. High-quality piercing jewelry is mainly made from the high-tech titanium “Ti6Al4V ELI, grade 23 titanium”, G23 titanium for short (the course book says “exclusively”; there is also implant-grade commercially pure titanium, see the lesson “How to recognize good initial jewelry”). It is standardized as a material for surgical implants, is used worldwide for implants such as artificial joints and is considered biocompatible." },
-        { typ: "foto", id: "titan-schmuck", text: "Jewelry examples (beaded rings and a curved nose screw), not typical initial jewelry. Course book p. 55." },
+        { typ: "text", text: "Not every titanium alloy is suitable for body piercing. High-quality piercing jewelry is mainly made from G23 titanium (grade 23 titanium, also sold as “Ti6Al4V ELI”). There is also implant-grade commercially pure titanium. G23 titanium is standardized as an implant material, is used for example for artificial joints and is considered well tolerated by the body." },
+        { typ: "foto", id: "titan-schmuck", text: "Jewelry examples (beaded rings and a curved nose screw), not typical initial jewelry." },
         { typ: "tabelle", kopf: ["Property", "What it means"], zeilen: [
           ["Weighs only half as much as steel", "Comfortable to wear, even with long bars"],
           ["Can be colored by anodizing", "Colored jewelry without a coating, thanks to stable oxide layers"],
@@ -22,26 +21,23 @@ KURS.module.push({
           ["Strong oxide layer", "Corrosion-resistant and permanently colorfast"]
         ] },
         { typ: "grafik", id: "anodisieren" },
-        { typ: "foto", id: "frei-anodisiert", text: "Anodized titanium sheets and a pendant: the colors come from the oxide layer alone." },
-        { typ: "ergaenzung", text: "Implant titanium Ti6Al4V ELI is specified internationally according to the standard ASTM F136. When buying, make sure you get the corresponding material certificate." }
+        { typ: "foto", id: "frei-anodisiert", text: "Anodized titanium sheets and a pendant: the colors come from the oxide layer alone." }
       ],
       fragen: [
-        ["What is the exact designation of G23 titanium?", ["Ti6Al4V ELI, grade 23 titanium", "Ti6Al4V, grade 5 titanium", "Commercially pure titanium, grade 2", "Ti6Al7Nb, grade 23 titanium"], "G23 titanium for short.", "S. 53"],
         ["How much does G23 titanium weigh compared with steel?", ["About half as much", "About a quarter as much", "About the same", "About twice as much"], "One of its properties.", "S. 52"],
         ["How can G23 titanium be colored?", ["By anodizing", "By electroplating with color pigments", "By powder coating", "By stove enamelling"], "An electrochemical process.", "S. 52"],
         ["Why is G23 titanium hypoallergenic?", ["It is nickel-free", "It is coated with PTFE", "It contains vanadium, which inhibits allergies", "It is gold-plated"], "That is why it is ideal as initial jewelry.", "S. 52"],
         ["Why is G23 titanium permanently colorfast?", ["Because of its strong oxide layer", "Because the color is baked on", "Because it is PVD-coated", "Because it conducts hardly any heat"], "Corrosion-resistant.", "S. 53"],
-        ["What else is G23 titanium approved for?", ["For implants such as artificial joints", "Only for jewelry and watches", "Only for surgical instruments", "Only for spectacle frames"], "Standardized as an implant material (ASTM F136).", "S. 53"],
-        ["What creates the color when titanium is anodized?", ["An oxide layer whose thickness depends on the voltage", "A baked-on dye", "A PVD coating", "Mixing in other metals"], "Higher voltage, thicker layer, different color.", "S. 53"]
+        ["What else is G23 titanium approved for?", ["For implants such as artificial joints", "Only for jewelry and watches", "Only for surgical instruments", "Only for spectacle frames"], "Standardized as an implant material.", "S. 53"]
       ]
     },
     {
       titel: "Blackline and zircon gold",
       seite: "S. 54",
       inhalt: [
-        { typ: "text", text: "Blackline titanium G23 is coated using PVD (Physical Vapor Deposition), a process that has been widely used in medicine since the 1980s. In a gas environment (plasma), a wafer-thin, abrasion-resistant layer forms without changing the material itself. Blackline piercings are almost permanently scratch-resistant, colorfast and biochemically compatible." },
+        { typ: "text", text: "Blackline titanium G23 is coated using PVD (Physical Vapor Deposition). This creates a wafer-thin, abrasion-resistant layer without changing the material itself. According to the manufacturer, Blackline piercings are almost permanently scratch-resistant, colorfast and well tolerated." },
         { typ: "text", text: "Zircon gold titanium G23 was developed as an alternative to gold jewelry. It is kinder to the skin than gold, rarely discolors, has a smoother surface, weighs less, is cheaper and yet more durable." },
-        { typ: "ergaenzung", text: "Zircon gold is not gold but a gold-colored coating, usually zirconium nitride applied by PVD. The advantages above are manufacturer claims. Coatings can wear off over time; for initial jewelry, professional associations such as the APP recommend uncoated material." }
+        { typ: "ergaenzung", text: "Zircon gold is not gold but a gold-colored coating. The advantages above are manufacturer claims. Coatings can wear off over time, so for initial jewelry you use uncoated material." }
       ],
       fragen: [
         ["Which process is used to coat Blackline titanium?", ["PVD (Physical Vapor Deposition)", "Electroplating", "Anodizing", "Powder coating"], "Wafer-thin and abrasion-resistant.", "S. 54"],
@@ -53,15 +49,12 @@ KURS.module.push({
       titel: "Surgical steel",
       seite: "S. 55",
       inhalt: [
-        { typ: "text", text: "There are countless types of steel. Piercers use only three for jewelry: Composition D implant steel, surgical steel 316 LVM and, most commonly, surgical steel 316L. These steels can meet the EU limits for nickel (REACH) and are then suitable as second jewelry (after complete healing)." },
-        { typ: "text", text: "In medicine, 316L is used, for example, for bone screws, body needles, bone plates, sutures, staples and as a pacemaker electrode." },
+        { typ: "text", text: "For jewelry, piercers mainly use surgical steel 316L, less often 316 LVM or implant steel. These steels can meet the EU limits for nickel and are then suitable as second jewelry (after complete healing)." },
         { typ: "achtung", text: "Surgical steel 316L contains 10 to 14 percent nickel and is unsuitable as initial jewelry. As second jewelry it is usually safe." }
       ],
       fragen: [
         ["How much nickel does surgical steel 316L contain?", ["10 to 14 percent", "0 percent", "2 to 4 percent", "18 to 20 percent"], "That is why it is not used as initial jewelry.", "S. 55"],
-        ["Which three steels do piercers use for jewelry?", ["Composition D implant steel, 316 LVM and 316L", "303, 304 and 316L", "316L, 316 LVM and 303", "Only 316L, in three grades"], "Most commonly 316L.", "S. 55"],
-        ["What is surgical steel 316L suitable for?", ["As second jewelry after complete healing", "As initial jewelry for people with nickel allergy", "As initial jewelry in cartilage piercings", "Only for tools, not for jewelry"], "As second jewelry it is usually safe.", "S. 55"],
-        ["What is 316L used for in medicine?", ["For example, bone screws and pacemaker electrodes", "Only for disposable scalpels and cannulas", "For contact lenses and eyeglass frames", "For artificial heart valves made of titanium"], "Also needles, plates, sutures, staples.", "S. 55"]
+        ["What is surgical steel 316L suitable for?", ["As second jewelry after complete healing", "As initial jewelry for people with nickel allergy", "As initial jewelry in cartilage piercings", "Only for tools, not for jewelry"], "As second jewelry it is usually safe.", "S. 55"]
       ]
     },
     {
@@ -69,16 +62,16 @@ KURS.module.push({
       seite: "S. 56",
       inhalt: [
         { typ: "merke", text: "As a piercer, you never put your client’s health at risk." },
-        { typ: "text", text: "Some suppliers sell body jewelry made of 303 stainless steel, a high-sulfur steel that is easy to machine. 303 steel causes considerable adverse reactions in nickel-sensitive people (14 percent in test studies) and must be avoided under all circumstances." },
+        { typ: "text", text: "Some suppliers sell body jewelry made of 303 stainless steel, a steel that is easy to machine. 303 steel causes considerable reactions in nickel-sensitive people and must be avoided under all circumstances." },
         { typ: "achtung", text: "Because many people have a nickel allergy, often without knowing it, we always use G23 titanium or PTFE as initial jewelry." },
-        { typ: "text", text: "Implantanium, niobium or high-purity gold would also be possible, but they are not economically viable." },
-        { typ: "ergaenzung", text: "Under EU law (REACH, Annex XVII, entry 27), metal parts inserted into pierced parts of the body may release no more than 0.2 µg of nickel per cm² per week (tested according to EN 1811). The Academy’s rule goes beyond this." }
+        { typ: "text", text: "Niobium or high-purity gold would also be possible, but they are not economically viable." },
+        { typ: "ergaenzung", text: "Under EU law, metal parts inserted into pierced parts of the body may release no more than 0.2 µg of nickel per cm² per week. The Academy’s rule goes beyond this." }
       ],
       fragen: [
         ["Which materials do you use as initial jewelry?", ["G23 titanium or PTFE", "G23 titanium or 316L", "PTFE or zircon gold", "316 LVM or Blackline titanium"], "Many people have a nickel allergy without knowing it.", "S. 56"],
-        ["What applies to 303 steel?", ["It causes considerable reactions in nickel-sensitive people and must be avoided", "It is safe as second jewelry", "It is nickel-free but hard to machine", "It is identical to 316L"], "High sulfur content.", "S. 56"],
-        ["Which materials would be possible but do not make economic sense?", ["Implantanium, niobium or high-purity gold", "PTFE and G23 titanium", "316L and 303 steel", "Blackline and zircon gold titanium"], "Possible but expensive: implantanium, niobium and high-purity gold. In practice, G23 titanium and PTFE remain the choice.", "S. 56"],
-        ["Under EU law, what is the maximum nickel release for jewelry in fresh piercings?", ["0.2 µg per cm² per week", "0.5 µg per cm² per week", "2 µg per cm² per week", "0.02 µg per cm² per day"], "REACH, entry 27 (Academy note).", "Ergänzung"],
+        ["What applies to 303 steel?", ["It causes considerable reactions in nickel-sensitive people and must be avoided", "It is safe as second jewelry", "It is nickel-free but hard to machine", "It is identical to 316L"], "Unsuitable for piercing jewelry.", "S. 56"],
+        ["Which materials would be possible but do not make economic sense?", ["Niobium or high-purity gold", "PTFE and G23 titanium", "316L and 303 steel", "Blackline and zircon gold titanium"], "Possible but expensive: niobium and high-purity gold. In practice, G23 titanium and PTFE remain the choice.", "S. 56"],
+        ["Under EU law, what is the maximum nickel release for jewelry in fresh piercings?", ["0.2 µg per cm² per week", "0.5 µg per cm² per week", "2 µg per cm² per week", "0.02 µg per cm² per day"], "EU limit; the Academy’s rule goes beyond this.", "Ergänzung"],
         ["Case: A client brings his own surgical steel jewelry for his fresh piercing. What do you do?", ["I insert G23 titanium or PTFE as initial jewelry", "I insert his jewelry after autoclaving it", "I insert it if it has 4 mm extra length", "I insert it if the client signs a form"], "316L is unsuitable as initial jewelry.", "S. 55–56"]
       ]
     },
@@ -88,14 +81,14 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "When the skin of an allergic person comes into contact with nickel, it reddens, swells, becomes rough and dry and itches. Sometimes these so-called contact eczemas scale or weep, or swell painfully. The rash may stay limited to small areas or spread over large areas of skin, even over the whole body." },
         { typ: "text", text: "Eczema can appear on any part of the body that has come into contact with nickel, for example the hands, face, arms, legs, the oral mucosa or the genitals." },
-        { typ: "foto", id: "frei-metalle", text: "Metals that can trigger contact allergies, marked in the periodic table, including nickel (Ni), cobalt (Co) and chromium (Cr). Titanium (Ti) is marked as well, but titanium allergies are very rare; what matters here is nickel." },
+        { typ: "foto", id: "frei-metalle", text: "Metals that can trigger contact allergies, marked in the periodic table. What matters for you is nickel (Ni); titanium allergies are very rare." },
         { typ: "merke", text: "The symptoms only appear around 48 to 72 hours after contact. Doctors call this a delayed-type allergy. This makes it hard to recognize." }
       ],
       fragen: [
         ["How do you recognize a nickel allergy on the skin?", ["Redness, swelling, rough, dry and itchy skin", "Blue discoloration around the piercing channel", "Hypergranulation at the piercing channel", "Immediate swelling within minutes"], "Sometimes weeping contact eczema.", "S. 57"],
         ["When do the symptoms of a nickel allergy appear?", ["About 48 to 72 hours after contact", "Within minutes", "After 2 to 6 hours", "Only after 2 to 3 weeks"], "Delayed-type allergy.", "S. 57"],
         ["What do you call an allergy that only appears days after contact?", ["Delayed-type allergy", "Immediate-type allergy", "Cross-allergy", "Pseudo-allergy"], "Typical of nickel.", "S. 57"],
-        ["Can the rash spread over the whole body?", ["Yes, in some of those affected", "No, it always stays around the jewelry", "Only with cartilage piercings", "Only in children"], "With strong sensitization, the allergy can also flare up on other parts of the body (scatter reaction).", "S. 57"],
+        ["Can the rash spread over the whole body?", ["Yes, in some of those affected", "No, it always stays around the jewelry", "Only with cartilage piercings", "Only in children"], "With strong sensitization, the allergy can also flare up on other parts of the body.", "S. 57"],
         ["Case: Three days after switching to steel jewelry, the area itches and weeps. What do you suspect?", ["A nickel allergy (delayed type)", "Hypergranulation", "A normal inflammatory phase", "Perichondritis"], "Symptoms after 48 to 72 hours.", "S. 57"]
       ]
     },
@@ -103,16 +96,12 @@ KURS.module.push({
       titel: "PTFE",
       seite: "S. 58–60",
       inhalt: [
-        { typ: "text", text: "PTFE (polytetrafluoroethylene) is a fully fluorinated polymer, often referred to colloquially by the trade name Teflon. Other trade names are Dyneon PTFE (formerly Hostaflon) and Gore-Tex for PTFE membranes. PTFE is classed as a thermoplastic but also shows properties of thermosets." },
-        { typ: "text", text: "Contrary to popular belief, PTFE is not a by-product of space travel, which only began in 1957. Dr. Roy Plunkett discovered it by chance at DuPont in 1938 while looking for a refrigerant for fridges. In 1943 it was first used as corrosion protection, and in 1954 Colette Grégoire came up with the idea of coating pans with it." },
-        { typ: "liste", titel: "Special features", punkte: ["very inert: even aqua regia does not attack it, because the bond between carbon and fluorine is very strong", "very low coefficient of friction", "practically nothing sticks to PTFE, which makes it the ideal initial jewelry", "according to the course book, PTFE as initial jewelry allows much shorter healing times than titanium (based on experience, not proven by studies)", "thanks to its high heat resistance, it can be autoclaved without any problem"] },
+        { typ: "text", text: "PTFE is a plastic that many people know by the trade name Teflon." },
+        { typ: "liste", titel: "Special features", punkte: ["chemically very resistant", "very smooth, with very low friction", "practically nothing sticks to PTFE, which makes it the ideal initial jewelry", "in practice, piercings with PTFE as initial jewelry often heal faster than with titanium; this has not been proven by studies", "thanks to its high heat resistance, it can be autoclaved without any problem"] },
         { typ: "achtung", text: "Exception: do not use PTFE for tongue piercings (p. 90)." }
       ],
       fragen: [
-        ["What does the abbreviation PTFE stand for?", ["Polytetrafluoroethylene", "Polytetrafluoroethane", "Polyethylene terephthalate", "Polytitanium fluoride element"], "Trade name Teflon.", "S. 58"],
-        ["Who discovered PTFE?", ["Dr. Roy Plunkett at DuPont, 1938", "Colette Grégoire, 1954", "NASA, 1957", "Wilbert Gore, 1969"], "By chance, while looking for a refrigerant.", "S. 59"],
-        ["Is PTFE a by-product of space travel?", ["No, it was discovered back in 1938", "Yes, it was developed for rockets in 1957", "Yes, it came with the moon landing in 1969", "No, it was invented for pans in 1954"], "Space travel only began in 1957.", "S. 59"],
-        ["Why is PTFE ideal initial jewelry?", ["Practically nothing sticks to PTFE", "It is particularly rigid and keeps its shape", "It releases silver ions that kill germs", "It is heavier than titanium and sits more securely"], "Shorter healing times possible.", "S. 60"],
+        ["Why is PTFE ideal initial jewelry?", ["Practically nothing sticks to PTFE", "It is particularly rigid and keeps its shape", "It releases silver ions that kill germs", "It is heavier than titanium and sits more securely"], "In practice, the channel often heals faster with it.", "S. 60"],
         ["Can PTFE be autoclaved?", ["Yes, without any problem", "No, it melts at 134 °C", "Only at 121 °C", "Only in a hot-air sterilizer"], "High heat resistance.", "S. 60"],
         ["For which piercing do you not use PTFE?", ["Tongue piercing", "Lobe", "Helix", "Navel"], "Note in the tongue data sheet.", "S. 90"]
       ]
@@ -123,12 +112,12 @@ KURS.module.push({
       entwurf: true,
       inhalt: [
         { typ: "text", text: "“Titanium” or “surgical steel” on the label says little. What matters is whether the material meets an implant standard and whether the manufacturer proves this with a certificate." },
-        { typ: "tabelle", kopf: ["Material", "Standard", "How this course rates it"], zeilen: [
-          ["Titanium Ti6Al4V ELI (G23)", "ASTM F136, ISO 5832-3", "Standard for initial jewelry"],
-          ["Commercially pure titanium (unalloyed)", "ASTM F67, ISO 5832-2", "also implant-grade and nickel-free"],
-          ["Implant steel 316LVM", "ASTM F138, ISO 5832-1", "contains nickel; not used as initial jewelry at the Academy"],
-          ["Gold", "solid, at least 14 carat, nickel- and cadmium-free", "possible according to the APP; not used as initial jewelry at the Academy"],
-          ["PTFE", "medical grade", "initial jewelry, not for the tongue"]
+        { typ: "tabelle", kopf: ["Material", "How this course rates it"], zeilen: [
+          ["Implant-grade titanium G23", "Standard for initial jewelry"],
+          ["Implant-grade commercially pure titanium (unalloyed)", "also implant-grade and nickel-free"],
+          ["Implant steel 316LVM", "contains nickel; not used as initial jewelry at the Academy"],
+          ["Gold: solid, at least 14 carat, nickel- and cadmium-free", "accepted by professional associations; not used as initial jewelry at the Academy"],
+          ["Medical-grade PTFE", "initial jewelry, not for the tongue"]
         ] },
         { typ: "grafik", id: "gewinde" },
         { typ: "liste", titel: "Check when buying", punkte: [
@@ -138,14 +127,12 @@ KURS.module.push({
           "Autoclavable; sterile-packed or sterilized before use.",
           "Nickel release under EU law: no more than 0.2 µg per cm² per week for jewelry in fresh piercings (module 11)."
         ] },
-        { typ: "ergaenzung", text: "The standards come from the minimum standards of the Association of Professional Piercers (APP) and from manufacturer information. The APP also allows implant steel and gold as initial jewelry; the Academy sticks to its stricter rule: G23 titanium or PTFE." }
+        { typ: "ergaenzung", text: "Professional piercing associations also accept implant steel and gold as initial jewelry. The Academy sticks to its stricter rule: G23 titanium or PTFE." }
       ],
       fragen: [
-        ["Which standard applies to titanium G23 (Ti6Al4V ELI)?", ["ASTM F136", "ASTM F138", "ASTM F67", "EN 1811"], "Also ISO 5832-3.", "Ergänzung"],
-        ["Which standard applies to implant steel 316LVM?", ["ASTM F138", "ASTM F136", "ASTM F67", "ISO 5832-3"], "It contains nickel; not used as initial jewelry at the Academy.", "Ergänzung"],
         ["Why is an internal thread better for initial jewelry?", ["The bar is smooth and does not scrape the channel", "The ball is easier to lose", "It is cheaper to manufacture", "It allows thicker balls"], "An external thread scrapes during insertion.", "Ergänzung"],
         ["What do you ask the manufacturer for when buying?", ["A material certificate", "A CE marking for fashion jewelry", "A photo of the jewelry on a model", "A return guarantee"], "Only a certificate proves the material.", "Ergänzung"],
-        ["Which gold meets the APP minimum standard?", ["Solid, at least 14 carat, nickel- and cadmium-free", "Gold-plated, at least 18 carat plating", "Solid, at least 8 carat", "White gold containing nickel"], "Gold plating can wear off.", "Ergänzung"],
+        ["Which gold do professional associations accept for fresh piercings?", ["Solid, at least 14 carat, nickel- and cadmium-free", "Gold-plated, at least 18 carat plating", "Solid, at least 8 carat", "White gold containing nickel"], "Gold plating can wear off. The Academy still uses only G23 titanium or PTFE.", "Ergänzung"],
         ["What must the surface of initial jewelry be like?", ["Mirror-polished, without scratches or burrs", "Matt brushed so it does not slip", "Slightly roughened for better grip in the tissue", "With a casting seam, which is normal for titanium"], "Rough spots irritate the piercing channel.", "Ergänzung"]
       ]
     },
@@ -200,7 +187,7 @@ KURS.module.push({
       ],
       fragen: [
         ["How much extra length does initial jewelry need?", ["About 4 mm", "About 1 mm", "About 8 mm", "About 1 cm"], "The fresh piercing channel can swell.", "S. 74"],
-        ["Why must initial jewelry not be too short?", ["Because otherwise balls or discs would constrict the swollen channel", "Because otherwise it would fall out more easily", "Because short bars release more nickel", "Because otherwise it would be harder to clean"], "Basic rule from the course book, ch. 10 (p. 74).", "S. 74"],
+        ["Why must initial jewelry not be too short?", ["Because otherwise balls or discs would constrict the swollen channel", "Because otherwise it would fall out more easily", "Because short bars release more nickel", "Because otherwise it would be harder to clean"], "If the channel swells, nothing may constrict it.", "S. 74"],
         ["What do you use to measure the area for the jewelry?", ["The caliper", "A ruler on the skin", "The receiving tube", "Your eye and the skin marker"], "See tools in module 7.", "S. 68"]
       ]
     }

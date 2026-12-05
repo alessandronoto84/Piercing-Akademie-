@@ -31,7 +31,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 74–75",
         inhalt: [
           { typ: "grafik", id: "ohr" },
-          db("Lobe", "Lóbulo de la oreja. Puede convertirse en túnel con punch o dilatarse: con gel lubricante y un dilatador recto o en espiral, dilatar el canal ya cicatrizado de 1 a 2 mm al mes.", "labret", "18G", "Snaptile, pinza de gasa", "Estándar de la Academia: 18G. Solo si se desea un túnel: 14G o punch de biopsia (en el libro del curso: 18G, 16G, 14G, punch).", "S. 74"),
+          db("Lobe", "Lóbulo de la oreja. Puede convertirse en túnel con punch o dilatarse: con gel lubricante y un dilatador recto o en espiral, dilatar el canal ya cicatrizado de 1 a 2 mm al mes.", "labret", "18G", "Snaptile, pinza de gasa", "Estándar de la Academia: 18G. Solo si se desea un túnel: 14G o punch de biopsia.", "S. 74"),
           db("Upper Lobe", "En la parte superior del lóbulo. Además del agujero tradicional, a menudo se llevan varios Upper Lobes en fila.", "labret", "18G, 16G", "Snaptile, pinza de gasa", "", "S. 75")
         ],
         fragen: [
@@ -81,12 +81,12 @@ window.KURS = window.KURS || { module: [] };
         titel: "Rook y Daith",
         seite: "S. 80–81",
         inhalt: [
-          db("Rook", "En vertical en el antihélix, el pliegue de cartílago que bordea por detrás la cavidad de la concha (cavum conchae).", "herradura (circular barbell), barbell curvo (banana), BCR", "18G", "tubo receptor", "", "S. 80"),
+          db("Rook", "En vertical en el antihélix, el pliegue de cartílago que bordea por detrás la cavidad de la concha.", "herradura (circular barbell), barbell curvo (banana), BCR", "18G", "tubo receptor", "", "S. 80"),
           { typ: "animation", id: "labor-rook" },
-          db("Daith", "A través de la raíz del hélix (crus helicis), el pliegue de cartílago justo encima del conducto auditivo. Su efecto contra la migraña no está demostrado científicamente.", "barbell curvo (banana), BCR", "18G (doblar si es necesario)", "tubo receptor", "No hagas promesas de curación ni las uses como publicidad.", "S. 81")
+          db("Daith", "A través de la raíz del hélix, el pliegue de cartílago justo encima del conducto auditivo. Su efecto contra la migraña no está demostrado científicamente.", "barbell curvo (banana), BCR", "18G (doblar si es necesario)", "tubo receptor", "No hagas promesas de curación ni las uses como publicidad.", "S. 81")
         ],
         fragen: [
-          ["¿Dónde se ubica el Rook?", ["En vertical en el antihélix", "En horizontal en la raíz del hélix", "En el Tragus", "En la concha interna"], "Pliegue de cartílago alrededor del cavum conchae.", "S. 80"],
+          ["¿Dónde se ubica el Rook?", ["En vertical en el antihélix", "En horizontal en la raíz del hélix", "En el Tragus", "En la concha interna"], "El pliegue de cartílago alrededor de la cavidad de la concha.", "S. 80"],
           ["¿Por qué Rook y Daith se perforan con tubo receptor?", ["En el interior de la oreja no cabe una pinza", "Porque sangran especialmente mucho", "Porque se perforan con punch", "Porque necesitan cánulas muy gruesas"], "El tubo protege el tejido circundante.", "S. 68"],
           ["¿Puedes anunciar el Daith como remedio contra la migraña?", ["No", "Sí, con «puede ayudar»", "Sí, si se citan estudios", "Solo de palabra, no por escrito"], "Sin promesas de curación.", "S. 81"]
         ]
@@ -95,9 +95,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Nariz: Nostril y Septum",
         seite: "S. 85, 88",
         inhalt: [
-          db("Nariz (Nostril)", "A través del ala de la nariz. Se practicó por primera vez hace unos 4000 años en Oriente Medio; en la India se lleva preferentemente en el ala izquierda.", "labret", "18G", "pinza de gasa, Snaptile", "", "S. 85"),
+          db("Nariz (Nostril)", "A través del ala de la nariz.", "labret", "18G", "pinza de gasa, Snaptile", "", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "A través del tejido conjuntivo situado bajo el cartílago del tabique nasal (lat. septum nasi). Uno de los piercings más antiguos. Se puede dilatar para joyas más grandes.", "herradura (circular barbell)", "18G, 16G", "pinza para septum", "", "S. 88"),
+          db("Septum", "A través del tejido conjuntivo situado bajo el cartílago del tabique nasal. Se puede dilatar para joyas más grandes.", "herradura (circular barbell)", "18G, 16G", "pinza para septum", "", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -125,7 +125,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Labret", "En sentido estricto, un piercing del labio inferior; en el labio superior se llama Medusa (en el centro del filtrum, el surco bajo la nariz) o Madonna o Monroe (desplazado hacia un lado). A más de 3 mm del borde bermellón.", "labret, herradura (circular barbell)", "18G", "Snaptile, pinza de gasa", "", "S. 86"),
           { typ: "animation", id: "labor-labret" },
-          db("Labret vertical", "En el libro del curso, «Eskimo». En vertical por el centro del labio inferior: un extremo queda sobre el labio y el otro por debajo del labio. Si se perfora mal, el labio puede desgarrarse o hundirse de forma permanente.", "barbell, barbell curvo (banana)", "18G", "Snaptile, pinza de gasa, a mano alzada", "Solo para piercers con experiencia. Como aprendiz no perforas el labret vertical ni perforas el bermellón.", "S. 93")
+          db("Labret vertical", "En vertical por el centro del labio inferior: un extremo queda sobre el labio y el otro por debajo del labio. Si se perfora mal, el labio puede desgarrarse o hundirse de forma permanente.", "barbell, barbell curvo (banana)", "18G", "Snaptile, pinza de gasa, a mano alzada", "Solo para piercers con experiencia. Como aprendiz no perforas el labret vertical ni perforas el bermellón.", "S. 93")
         ],
         fragen: [
           ["¿A qué distancia del borde bermellón se coloca un Labret?", ["A más de 3 mm", "Exactamente a 1 mm", "Sin distancia, en el mismo bermellón", "A más de 1 cm"], "Ficha técnica del Labret.", "S. 86"],
@@ -164,7 +164,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Ombligo",
         seite: "S. 94",
         inhalt: [
-          db("Ombligo", "En vertical por encima o por debajo del ombligo, canal de aproximadamente 1 cm de longitud. Perforar con el cliente tumbado: facilita el trabajo y previene problemas circulatorios. Comprobar antes la marca con el cliente de pie, porque el ombligo se desplaza al tumbarse (nota de la Academia). Cubrir con un apósito estéril y recomendar apósitos durante los 3 días siguientes.", "barbell curvo (banana), BCR", "16G", "pinza de gasa o Snaptile, a mano alzada", "", "S. 94"),
+          db("Ombligo", "En vertical por encima o por debajo del ombligo, canal de aproximadamente 1 cm de longitud. Perforar con el cliente tumbado: facilita el trabajo y previene problemas circulatorios. Comprobar antes la marca con el cliente de pie, porque el ombligo se desplaza al tumbarse. Cubrir con un apósito estéril y recomendar apósitos durante los 3 días siguientes.", "barbell curvo (banana), BCR", "16G", "pinza de gasa o Snaptile, a mano alzada", "", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [
@@ -182,7 +182,7 @@ window.KURS = window.KURS || { module: [] };
         ],
         fragen: [
           ["¿Qué hay que hacer para marcar un piercing de pezón?", ["Descubrir el torso por completo", "Descubrir solo un lado", "Tumbar al cliente", "Enfriar antes el pezón"], "Ficha técnica del pezón.", "S. 95"],
-          ["Según el libro del curso, ¿cuánto tarda en cicatrizar un piercing de pezón?", ["De 3 a 12 meses", "De 1 a 2 meses", "De 4 a 6 meses", "Al menos 3 meses, como el cartílago"], "Ficha técnica del pezón; todos los tiempos de cicatrización están en el módulo 10.", "S. 49"]
+          ["¿Cuánto tarda en cicatrizar un piercing de pezón?", ["De 3 a 12 meses", "De 1 a 2 meses", "De 4 a 6 meses", "Al menos 3 meses, como el cartílago"], "Ficha técnica del pezón; todos los tiempos de cicatrización están en el módulo 10.", "S. 49"]
         ]
       },
       {
@@ -200,9 +200,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Zona íntima masculina (solo para mayores de edad)",
         seite: "S. 97–102",
         inhalt: [
-          { typ: "text", text: "Esta lección trata los piercings íntimos masculinos del libro del curso, sin imágenes." },
+          { typ: "text", text: "Esta lección trata los piercings íntimos masculinos, sin imágenes." },
           db("Frenulum", "Un poco por debajo del frenillo del prepucio, para que el frenillo no se desgarre. Suele cicatrizar en un plazo de cuatro a ocho semanas; en hombres circuncidados solo es posible si queda suficiente frenillo.", "barbell curvo (banana), barbell", "16G, 18G", "tubo receptor, a mano alzada, pinza de gasa", "", "S. 97"),
-          db("Príncipe Alberto", "Desde la uretra hasta la parte inferior del pene. Primero retirar un poco la aguja dentro de la cánula, colocarla correctamente y perforar empujando la aguja hacia delante. La vaina de plástico no debe doblarse.", "BCR", "14G", "a mano alzada", "Estándar de la Academia: cánula 14G (en el libro del curso: 14G o 16G).", "S. 98"),
+          db("Príncipe Alberto", "Desde la uretra hasta la parte inferior del pene. Primero retirar un poco la aguja dentro de la cánula, colocarla correctamente y perforar empujando la aguja hacia delante. La vaina de plástico no debe doblarse.", "BCR", "14G", "a mano alzada", "Estándar de la Academia: cánula 14G.", "S. 98"),
           db("Dydoe", "A través del borde del glande, principalmente en hombres circuncidados.", "barbell curvo (banana), barbell", "16G, 18G", "a mano alzada", "", "S. 99"),
           db("Pubic", "En la base del pene, normalmente en horizontal, justo en la zona de transición. Piercing de superficie, tiende a salirse; eliminar antes el vello púbico.", "BCR, barbell, barra de superficie, barbell curvo (banana)", "16G, 18G", "a mano alzada, pinza de gasa", "", "S. 100"),
           db("Hafada", "También llamado escrotal. En la piel del escroto, no muy profundo; bajo riesgo de que se salga.", "BCR, barbell curvo (banana)", "16G, 18G", "a mano alzada, Snaptile, pinza de gasa", "", "S. 101"),
@@ -218,7 +218,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Zona íntima femenina (solo para mayores de edad)",
         seite: "S. 105–107",
         inhalt: [
-          { typ: "text", text: "Esta lección trata los piercings íntimos femeninos del libro del curso, sin imágenes." },
+          { typ: "text", text: "Esta lección trata los piercings íntimos femeninos, sin imágenes." },
           db("Christina", "En vertical en el pliegue donde se unen por arriba los labios mayores, con salida en el monte de Venus. No es anatómicamente posible en todas las mujeres.", "barbell curvo (banana), barbell, BCR", "16G, 18G", "a mano alzada, Snaptile, pinza de gasa", "", "S. 105"),
           { typ: "animation", id: "labor-christina" },
           db("Capuchón del clítoris", "A través del capuchón del clítoris, en vertical u horizontal; el clítoris en sí no se perfora.", "BCR, barbell curvo (banana), barbell", "16G, 18G", "a mano alzada", "", "S. 106"),
@@ -233,7 +233,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Piercings que no realizas",
         seite: "S. 103–110",
         inhalt: [
-          { typ: "text", text: "Algunos piercings íntimos están marcados expresamente en el libro del curso con «No realizar». No los perforas nunca, ni siquiera si el cliente lo pide expresamente." },
+          { typ: "text", text: "Algunos piercings íntimos están marcados expresamente con «No realizar». No los perforas nunca, ni siquiera si el cliente lo pide expresamente." },
           db("Ampallang", "En horizontal a través del glande.", "–", "–", "–", NICHT, "S. 103"),
           db("Apadravya", "En vertical a través del glande.", "–", "–", "–", NICHT + " Nunca perfores a través de los cuerpos cavernosos: hay riesgo de daños graves, incluso de morir desangrado.", "S. 104"),
           db("Clítoris directo", "A través del propio clítoris.", "–", "–", "–", "NO REALIZAR. Riesgo de dañar la libido.", "S. 108"),
@@ -243,7 +243,7 @@ window.KURS = window.KURS || { module: [] };
         fragen: [
           ["¿Qué piercing no realizas nunca?", ["Ampallang", "Christina", "Frenulum", "Hafada"], "Riesgo de daños graves.", "S. 103"],
           ["¿Por qué nunca perforas a través de los cuerpos cavernosos del pene?", ["Hay riesgo de daños graves, incluso de morir desangrado", "Solo cicatriza más despacio", "Provoca una alergia al níquel", "Se sale de inmediato"], "Indicación en el Apadravya.", "S. 104"],
-          ["Según el libro del curso, ¿qué riesgo tiene perforar directamente el clítoris?", ["Dañar la libido", "Que se salga", "Una pericondritis", "Solo una cicatrización más larga"], "No realizar.", "S. 108"],
+          ["¿Qué riesgo tiene perforar directamente el clítoris?", ["Dañar la libido", "Que se salga", "Una pericondritis", "Solo una cicatrización más larga"], "No realizar.", "S. 108"],
           ["Caso: un cliente te ofrece mucho dinero por un Ampallang. ¿Qué haces?", ["Lo rechazo", "Lo perforo con anestesia", "Lo perforo si firma una exención de responsabilidad", "Lo perforo con una cánula más fina"], "No realizar, ni siquiera a petición.", "S. 103"]
         ]
       }

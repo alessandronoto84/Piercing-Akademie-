@@ -15,8 +15,8 @@ KURS.module.push({
         { typ: "text", text: "Se perfora con cánulas intravenosas (catéteres, «Braunüle»), principalmente en tres calibres. El color del conector indica el calibre. Cuanto mayor es el número gauge (G), más fina es la cánula." },
         { typ: "grafik", id: "kanuele" },
         { typ: "tabelle", kopf: ["Calibre", "Diámetro exterior", "Color"], zeilen: [["18G", "1,3 mm", "Verde"], ["16G", "1,7 mm", "Gris"], ["14G", "2,2 mm", "Naranja"]] },
-        { typ: "foto", id: "kanuelen", text: "Cánulas intravenosas en sus colores de identificación. Libro del curso pág. 64." },
-        { typ: "ergaenzung", text: "Los diámetros corresponden a los datos del fabricante para cánulas intravenosas. En el libro del curso figuran 1,2 / 1,6 / 2,1 mm; 1,2 y 1,6 mm son los grosores de joya que la Academia perfora con 18G y 16G respectivamente (siguiente lección)." }
+        { typ: "foto", id: "kanuelen", text: "Cánulas intravenosas en sus colores de identificación." },
+        { typ: "merke", text: "No los confundas: 1,2 y 1,6 mm son grosores de joya. La Academia los perfora con 18G y 16G respectivamente (siguiente lección)." }
       ],
       fragen: [
         ["¿Con cuántos calibres se trabaja principalmente al perforar?", ["Con tres", "Con dos", "Con cinco", "Con uno"], "18G, 16G y 14G.", "S. 64"],
@@ -47,8 +47,7 @@ KURS.module.push({
           "La joya se introduce en la vaina de plástico de la cánula. Por eso la cánula es algo más gruesa que la joya que pasa por ella.",
           "Riesgo de confusión al hacer pedidos: una joya de 1,2 mm se vende como 16G, pero se perfora con la cánula 18G."
         ] },
-        { typ: "praxis", text: "Prueba cada combinación de cánula y joya inicial antes en el modelo de práctica, no directamente en el cliente." },
-        { typ: "ergaenzung", text: "Grosores de joya según tablas habituales de distribuidores, medidas de cánulas según datos del fabricante. Las combinaciones son el estándar de la Piercing Akademie." }
+        { typ: "praxis", text: "Prueba cada combinación de cánula y joya inicial antes en el modelo de práctica, no directamente en el cliente." }
       ],
       fragen: [
         ["¿Qué grosor de barra tiene una joya de 16G?", ["1,2 mm", "1,7 mm", "1,6 mm", "1,0 mm"], "En cambio, una cánula 16G mide 1,7 mm.", "Ergänzung"],
@@ -71,7 +70,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Los punches de biopsia (biopsy punch) para la piel están diseñados para un solo uso y se ofrecen en distintos tamaños o diámetros. Al perforar con el punch, el tejido cutáneo sufre solo un traumatismo leve, lo que permite una cicatrización rápida de la herida." },
         { typ: "text", text: "Se utilizan principalmente para dermal anchors, túneles y Conch." },
-        { typ: "foto", id: "biopsiestanze", text: "Punch de biopsia (biopsy punch). Libro del curso pág. 65." }
+        { typ: "foto", id: "biopsiestanze", text: "Punch de biopsia (biopsy punch)." }
       ],
       fragen: [
         ["¿Para qué están diseñados los punches de biopsia?", ["Para perforar la piel una sola vez", "Para varios usos tras el autoclave", "Para dilatar canales ya cicatrizados", "Para acortar la vaina de plástico"], "Disponibles en distintos diámetros.", "S. 65"],
@@ -87,7 +86,7 @@ KURS.module.push({
         { typ: "text", text: "Las pinzas de piercing sujetan la zona que se va a perforar para que la piel se mantenga en posición durante la perforación. Hay distintas pinzas para distintos piercings, por ejemplo Snaptile, pinza de gasa, pinza para septum, pinza para tragus o pinza para lengua. Cuál es la adecuada lo indica la ficha técnica correspondiente (módulo 8)." },
         { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es de un solo uso y se desecha tras el cliente. La pinza de gasa es reutilizable: se esteriliza tras cada cliente y se vuelve a usar. Las dos sujetan la zona igual de bien, puedes usar cualquiera." },
         { typ: "text", text: "Algunos piercings no se pueden hacer con pinza. En los piercings del interior de la oreja, por ejemplo Rook y Daith, se utiliza el tubo receptor (receiving tube). Evita que la cánula lesione el tejido circundante." },
-        { typ: "galerie", titel: "Del libro del curso", bilder: [["piercingzange", "Pinzas de piercing"], ["nadelauffangrohr", "Tubo receptor"]], text: "Libro del curso págs. 65 y 68." },
+        { typ: "galerie", titel: "Pinzas y tubo receptor", bilder: [["piercingzange", "Pinzas de piercing"], ["nadelauffangrohr", "Tubo receptor"]] },
         { typ: "praxis", text: "Algunos piercings, como el Helix o el ombligo, también pueden hacerse a mano alzada. En otros, por ejemplo el Industrial, la ficha técnica no indica ninguna pinza: ahí perforas a mano alzada, también como principiante. Eso requiere una mano segura; por eso practicas la perforación a mano alzada en el modelo de práctica (oreja de silicona) antes de hacerlo con un cliente." }
       ],
       fragen: [
@@ -112,7 +111,7 @@ KURS.module.push({
           ["Alicate de corte mini", "Corta la joya cuando una bola ya no se puede desenroscar"]
         ] },
         { typ: "achtung", text: "Con el cónico de inserción, procede siempre con mucho cuidado para evitar lesiones." },
-        { typ: "galerie", titel: "Las herramientas auxiliares", bilder: [["einfuehrhilfe", "Cónico de inserción"], ["klemmzange", "Pinza de sujeción"], ["schere", "Tijeras"], ["kugelgreifer", "Pinza para bolas"], ["messschieber", "Calibre"], ["ringoeffnungszange", "Pinza para abrir aros"], ["ringschliesszange", "Pinza para cerrar aros"], ["taschenlampe", "Linterna (con modo o accesorio de luz verde)"], ["seitenschneider", "Alicate de corte mini"]], text: "Libro del curso págs. 66–69 y 73." }
+        { typ: "galerie", titel: "Las herramientas auxiliares", bilder: [["einfuehrhilfe", "Cónico de inserción"], ["klemmzange", "Pinza de sujeción"], ["schere", "Tijeras"], ["kugelgreifer", "Pinza para bolas"], ["messschieber", "Calibre"], ["ringoeffnungszange", "Pinza para abrir aros"], ["ringschliesszange", "Pinza para cerrar aros"], ["taschenlampe", "Linterna (con modo o accesorio de luz verde)"], ["seitenschneider", "Alicate de corte mini"]] }
       ],
       fragen: [
         ["¿Para qué sirven las tijeras al perforar?", ["Para cortar el cono verde de la cánula tras la perforación", "Para acortar la joya inicial", "Para cortar el vello en la zona de perforación", "Para abrir el envase estéril"], "Solo el tubito transparente queda en el canal; en él se introduce la joya.", "S. 67"],
@@ -133,8 +132,8 @@ KURS.module.push({
           "Empapadores desechables: protectores de un solo uso como base en el puesto de trabajo"
         ] },
         { typ: "text", text: "En la bandeja de instrumental preparas tus herramientas e instrumentos." },
-        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental"]], text: "Libro del curso págs. 69–72." },
-        { typ: "text", text: "Existen innumerables herramientas, accesorios y modelos; el libro del curso muestra una selección de los más importantes." }
+        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental"]] },
+        { typ: "text", text: "Existen innumerables herramientas, accesorios y modelos; aquí ves los más importantes." }
       ],
       fragen: [
         ["¿Por qué se elimina el vello de la zona de perforación?", ["El vello contiene gérmenes y puede perjudicar la cicatrización", "Para que el marcador se adhiera mejor", "Para que el cliente sienta menos dolor", "Porque si no la pinza resbala"], "Para eso están las maquinillas desechables.", "S. 70"],
@@ -149,11 +148,11 @@ KURS.module.push({
       inhalt: [
         { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave." },
         { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
-        { typ: "ergaenzung", text: "Según el libro del curso (pág. 35), la pinza para bolas, la pinza y las tijeras, como herramientas sin contacto directo con la piel, solo se desinfectan. La Academia exige instrumental estéril: las tijeras cortan el cono de la cánula justo en la vaina que está dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
+        { typ: "text", text: "Por qué también las tijeras, la pinza para bolas y la pinza de sujeción deben estar estériles: las tijeras cortan el cono de la cánula justo en la vaina que está dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
       ],
       fragen: [
         ["¿Qué debe ser estéril?", ["Todo lo que toca la piel, el canal o la joya inicial", "Solo las cánulas; todo lo demás se desinfecta", "Solo agujas y pinzas, no tijeras ni pinza para bolas", "Solo las joyas iniciales y sus bolas"], "Es decir, también las tijeras, la pinza para bolas y la pinza de sujeción. Solo se desinfectan los objetos sin contacto con el campo estéril.", "Ergänzung"],
-        ["¿Cómo se reprocesa una pinza para bolas?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial. Según el libro del curso basta con desinfectarla; la Academia exige que sea estéril.", "Ergänzung"],
+        ["¿Cómo se reprocesa una pinza para bolas?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial, por eso debe estar estéril.", "Ergänzung"],
         ["¿Adónde va una aguja de cánula usada?", ["Al contenedor para objetos punzantes", "A la bandeja de instrumental para reprocesarla", "Al cubo de basura con pedal", "A su capuchón y luego a la basura"], "Justo después de la perforación.", "S. 27"]
       ]
     }

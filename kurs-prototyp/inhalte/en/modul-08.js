@@ -31,7 +31,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 74–75",
         inhalt: [
           { typ: "grafik", id: "ohr" },
-          db("Lobe", "Earlobe. Can be punched into a tunnel or stretched: using lubricating gel and a taper or spiral stretcher, stretch the healed piercing channel by 1 to 2 mm per month.", "labret", "18G", "Snaptile, gauze clamp", "Academy standard: 18G. Only if a tunnel is wanted: 14G or biopsy punch (course book: 18G, 16G, 14G, punch).", "S. 74"),
+          db("Lobe", "Earlobe. Can be punched into a tunnel or stretched: using lubricating gel and a taper or spiral stretcher, stretch the healed piercing channel by 1 to 2 mm per month.", "labret", "18G", "Snaptile, gauze clamp", "Academy standard: 18G. Only if a tunnel is wanted: 14G or biopsy punch.", "S. 74"),
           db("Upper Lobe", "Through the upper earlobe. Alongside the conventional ear piercing, several Upper Lobes are often worn in a row.", "labret", "18G, 16G", "Snaptile, gauze clamp", "", "S. 75")
         ],
         fragen: [
@@ -81,12 +81,12 @@ window.KURS = window.KURS || { module: [] };
         titel: "Rook and Daith",
         seite: "S. 80–81",
         inhalt: [
-          db("Rook", "Vertically in the antihelix, the cartilage ridge that borders the cavum conchae at the back.", "horseshoe (circular barbell), curved barbell (banana), BCR", "18G", "receiving tube", "", "S. 80"),
+          db("Rook", "Vertically in the antihelix, the cartilage ridge that borders the bowl of the ear at the back.", "horseshoe (circular barbell), curved barbell (banana), BCR", "18G", "receiving tube", "", "S. 80"),
           { typ: "animation", id: "labor-rook" },
-          db("Daith", "Through the root of the helix (crus helicis), the cartilage fold directly above the ear canal. There is no scientific evidence that it helps against migraine.", "curved barbell (banana), BCR", "18G (bend if necessary)", "receiving tube", "Do not make health claims or use them in advertising.", "S. 81")
+          db("Daith", "Through the root of the helix, the cartilage fold directly above the ear canal. There is no scientific evidence that it helps against migraine.", "curved barbell (banana), BCR", "18G (bend if necessary)", "receiving tube", "Do not make health claims or use them in advertising.", "S. 81")
         ],
         fragen: [
-          ["Where is the Rook placed?", ["Vertically in the antihelix", "Horizontally in the root of the helix", "In the Tragus", "In the inner Conch"], "Cartilage ridge around the cavum conchae.", "S. 80"],
+          ["Where is the Rook placed?", ["Vertically in the antihelix", "Horizontally in the root of the helix", "In the Tragus", "In the inner Conch"], "The cartilage ridge around the bowl of the ear.", "S. 80"],
           ["Why are Rook and Daith pierced with a receiving tube?", ["No clamp fits inside the ear there", "Because they bleed particularly heavily", "Because they are pierced with a punch", "Because they need especially thick cannulas"], "The tube protects the surrounding tissue.", "S. 68"],
           ["Are you allowed to advertise the Daith as a remedy for migraine?", ["No", "Yes, with “may help”", "Yes, if studies are cited", "Only verbally, not in writing"], "No health claims.", "S. 81"]
         ]
@@ -95,9 +95,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Nose: Nostril and Septum",
         seite: "S. 85, 88",
         inhalt: [
-          db("Nose (Nostril)", "Through the side of the nose (nasal ala). First practiced about 4000 years ago in the Middle East; in India preferably worn on the left side of the nose.", "labret", "18G", "gauze clamp, Snaptile", "", "S. 85"),
+          db("Nose (Nostril)", "Through the side of the nose (nasal ala).", "labret", "18G", "gauze clamp, Snaptile", "", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "Through the connective tissue below the cartilage of the nasal septum (Latin septum nasi). One of the oldest piercings. Can be stretched for larger jewelry.", "horseshoe (circular barbell)", "18G, 16G", "septum forceps", "", "S. 88"),
+          db("Septum", "Through the connective tissue below the cartilage of the nasal septum. Can be stretched for larger jewelry.", "horseshoe (circular barbell)", "18G, 16G", "septum forceps", "", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -125,7 +125,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Labret", "Strictly speaking, a piercing of the lower lip; on the upper lip it is called Medusa (centered in the philtrum, the groove below the nose) or Madonna or Monroe (offset to the side). More than 3 mm away from the vermilion border.", "labret, horseshoe (circular barbell)", "18G", "Snaptile, gauze clamp", "", "S. 86"),
           { typ: "animation", id: "labor-labret" },
-          db("Vertical labret", "“Eskimo” in the course book. Straight down through the center of the lower lip: one end sits on top of the lip, the other below the lip. If pierced incorrectly, the lip can tear or sink in permanently.", "barbell, curved barbell (banana)", "18G", "Snaptile, gauze clamp, freehand", "For experienced piercers only. As a trainee, you do not pierce the vertical labret and you do not pierce into the vermilion.", "S. 93")
+          db("Vertical labret", "Straight down through the center of the lower lip: one end sits on top of the lip, the other below the lip. If pierced incorrectly, the lip can tear or sink in permanently.", "barbell, curved barbell (banana)", "18G", "Snaptile, gauze clamp, freehand", "For experienced piercers only. As a trainee, you do not pierce the vertical labret and you do not pierce into the vermilion.", "S. 93")
         ],
         fragen: [
           ["How far from the vermilion border is a Labret piercing placed?", ["More than 3 mm", "Exactly 1 mm", "No distance, right on the vermilion", "More than 1 cm"], "Labret data sheet.", "S. 86"],
@@ -164,7 +164,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Navel",
         seite: "S. 94",
         inhalt: [
-          db("Navel", "Vertically above or below the navel, piercing channel about 1 cm long. Pierce with the client lying down: this makes the work easier and prevents circulatory problems. Check the marking beforehand while the client is standing, because the navel shifts when lying down (Academy note). Cover with a sterile bandage and recommend bandages for the next 3 days.", "curved barbell (banana), BCR", "16G", "gauze clamp or Snaptile, freehand", "", "S. 94"),
+          db("Navel", "Vertically above or below the navel, piercing channel about 1 cm long. Pierce with the client lying down: this makes the work easier and prevents circulatory problems. Check the marking beforehand while the client is standing, because the navel shifts when lying down. Cover with a sterile bandage and recommend bandages for the next 3 days.", "curved barbell (banana), BCR", "16G", "gauze clamp or Snaptile, freehand", "", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [
@@ -182,7 +182,7 @@ window.KURS = window.KURS || { module: [] };
         ],
         fragen: [
           ["What has to happen before marking a nipple piercing?", ["The upper body must be completely uncovered", "Only the one side is uncovered", "The client lies down", "The nipple is cooled beforehand"], "Nipple data sheet.", "S. 95"],
-          ["According to the course book, how long does a nipple piercing take to heal?", ["3 to 12 months", "1 to 2 months", "4 to 6 months", "At least 3 months, like cartilage"], "Nipple data sheet; all healing times are in module 10.", "S. 49"]
+          ["How long does a nipple piercing take to heal?", ["3 to 12 months", "1 to 2 months", "4 to 6 months", "At least 3 months, like cartilage"], "Nipple data sheet; all healing times are in module 10.", "S. 49"]
         ]
       },
       {
@@ -200,9 +200,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Male intimate area (adults only)",
         seite: "S. 97–102",
         inhalt: [
-          { typ: "text", text: "This lesson covers the male intimate piercings from the course book, without images." },
+          { typ: "text", text: "This lesson covers male intimate piercings, without images." },
           db("Frenulum", "Slightly below the frenulum of the foreskin, so the frenulum does not tear. Usually heals in four to eight weeks; in circumcised men only possible if there is enough frenulum left.", "curved barbell (banana), barbell", "16G, 18G", "receiving tube, freehand, gauze clamp", "", "S. 97"),
-          db("Prince Albert", "From the urethra to the underside of the penis. First pull the needle back slightly into the cannula, position correctly, then pierce by pushing the needle forward. The plastic sheath must not kink.", "BCR", "14G", "freehand", "Academy standard: 14G cannula (course book: 14G or 16G).", "S. 98"),
+          db("Prince Albert", "From the urethra to the underside of the penis. First pull the needle back slightly into the cannula, position correctly, then pierce by pushing the needle forward. The plastic sheath must not kink.", "BCR", "14G", "freehand", "Academy standard: 14G cannula.", "S. 98"),
           db("Dydoe", "Through the rim of the glans, mostly in circumcised men.", "curved barbell (banana), barbell", "16G, 18G", "freehand", "", "S. 99"),
           db("Pubic", "At the base of the penis, usually horizontally, exactly at the transition. Surface piercing, tends to grow out; remove pubic hair beforehand.", "BCR, barbell, surface bar, curved barbell (banana)", "16G, 18G", "freehand, gauze clamp", "", "S. 100"),
           db("Hafada", "Also called scrotal. In the skin of the scrotum, not very deep; low risk of growing out.", "BCR, curved barbell (banana)", "16G, 18G", "freehand, Snaptile, gauze clamp", "", "S. 101"),
@@ -218,7 +218,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Female intimate area (adults only)",
         seite: "S. 105–107",
         inhalt: [
-          { typ: "text", text: "This lesson covers the female intimate piercings from the course book, without images." },
+          { typ: "text", text: "This lesson covers female intimate piercings, without images." },
           db("Christina", "Vertically into the fold where the outer labia meet at the top, exiting at the mons pubis. Not anatomically possible in every woman.", "curved barbell (banana), barbell, BCR", "16G, 18G", "freehand, Snaptile, gauze clamp", "", "S. 105"),
           { typ: "animation", id: "labor-christina" },
           db("Clitoral hood", "Through the clitoral hood, vertically or horizontally; the clitoris itself is not pierced.", "BCR, curved barbell (banana), barbell", "16G, 18G", "freehand", "", "S. 106"),
@@ -233,7 +233,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Piercings you do not perform",
         seite: "S. 103–110",
         inhalt: [
-          { typ: "text", text: "Some intimate piercings are explicitly marked “Do not perform” in the course book. You never pierce them, not even at the client’s explicit request." },
+          { typ: "text", text: "Some intimate piercings are explicitly marked “Do not perform”. You never pierce them, not even at the client’s explicit request." },
           db("Ampallang", "Horizontally through the glans.", "–", "–", "–", NICHT, "S. 103"),
           db("Apadravya", "Vertically through the glans.", "–", "–", "–", NICHT + " Never pierce through the erectile tissue: there is a risk of serious damage, even bleeding to death.", "S. 104"),
           db("Clitoris (direct)", "Through the clitoris itself.", "–", "–", "–", "DO NOT PERFORM. Risk of damage to the libido.", "S. 108"),
@@ -243,7 +243,7 @@ window.KURS = window.KURS || { module: [] };
         fragen: [
           ["Which piercing do you never perform?", ["Ampallang", "Christina", "Frenulum", "Hafada"], "Risk of serious harm.", "S. 103"],
           ["Why do you never pierce through the erectile tissue of the penis?", ["There is a risk of serious damage, even bleeding to death", "It only heals more slowly", "It causes a nickel allergy", "It grows out immediately"], "Note on the Apadravya.", "S. 104"],
-          ["According to the course book, what is the risk of piercing the clitoris directly?", ["Damage to the libido", "Growing out", "Perichondritis", "Only longer healing"], "Do not perform.", "S. 108"],
+          ["What is the risk of piercing the clitoris directly?", ["Damage to the libido", "Growing out", "Perichondritis", "Only longer healing"], "Do not perform.", "S. 108"],
           ["Case: A client offers you a lot of money for an Ampallang. What do you do?", ["I turn it down", "I pierce it under anesthetic", "I pierce it if he signs a liability waiver", "I pierce it with a thinner cannula"], "Do not perform, not even on request.", "S. 103"]
         ]
       }
