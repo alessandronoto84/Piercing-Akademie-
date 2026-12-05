@@ -175,6 +175,7 @@ async function api(req, env, url, ctx) {
     return json({ ok: true });
   }
   if (p === "/api/bescheinigung" && req.method === "POST") return bescheinigung(req, env, s);
+  if (p === "/api/upgrade" && req.method === "POST") return upgrade(req, env, url, s);
   if (p === "/api/buch/suche" && req.method === "GET") return buchSuche(env, url);
   if (p === "/api/buch/seite" && req.method === "GET") return buchSeiteText(env, s, url);
   if (p === "/api/geraete" && req.method === "GET") {
@@ -373,6 +374,91 @@ async function bestellen(req, env, url) {
   return json(antwort);
 }
 
+// ---------- Umstieg auf ein größeres Paket nach bestandener Prüfungssimulation ----------
+// Der Listenpreis des bisherigen Pakets wird voll angerechnet; bezahlt wird nur der Unterschied.
+const PAKET_REIHE = ["basis", "praxis", "komplett"];
+async function upgrade(req, env, url, s) {
+  if (!env.STRIPE_SECRET_KEY) return json({ fehler: "nicht_eingerichtet" }, 503);
+  const d = await req.json().catch(() => null);
+  if (!d || d.agb !== true) return json({ fehler: "zustimmung" }, 400);
+  const von = s.kunde.paket, ziel = d.ziel;
+  if (!PAKET_REIHE.includes(von) || !PAKET_REIHE.includes(ziel) || PAKET_REIHE.indexOf(ziel) <= PAKET_REIHE.indexOf(von)) return json({ fehler: "paket" }, 400);
+  const f0 = await env.DB.prepare("SELECT daten FROM fortschritt WHERE email = ?").bind(s.email).first();
+  const sim = f0 ? (JSON.parse(f0.daten) || {}).simulation : null;
+  if (!sim || !sim.bestanden) return json({ fehler: "nicht_bestanden" }, 400);
+  const sprache = ["de", "en", "es"].includes(d.sprache) ? d.sprache : (s.kunde.sprache || "de");
+  const cent = PAKETE[ziel].cent - PAKETE[von].cent;
+  const id = zufall(12);
+  const zeit = new Date().toISOString();
+  const name = { de: "Umstieg auf ", en: "Upgrade to ", es: "Cambio a " }[sprache] + PAKETE[ziel].name[sprache] +
+    { de: " (bisheriges Paket angerechnet)", en: " (previous package credited)", es: " (paquete anterior descontado)" }[sprache];
+  const f = new URLSearchParams();
+  f.set("mode", "payment");
+  f.set("locale", sprache);
+  f.set("client_reference_id", sprache);
+  f.set("customer_email", s.email);
+  f.set("line_items[0][quantity]", "1");
+  f.set("line_items[0][price_data][currency]", "eur");
+  f.set("line_items[0][price_data][unit_amount]", String(cent));
+  f.set("line_items[0][price_data][product_data][name]", name);
+  if (ziel === "komplett") VERSAND_LAENDER.forEach((l, i) => f.set("shipping_address_collection[allowed_countries][" + i + "]", l));
+  f.set("billing_address_collection", "required");
+  f.set("metadata[art]", "upgrade");
+  f.set("metadata[upgrade]", "1");
+  f.set("metadata[paket]", ziel);
+  f.set("metadata[von]", von);
+  f.set("metadata[konto]", s.email);
+  f.set("metadata[sprache]", sprache);
+  f.set("metadata[bestellung]", id);
+  f.set("payment_intent_data[metadata][bestellung]", id);
+  f.set("success_url", url.origin + "/kurs/#geschafft");
+  f.set("cancel_url", url.origin + "/kurs/#geschafft");
+  let sess;
+  if (env.DEV === "1" && env.STRIPE_SECRET_KEY === "sk_test_lokal") {
+    sess = { id: "cs_test_lokal_" + id, url: "https://checkout.stripe.com/c/pay/cs_test_lokal_" + id, dev_formular: f.toString() };
+  } else {
+    const r = await fetch("https://api.stripe.com/v1/checkout/sessions", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + env.STRIPE_SECRET_KEY, "Content-Type": "application/x-www-form-urlencoded", "Idempotency-Key": "upgrade-" + id },
+      body: f.toString()
+    });
+    sess = await r.json().catch(() => ({}));
+    if (!r.ok || !sess.url) { console.error("Stripe", r.status, sess.error && sess.error.message); return json({ fehler: "stripe" }, 502); }
+  }
+  await env.DB.prepare("INSERT INTO bestellungen (id, zeit, paket, sprache, agb, sofort, fassung, stripe_session, bezahlt) VALUES (?, ?, ?, ?, 1, 0, ?, ?, 0)")
+    .bind(id, zeit, "upgrade:" + von + ">" + ziel, sprache, ZUSTIMMUNG_FASSUNG, sess.id).run();
+  const antwort = { url: sess.url, cent };
+  if (env.DEV === "1" && sess.dev_formular) antwort.dev_formular = sess.dev_formular;
+  return json(antwort);
+}
+
+async function upgradeBezahlt(env, ctx, sess, meta) {
+  const konto = normal(meta.konto);
+  const ziel = meta.paket, von = meta.von;
+  if (!emailOk(konto) || !PAKET_REIHE.includes(ziel) || !PAKET_REIHE.includes(von)) return json({ fehler: "upgrade" }, 400);
+  const best = await env.DB.prepare("SELECT bezahlt FROM bestellungen WHERE id = ? AND stripe_session = ?").bind(meta.bestellung || "", sess.id).first();
+  if (!best) return json({ fehler: "bestellung" }, 400);
+  if (best.bezahlt) return json({ ok: true, doppelt: true });
+  const betrag = sess.amount_total || 0;
+  await env.DB.batch([
+    env.DB.prepare("UPDATE bestellungen SET bezahlt = 1 WHERE id = ?").bind(meta.bestellung),
+    env.DB.prepare("UPDATE kunden SET paket = ?, betrag = COALESCE(betrag, 0) + ? WHERE email = ? AND paket = ?").bind(ziel, betrag, konto, von)
+  ]);
+  const k = await env.DB.prepare("SELECT name, sprache FROM kunden WHERE email = ?").bind(konto).first();
+  const sprache = [meta.sprache, k && k.sprache].find((x) => ["de", "en", "es"].includes(x)) || "de";
+  const name = (k && k.name) || (sess.customer_details && sess.customer_details.name) || "";
+  const gekauft = new Date((sess.created || jetzt()) * 1000).toISOString();
+  ctx.waitUntil(sende(env, konto, mailWillkommen({ env, email: konto, name, paket: ziel, sprache, betrag, waehrung: sess.currency || "eur", gekauft, zustimmung: "", buchLink: true, upgrade: true })));
+  if (ziel === "komplett") {
+    const v = sess.shipping_details || (sess.collected_information && sess.collected_information.shipping_details) || {};
+    const a = v.address || (sess.customer_details && sess.customer_details.address) || {};
+    const adresse = [v.name || name, a.line1, a.line2, [a.postal_code, a.city].filter(Boolean).join(" "), a.country].filter(Boolean);
+    const admin = String(env.ADMIN_EMAILS || "").split(",")[0].trim();
+    if (admin) ctx.waitUntil(sende(env, admin, mailSetAkademie({ email: konto, name, adresse }), konto));
+  }
+  return json({ ok: true, upgrade: true });
+}
+
 // ---------- Bescheinigung ----------
 async function bescheinigung(req, env, s) {
   if (s.kunde.paket === "buch") return json({ fehler: "nicht_bestanden" }, 400);
@@ -427,6 +513,7 @@ async function stripeWebhook(req, env, ctx) {
   const email = normal(sess.customer_details && sess.customer_details.email);
   if (!emailOk(email)) return json({ fehler: "email" }, 400);
   const meta = sess.metadata || {};
+  if (meta.upgrade === "1") return upgradeBezahlt(env, ctx, sess, meta);
   if (PRODUKTE[meta.paket]) return produktVerkauft(env, ctx, sess, meta, email);
   const paket = ["basis", "praxis", "komplett"].includes(meta.paket) ? meta.paket : "basis";
   // Sprache: aus den Link-Metadaten, sonst aus client_reference_id (setzt assets/zahlung.js je Website-Sprache), sonst Deutsch

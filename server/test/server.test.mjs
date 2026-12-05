@@ -221,3 +221,30 @@ test("Einzelprodukte: Kursbuch digital; Praxiskit gibt es nicht mehr, Komplett f
   assert.equal((await post("/api/bescheinigung", { name: "Leser" }, l.cookie)).status, 400);
   assert.equal((await get("/download/" + "0".repeat(48))).status, 404);
 });
+
+test("Umstieg nach bestandener Simulation: Preis abzüglich bisherigem Paket, Webhook hebt das Paket an", async () => {
+  const email = "upgrade-" + Date.now() + "@example.com";
+  assert.equal((await webhook(kauf(email, LAUF + "_up"))).status, 200);
+  const { cookie } = await anmelden(email);
+  // ohne bestandene Simulation kein Angebot
+  assert.equal((await post("/api/upgrade", { ziel: "praxis", agb: true }, cookie)).status, 400);
+  const stand = { erledigt: {}, bestanden: {}, simulation: { richtig: 40, gesamt: 44, bestanden: true, datum: "2026-12-01" } };
+  await fetch(BASIS + "/api/fortschritt", { method: "PUT", headers: { Cookie: cookie, "Content-Type": "application/json" }, body: JSON.stringify(stand) });
+  assert.equal((await post("/api/upgrade", { ziel: "praxis", agb: false }, cookie)).status, 400);
+  assert.equal((await post("/api/upgrade", { ziel: "basis", agb: true }, cookie)).status, 400);
+  assert.equal((await post("/api/upgrade", { ziel: "komplett", agb: true })).status, 401);
+  const r = await post("/api/upgrade", { ziel: "praxis", agb: true, sprache: "de", preis: 1 }, cookie);
+  assert.equal(r.status, 200);
+  const d = await r.json();
+  const f = new URLSearchParams(d.dev_formular);
+  assert.equal(f.get("line_items[0][price_data][unit_amount]"), "90000");
+  assert.equal(f.get("customer_email"), email);
+  assert.equal(f.get("metadata[von]"), "basis");
+  const sid = d.url.split("/").pop();
+  const ev = kauf(email, sid, { amount_total: 90000, metadata: { upgrade: "1", paket: "praxis", von: "basis", konto: email, sprache: "de", bestellung: f.get("metadata[bestellung]") }, custom_fields: [] });
+  assert.equal((await webhook(ev)).status, 200);
+  assert.equal((await (await webhook(ev)).json()).doppelt, true);
+  assert.match(await (await get("/kurs/konto.js", cookie)).text(), /"paket":"praxis"/);
+  const k = await post("/api/upgrade", { ziel: "komplett", agb: true }, cookie);
+  assert.equal(new URLSearchParams((await k.json()).dev_formular).get("line_items[0][price_data][unit_amount]"), "149100");
+});

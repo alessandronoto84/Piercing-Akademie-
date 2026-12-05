@@ -415,6 +415,7 @@
     html += '</ol><div class="k-nav-extras">' +
       '<a href="#fehler" class="k-nav-link k-nav-haupt' + (aktiv === "fehler" ? " aktiv" : "") + '">' + tr("Fehler-Training ({n})", { n: anzahlFehler() }) + "</a>" +
       '<a href="#simulation" class="k-nav-link k-nav-haupt' + (aktiv === "simulation" ? " aktiv" : "") + (simulationOffen() ? "" : " k-gesperrt") + '">' + tr("Prüfungssimulation") + (stand.simulation && stand.simulation.bestanden ? " ✓" : "") + "</a>" +
+      (stand.simulation && stand.simulation.bestanden ? '<a href="#geschafft" class="k-nav-link k-nav-haupt' + (aktiv === "geschafft" ? " aktiv" : "") + '">' + tr("Abschluss: Materialliste und Angebot") + "</a>" : "") +
       (LABOR ? '<a href="#labor" class="k-nav-link k-nav-haupt' + (aktiv === "labor" ? " aktiv" : "") + '">' + tr("Praxislabor") + " (" + laborAnzahl() + "/" + laborAlle().length + ")</a>" : "") +
       '<a href="#buch" class="k-nav-link k-nav-haupt' + (aktiv === "buch" ? " aktiv" : "") + '">' + tr("Kursbuch") + "</a>" +
       '<a href="#glossar" class="k-nav-link k-nav-haupt' + (aktiv === "glossar" ? " aktiv" : "") + '">' + tr("Glossar") + "</a>" +
@@ -686,7 +687,7 @@
         : vorher || { richtig: richtig, gesamt: gesamt, bestanden: false };
       speichern(); zeichneNav("simulation");
       return ok
-        ? "<strong>" + tr("Bestanden: {n} von {m} richtig.", { n: richtig, m: gesamt }) + "</strong> " + tr("Glückwunsch! Deine Bescheinigung über den Online-Teil kannst du jetzt erstellen.") + '</p><p><a class="btn" href="#bescheinigung">' + tr("Bescheinigung erstellen") + "</a>"
+        ? "<strong>" + tr("Bestanden: {n} von {m} richtig.", { n: richtig, m: gesamt }) + "</strong> " + tr("Glückwunsch! Deine Bescheinigung, deine Materialliste und dein Angebot für den nächsten Schritt warten auf dich.") + '</p><p><a class="btn" href="#geschafft">' + tr("Weiter zum Abschluss") + "</a>"
         : "<strong>" + tr("Noch nicht bestanden: {n} von {m} richtig.", { n: richtig, m: gesamt }) + "</strong> " +
           (gesamtOk ? "" : tr("Du brauchst {b}.", { b: benoetigt(gesamt) }) + " ") +
           verfehlt.map(function (b) { return esc(tr(b.kurz)) + ": " + (b.maxFehler === 1 ? tr("{n} Fehler, erlaubt ist einer.", { n: b.falsch }) : tr("{n} Fehler, erlaubt sind {m}.", { n: b.falsch, m: b.maxFehler })) + " "; }).join("") +
@@ -724,6 +725,51 @@
     var s = name.trim().toLowerCase() + "|" + datum + "|" + richtig, h = 2166136261;
     for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
     return "PA-" + datum.slice(0, 4) + "-" + ("00000000" + h.toString(36).toUpperCase()).slice(-6);
+  }
+  // ---------- Geschafft: Materialliste und Umstieg auf ein größeres Paket (bisheriger Preis wird angerechnet) ----------
+  var ABSCHLUSS = KURS.abschluss || null;
+  function euro(cent) { return (cent / 100).toLocaleString(SPRACHE === "en" ? "en-GB" : SPRACHE === "es" ? "es-ES" : "de-DE", { style: "currency", currency: "EUR", minimumFractionDigits: cent % 100 ? 2 : 0 }); }
+  function geschafftSeite() {
+    var sim = stand.simulation;
+    if (!sim || !sim.bestanden || !ABSCHLUSS) {
+      app.innerHTML = '<section class="k-kopf"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Geschafft!") + '</h1><p class="lead">' + tr("Diese Seite öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dann bekommst du hier deine Materialliste und dein Angebot für den nächsten Schritt.") + '</p><p><a class="btn" href="#simulation">' + tr("Zur Prüfungssimulation") + "</a></p></section>";
+      return;
+    }
+    var A = ABSCHLUSS, R = A.reihenfolge;
+    var T = (A.uebersetzung || {})[SPRACHE] || {}, ta = function (x) { return T[x] || x; };
+    var paket = KONTO && !KONTO.admin ? KONTO.paket : null;
+    var bisher = paket && A.pakete[paket] ? paket : (KONTO ? null : "basis"); // im Prototyp wie Paket Basis zeigen
+    var ziele = bisher ? R.slice(R.indexOf(bisher) + 1) : [];
+    var material = '<section class="k-lektion k-material" id="geschafft-material"><h2>' + tr("Deine Materialliste") + "</h2><p>" + esc(ta(A.materialEinleitung)) + "</p>" +
+      A.material.map(function (g) { return "<h4>" + esc(ta(g.gruppe)) + "</h4><ul>" + g.punkte.map(function (x) { return "<li>" + esc(ta(x)) + "</li>"; }).join("") + "</ul>"; }).join("") +
+      '<p class="k-nicht-drucken"><button type="button" class="btn ghost small" id="g-drucken">' + tr("Materialliste drucken oder als PDF speichern") + "</button></p></section>";
+    var angebot = !ziele.length ? "" :
+      '<section class="k-lektion k-angebot k-nicht-drucken" id="geschafft-angebot"><h2>' + esc(ta(A.angebotTitel)) + "</h2><p>" + esc(ta(A.angebotText)) + "</p>" +
+      '<div class="k-angebot-liste">' + ziele.map(function (z) {
+        var P = A.pakete[z], alt = A.pakete[bisher], rest = P.cent - alt.cent;
+        return '<div class="k-angebot-karte"><p class="label">' + esc(ta(P.name)) + "</p><p><strong>" + esc(ta(P.inhalt)) + "</strong></p>" +
+          '<p class="k-preis"><s>' + euro(P.cent) + "</s> " + tr("abzüglich {betrag} für dein {paket}", { betrag: euro(alt.cent), paket: esc(ta(alt.name)) }) + "</p>" +
+          '<p class="k-preis-neu">' + tr("Du zahlst nur {betrag}", { betrag: "<strong>" + euro(rest) + "</strong>" }) + "</p>" +
+          '<button type="button" class="btn" data-upgrade="' + z + '">' + tr("Auf {paket} umsteigen", { paket: esc(ta(P.name)) }) + "</button></div>";
+      }).join("") + "</div>" +
+      '<p class="fine"><label><input type="checkbox" id="g-agb"> <span>' + tr('Ich habe die <a href="{agb}" target="_blank" rel="noopener">AGB</a> und die <a href="{widerruf}" target="_blank" rel="noopener">Widerrufsbelehrung</a> gelesen und akzeptiere die AGB.', { agb: website("/agb.html"), widerruf: website("/widerrufen.html") }) + "</span></label></p>" +
+      '<p class="fine">' + esc(ta(A.hinweisPraxis)) + "</p><p class=\"fine\" id=\"g-meldung\" role=\"status\"></p></section>";
+    app.innerHTML = '<section class="k-kopf k-nicht-drucken"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Geschafft! Du hast den Online-Kurs bestanden.") + '</h1><p class="lead">' +
+      tr("Glückwunsch! Hier findest du deine Bescheinigung, deine Materialliste und dein Angebot für den nächsten Schritt.") + '</p><p><a class="btn" href="#bescheinigung">' + tr("Bescheinigung erstellen") + "</a></p></section>" +
+      angebot + material;
+    document.getElementById("g-drucken").addEventListener("click", function () { window.print(); });
+    Array.prototype.forEach.call(app.querySelectorAll("[data-upgrade]"), function (b) {
+      b.addEventListener("click", function () {
+        var meldung = document.getElementById("g-meldung"), agb = document.getElementById("g-agb");
+        if (!agb.checked) { agb.focus(); meldung.textContent = tr("Bitte bestätige zuerst die AGB."); return; }
+        if (!KONTO) { meldung.textContent = tr("Vorschau: Im echten Kurs geht es hier zur Bezahlung."); return; }
+        b.disabled = true; meldung.textContent = tr("Einen Moment, die Bezahlseite wird geöffnet …");
+        fetch("/api/upgrade", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ziel: b.getAttribute("data-upgrade"), agb: true, sprache: SPRACHE }), credentials: "same-origin" })
+          .then(function (r) { return r.json(); })
+          .then(function (d) { if (d && d.url) { window.location.href = d.url; return; } b.disabled = false; meldung.textContent = tr("Das hat nicht geklappt. Bitte versuch es später noch einmal oder schreib uns."); })
+          .catch(function () { b.disabled = false; meldung.textContent = tr("Das hat nicht geklappt. Bitte versuch es später noch einmal oder schreib uns."); });
+      });
+    });
   }
   function bescheinigungSeite() {
     var sim = stand.simulation;
@@ -990,6 +1036,7 @@
     else if ((t = /^modul-(\d+)$/.exec(h)) && modul(+t[1])) { zeichneNav(+t[1]); modulSeite(modul(+t[1])); }
     else if ((t = /^pruefung-(\d+)$/.exec(h)) && modul(+t[1])) { zeichneNav(+t[1]); pruefungSeite(modul(+t[1])); }
     else if (h === "bescheinigung") { zeichneNav("simulation"); bescheinigungSeite(); }
+    else if (h === "geschafft") { zeichneNav("geschafft"); geschafftSeite(); }
     else if (h === "labor" && LABOR) { zeichneNav("labor"); laborSeite(); }
     else if (h === "material" && LABOR) { zeichneNav("labor"); laborSeite(); var z = document.getElementById("labor-material"); if (z) window.setTimeout(function () { z.scrollIntoView(); }, 0); }
     else if (h === "simulation" || h === "fehler" || h === "glossar" || h === "checklisten") {

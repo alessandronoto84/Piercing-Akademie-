@@ -493,3 +493,11 @@ section.k-kopf,section.k-lektion,.k-layout section{padding-block:0}
 .a-schieben{animation:aSchieben 1.8s .2s cubic-bezier(.3,.7,.2,1) both}@keyframes aSchieben{from{transform:translate(var(--a-x),var(--a-y))}to{transform:none}}
 .a-weg-spaet{animation:aWeg 1s 2.1s ease-in forwards}@media (prefers-reduced-motion:reduce){.a-weg-spaet{animation:none;opacity:0}}
 .a-wischen{animation:aWischen .9s ease-in-out 4 alternate}@keyframes aWischen{from{transform:translateX(-14px)}to{transform:translateX(14px)}}@media (prefers-reduced-motion:reduce){.a-wischen{animation:none}}
+
+/* Abschluss: Angebot zum Umstieg auf ein größeres Paket */
+.k-angebot-liste { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 16px 0; }
+.k-angebot-karte { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: var(--surface); }
+.k-angebot-karte .k-preis { margin: 8px 0 0; color: var(--muted); }
+.k-angebot-karte .k-preis-neu { margin: 4px 0 14px; font-size: 1.15em; }
+.k-angebot label { display: flex; gap: .6em; align-items: flex-start; text-align: left; }
+.k-angebot label input { margin-top: .25em; flex: none; width: auto; }
