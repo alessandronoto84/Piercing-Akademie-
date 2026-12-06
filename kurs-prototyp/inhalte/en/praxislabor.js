@@ -21,7 +21,7 @@ window.KURS.labor = {
       schritte: [
         "Remove jewelry from hands and forearms. First disinfect your hands and put on sterile gloves (step 4a from module 9, practised in task 2); they stay on while you set up. Only then set up the workstation.",
         "Cover the work surface with the disposable underpad.",
-        "Lay out everything on the checklist “Workstation before every client” without looking at the list. Place the instruments in the tray in their sterile packaging, the initial jewelry in the type agreed with the client, still packed, to the left, and the matching balls unpacked in the small compartments, disinfected there with Kodan (module 9, step 5). For the exercise, decide on a type of jewelry beforehand, for example a labret for the lobe.",
+        "Lay out everything on the checklist “Workstation before every client” without looking at the list. The tray gets, from the left, the ball grabber (cleaned and disinfected), marker, needle and scissors; the sterile items in their sterile packaging. Place the initial jewelry in the type agreed with the client, still packed, to the left, and the matching balls unpacked in the small compartments, disinfected there with Kodan (module 9, step 5). For the exercise, decide on a type of jewelry beforehand, for example a labret for the lobe.",
         "Practice checking each sterile goods package: packaging undamaged, indicator changed color, storage period not exceeded.",
         "Take off your gloves, because the phone is not part of the procedure. Then take a photo from above and compare it with the checklist. Repeat three times, each time with hand disinfection and new sterile gloves."
       ],
@@ -31,7 +31,7 @@ window.KURS.labor = {
         "The sharps container is within reach.",
         "Nothing is lying on an unprotected surface.",
         "For every sterile goods package, I can say what I checked.",
-        "The instruments were laid out in their sterile packaging, and I took my gloves off for the photo."
+        "The sterile instruments were laid out in their sterile packaging, and I took my gloves off for the photo."
       ]
     },
     {
@@ -152,7 +152,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "titel": "Name and sort your tools: sterile or clean",
     "modul": 7,
     "material": [
-      "your practice materials: cannulas with protective caps, clamp, scissors, ball grabber, holding pliers, skin marker, caliper, disposable gloves, disposable underpad (as far as available)",
+      "your practice materials: cannulas with protective caps, clamp, scissors, ball grabber, holding pliers (if you have them), skin marker, caliper, disposable gloves, disposable underpad (as far as available)",
       "a sheet with two columns: “must be sterile” and “must be clean and disinfected”"
     ],
     "schritte": [
@@ -164,7 +164,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "kontrolle": [
       "I named every item correctly.",
       "I matched each cannula to the right jewelry gauge.",
-      "My sorting matches the lesson: everything that touches skin, the piercing channel, the sheath, the ball or the initial jewelry (including scissors, ball grabber and holding pliers) is listed under “must be sterile”."
+      "My sorting matches the lesson: everything that touches blood or goes into the piercing channel (cannula, clamp, scissors) is listed under “must be sterile”; ball grabber, holding pliers and caliper are listed under “must be clean and disinfected”."
     ]
   },
   {
@@ -336,7 +336,7 @@ window.KURS.labor.einkauf = {
   "knopf": "Go to the Youlindo shop",
   "liste": [
     {
-      "name": "Silicone practice ear and practice pad (practice skin)",
+      "name": "Silicone practice ear (mandatory) and practice pad (practice skin, optional)",
       "wofuer": "Marking, applying the clamp and piercing it in the piercing exercises",
       "module": [
         3,
@@ -400,8 +400,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Holding pliers",
-      "wofuer": "Hold the jewelry while the ball is screwed on",
+      "name": "Holding pliers (optional)",
+      "wofuer": "Pull the tube out a little with the tragus; you do not need them to screw on the ball",
       "module": [
         7,
         9
@@ -508,7 +508,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Silicone nose, mouth, tongue and navel",
-      "wofuer": "Piercing exercises nostril, septum, labret, Medusa/Monroe/Madonna, tongue and navel: in the practice set with the Complete package; with the Basic and Practice packages you get the models yourself if you want to do these piercings. The animation shows you the procedure. But you only pierce these piercings on people once you have practised them on the matching model (exception: on the practice day under the supervision of the instructor).",
+      "wofuer": "Piercing exercises nostril, septum, labret, Medusa/Monroe/Madonna, tongue and navel: in the practice set with the Complete package; with the Basic and Practice packages you get the models yourself. The silicone nose is mandatory: you only pierce nostril and septum on people once you have practised them on it (exception: on the practice day under the supervision of the instructor). Mouth, tongue and navel are optional: if you want more practice for these, get the matching model.",
       "module": [
         8
       ],
@@ -516,7 +516,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Silicone practice pad (practice skin)",
-      "wofuer": "Piercing exercises eyebrow and nipple",
+      "wofuer": "Piercing exercises eyebrow and nipple (optional, recommended)",
       "module": [
         8
       ],
@@ -532,16 +532,16 @@ window.KURS.labor.einkauf = {
    Shot list for the clips: CLIPS-PRAXISLABOR.md in the main folder. */
 window.KURS.labor.stich = {
   pakete: ["basis", "praxis", "komplett"],
-  einleitung: "Now you pierce yourself, in the practice lab only into the silicone model (practice model), following the procedure from module 9 and the data sheets from module 8. With the Complete package, you use your practice set; with the Basic and Practice packages, the materials from the materials list. Watch the animation first (the real clip will follow), then practice. On the silicone model, you practice until you feel confident. For the eyebrow and nipple you practise on the silicone practice pad (practice skin). At the end you will find exercises for the nose (nostril, septum), mouth (labret, Medusa, Monroe, Madonna), tongue and navel on the matching silicone model: with the Complete package these models are in your practice set; with the Basic and Practice packages you get the models yourself if you want to do these piercings. On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand: ear piercings on the silicone ear, nose, mouth, tongue and navel on the matching model, eyebrow and nipple on the practice pad (exception: on the practice day under the supervision of the instructor). Without the matching model, these piercings are off-limits for you until you have practised them. The animation shows you the procedure, but it does not replace practising. The industrial comes last: it belongs to Group B, so you only pierce it on people once you have experience. If you have booked a practice day, bring your pierced silicone models and the practice log with you: we’ll look at your piercing channels together there.",
+  einleitung: "Now you pierce yourself, in the practice lab only into the silicone model (practice model), following the procedure from module 9 and the data sheets from module 8. With the Complete package, you use your practice set; with the Basic and Practice packages, the materials from the materials list. Watch the animation first (the real clip will follow), then practice. On the silicone model, you practice until you feel confident. For the eyebrow and nipple you practise on the silicone practice pad (practice skin). At the end you will find exercises for the nose (nostril, septum), mouth (labret, Medusa, Monroe, Madonna), tongue and navel on the matching silicone model: with the Complete package these models are in your practice set; with the Basic and Practice packages you get the models yourself. The only mandatory practice models are the silicone ear and the silicone nose: you only pierce ear and nose piercings (lobe, upper lobe, helix, tragus, conch, nostril, septum) on people once you have practised them on the matching model (exception: on the practice day under the supervision of the instructor). For mouth, tongue, navel, eyebrow and nipple, practising on the model or practice pad is recommended but not mandatory: if you want more practice for these, get the matching model. The animation shows you the procedure, but it does not replace practising. The industrial comes last: it belongs to Group B, so you only pierce it on people once you have experience. If you have booked a practice day, bring your pierced silicone models and the practice log with you: we’ll look at your piercing channels together there.",
   zuschauen: "In these animations (the real clip will follow) you see how piercing is done: on the silicone model, step by step, following the procedure from module 9 and the data sheets from module 8. Watch closely and say the steps along with the clip. In the practice lab you yourself only pierce the silicone model. With the Basic package you only pierce people once you have completed the course and practised on silicone until you feel confident; with the Practice or Complete package, first on the practice day under supervision.",
   sicherheit: [
     "In the practice lab you only pierce the silicone model (practice model), in every package: not yourself, not others and not animals, not even “just to try it out”.",
     "Never put cannulas back into the protective cap. The steel needle goes straight into the sharps container after you pull it out; the full container is closed tightly and disposed of with regular trash.",
     "Work with gloves on a disposable underpad, without distractions and out of reach of children. Keep cannulas and the sharps container locked away.",
     "If you do prick yourself, the checklist “After a needlestick injury” from module 5 applies.",
-    "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand: ear piercings on the silicone ear, nose, mouth, tongue and navel on the matching model, eyebrow and nipple on the practice pad (exception: on the practice day under the supervision of the instructor). Without the matching model, these piercings are off-limits for you until you have practised them."
+    "The only mandatory practice models are the silicone ear and the silicone nose: you only pierce ear and nose piercings (lobe, upper lobe, helix, tragus, conch, nostril, septum) on people once you have practised them on the matching model (exception: on the practice day under the supervision of the instructor). For mouth (labret, Medusa, Monroe, Madonna), tongue, navel, eyebrow and nipple, practising on the model or practice pad is recommended but not mandatory: if you want more practice for these, get the matching model."
   ],
-  set: ["Silicone ear", "Silicone models of nose, mouth, tongue and navel", "Silicone practice pad (practice skin) for eyebrow and nipple", "IV cannulas: at least 30 × 18G and 10 × 16G", "Small sharps container", "Snaptiles", "Gauze clamps", "Septum forceps", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: 5 labrets 1.2 × 8 mm (3 for the upper lobe, 1 each for lobe and tragus), 1 labret 1.2 × 7 mm (nostril), 2 labrets 1.2 × 9 mm (inner and outer conch), 4 labrets 1.2 × 10 mm (labret, Medusa, Monroe, Madonna), 1 ball closure ring (BCR) 1.2 mm, inner diameter 10 mm (helix), 1 horseshoe 1.2 mm, inner diameter 8 mm (septum), 1 curved barbell 1.2 × 12 mm (eyebrow), 1 titanium barbell 1.6 × 20 mm (tongue), 1 curved barbell 1.6 × 14 mm (navel), 1 barbell 1.6 × 16 mm (nipple), 1 barbell 1.6 × 38 mm (industrial)", "Scissors for the cannula hub", "Holding pliers", "Ball grabber", "Ring opening and ring closing pliers", "Tweezers"],
+  set: ["Silicone ear (mandatory for practice)", "Silicone nose (mandatory for practice); silicone models of mouth, tongue and navel (optional)", "Silicone practice pad (practice skin) for eyebrow and nipple (optional)", "IV cannulas: at least 30 × 18G and 10 × 16G", "Small sharps container", "Snaptiles", "Gauze clamps", "Septum forceps", "Single-use skin marker", "Disposable gloves and disposable underpad", "Practice jewelry: 5 labrets 1.2 × 8 mm (3 for the upper lobe, 1 each for lobe and tragus), 1 labret 1.2 × 7 mm (nostril), 2 labrets 1.2 × 9 mm (inner and outer conch), 4 labrets 1.2 × 10 mm (labret, Medusa, Monroe, Madonna), 1 ball closure ring (BCR) 1.2 mm, inner diameter 10 mm (helix), 1 horseshoe 1.2 mm, inner diameter 8 mm (septum), 1 curved barbell 1.2 × 12 mm (eyebrow), 1 titanium barbell 1.6 × 20 mm (tongue), 1 curved barbell 1.6 × 14 mm (navel), 1 barbell 1.6 × 16 mm (nipple), 1 barbell 1.6 × 38 mm (industrial)", "Scissors for the cannula hub", "Holding pliers (optional, for example for the tragus)", "Ball grabber", "Ring opening and ring closing pliers", "Tweezers"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -565,19 +565,19 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-lobe",
-      titel: "Piercing a lobe and inserting a labret",
+      titel: "Piercing a lobe and inserting a labret (required before you pierce this piercing on people)",
       modul: 9,
       clip: "labor-lobe",
       clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out and into the sharps container, clamp off, cut off the cannula hub, push the labret through, screw on the ball.",
-      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 8 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 8 mm", "Ball grabber"],
       schritte: [
-        "Wipe the earlobe with the alcohol swab (step 8), then mark the entry and exit points (step 9), dab over them again with an alcohol swab without wiping off the marking (step 9a) and check the marking (step 10).",
+        "Wipe the earlobe with the alcohol swab and let it dry briefly (step 8), then mark the entry and exit points (step 9), do not wipe over it any more, not even with alcohol (step 9a) and check the marking (step 10).",
         "Apply the clamp, with the marking in the window (step 11).",
         "Pierce cleanly and in a controlled way into the visible side, i.e. from the front, where the ball will later sit (step 12).",
         "Pull out the steel needle and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The plastic sheath stays in the piercing channel (steps 13 and 13a).",
         "Cut off the green hub of the cannula with the scissors so that only the transparent tube stays in the channel, and insert the labret only 2–3 mm into it (steps 14 and 15).",
         "Push the labret through the piercing channel, don’t pull (step 16). Carefully pull off the tube (step 17).",
-        "Pick up the ball, hold the jewelry with the holding pliers and screw the ball on firmly (steps 18 and 19).",
+        "Pick up the ball and screw it on firmly with the ball grabber or your gloved fingers; hold against it with a finger on the other side so the bar does not turn (steps 18 and 19).",
         "Repeat at different points on the earlobe until you feel confident."
       ],
       kontrolle: [
@@ -589,13 +589,13 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-upperlobe",
-      titel: "Upper lobe: three piercings in a row",
+      titel: "Upper lobe: three piercings in a row (required before you pierce this piercing on people)",
       modul: 8,
       clip: "labor-upper-lobe",
       clipText: "Mark three upper lobe points at equal distances, measure them and pierce them one after the other.",
       material: ["Silicone ear", "Alcohol swabs", "Three 18G cannulas", "Snaptile", "Skin marker", "Caliper or ruler", "Three labrets 1.2 × 8 mm"],
       schritte: [
-        "Clean the area with the alcohol swab (step 8). Mark three points in the upper earlobe at equal distances and check them with the caliper. Then dab over them again with an alcohol swab without wiping off the marks (step 9a).",
+        "Clean the area with the alcohol swab (step 8). Mark three points in the upper earlobe at equal distances and check them with the caliper. Then do not wipe over it any more, not even with alcohol (step 9a).",
         "Only once the distances are right: pierce each point following the procedure from the previous exercise and fit it with a labret.",
         "Take a photo from the front and assess the row."
       ],
@@ -607,13 +607,13 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-helix",
-      titel: "Helix with a ball closure ring (BCR)",
+      titel: "Helix with a ball closure ring (BCR) (required before you pierce this piercing on people)",
       modul: 8,
       clip: "labor-helix",
       clipText: "Pierce a helix on the silicone ear and insert a ball closure ring; the ball is held by the ring’s tension.",
       material: ["Silicone ear", "Alcohol swabs", "18G cannula", "Snaptile", "Skin marker", "Scissors", "Ball closure ring (BCR) 1.2 mm, inner diameter 10 mm", "Ring opening pliers", "Tweezers"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab, then mark the spot on the rim of the ear (helix data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and fix it with the clamp (steps 8, 9, 9a and 11).",
+        "Clean the entry and exit points with an alcohol swab, then mark the spot on the rim of the ear (helix data sheet, module 8), do not wipe over it any more, not even with alcohol, and fix it with the clamp (steps 8, 9, 9a and 11).",
         "Pierce, pull out the steel needle and drop it straight into the sharps container, only then remove the clamp; cut off the cannula hub.",
         "Carefully open the ring with the ring opening pliers, insert one end into the sheath and push it through the piercing channel.",
         "Pull off the tube, open the ring slightly again with the ring opening pliers and insert the ball with tweezers. The ring holds it with its tension; you do not need ring closing pliers for this."
@@ -626,18 +626,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-tragus",
-      titel: "Tragus with a labret",
+      titel: "Tragus with a labret (required before you pierce this piercing on people)",
       modul: 8,
       clip: "labor-tragus",
       clipText: "Tragus on the silicone ear: mark, Snaptile, bend the tragus away from the ear canal, pierce with 18G from the front, needle out and into the sharps container, clamp off, cut off the cannula hub, pull the tube out a little at the back, push the labret through from the back, screw on the ball at the front.",
-      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 8 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 8 mm", "Ball grabber", "Holding pliers (optional, to pull out the tube)"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab, then mark the spot in the middle of the tragus (tragus data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
+        "Clean the entry and exit points with an alcohol swab, then mark the spot in the middle of the tragus (tragus data sheet, module 8), do not wipe over it any more, not even with alcohol, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile with the window over the marking; use it to bend the tragus slightly away from the ear canal (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the front through the window, only so far that the tip just comes out at the back. That way the needle does not go into the ear (step 12).",
         "Pull the steel needle out towards the front and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "At the front, cut off the green hub with the scissors. Pull the tube out a little at the back with the holding pliers to give yourself more room. Insert the labret only 2–3 mm into the tube from the back; the disc stays at the back by the ear canal (steps 14 and 15). You may pull the tube, but you always push the jewelry.",
-        "Push the labret through, don’t pull. Pull off the tube, screw the ball on at the front with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
+        "Push the labret through, don’t pull. Pull off the tube, screw the ball on at the front with the ball grabber while holding against it with a finger on the other side (steps 16 to 19).",
         "Repeat until you feel confident."
       ],
       kontrolle: [
@@ -649,18 +649,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-conch",
-      titel: "Conch with a labret",
+      titel: "Conch with a labret (required before you pierce this piercing on people)",
       modul: 8,
       clip: "labor-conch",
       clipText: "Conch on the silicone ear: mark the inner concha and the exit point at the back, Snaptile, pierce with 18G straight from the front to the back, needle out and into the sharps container, clamp off, cut off the cannula hub, push the labret through from the back, screw on the ball at the front.",
-      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 9 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 9 mm", "Ball grabber"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab. Then mark the spot in the middle of the inner concha, in the hollow in front of the ear canal, and the exit point opposite it on the back of the ear (conch data sheet, module 8). Dab over it again with an alcohol swab without wiping off the markings, and check the marking (steps 8, 9, 9a and 10).",
+        "Clean the entry and exit points with an alcohol swab. Then mark the spot in the middle of the inner concha, in the hollow in front of the ear canal, and the exit point opposite it on the back of the ear (conch data sheet, module 8). Do not wipe over it any more, not even with alcohols, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile with the window exactly over the marking (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula straight from the front to the back through the cartilage. On a client, the head is behind the ear: only go so far that the tip safely comes out at the back (step 12).",
         "Pull the steel needle out towards the front and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "At the front, cut off the green hub with the scissors. Fold the ear slightly forward and insert the labret only 2–3 mm into the tube from the back; the disc stays at the back of the ear (steps 14 and 15).",
-        "Push the labret through, don’t pull. Pull off the tube, screw the ball on at the front with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
+        "Push the labret through, don’t pull. Pull off the tube, screw the ball on at the front with the ball grabber while holding against it with a finger on the other side (steps 16 to 19).",
         "Once you feel confident with the inner conch, also practise the outer conch: you pierce it the same way, also only with the cannula.",
         "Repeat until you feel confident."
       ],
@@ -673,18 +673,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-augenbraue",
-      titel: "Eyebrow on the silicone practice pad",
+      titel: "Eyebrow on the silicone practice pad (recommended)",
       modul: 8,
       clip: "labor-augenbraue",
       clipText: "Eyebrow: two dots one above the other, about 8 mm apart, lift a small fold with the Snaptile, pierce with 18G from the bottom up, needle out and into the sharps container, clamp off, cut off the cannula hub, push the curved barbell through from the top, screw on the lower ball.",
-      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Ruler or caliper (ruler only on the model; on a client, the sterile caliper)", "Scissors", "Curved barbell 1.2 × 12 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Ruler or caliper (ruler only on the model; on a client, the disinfected caliper)", "Scissors", "Curved barbell 1.2 × 12 mm", "Ball grabber"],
       schritte: [
-        "On a client, you only pierce in the outer third of the eyebrow, towards the temple. Do not shave the eyebrow hairs, just smooth them flat. On the practice pad: clean the entry and exit points with an alcohol swab and mark two dots one above the other, about 8 mm apart: entry at the bottom, exit at the top (eyebrow data sheet, module 8). Measure, dab over it again with an alcohol swab without wiping off the markings, and check the marking (steps 8, 9, 9a and 10).",
+        "On a client, you only pierce in the outer third of the eyebrow, towards the temple. Do not shave the eyebrow hairs, just smooth them flat. On the practice pad: clean the entry and exit points with an alcohol swab and mark two dots one above the other, about 8 mm apart: entry at the bottom, exit at the top (eyebrow data sheet, module 8). Measure, do not wipe over it any more, not even with alcohols, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile and use it to lift the pad slightly into a small fold; both markings lie one above the other in the window (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the bottom up through both markings until the tip comes out at the top (step 12).",
         "Pull the steel needle out downwards and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "At the bottom, cut off the green hub with the scissors. Insert the curved barbell (the upper ball is already screwed on) only 2–3 mm into the tube from the top (steps 14 and 15).",
-        "Push the curved barbell through, don’t pull; it pushes the tube out at the bottom. Pull off the tube, screw on the lower ball with the ball grabber while holding the bar with the holding pliers (steps 16 to 19). With a client, you cover the eye with a swab when spraying Kodan.",
+        "Push the curved barbell through, don’t pull; it pushes the tube out at the bottom. Pull off the tube, screw on the lower ball with the ball grabber while holding against it with a finger on the other side (steps 16 to 19). With a client, you cover the eye with a swab when spraying Kodan.",
         "Repeat until you feel confident."
       ],
       kontrolle: [
@@ -696,19 +696,19 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-brustwarze",
-      titel: "Nipple on the silicone practice pad",
+      titel: "Nipple on the silicone practice pad (recommended)",
       modul: 8,
       clip: "labor-brustwarze",
       clipText: "Nipple: mark two dots at the same height, gauze clamp, pierce horizontally with 16G through both dots, needle out and into the sharps container, clamp off, cut off the cannula hub, push the barbell through from the exit side, screw on the second ball, cover with a plaster.",
-      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler (only on the model; on the client the sterile caliper)", "Scissors", "Barbell 1.6 × 16 mm", "Ball grabber", "Holding pliers", "Sterile plaster"],
+      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler (only on the model; on the client the disinfected caliper)", "Scissors", "Barbell 1.6 × 16 mm", "Ball grabber", "Sterile plaster"],
       schritte: [
-        "With a client, they uncover their upper body and you mark at the base of the nipple, where it meets the areola. On the practice pad: clean the entry and exit points with an alcohol swab, mark one dot on the left and one on the right at the same height (nipple data sheet, module 8), dab over it again with an alcohol swab without wiping off the markings, and check the marking (steps 8, 9, 9a and 10).",
+        "With a client, they uncover their upper body and you mark at the base of the nipple, where it meets the areola. There are inverted nipples, which are drawn inwards. You can try to press them out carefully. As a beginner, however, inverted nipples belong to Group B. You pierce normal nipples as described. On the practice pad: clean the entry and exit points with an alcohol swab, mark one dot on the left and one on the right at the same height (nipple data sheet, module 8), do not wipe over it any more, not even with alcohols, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the gauze clamp over both dots; on the pad, use it to lift a fold, just like the nipple later (step 11).",
         "Pierce cleanly and in a controlled way with the 16G cannula horizontally through both dots (step 12). The piercing direction (from the outside or from the inside) does not matter. What matters is that the needle goes horizontally exactly through both points. Pierce from the side you can see better.",
         "Pull the steel needle out towards the entry side and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the entry side, cut off the grey hub with the scissors. Insert the barbell (the ball is already on at this end) only 2–3 mm into the tube from the exit side (steps 14 and 15).",
-        "Push the barbell through after it, don’t pull; it pushes the tube out on the entry side. Pull off the tube, screw on the second ball with the ball grabber while holding the bar with the holding pliers (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
-        "Repeat until you feel confident. If you can, pierce your first nipple on the practice day under supervision. In the Basic package without a practice day: practise especially thoroughly on the pad, and pierce your first nipple only once you pierce the eyebrow confidently on the practice pad. You can add a practice day after the course: on the final page you get it at an exclusive price for graduates."
+        "Push the barbell through after it, don’t pull; it pushes the tube out on the entry side. Pull off the tube, screw on the second ball with the ball grabber while holding against it with a finger on the other side (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
+        "Repeat until you feel confident. If you can, pierce your first nipple on the practice day under supervision. Without a practice day we recommend practising especially thoroughly on the pad. You can add a practice day after the course: on the final page you get it at an exclusive price for graduates."
       ],
       kontrolle: [
         "Both dots are at the same height, the piercing channel runs horizontally.",
@@ -722,10 +722,10 @@ window.KURS.labor.stich = {
       titel: "Securing and changing jewelry",
       modul: 7,
       clip: "labor-schmuck",
-      clipText: "Screw on a ball with the ball grabber and holding pliers, open a ball closure ring and insert the ball with tweezers, change jewelry on the silicone ear.",
-      material: ["Silicone ear with pierced channels", "Ball grabber", "Holding pliers", "Ring opening pliers", "Tweezers", "Practice jewelry"],
+      clipText: "Screw on a ball with the ball grabber while holding against it with a finger, open a ball closure ring and insert the ball with tweezers, change jewelry on the silicone ear.",
+      material: ["Silicone ear with pierced channels", "Ball grabber", "Ring opening pliers", "Tweezers", "Practice jewelry"],
       schritte: [
-        "Pick up a ball with the ball grabber and screw it onto the bar you are holding with the holding pliers.",
+        "Pick up a ball with the ball grabber and screw it onto the bar; hold against it with a finger on the other side so the bar does not turn.",
         "Open a ball closure ring slightly with the ring-opening pliers, take out the ball and put it back with tweezers. The ring holds it with its tension.",
         "In a finished piercing channel, swap the labret for a BCR and back again.",
         "Remember: with a real client, the initial jewelry is only changed after complete healing (module 10)."
@@ -760,14 +760,14 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-nostril",
       clipText: "Nostril on the silicone nose: mark, Snaptile, pierce with 18G from the outside, needle out and into the sharps container, clamp off, cut off the cannula hub, push the labret through from the inside, screw on the ball on the outside.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 7 mm", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 7 mm", "Ball grabber"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab, then mark the spot on the side of the nostril (nostril data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
+        "Clean the entry and exit points with an alcohol swab, then mark the spot on the side of the nostril (nostril data sheet, module 8), do not wipe over it any more, not even with alcohol, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile with the window over the marking; use it to bend the side of the nostril slightly upwards (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window; the tip comes out inside the nostril (step 12).",
         "Pull the steel needle out towards the outside and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the outside, cut off the green hub with the scissors. Insert the labret only 2–3 mm into the tube from the inside, from the nostril; the disc stays inside (steps 14 and 15).",
-        "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
+        "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding against it with a finger on the other side (steps 16 to 19).",
         "Repeat until you feel confident."
       ],
       kontrolle: [
@@ -783,9 +783,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-septum",
       clipText: "Septum on the silicone nose: feel for the sweet spot and mark it, septum forceps, pierce with 18G from right to left, needle out and into the sharps container, forceps off, cut off the cannula hub, push the horseshoe through from the exit side, screw on the second ball.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Septum forceps", "Skin marker", "Scissors", "Horseshoe 1.2 mm, inner diameter 8 mm", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Septum forceps", "Skin marker", "Scissors", "Horseshoe 1.2 mm, inner diameter 8 mm", "Ball grabber"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab. Feel for the sweet spot, the thin area between the cartilage of the nasal septum and the tip of the nose, and mark it (septum data sheet, module 8). Dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
+        "Clean the entry and exit points with an alcohol swab. Feel for the sweet spot, the thin area between the cartilage of the nasal septum and the tip of the nose, and mark it (septum data sheet, module 8). Do not wipe over it any more, not even with alcohol, and check the marking (steps 8, 9, 9a and 10).",
         "Place the septum forceps straight into the sweet spot, with the window exactly over the thin area (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from right to left through the window (step 12).",
         "Pull the steel needle out towards the entry side and, in the same movement, drop it straight into the sharps container; only then remove the septum forceps. The tube stays in the piercing channel (steps 13 and 13a).",
@@ -802,18 +802,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-labret",
-      titel: "Labret on the silicone mouth (required before you pierce this piercing on people)",
+      titel: "Labret on the silicone mouth (recommended)",
       modul: 8,
       clip: "labor-labret",
       clipText: "Labret on the silicone mouth: mark centred below the lower lip, Snaptile, pierce with 18G from the outside into the mouth, needle out and into the sharps container, clamp off, push the labret with about 4 mm of extra length through from the inside, screw on the ball on the outside.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone mouth", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 10 mm (about 4 mm of extra length)", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to practise this piercing. The animation shows you the procedure. Practising on the model is recommended here but not mandatory: if you want more practice for it, get the matching model.", "Silicone mouth", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labret 1.2 × 10 mm (about 4 mm of extra length)", "Ball grabber"],
       schritte: [
-        "With a client, they first rinse with Chlorhexamed for 1 minute and you dab the inside dry with a sterile swab. Clean the skin outside with an alcohol swab, not inside the mouth. Then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
+        "With a client, they first rinse with Chlorhexamed for 1 minute and you dab the inside dry with a sterile swab. Clean the skin outside with an alcohol swab, not inside the mouth. Then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), do not wipe over it any more, not even with alcohol, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile with the window over the marking (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window into the mouth. The gums are behind it (step 12).",
         "Pull the steel needle out towards the outside and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the outside, cut off the green hub with the scissors. Insert the labret with about 4 mm of extra length only 2–3 mm into the tube from inside the mouth; the disc stays inside (steps 14 and 15).",
-        "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
+        "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding against it with a finger on the other side (steps 16 to 19).",
         "Repeat until you feel confident."
       ],
       kontrolle: [
@@ -825,18 +825,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-medusa",
-      titel: "Medusa, Monroe and Madonna on the silicone mouth (required before you pierce these piercings on people)",
+      titel: "Medusa, Monroe and Madonna on the silicone mouth (recommended)",
       modul: 8,
       clip: "labor-medusa",
       clipText: "Medusa on the silicone mouth: mark in the center of the philtrum, Snaptile, pierce with 18G from the outside into the mouth, needle out and into the sharps container, clamp off, cut off the cannula hub, push the labret with about 4 mm extra length through from the inside, screw on the ball on the outside. Monroe and Madonna the same way, just offset to the side.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do these piercings. The animation shows you the procedure. But you only pierce these piercings on people once you have practised them on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone mouth", "Gloves", "Alcohol swabs", "Sterile swab", "18G cannulas (one per piercing)", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labrets 1.2 × 10 mm (one per piercing)", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to practise these piercings. The animation shows you the procedure. Practising on the model is recommended here but not mandatory: if you want more practice for them, get the matching model.", "Silicone mouth", "Gloves", "Alcohol swabs", "Sterile swab", "18G cannulas (one per piercing)", "Sharps container", "Snaptile", "Skin marker", "Scissors", "Labrets 1.2 × 10 mm (one per piercing)", "Ball grabber"],
       schritte: [
-        "With a client, they first rinse with Chlorhexamed for 1 minute and you dab the inside of the lip dry with a sterile swab; no alcohol swab inside. Check the lip frenulum on the inside: if it is in the way, you turn the piercing down. Clean the skin outside with an alcohol swab. Then mark the spot in the center of the philtrum, the groove between nose and upper lip, more than 3 mm from the vermilion border (labret data sheet, module 8). Dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
+        "With a client, they first rinse with Chlorhexamed for 1 minute and you dab the inside of the lip dry with a sterile swab; no alcohol swab inside. Check the lip frenulum on the inside: if it is in the way, you turn the piercing down. Clean the skin outside with an alcohol swab. Then mark the spot in the center of the philtrum, the groove between nose and upper lip, more than 3 mm from the vermilion border (labret data sheet, module 8). Do not wipe over it any more, not even with alcohol, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile with the window over the marking; use it to pull the upper lip slightly forward, away from the teeth (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window into the mouth. Behind it are the teeth and gums (step 12).",
         "Pull the steel needle out towards the outside and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the outside, cut off the green hub with the scissors. Insert the labret with about 4 mm extra length only 2–3 mm into the tube from the inside, from the mouth; the disc stays inside (steps 14 and 15).",
-        "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
+        "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding against it with a finger on the other side (steps 16 to 19).",
         "Then practise the Monroe and the Madonna, each with a new cannula and a new labret: you pierce them the same way, just offset to the side, roughly above the canine tooth, between the philtrum and the corner of the mouth, with the same distance from the vermilion border. The Monroe sits on the left side of the face, the Madonna on the right.",
         "Repeat until you feel confident."
       ],
@@ -849,18 +849,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-zunge",
-      titel: "Tongue on the silicone tongue (required before you pierce this piercing on people)",
+      titel: "Tongue on the silicone tongue (recommended)",
       modul: 8,
       clip: "labor-zunge",
       clipText: "Tongue on the silicone model: mark a dot in the middle, gauze clamp, pierce with 16G from below in front of the frenulum, needle out and into the sharps container, clamp off, push the barbell (at least 19 mm, we use 20 mm) through from below, screw on the ball on top.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone tongue", "Gloves", "Sterile swab", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Scissors", "Titanium barbell 1.6 × 20 mm (at least 19 mm)", "Ball grabber", "Holding pliers"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to practise this piercing. The animation shows you the procedure. Practising on the model is recommended here but not mandatory: if you want more practice for it, get the matching model.", "Silicone tongue", "Gloves", "Sterile swab", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Scissors", "Titanium barbell 1.6 × 20 mm (at least 19 mm)", "Ball grabber"],
       schritte: [
         "With a client, they first rinse with Chlorhexamed for 1 minute, then you dab the tongue dry with a sterile swab; no alcohol swab and no Kodan on the tongue. On the model you just dab it dry. Then draw a dot in the middle of the tongue, about 1.5–2 cm behind the tip (tongue data sheet, module 8). Only this dot on top is marked; you do not mark the entry underneath. Check the marking (steps 9 and 10).",
         "Apply the gauze clamp over the dot, centred on top and underneath (step 11).",
         "Pierce with the 16G cannula from below, cleanly and in a controlled way, angled slightly upwards: the entry point is underneath in the center, in front of the frenulum, between the two veins, the tip comes out exactly on the dot on top (step 12).",
         "Pull the steel needle out downwards and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "Underneath, cut off the grey hub with the scissors. Insert the barbell (at least 19 mm, we use 20 mm; the lower ball is already on) only 2–3 mm into the tube from below (steps 14 and 15).",
-        "Push the barbell through from below, don’t pull; it pushes the tube out at the top. Remove the tube, hold the barbell with the holding pliers and screw on the ball at the top (steps 16 to 19).",
+        "Push the barbell through from below, don’t pull; it pushes the tube out at the top. Remove the tube, screw on the ball at the top while holding against it with a finger at the bottom (steps 16 to 19).",
         "Repeat until you feel confident."
       ],
       kontrolle: [
@@ -872,18 +872,18 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-bauchnabel",
-      titel: "Navel on the silicone navel (required before you pierce this piercing on people)",
+      titel: "Navel on the silicone navel (recommended)",
       modul: 8,
       clip: "labor-bauchnabel",
       clipText: "Navel on the silicone model: mark two dots, gauze clamp, pierce with 16G from the top down, needle out and into the sharps container, clamp off, push the curved barbell through from below, screw on the upper ball, cover with a plaster.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model (exception: on the practice day under the supervision of the instructor).", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler (only on the model; on the client the sterile caliper)", "Scissors", "Curved barbell 1.6 × 14 mm", "Ball grabber", "Holding pliers", "Sterile plaster"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to practise this piercing. The animation shows you the procedure. Practising on the model is recommended here but not mandatory: if you want more practice for it, get the matching model.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler (only on the model; on the client the disinfected caliper)", "Scissors", "Curved barbell 1.6 × 14 mm", "Ball grabber", "Sterile plaster"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10). With a client, you mark while they are standing and pierce while they are lying down.",
+        "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), do not wipe over it any more, not even with alcohol, and check the marking (steps 8, 9, 9a and 10). With a client, you mark while they are standing and pierce while they are lying down.",
         "Apply the gauze clamp over both dots (step 11).",
         "Pierce cleanly and in a controlled way with the 16G cannula from the top down through both dots until the tip comes out inside the navel (step 12).",
         "Pull the steel needle out at the top and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "At the top, cut off the grey hub with the scissors. Insert the curved barbell only 2–3 mm into the tube from below, from the navel; the lower ball is already on (steps 14 and 15).",
-        "Push the curved barbell through, don’t pull. Pull off the tube, screw on the upper ball with the ball grabber while holding the bar with the holding pliers (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
+        "Push the curved barbell through, don’t pull. Pull off the tube, screw on the upper ball with the ball grabber while holding against it with a finger on the other side (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
         "Repeat until you feel confident."
       ],
       kontrolle: [
@@ -899,13 +899,13 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial on the silicone ear: mark both points so that a 38 mm barbell fits straight through, then pierce with 16G.",
-      material: ["Silicone ear", "Alcohol swabs", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 1.6 × 38 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone ear", "Alcohol swabs", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 1.6 × 38 mm", "Ball grabber"],
       schritte: [
-        "Clean both spots with the alcohol swab (step 8). Then mark both points on the upper rim of the ear (industrial data sheet): close to the head and opposite on the outer rim. Dab over them again with an alcohol swab without wiping off the marks (step 9a).",
+        "Clean both spots with the alcohol swab (step 8). Then mark both points on the upper rim of the ear (industrial data sheet): close to the head and opposite on the outer rim. Do not wipe over it any more, not even with alcohol (step 9a).",
         "Hold the barbell over the markings as a test: it must connect both points in a straight line without bending the ear.",
         "Pierce both spots with the 16G cannula (freehand, as in the data sheet). Dispose of each needle immediately.",
         "After each piercing, cut off the gray hub of the cannula with the scissors so that only the transparent tube stays in the channel.",
-        "Push the barbell through both tubes; it pushes them ahead of it. Pull off each tube as soon as it is out. Then pick up the balls with the ball grabber and screw them on, holding the bar with the holding pliers."
+        "Push the barbell through both tubes; it pushes them ahead of it. Pull off each tube as soon as it is out. Then pick up the balls with the ball grabber and screw them on, holding against them with a finger on the other side."
       ],
       kontrolle: [
         "The barbell sits straight and does not squeeze the auricle together.",

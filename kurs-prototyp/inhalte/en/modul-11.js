@@ -96,14 +96,14 @@ KURS.module.push({
         { typ: "merke", text: "Only buy from suppliers who provide the proof listed above: material certificates for initial jewelry, VAH listing for disinfectants, sterile individual packaging for cannulas." },
         { typ: "liste", titel: "Preview: the Academy starter kit", punkte: [
           "Cannulas: 50 × 18G and 50 × 16G, plus 50 Snaptiles and 1 receiving tube. You do not need 14G at the start.",
-          "Tools: 5 sterile single-use gauze clamps (tongue, navel, nipple, Christina), 2 septum forceps, 2 holding pliers, scissors, ball grabbers (2, 3, 4 and 5 mm), stainless steel caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm. Septum forceps, holding pliers, scissors, ball grabbers, receiving tube, ring pliers, caliper and insertion tapers are reusable: only with an autoclave or a sterilisation service provider from the first client on; otherwise use sterile single-use items. The same applies to the tweezers for ball closure rings, which you buy separately. Buy more gauze clamps as needed.",
+          "Tools: 5 sterile single-use gauze clamps (tongue, navel, nipple, Christina), 2 sterile single-use septum clamps, 2 holding pliers (optional), scissors, ball grabbers (2, 3, 4 and 5 mm), stainless steel caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm. Ball grabbers, caliper, holding pliers and ring pliers have no blood contact: reusable, clean and disinfect after every client. The same applies to the tweezers for ball closure rings, which you buy separately. Scissors, receiving tube and insertion tapers have blood contact: on the client you use them sterile (single-use). Buy more gauze clamps and septum clamps as needed.",
           "Disposables: 100 pairs of sterile disposable gloves, 50 sterile single-use skin markers (one per client), 50 disposable instrument trays, alcohol swabs, disposable pads, couch covers, sterile plasters.",
           "Disinfection and care: Kodan, surface and instrument disinfectant, 20 × sterile saline solution, sharps container.",
           "Initial jewelry, sterile, titanium or PTFE: labrets 1.2 mm (7 to 12 mm), barbells 1.2 and 1.6 mm (tongue: titanium 1.6 × 20 mm), curved barbells 1.2 and 1.6 mm (1.6 mm in 14 and 18 mm), horseshoes 1.2 mm (6, 8 and 9 mm), 4 ball closure rings 1.2 mm with 10 mm inner diameter (helix), plus titanium balls.",
-          "Silicone practice models: ear, nose, mouth, tongue, navel, plus a silicone practice pad (practice skin) for eyebrow and nipple.",
+          "Silicone practice models: ear and nose (mandatory for practice); mouth, tongue, navel and a silicone practice pad (practice skin) for eyebrow and nipple are optional.",
           "Also: hand mirror, hair ties and hair clips, flashlight (ideally with green light)."
         ] },
-        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. With the silicone practice models and the practice pad, you practice until you feel confident. The silicone models are included in the starter kit and in the practice set (Complete package). Without either, you get them yourself." }
+        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. You practise on the silicone ear and the silicone nose until you feel confident; the other models and the practice pad are optional. The silicone models are included in the starter kit and in the practice set (Complete package). Without either, you get them yourself." }
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],
@@ -139,9 +139,9 @@ KURS.module.push({
         { typ: "text", text: "Here you see the next steps after the course. The costs are rough guide values; what applies in your federal state you clarify with the local authorities." },
         { typ: "liste", titel: "Where to start", punkte: [
           "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril (nostril once you have practised it on the silicone nose). After that we recommend this order: conch, labret, Medusa/Monroe/Madonna, septum, eyebrow, navel, tongue and finally nipple.",
-          "In the Basic package, you only pierce people once you have completed the course and practised on the silicone models until you feel confident. You only pierce your first nipple once you pierce the eyebrow confidently on the practice pad. You can add a practice day after the course: on the final page you get it at an exclusive price for graduates.",
-          "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand: ear piercings on the silicone ear, nose, mouth, tongue and navel on the matching model, eyebrow and nipple on the practice pad (exception: on the practice day under the supervision of the instructor). Without the matching model, these piercings are off-limits for you until you have practised them.",
-          "With the Practice or Complete package, you first pierce under supervision on the practice day; the practice rule does not apply there, because the instructor is standing next to you. After the practice day, only the practice rule applies again: anything you pierce on your own, you must first have practised on the matching model, even if you already pierced it on the practice day.",
+          "In the Basic package, you only pierce people once you have completed the course and practised on the silicone models until you feel confident. For your first nipple we recommend practising on the practice pad first. You can add a practice day after the course: on the final page you get it at an exclusive price for graduates.",
+          "You only pierce ear and nose piercings (lobe, upper lobe, helix, tragus, conch, nostril, septum) on people once you have practised them on the matching model: on the silicone ear or the silicone nose (exception: on the practice day under the supervision of the instructor). For mouth (labret, Medusa, Monroe, Madonna), tongue, navel, eyebrow and nipple we recommend practising on the model or the practice pad; it is not mandatory. If you want more practice for these, get the matching model.",
+          "With the Practice or Complete package, you first pierce under supervision on the practice day; the practice rule does not apply there, because the instructor is standing next to you. After the practice day, only the practice rule applies again: ear and nose piercings you pierce on your own, you must first have practised on the matching model, even if you already pierced them on the practice day.",
           "Document every piercing: photo, date, healing."
         ] },
         { typ: "liste", titel: "Registering your business", punkte: [
@@ -151,12 +151,12 @@ KURS.module.push({
           "Contact them before opening: hygiene plan, hygiene training, inspection of the premises.",
           "The studio is monitored under § 36 of the German Infection Protection Act, including unannounced visits.",
           "The rules are state law: read the hygiene regulation of your federal state.",
-          "Ask the public health office: Which hygiene training or certificate of competence is recognized? Are purely single-use instruments without an autoclave enough? What requirements apply to the room and the washbasin? What should the hygiene plan look like?"
+          "Ask the public health office: Which hygiene training or certificate of competence is recognized? Are sterile single-use items plus disinfected reusable instruments without blood contact enough, or do stricter requirements apply (for example an autoclave)? What requirements apply to the room and the washbasin? What should the hygiene plan look like?"
         ] },
         { typ: "liste", titel: "Certificate of competence and hygiene training", punkte: [
           "Depending on the state or public health office, hygiene training is required or strongly recommended.",
-          "Anyone who reprocesses reusable instruments themselves (autoclave) usually needs a certificate of competence for reprocessing; the courses take about 30–40 hours.",
-          "With purely single-use instruments, reprocessing is largely unnecessary.",
+          "Only if you reprocess reusable instruments with blood contact yourself (autoclave) do you usually need a certificate of competence for reprocessing; the courses take about 30–40 hours.",
+          "If you use sterile single-use items for everything with blood contact, there is no sterilisation; you only clean and disinfect instruments without blood contact.",
           "Ask the provider about the costs."
         ] },
         { typ: "liste", titel: "First aid", punkte: [
@@ -169,16 +169,16 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Rough costs", punkte: [
           "The starter kit (preview in the lesson “Purchasing”).",
-          "Material per piercing: cannula, clamp as per the data sheet (Snaptile, gauze clamp or septum forceps), tray, gloves, sterile single-use skin marker, swabs, sterile initial jewelry, aftercare product and, as long as you work without an autoclave or service provider, the other sterile single-use instruments (list below). Use your own purchase prices for this.",
-          "From the first client on, every instrument that touches the skin, the piercing channel or the jewelry must be sterile. You have two ways to do this: either you use sterile single-use instruments (for example single-use scissors and single-use clamps), or you use reusable instruments. In that case you need a class B autoclave (steam steriliser) with an ultrasonic bath from the first client on, or you have the instruments sterilised by a service provider. Plan as many instrument sets as you have clients between two autoclave cycles. For the start we recommend sterile single-use instruments. You use the reusable instruments from the starter kit once you have an autoclave (with a certificate of competence) or a service provider."
+          "Material per piercing: cannula, clamp as per the data sheet (Snaptile, gauze clamp or septum clamp), tray, gloves, sterile single-use skin marker, swabs, sterile initial jewelry, aftercare product and the other sterile single-use instruments (list below). Use your own purchase prices for this.",
+          "This is based on the piercing checklist of the Munich health department: instruments with blood contact must be sterile; instruments without blood contact, which only touch intact skin, are cleaned and disinfected. As sterile single-use items (available from Youlindo, for example) you use cannulas, initial jewelry, clamps (Snaptile, gauze clamp, septum clamp) and everything that touches blood or goes into the piercing channel (receiving tube, insertion taper, single-use scissors). Reusable instruments without blood contact (ball grabber, caliper, holding pliers (optional), ring-opening and ring-closing pliers, tweezers) are cleaned and disinfected after every client. This means you do not need an autoclave to start with. Your public health office may set stricter requirements; ask there before you open."
         ] },
-        { typ: "liste", titel: "Single-use equipment per client (without an autoclave or service provider)", punkte: [
+        { typ: "liste", titel: "Sterile single-use equipment per client", punkte: [
           "Sterile single-use clamp: Snaptile or gauze clamp",
           "Single-use scissors",
-          "For bars: single-use ball grabber and single-use holding pliers",
-          "For rings (ball closure ring, helix): single-use tweezers and single-use ring-opening pliers (in addition to the ball grabber and holding pliers)",
-          "Single-use plastic caliper, sterile-packed",
-          "For septum: single-use septum forceps; for the horseshoe, the single-use ball grabber",
+          "Receiving tube, sterile (single-use), if the data sheet names it (for example rook and daith)",
+          "You do not need the ball grabber, holding pliers (optional), tweezers or ring-opening pliers as single-use items: they have no blood contact (reusable, clean and disinfect after every client)",
+          "Caliper likewise: reusable stainless steel, clean and disinfect after every client",
+          "For septum: sterile single-use septum clamp (a plastic clamp like the Snaptile, only triangular)",
           "Insertion taper, sterile and individually packed (only if you need it, for example when changing jewelry)"
         ] },
         { typ: "liste", titel: "Legal matters", punkte: [
@@ -192,7 +192,7 @@ KURS.module.push({
         ["Which piercings do you start with after the course?", ["Only Group A, starting with lobe and upper lobe", "All piercings from module 8", "Group B first, because you learn most from it", "Surface and dermal anchor"], "Then helix, tragus and nostril. Group B only once you pierce the Group A piercings confidently and without complications.", "Akademie"],
         ["What do you clarify with the public health office before opening?", ["Hygiene plan, hygiene training and the inspection of the premises", "Only the prices of your piercings", "Your business registration", "Nothing, the office will get in touch by itself"], "The rules are state law. The studio is monitored under the Infection Protection Act, including unannounced visits.", "Ergänzung"],
         ["Is business liability insurance for piercing required by law?", ["No, but it is urgently needed; not every insurer covers piercing", "Yes, without it you cannot register your business", "No, and it is not needed either", "Only in Niedersachsen"], "Get advice before your first client (lesson “Insurance and prices”).", "Ergänzung"],
-        ["With the Basic package you did not buy a silicone tongue. May you pierce a tongue after the course?", ["No, only once you have practised it on a silicone tongue", "Yes, the animation shows you the procedure", "Yes, if you already pierce lobe and helix confidently", "Yes, if the client consents in writing"], "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand.", "Akademie"]
+        ["You do not have a silicone nose. May you pierce a nostril after the course?", ["No, only once you have practised it on a silicone nose", "Yes, the animation shows you the procedure", "Yes, if you already pierce lobe and helix confidently", "Yes, if the client consents in writing"], "You only pierce ear and nose piercings on people once you have practised them on the matching model (exception: practice day under supervision). For mouth, tongue, navel, eyebrow and nipple, practising on a model is recommended but not mandatory.", "Akademie"]
       ]
     }
   ],

@@ -96,14 +96,14 @@ KURS.module.push({
         { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." },
         { typ: "liste", titel: "Vorschau: Starterpaket der Akademie", punkte: [
           "Kanülen: 50 × 18G und 50 × 16G, dazu 50 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
-          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber aus Edelstahl, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm. Septumzangen, Klemmzangen, Schere, Kugelgreifer, Nadelauffangrohr, Ringzangen, Messschieber und Einführhilfen sind wiederverwendbar: nur mit Autoklav oder Sterilisations-Dienstleister ab dem ersten Kunden; sonst sterile Einwegware nutzen. Das gilt auch für die Pinzette für Klemmkugelringe, die du dazukaufst. Gazeklemmen bei Bedarf nachkaufen.",
+          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 sterile Einweg-Septumzangen, 2 Klemmzangen (optional), Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber aus Edelstahl, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm. Kugelgreifer, Messschieber, Klemmzangen und Ringzangen haben keinen Blutkontakt: wiederverwendbar, nach jedem Kunden reinigen und desinfizieren. Das gilt auch für die Pinzette für Klemmkugelringe, die du dazukaufst. Schere, Nadelauffangrohr und Einführhilfen haben Blutkontakt: Am Kunden nimmst du sie steril (Einweg). Gazeklemmen und Septumzangen bei Bedarf nachkaufen.",
           "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 sterile Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
           "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × sterile Kochsalzlösung, Nadelabwurfbehälter.",
           "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm (1,6 mm in 14 und 18 mm), Hufeisen 1,2 mm (6, 8 und 9 mm), 4 Klemmkugelringe 1,2 mm mit 10 mm Innendurchmesser (Helix), dazu Kugeln aus Titan.",
-          "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel, dazu ein Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze.",
+          "Silikon-Übungsmodelle: Ohr und Nase (Pflicht zum Üben); Mund, Zunge, Bauchnabel und ein Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze sind optional.",
           "Außerdem: Handspiegel, Haargummis und Haarklammern, Taschenlampe (idealerweise mit Grünlicht)."
         ] },
-        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Mit den Silikon-Übungsmodellen und dem Übungspad übst du so lange, bis du dich sicher fühlst. Die Silikonmodelle sind im Starterpaket und im Übungsset (Paket Komplett) enthalten. Ohne beides besorgst du sie selbst." }
+        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Am Silikonohr und an der Silikonnase übst du so lange, bis du dich sicher fühlst; die anderen Modelle und das Übungspad sind optional. Die Silikonmodelle sind im Starterpaket und im Übungsset (Paket Komplett) enthalten. Ohne beides besorgst du sie selbst." }
       ],
       fragen: [
         ["Welche Ersteinsätze kaufst du ein?", ["G23-Titan oder PTFE mit Materialnachweis", "316L, weil er günstiger ist", "Zirkon-Gold-Titan", "303er Stahl"], "Siehe Modul 6.", "S. 56"],
@@ -139,9 +139,9 @@ KURS.module.push({
         { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
         { typ: "liste", titel: "Womit du anfängst", punkte: [
           "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast). Danach empfehlen wir diese Reihenfolge: Conch, Labret, Medusa/Monroe/Madonna, Septum, Augenbraue, Bauchnabel, Zunge und zuletzt Brustwarze.",
-          "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst. Die erste Brustwarze stichst du erst, wenn du die Augenbraue am Übungspad sicher stichst. Einen Praxistag kannst du nach dem Kurs dazubuchen: Auf der Abschluss-Seite bekommst du ihn als Absolvent zum Exklusivpreis.",
-          "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast: Ohr-Piercings am Silikonohr, Nase, Mund, Zunge und Bauchnabel am jeweiligen Modell, Augenbraue und Brustwarze am Übungspad (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Ohne das passende Modell bleiben diese Piercings für dich tabu, bis du sie geübt hast.",
-          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht; dort gilt die Übungsregel nicht, weil der Ausbilder neben dir steht. Nach dem Praxistag gilt allein wieder die Übungsregel: Was du allein stichst, musst du vorher am passenden Modell geübt haben, auch wenn du es am Praxistag schon gestochen hast.",
+          "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst. Für die erste Brustwarze empfehlen wir, vorher am Übungspad zu üben. Einen Praxistag kannst du nach dem Kurs dazubuchen: Auf der Abschluss-Seite bekommst du ihn als Absolvent zum Exklusivpreis.",
+          "Ohr- und Nasen-Piercings (Lobe, Upper Lobe, Helix, Tragus, Conch, Nostril, Septum) stichst du am Menschen erst, wenn du sie am passenden Modell geübt hast: am Silikonohr bzw. an der Silikonnase (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Für Mund (Labret, Medusa, Monroe, Madonna), Zunge, Bauchnabel, Augenbraue und Brustwarze empfehlen wir Übung am Modell bzw. am Übungspad; Pflicht ist sie nicht. Wenn du dafür noch Übung willst, hol dir das passende Modell dazu.",
+          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht; dort gilt die Übungsregel nicht, weil der Ausbilder neben dir steht. Nach dem Praxistag gilt allein wieder die Übungsregel: Ohr- und Nasen-Piercings, die du allein stichst, musst du vorher am passenden Modell geübt haben, auch wenn du sie am Praxistag schon gestochen hast.",
           "Jedes Piercing dokumentieren: Foto, Datum, Abheilung."
         ] },
         { typ: "liste", titel: "Gewerbe anmelden", punkte: [
@@ -151,12 +151,12 @@ KURS.module.push({
           "Vor der Eröffnung Kontakt aufnehmen: Hygieneplan, Hygieneschulung, Abnahme der Räume.",
           "Das Studio wird nach § 36 Infektionsschutzgesetz überwacht, auch unangemeldet.",
           "Die Regeln sind Landesrecht: Lies die Hygieneverordnung deines Bundeslandes.",
-          "Frag das Gesundheitsamt: Welche Hygieneschulung oder Sachkunde wird anerkannt? Reicht reines Einweg-Instrumentarium ohne Autoklav? Welche Anforderungen gelten für Raum und Waschplatz? Wie soll der Hygieneplan aussehen?"
+          "Frag das Gesundheitsamt: Welche Hygieneschulung oder Sachkunde wird anerkannt? Reichen sterile Einwegware und desinfizierte Mehrweg-Instrumente ohne Blutkontakt, oder gelten strengere Vorgaben (zum Beispiel ein Autoklav)? Welche Anforderungen gelten für Raum und Waschplatz? Wie soll der Hygieneplan aussehen?"
         ] },
         { typ: "liste", titel: "Sachkunde und Hygieneschulung", punkte: [
           "Eine Hygieneschulung ist je nach Land bzw. Gesundheitsamt verlangt oder dringend empfohlen.",
-          "Wer wiederverwendbare Instrumente selbst aufbereitet (Autoklav), braucht in der Regel eine Sachkunde zur Aufbereitung; die Kurse dauern etwa 30–40 Stunden.",
-          "Mit reinem Einweg-Instrumentarium entfällt die Aufbereitung weitgehend.",
+          "Nur falls du Mehrweg-Instrumente mit Blutkontakt selbst aufbereitest (Autoklav), brauchst du in der Regel eine Sachkunde zur Aufbereitung; die Kurse dauern etwa 30–40 Stunden.",
+          "Nimmst du für alles mit Blutkontakt sterile Einwegware, entfällt die Sterilisation; Instrumente ohne Blutkontakt reinigst und desinfizierst du nur.",
           "Die Kosten erfragst du beim Anbieter."
         ] },
         { typ: "liste", titel: "Erste Hilfe", punkte: [
@@ -169,16 +169,16 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Grobe Kosten", punkte: [
           "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
-          "Material pro Piercing: Kanüle, Klemme laut Datenblatt (Snaptile, Gazeklemme oder Septumzange), Tray, Handschuhe, steriler Einmal-Hautmarker, Tupfer, steriler Ersteinsatz, Pflegemittel und, solange du ohne Autoklav oder Dienstleister arbeitest, die übrigen sterilen Einweg-Instrumente (Liste unten). Setz dafür deine eigenen Einkaufspreise ein.",
-          "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren. Plane so viele Instrumenten-Sets, wie du Kunden zwischen zwei Autoklav-Durchläufen hast. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast."
+          "Material pro Piercing: Kanüle, Klemme laut Datenblatt (Snaptile, Gazeklemme oder Septumzange), Tray, Handschuhe, steriler Einmal-Hautmarker, Tupfer, steriler Ersteinsatz, Pflegemittel und die übrigen sterilen Einweg-Instrumente (Liste unten). Setz dafür deine eigenen Einkaufspreise ein.",
+          "Grundlage ist die Checkliste Piercen des Gesundheitsreferats München: Instrumente mit Blutkontakt müssen steril sein; Instrumente ohne Blutkontakt, die nur intakte Haut berühren, werden gereinigt und desinfiziert. Steril als Einwegware (zum Beispiel bei Youlindo erhältlich) nimmst du Kanülen, Ersteinsätze, Klemmen (Snaptile, Gazeklemme, Septumzange) und alles, was Blut berührt oder in den Stichkanal geht (Nadelauffangrohr, Einführhilfe, Einwegschere). Mehrweg-Instrumente ohne Blutkontakt (Kugelgreifer, Messschieber, Klemmzange (optional), Ringöffnungs- und Ringschließzange, Pinzette) reinigst und desinfizierst du nach jedem Kunden. Damit brauchst du für den Anfang keinen Autoklav. Dein Gesundheitsamt kann strengere Vorgaben machen; frag dort vor der Eröffnung nach."
         ] },
-        { typ: "liste", titel: "Einweg-Ausstattung pro Kunde (ohne Autoklav oder Dienstleister)", punkte: [
+        { typ: "liste", titel: "Sterile Einweg-Ausstattung pro Kunde", punkte: [
           "Sterile Einweg-Klemme: Snaptile oder Gazeklemme",
           "Einwegschere",
-          "Für Stäbe: Einweg-Kugelgreifer und Einweg-Klemmzange",
-          "Für Ringe (Klemmkugelring, Helix): Einweg-Pinzette und Einweg-Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange)",
-          "Einweg-Messschieber aus Kunststoff, steril verpackt",
-          "Bei Septum: Einweg-Septumzange; für das Hufeisen den Einweg-Kugelgreifer",
+          "Nadelauffangrohr, steril (Einweg), wenn das Datenblatt es nennt (zum Beispiel Rook und Daith)",
+          "Kugelgreifer, Klemmzange (optional), Pinzette und Ringöffnungszange brauchst du nicht als Einweg: Sie haben keinen Blutkontakt (Mehrweg, nach jedem Kunden reinigen und desinfizieren)",
+          "Messschieber ebenso: Mehrweg aus Edelstahl, nach jedem Kunden reinigen und desinfizieren",
+          "Bei Septum: sterile Einweg-Septumzange (eine Kunststoff-Klemme wie das Snaptile, nur dreieckig)",
           "Einführhilfe, steril und einzeln verpackt (nur wenn du sie brauchst, zum Beispiel beim Schmuckwechsel)"
         ] },
         { typ: "liste", titel: "Rechtliches", punkte: [
@@ -192,7 +192,7 @@ KURS.module.push({
         ["Mit welchen Piercings fängst du nach dem Kurs an?", ["Nur mit Gruppe A, zuerst Lobe und Upper Lobe", "Mit allen Piercings aus Modul 8", "Zuerst mit Gruppe B, weil man daran am meisten lernt", "Mit Surface und Dermal Anchor"], "Danach Helix, Tragus und Nostril. Gruppe B erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst.", "Akademie"],
         ["Was klärst du vor der Eröffnung mit dem Gesundheitsamt?", ["Hygieneplan, Hygieneschulung und die Abnahme der Räume", "Nur die Preise für deine Piercings", "Die Gewerbeanmeldung", "Nichts, das Amt meldet sich von selbst"], "Die Regeln sind Landesrecht. Das Studio wird nach dem Infektionsschutzgesetz überwacht, auch unangemeldet.", "Ergänzung"],
         ["Ist eine Betriebshaftpflicht für Piercing gesetzlich vorgeschrieben?", ["Nein, aber sie ist dringend nötig; nicht jeder Versicherer deckt Piercing ab", "Ja, ohne sie gibt es keine Gewerbeanmeldung", "Nein, und sie ist auch nicht nötig", "Nur in Niedersachsen"], "Lass dich vor dem ersten Kunden beraten (Lektion „Versicherung und Preise“).", "Ergänzung"],
-        ["Du hast im Paket Basis keine Silikonzunge gekauft. Darfst du nach dem Kurs ein Zungenpiercing stechen?", ["Nein, erst wenn du es an einer Silikonzunge geübt hast", "Ja, die Animation zeigt dir den Ablauf", "Ja, wenn du Lobe und Helix schon sicher stichst", "Ja, wenn der Kunde schriftlich einwilligt"], "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast.", "Akademie"]
+        ["Du hast keine Silikonnase. Darfst du nach dem Kurs ein Nostril stechen?", ["Nein, erst wenn du es an einer Silikonnase geübt hast", "Ja, die Animation zeigt dir den Ablauf", "Ja, wenn du Lobe und Helix schon sicher stichst", "Ja, wenn der Kunde schriftlich einwilligt"], "Ohr- und Nasen-Piercings stichst du am Menschen erst, wenn du sie am passenden Modell geübt hast (Ausnahme: Praxistag unter Aufsicht). Für Mund, Zunge, Bauchnabel, Augenbraue und Brustwarze ist Übung am Modell empfohlen, aber keine Pflicht.", "Akademie"]
       ]
     }
   ],

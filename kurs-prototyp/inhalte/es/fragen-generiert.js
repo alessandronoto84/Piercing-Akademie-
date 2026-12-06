@@ -1021,12 +1021,12 @@ KURS.lektionsfragen = {
   [
    "Procedimiento, paso 9: «Marcar los puntos de entrada y de salida de la cánula con el marcador desechable». ¿Qué viene después?",
    [
-    "Desinfectar de nuevo la zona marcada con una toallita con alcohol sin borrar la marca",
+    "Después de marcar, no volver a pasar nada por la zona, tampoco alcohol",
     "Rociar la zona con Kodan",
     "Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación",
     "El cliente entra a la sala de piercing"
    ],
-   "Paso 9a: Desinfectar de nuevo la zona marcada con una toallita con alcohol sin borrar la marca y esperar el tiempo de actuación. Kodan solo se usa después de colocar la joya.",
+   "Paso 9a: Después de marcar, no volver a pasar nada por la zona, tampoco alcohol; si no, la marca desaparece. Se desinfecta antes (paso 8). Kodan solo se usa después de colocar la joya.",
    "Ergänzung"
   ]
  ],

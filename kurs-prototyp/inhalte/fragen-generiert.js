@@ -1021,12 +1021,12 @@ KURS.lektionsfragen = {
   [
    "Ablauf, Schritt 9: „Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren“. Was kommt als Nächstes?",
    [
-    "Die markierte Stelle nochmals mit einem Alkoholtupfer desinfizieren, ohne die Markierung abzuwischen",
+    "Nach dem Anzeichnen nicht mehr über die Stelle wischen, auch nicht mit Alkohol",
     "Die Stelle mit Kodan einsprühen",
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Der Kunde betritt den Piercingraum"
    ],
-   "Schritt 9a: Die markierte Stelle nochmals mit einem Alkoholtupfer desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten. Kodan kommt erst nach dem Einsetzen.",
+   "Schritt 9a: Nach dem Anzeichnen nicht mehr über die Stelle wischen, auch nicht mit Alkohol, sonst ist die Markierung weg. Desinfiziert wird vorher (Schritt 8). Kodan kommt erst nach dem Einsetzen.",
    "Ergänzung"
   ]
  ],

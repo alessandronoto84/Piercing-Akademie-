@@ -154,15 +154,16 @@ function hygieneplan() {
   const zeilen = [
     ["Hände", "vor Dienstbeginn, nach Toilette, bei Verschmutzung", "Händewaschen mit Waschlotion, Einmalhandtuch", "", ""],
     ["Hände", "vor und nach jedem Kunden, vor dem Anziehen der Handschuhe, nach dem Ausziehen", "Hygienische Händedesinfektion (VAH-gelistet), Einwirkzeit nach Hersteller", "", ""],
-    ["Haut des Kunden", "vor dem Anzeichnen und nach dem Anzeichnen (9a)", "Alkoholtupfer, Einwirkzeit beachten; Kodan erst nach dem Einsetzen. Mund: vorher 1 Minute mit Chlorhexamed spülen lassen, kein Alkoholtupfer und kein Kodan im Mund", "", ""],
+    ["Haut des Kunden", "vor dem Anzeichnen; nach dem Anzeichnen nicht mehr drüberwischen (9a)", "Alkoholtupfer, kurz trocknen lassen, dann mit dem sterilen Hautmarker anzeichnen; Kodan erst nach dem Einsetzen. Mund: vorher 1 Minute mit Chlorhexamed spülen lassen, kein Alkoholtupfer und kein Kodan im Mund", "", ""],
     ["Arbeitsflächen, Liege", "nach jedem Kunden; bei Blut sofort", "Flächendesinfektion (VAH-gelistet); Folie bzw. Einmalunterlage wechseln", "", ""],
     ["Arbeitsbereich, Boden", "arbeitstäglich", "Feucht reinigen; bei Blut sofort desinfizieren", "", ""],
     ["Handwaschplatz, Spender", "arbeitstäglich", "Reinigen, Spender auffüllen", "", ""],
     ["Toilette", "arbeitstäglich", "Reinigen und desinfizieren", "", ""],
-    ["Instrumente, Einweg", "nach jedem Gebrauch", "Nach Gebrauch entsorgen (nicht wiederverwenden)", "", ""],
-    ["Instrumente, Mehrweg", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren (selbst oder über einen Sterilisations-Dienstleister mit Nachweis)", "", ""],
+    ["Instrumente mit Blutkontakt, steril als Einwegware (Kanüle, Klemme, Schere, Nadelauffangrohr, Einführhilfe)", "nach jedem Gebrauch", "Nach Gebrauch entsorgen (nicht wiederverwenden)", "", ""],
+    ["Instrumente ohne Blutkontakt, Mehrweg (Kugelgreifer, Messschieber, Klemmzange, Ringzangen, Pinzette)", "nach jedem Kunden", "Reinigen und desinfizieren (VAH-gelistet, Herstellerangabe)", "", ""],
+    ["Mehrweg-Instrumente mit Blutkontakt (nur falls du solche nutzt)", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren (selbst oder über einen Sterilisations-Dienstleister mit Nachweis)", "", ""],
     ["Werkzeuge ohne Hautkontakt außerhalb des Sterilfelds (z. B. Taschenlampe)", "nach Gebrauch", "Reinigen und wischdesinfizieren (VAH-gelistet)", "", ""],
-    ["Autoklav (nur wenn du selbst autoklavierst)", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
+    ["Autoklav (nur falls du Mehrweg-Instrumente mit Blutkontakt selbst autoklavierst)", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
     ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
     ["Kanülen", "sofort nach Gebrauch", "Ohne Zurückstecken in den verschließbaren Abwurfbehälter", "", ""],
     ["Abfall", "arbeitstäglich", "Flüssigkeitsdichte, widerstandsfähige Kunststoffsäcke", "", ""]
@@ -178,7 +179,7 @@ ${zeilen.map((z) => `<tr>${z.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).j
 <h2>Weitere Regeln</h2>
 <ul class="punkte">
 <li>Schutzhandschuhe nach jedem Kunden entsorgen; kein Schmuck an Händen und Unterarmen, Nägel kurz.</li>
-<li>Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert.</li>
+<li>Was Blut berührt oder in den Stichkanal geht, ist steril (Einwegware). Instrumente ohne Blutkontakt, die nur intakte Haut berühren (z. B. Kugelgreifer, Messschieber), nach jedem Kunden reinigen und desinfizieren (Grundlage: Checkliste Piercen des Gesundheitsreferats München). Das Gesundheitsamt kann strengere Vorgaben machen.</li>
 <li>Sterilgut mit Sterilisierdatum und Chargennummer beschriften, geschützt lagern, Lagerfrist einhalten.</li>
 <li>Wer an einer ansteckenden Krankheit leidet, arbeitet nicht und meldet sich krank.</li>
 <li>Nach einer Nadelstichverletzung: Ablauf nach Checkliste, sofort zum Arzt bzw. Durchgangsarzt.</li>
@@ -226,7 +227,7 @@ function uebungsvorlage() {
 <h1>Übungsvorlage Praxislabor</h1>
 <p class="lead">In Originalgröße drucken (100 %, nicht „an Seite anpassen“). Prüfe zuerst die Kontrollstrecke mit dem Lineal.</p>
 ${svg(178, 10, mass)}
-<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikonmodell (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht. Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast: Ohr-Piercings am Silikonohr, Nase, Mund, Zunge und Bauchnabel am jeweiligen Modell, Augenbraue und Brustwarze am Übungspad (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Ohne das passende Modell bleiben diese Piercings für dich tabu, bis du sie geübt hast.</div>
+<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikonmodell (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht. Pflicht-Übungsmodelle sind nur Silikonohr und Silikonnase: Ohr- und Nasen-Piercings stichst du am Menschen erst, wenn du sie am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Für Mund, Zunge, Bauchnabel, Augenbraue und Brustwarze ist Übung am Modell bzw. Übungspad empfohlen: Wenn du dafür noch Übung willst, hol dir das passende Modell dazu.</div>
 <h2>Übung A: Abstände übertragen</h2>
 <p>Links ist das Punktpaar vorgegeben. Miss den Abstand und setze rechts den zweiten Punkt auf die Linie. Erst danach nachmessen und die Abweichung eintragen. Ziel: höchstens 1 mm.</p>
 ${svg(178, 70, a)}

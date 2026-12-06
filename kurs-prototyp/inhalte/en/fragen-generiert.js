@@ -1021,12 +1021,12 @@ KURS.lektionsfragen = {
   [
    "Procedure, step 9: “Mark the entry and exit points of the cannula with the single-use marker”. What comes next?",
    [
-    "Disinfect the marked area again with an alcohol swab without wiping off the marking",
+    "After marking, do not wipe over the area any more, not even with alcohol",
     "Spray the area with Kodan",
     "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "The client enters the piercing room"
    ],
-   "Step 9a: Disinfect the marked area again with an alcohol swab without wiping off the marking, and wait for the contact time. Kodan only comes after inserting the jewelry.",
+   "Step 9a: After marking, do not wipe over the area any more, not even with alcohol, otherwise the marking is gone. You disinfect beforehand (step 8). Kodan only comes after inserting the jewelry.",
    "Ergänzung"
   ]
  ],
