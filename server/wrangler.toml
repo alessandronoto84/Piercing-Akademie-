@@ -29,7 +29,7 @@ ZUGANG_MONATE = "12"
 [[d1_databases]]
 binding = "DB"
 database_name = "piercing-akademie"
-database_id = "WIRD-BEIM-EINRICHTEN-ERSETZT"
+database_id = "9f881149-6ff8-4a38-8113-385d28122917"
 
 # Privater Speicher für das Kursbuch (Seitenbilder und Suchtext im Ordner buch/, erzeugt mit werkzeuge/buch-seiten.py)
 [[r2_buckets]]
