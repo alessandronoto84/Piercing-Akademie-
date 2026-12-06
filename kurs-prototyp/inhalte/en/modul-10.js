@@ -56,7 +56,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Everyone heals differently, and a number of factors affect healing time. The following times are guide values for a piercing that heals optimally and without complications." },
         { typ: "tabelle", kopf: ["Piercing", "Healing time"], zeilen: [
-          ["Cartilage piercings", "at least 3 months"], ["Lobe", "approx. 2 months"], ["Navel", "approx. 4 to 6 months"], ["Labret", "approx. 1 to 2 months"], ["Lip frenulum", "approx. 1 month"], ["Tongue", "approx. 1 month"], ["Nipple", "3 to 12 months"], ["Eyebrow", "approx. 1 month"], ["Septum", "approx. 2 to 3 months"], ["Nostril", "approx. 3 to 6 months (like cartilage: at least 3 months)"], ["Surface", "6 to 12 months, often longer"], ["Genital", "2 to 3 months (exceptions: Frenulum faster, about 1 to 2 months; Christina and Pubic slower, like surface 6 to 12 months)"]
+          ["Cartilage piercings", "at least 3 months"], ["Lobe", "approx. 2 months"], ["Navel", "approx. 4 to 6 months"], ["Labret", "approx. 1 to 2 months"], ["Medusa, Monroe, Madonna", "like labret, approx. 1 to 2 months"], ["Lip frenulum", "approx. 1 month"], ["Tongue", "approx. 1 month"], ["Nipple", "3 to 12 months"], ["Eyebrow", "approx. 1 month"], ["Septum", "approx. 2 to 3 months"], ["Nostril", "approx. 3 to 6 months (like cartilage: at least 3 months)"], ["Surface", "6 to 12 months, often longer"], ["Genital", "2 to 3 months (exceptions: Frenulum faster, about 1 to 2 months; Christina and Pubic slower, like surface 6 to 12 months)"]
         ] },
         { typ: "diagramm", titel: "Healing times compared", einheit: "Months, guide values for complication-free healing", max: 12, schritt: 1,
           alt: "Bar chart of healing times in months: tongue, lip frenulum and eyebrow about 1, labret 1 to 2, lobe about 2, septum 2 to 3, genital 2 to 3, cartilage at least 3, nostril 3 to 6, navel 4 to 6, surface 6 to 12, nipple 3 to 12 months.",
@@ -143,7 +143,7 @@ KURS.module.push({
         { typ: "text", text: "Hypergranulation (“proud flesh”) is caused by persistent irritation of the wound, for example through pressure, friction or movement of the jewelry: the granulation tissue grows beyond the wound edge and forms a red, flesh-like mass, so the wound can no longer close over with skin." },
         { typ: "schritte", titel: "How you can proceed", punkte: [
           "Do nothing: it may disappear on its own; the body usually rejects it.",
-          "Dehydrate it: saline solution or chamomile tea can help to push it back. Tea tree oil or eucalyptus oil are not reliably proven, only diluted (see the lesson “Inflammation”). No hydrogen peroxide: it also damages healthy tissue.",
+          "No home remedies: no chamomile tea, no tea tree oil or eucalyptus oil and no hydrogen peroxide (it also damages healthy tissue). The client keeps up the usual aftercare, for example with saline solution, and comes back to you as the piercer; you decide on the next steps or send them to a doctor.",
           "Hypergranulation disc: a plastic disc that is slipped over the jewelry.",
           "Change the shape or material of the jewelry, for example swap a titanium labret for a PTFE barbell. Only the piercer does this, under sterile conditions and with initial-jewelry material.",
           "If none of this helps: the client goes to a doctor or dermatologist, who removes the hypergranulation surgically."

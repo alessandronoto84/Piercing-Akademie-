@@ -84,13 +84,13 @@ KURS.module.push({
           ["haende-7", "Schritt 7"],
           ["haende-8", "Schritt 8"]
         ], text: "Jeder Schritt wird mehrmals wiederholt, bis die Einwirkzeit erreicht ist." },
-        { typ: "merke", text: "So machst du es vor dem Piercen: ein VAH-gelistetes Mittel auf Alkoholbasis, etwa 3 ml (eine Hohlhand voll), 30 Sekunden nach der Einreibemethode EN 1500 einreiben, bis die Hände trocken sind. Danach ziehst du sterile Handschuhe an. Behandschuhte Hände werden nicht desinfiziert: Berührt ein Handschuh etwas Unsteriles, ziehst du ihn aus, desinfizierst die Hände und ziehst neue sterile Handschuhe an." }
+        { typ: "merke", text: "So machst du es vor dem Piercen: ein VAH-gelistetes Mittel auf Alkoholbasis, etwa 3 ml (eine Hohlhand voll), 30 Sekunden nach der Einreibemethode EN 1500 einreiben, bis die Hände trocken sind. Danach ziehst du sterile Handschuhe an. Die Handschuhe bleiben den ganzen Vorgang über an. Behandschuhte Hände werden nicht desinfiziert: Berührt ein Handschuh etwas, das nicht zum Ablauf gehört (zum Beispiel Mülleimer, Handy, Türklinke, dein eigenes Gesicht oder deine Haare), oder ist er beschädigt, ziehst du die Handschuhe aus, desinfizierst die Hände und ziehst neue sterile Handschuhe an (Modul 9)." }
       ],
       fragen: [
         ["Was soll die hygienische Händedesinfektion vor allem beseitigen?", ["Die transiente Hautflora", "Die residente Hautflora", "Bakteriensporen", "Sichtbaren Schmutz"], "Sie verhindert Übertragung zwischen Kunden.", "S. 19"],
         ["Wann führst du die hygienische Händedesinfektion durch?", ["Vor und nach dem Kontakt mit dem Kunden", "Nur vor dem Kundenkontakt", "Nur nach dem Ausziehen der Handschuhe", "Einmal morgens vor Dienstbeginn"], "Dazu vor sterilen Tätigkeiten und nach infektiösem Material.", "S. 19"],
         ["Welche Bereiche der Hand sind besonders zu beachten?", ["Handgelenke, Daumen, Fingerspitzen und Fingerzwischenräume", "Handflächen und Handrücken, der Rest folgt von selbst", "Nur die Fingerspitzen und die Nägel", "Nur die Nagelfalze und die Handflächen"], "Sie müssen dauerhaft benetzt sein.", "S. 19"],
-        ["Wie lange wird eingerieben?", ["Über die vom Hersteller empfohlene Einwirkzeit", "Bis die Hände trocken sind, egal wie lange", "Genau 10 Sekunden", "Bis zum Ellenbogen, dann sofort Handschuhe"], "Mindestens 30 Sekunden.", "S. 19"],
+        ["Wie lange wird eingerieben?", ["Mindestens 30 Sekunden bzw. die Einwirkzeit des Mittels, bis die Hände trocken sind", "Nur ein paar Sekunden, bis es nicht mehr kalt ist", "Genau 10 Sekunden", "Bis zum Ellenbogen, dann sofort Handschuhe"], "Mindestens 30 Sekunden nach der Einreibemethode EN 1500, bis die Hände trocken sind; die Einwirkzeit steht auf dem Mittel.", "S. 19"],
         ["Fall: Du trägst sterile Handschuhe, hast den Mülleimer berührt und willst die Kanüle vorbereiten. Was tust du?", ["Handschuhe ausziehen, Hände desinfizieren, neue sterile Handschuhe anziehen", "Die Handschuhe wechseln genügt ohne Desinfektion", "Die behandschuhten Hände desinfizieren und weiterarbeiten", "Weiterarbeiten, weil der Deckel desinfiziert ist"], "Behandschuhte Hände werden nicht desinfiziert. Nach dem Ausziehen der Handschuhe folgt die hygienische Händedesinfektion, dann ziehst du neue sterile Handschuhe an (Modul 9).", "S. 19"]
       ]
     },
@@ -214,7 +214,7 @@ KURS.module.push({
         { typ: "merke", text: "Alle wiederverwendbaren Instrumente, Geräte, Werkzeuge und Arbeitsflächen, die während der Behandlung mit Blut oder anderen Körperflüssigkeiten verunreinigt wurden oder verunreinigt sein könnten, werden anschließend sorgfältig desinfiziert." }
       ],
       fragen: [
-        ["Wer darf sich während des Piercens im Arbeitsbereich aufhalten?", ["Nur der Piercer und der Kunde", "Eine Begleitperson, wenn sie Abstand hält", "Auszubildende ohne Handschuhe", "Eine Begleitperson, wenn die Kundin Angst hat"], "Keine Zuschauer. Einzige Ausnahme: Bei Minderjährigen darf der Erziehungsberechtigte dabei sein.", "S. 26"],
+        ["Wer darf sich während des Piercens im Arbeitsbereich aufhalten?", ["Piercer und Kunde; bei Minderjährigen auch der Erziehungsberechtigte", "Eine Begleitperson, wenn sie Abstand hält", "Auszubildende ohne Handschuhe", "Eine Begleitperson, wenn die Kundin Angst hat"], "Keine Zuschauer. Einzige Ausnahme: Bei Minderjährigen darf der Erziehungsberechtigte dabei sein.", "S. 26"],
         ["Was muss klar sichtbar und schnell zugänglich im Studio hängen?", ["Ein aktueller Erste-Hilfe-Kasten", "Der Rahmenhygieneplan", "Die Preisliste", "Der Gewerbeschein"], "Dazu die Notfallnummern.", "S. 26"],
         ["Welche Oberfläche brauchen Liege und Möbel?", ["Glatt und abwaschbar", "Aus Kunstleder mit Ziernähten", "Aus Stoff mit Schonbezug", "Aus lackiertem Holz mit Fugen"], "Eventuell Einweg-Liegenbezüge.", "S. 26"],
         ["Warum werden Behandlung und Aufbereitung räumlich getrennt?", ["Damit benutzte Instrumente und Sterilgut sich nicht kreuzen", "Damit Kunden die Aufbereitung nicht sehen", "Damit du kürzere Wege hast", "Weil der Autoklav Wärme abgibt"], "Unreine und reine Seite bleiben getrennt.", "Ergänzung"],
@@ -351,7 +351,7 @@ KURS.module.push({
         { typ: "schritte", punkte: [
           "Selbstschutz: mindestens Schutzbrille, Handschuhe und Mundschutz, auch beim Reinigen bis hin zum Sterilisieren.",
           "Das Besteck im Ultraschallbad mit einem passend dosierten Instrumenten-Reinigungsmittel reinigen (zum Beispiel ELMACLEAN), Zeit und Temperatur nach Herstellerangabe. So werden Öl, Fett, Späne, Blut und Sekrete entfernt. Wichtig: nicht zu heiß. Über etwa 45 °C brennen Blut- und Eiweißreste auf den Instrumenten ein.",
-          "Gründlich trocknen, damit keine Flecken oder Rost entstehen.",
+          "Danach gründlich spülen und trocknen, damit keine Flecken oder Rost entstehen.",
           "In sachgerechten Einheiten in dampfdurchlässige Folienschläuche bzw. Sterilisationsbeutel verpacken. Ein seitlicher Indikationsstreifen zeigt den Zustand der Verpackung an.",
           "Umgehend im Autoklav sterilisieren."
         ] },

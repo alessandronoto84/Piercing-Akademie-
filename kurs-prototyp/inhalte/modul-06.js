@@ -92,13 +92,13 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "PTFE ist ein Kunststoff, den viele unter dem Handelsnamen Teflon kennen." },
         { typ: "liste", titel: "Besonderheiten", punkte: ["chemisch sehr beständig", "sehr glatt, mit sehr geringer Reibung", "an PTFE haftet so gut wie nichts, das macht es zum idealen Ersteinsatz", "nach Erfahrung heilen Piercings mit PTFE als Ersteinsatz oft schneller als mit Titan; durch Studien belegt ist das nicht", "wegen der hohen Wärmebeständigkeit problemlos autoklavierbar"] },
-        { typ: "merke", text: "Für Ersteinsätze nimmt die Akademie immer Titan oder PTFE." },
-        { typ: "achtung", text: "Ausnahme: Beim Zungenpiercing kein PTFE verwenden (S. 90)." }
+        { typ: "merke", text: "Für Ersteinsätze nimmt die Akademie immer Titan oder PTFE. Beide sind erlaubt; steht im Datenblatt nichts anderes, kannst du wählen." },
+        { typ: "achtung", text: "Ausnahme: An der Zunge nimmst du immer Titan, kein PTFE. PTFE ist zu weich und kann zerbissen werden (S. 90)." }
       ],
       fragen: [
         ["Warum ist PTFE ein idealer Ersteinsatz?", ["An PTFE haftet so gut wie nichts", "Es ist besonders starr und formstabil", "Es gibt Silberionen ab, die Keime töten", "Es ist schwerer als Titan und sitzt stabiler"], "Nach Erfahrung heilt der Stichkanal damit oft schneller.", "S. 60"],
         ["Lässt sich PTFE autoklavieren?", ["Ja, problemlos", "Nein, es schmilzt bei 134 °C", "Nur bei 121 °C", "Nur im Heißluftsterilisator"], "Hohe Wärmebeständigkeit.", "S. 60"],
-        ["Bei welchem Piercing verwendest du kein PTFE?", ["Beim Zungenpiercing", "Beim Lobe", "Beim Helix", "Beim Bauchnabel"], "Hinweis im Datenblatt Zunge.", "S. 90"]
+        ["Bei welchem Piercing verwendest du kein PTFE?", ["Beim Zungenpiercing", "Beim Lobe", "Beim Helix", "Beim Bauchnabel"], "An der Zunge immer Titan: PTFE ist zu weich und kann zerbissen werden (Datenblatt Zunge).", "S. 90"]
       ]
     },
     {
@@ -178,13 +178,13 @@ KURS.module.push({
         { typ: "achtung", text: "Der Ersteinsatz muss stets eine Überlänge von etwa 4 mm haben. Der frische Stichkanal kann anschwellen und darf während der Heilungsphase niemals durch Kugeln oder Plättchen verschlossen bzw. eingeengt werden. Das gilt für Stäbe; bei Ringen (zum Beispiel Helix, Septum, Prinz Albert) kommt es auf einen ausreichend großen Innendurchmesser an." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Miss die Stelle mit dem Messschieber (einem Messwerkzeug, das Schmuck und Abstände millimetergenau misst; mehr dazu in Modul 7) und plane die Überlänge ein, bevor du den Ersteinsatz aus der Sterilverpackung nimmst. Berührt der Messschieber am Kunden die Haut, muss er steril sein (Modul 9). Nach der Abheilung kann ein kürzerer Zweiteinsatz folgen." },
+        { typ: "praxis", text: "Miss die Stelle mit dem Messschieber (einem Messwerkzeug, das Schmuck und Abstände millimetergenau misst; mehr dazu in Modul 7) und plane die Überlänge ein, bevor du den Ersteinsatz aus der Sterilverpackung nimmst. Im Ablauf (Modul 9) wählst du in Schritt 7 die Schmuckart; die genaue Länge legst du nach dem Messen (zwischen 9 und 9a) fest, erst dann öffnest du die Verpackung. Berührt der Messschieber am Kunden die Haut, muss er steril sein (Modul 9). Nach der Abheilung kann ein kürzerer Zweiteinsatz folgen." },
         { typ: "merke", text: "Faustregel für Ringe: Innendurchmesser = doppelter Abstand vom Stichkanal zur Kante + etwa 2 mm, aufgerundet auf die nächste lieferbare Größe. Startwerte der Akademie: Septum Hufeisen 1,2 mm mit 8 mm (große Nase: 9 mm), Smiley Hufeisen 1,2 mm mit 6 mm (hohes Bändchen: 8 mm), Helix Klemmkugelring 1,2 mm mit 10 mm. Rook und Daith bekommen zuerst eine Banane, einen Ring (etwa 8–10 mm) erst nach der Heilung. Die Faustregel liegt bewusst über den Werten für abgeheilte Piercings." }
       ],
       fragen: [
         ["Wie viel Überlänge braucht ein Ersteinsatz?", ["Etwa 4 mm", "Etwa 1 mm", "Etwa 8 mm", "Etwa 1 cm"], "Der frische Stichkanal kann anschwellen.", "S. 74"],
         ["Warum darf der Ersteinsatz nicht zu kurz sein?", ["Weil Kugeln oder Plättchen sonst bei Schwellung einengen", "Weil er sonst leichter herausfällt", "Weil kurze Stäbe mehr Nickel abgeben", "Weil er sich sonst schlechter reinigen lässt"], "Bei einer Schwellung darf nichts den Stichkanal einengen.", "S. 74"],
-        ["Womit misst du die Stelle für den Schmuck?", ["Mit dem Messschieber", "Mit dem Lineal auf der Haut", "Mit dem Nadelauffangrohr", "Mit dem Augenmaß und dem Hautmarker"], "Siehe Werkzeuge in Modul 7.", "S. 68"]
+        ["Womit misst du die Stelle für den Schmuck?", ["Mit dem Messschieber", "Mit einem unsterilen Maßband auf der Haut", "Mit dem Nadelauffangrohr", "Mit der Kanülenspitze"], "Siehe Werkzeuge in Modul 7. Am Kunden ist der Messschieber steril; ohne sterilen Messschieber misst du ohne Hautkontakt mit einem sterilen Lineal oder nach Augenmaß (Modul 9).", "S. 68"]
       ]
     }
   ],

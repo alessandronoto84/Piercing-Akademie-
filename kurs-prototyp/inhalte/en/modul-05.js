@@ -84,13 +84,13 @@ KURS.module.push({
           ["haende-7", "Step 7"],
           ["haende-8", "Step 8"]
         ], text: "Each step is repeated several times until the contact time has been reached." },
-        { typ: "merke", text: "This is how you do it before piercing: a VAH-listed alcohol-based product, about 3 ml (a cupped handful), rubbed in for 30 seconds using the EN 1500 rubbing method until your hands are dry. Then you put on sterile gloves. Gloved hands are not disinfected: if a glove touches something non-sterile, take it off, disinfect your hands and put on new sterile gloves." }
+        { typ: "merke", text: "This is how you do it before piercing: a VAH-listed alcohol-based product, about 3 ml (a cupped handful), rubbed in for 30 seconds using the EN 1500 rubbing method until your hands are dry. Then you put on sterile gloves. The gloves stay on for the whole procedure. Gloved hands are not disinfected: if a glove touches something that is not part of the procedure (for example the bin, your phone, a door handle, your own face or hair) or if it is damaged, take the gloves off, disinfect your hands and put on new sterile gloves (module 9)." }
       ],
       fragen: [
         ["What is hygienic hand disinfection mainly meant to eliminate?", ["The transient skin flora", "The resident skin flora", "Bacterial spores", "Visible dirt"], "It prevents transmission between clients.", "S. 19"],
         ["When do you carry out hygienic hand disinfection?", ["Before and after contact with the client", "Only before contact with the client", "Only after taking off the gloves", "Once in the morning before starting work"], "Also before sterile tasks and after contact with infectious material.", "S. 19"],
         ["Which areas of the hand need particular attention?", ["Wrists, thumbs, fingertips and the spaces between the fingers", "Palms and backs of the hands; the rest follows by itself", "Only the fingertips and the nails", "Only the nail folds and the palms"], "They must stay wet the whole time.", "S. 19"],
-        ["How long do you rub?", ["For the contact time recommended by the manufacturer", "Until the hands are dry, however long that takes", "Exactly 10 seconds", "Up to the elbow, then gloves on immediately"], "At least 30 seconds.", "S. 19"],
+        ["How long do you rub?", ["At least 30 seconds or the product’s contact time, until the hands are dry", "Only a few seconds, until it no longer feels cold", "Exactly 10 seconds", "Up to the elbow, then gloves on immediately"], "At least 30 seconds using the EN 1500 rubbing method, until the hands are dry; the contact time is on the product.", "S. 19"],
         ["Case: You are wearing sterile gloves, have touched the trash can and want to prepare the cannula. What do you do?", ["Take off the gloves, disinfect your hands, put on new sterile gloves", "Changing gloves without disinfecting is enough", "Disinfect your gloved hands and keep working", "Keep working, because the lid is disinfected"], "Gloved hands are not disinfected. After taking off the gloves comes hygienic hand disinfection, then you put on new sterile gloves (module 9).", "S. 19"]
       ]
     },
@@ -214,7 +214,7 @@ KURS.module.push({
         { typ: "merke", text: "All reusable instruments, devices, tools and work surfaces that were or may have been contaminated with blood or other body fluids during treatment are carefully disinfected afterwards." }
       ],
       fragen: [
-        ["Who may be in the work area during piercing?", ["Only the piercer and the client", "A companion, if they keep their distance", "Trainees without gloves", "A companion, if the client is anxious"], "No onlookers. The only exception: for minors, the parent or legal guardian may be present.", "S. 26"],
+        ["Who may be in the work area during piercing?", ["Piercer and client; for minors also the parent or legal guardian", "A companion, if they keep their distance", "Trainees without gloves", "A companion, if the client is anxious"], "No onlookers. The only exception: for minors, the parent or legal guardian may be present.", "S. 26"],
         ["What must be kept in the studio where it is clearly visible and quickly accessible?", ["An up-to-date first aid kit", "The framework hygiene plan", "The price list", "The trade license"], "Plus the emergency numbers.", "S. 26"],
         ["What surface do the couch and furniture need?", ["Smooth and washable", "Faux leather with decorative stitching", "Fabric with a protective cover", "Varnished wood with joints"], "Possibly disposable couch covers.", "S. 26"],
         ["Why are treatment and reprocessing kept spatially separate?", ["So that used instruments and sterile goods don’t cross paths", "So that clients don’t see the reprocessing", "So that you don’t have to walk as far", "Because the autoclave gives off heat"], "The dirty and clean sides stay separate.", "Ergänzung"],
@@ -351,7 +351,7 @@ KURS.module.push({
         { typ: "schritte", punkte: [
           "Self-protection: at least safety goggles, gloves and face mask, including during cleaning right through to sterilization.",
           "Clean the instruments in the ultrasonic bath with a correctly dosed instrument cleaner (for example ELMACLEAN), time and temperature as specified by the manufacturer. This removes oil, grease, shavings, blood and secretions. Important: not too hot. Above about 45 °C, blood and protein residues bake onto the instruments.",
-          "Dry thoroughly so that no stains or rust form.",
+          "Then rinse thoroughly and dry so that no stains or rust form.",
           "Pack in suitable units in steam-permeable tubular film or sterilization pouches. An indicator strip on the side shows the status of the packaging.",
           "Sterilize in the autoclave without delay."
         ] },

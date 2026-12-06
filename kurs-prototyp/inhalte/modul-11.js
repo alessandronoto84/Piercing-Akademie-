@@ -95,11 +95,11 @@ KURS.module.push({
         ] },
         { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." },
         { typ: "liste", titel: "Vorschau: Starterpaket der Akademie", punkte: [
-          "Kanülen: 50 × 18G und 50 × 16G, dazu 30 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
-          "Werkzeug: 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm.",
+          "Kanülen: 50 × 18G und 50 × 16G, dazu 50 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
+          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm.",
           "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
           "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × Kochsalzlösung, Nadelabwurfbehälter.",
-          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm, Hufeisen 1,2 mm (6, 8 und 9 mm), dazu Kugeln aus Titan.",
+          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm, Hufeisen 1,2 mm (6, 8 und 9 mm), 4 Klemmkugelringe 1,2 mm mit 10 mm Innendurchmesser (Helix), dazu Kugeln aus Titan.",
           "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel.",
           "Außerdem: Handspiegel, Haargummis und Haarklammern, Taschenlampe (idealerweise mit Grünlicht)."
         ] },
@@ -117,7 +117,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Vor jedem Piercing eine schriftliche Einverständniserklärung (Modul 2).",
-          "Alter prüfen (Modul 2): Die Akademie empfiehlt Ohrlöcher (Lobe) ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18 Jahren; unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst.",
+          "Alter prüfen (Modul 2): Die Akademie empfiehlt Ohrlöcher (Lobe) ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18 Jahren; unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten, und ein Erziehungsberechtigter ist persönlich dabei und unterschreibt vor Ort. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst.",
           "Keine Heilversprechen und keine Werbung damit.",
           "Piercings, die du nicht sicher beherrschst, lehnst du ab: Als Anfänger stichst du nur Gruppe A, Gruppe C lehnst du ab; Piercings mit „Nicht durchführen“ (Gruppe D) stichst du nie (Modul 8).",
           "Bei Komplikationen verweist du den Kunden an einen Arzt."
@@ -128,7 +128,7 @@ KURS.module.push({
         ["Was machst du mit Piercings, die mit „Nicht durchführen“ markiert sind?", ["Ich steche sie nie", "Ich steche sie nur bei Stammkunden", "Ich steche sie mit Betäubung", "Ich steche sie nach schriftlicher Einwilligung"], "Gefahr einer ernsthaften Schädigung.", "S. 103–110"],
         ["Ersetzt das Zertifikat der Akademie eine behördliche Erlaubnis?", ["Nein, es ist ein Teilnahme- und Trainingsnachweis", "Ja, in Niedersachsen", "Ja, zusammen mit der Gewerbeanmeldung", "Ja, es ist staatlich anerkannt"], "Gewerbeamt und Gesundheitsamt entscheiden.", "Akademie"],
         ["Wann veröffentlichst du Fotos von Kundenpiercings?", ["Erst nach schriftlicher Einwilligung", "Sofort, wenn das Gesicht nicht zu sehen ist", "Nach mündlicher Zustimmung", "Nach Ablauf der Widerrufsfrist"], "Siehe Modul 2.", "S. 1"],
-        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Ohne schriftliche Einwilligung der Erziehungsberechtigten stichst du nicht", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten; Knorpel, Brust und Intim empfiehlt die Akademie erst ab 18 (Modul 2).", "Modul 2 und 8"]
+        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Du stichst nicht; er kommt mit einem Erziehungsberechtigten wieder, der vor Ort unterschreibt", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten, und ein Erziehungsberechtigter ist persönlich dabei; ein mitgebrachter Zettel genügt nicht. Knorpel, Brust und Intim empfiehlt die Akademie erst ab 18 (Modul 2).", "Modul 2 und 8"]
       ]
     },
     {
@@ -139,8 +139,8 @@ KURS.module.push({
         { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
         { typ: "liste", titel: "Womit du anfängst", punkte: [
           "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril.",
-          "Im Paket Basis übst du vorher am Silikonmodell, bis du dich sicher fühlst.",
-          "Mit Paket Praxis oder Komplett stichst du am Praxistag unter Aufsicht.",
+          "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst.",
+          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht.",
           "Jedes Piercing dokumentieren: Foto, Datum, Abheilung."
         ] },
         { typ: "liste", titel: "Gewerbe anmelden", punkte: [

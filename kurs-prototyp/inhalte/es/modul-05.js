@@ -84,13 +84,13 @@ KURS.module.push({
           ["haende-7", "Paso 7"],
           ["haende-8", "Paso 8"]
         ], text: "Cada paso se repite varias veces hasta alcanzar el tiempo de actuación." },
-        { typ: "merke", text: "Así lo haces antes de perforar: un producto de base alcohólica de la lista VAH, unos 3 ml (el hueco de la mano lleno), frotando 30 segundos según el método EN 1500 hasta que las manos estén secas. Después te pones guantes estériles. Las manos con guantes no se desinfectan: si un guante toca algo no estéril, te lo quitas, te desinfectas las manos y te pones guantes estériles nuevos." }
+        { typ: "merke", text: "Así lo haces antes de perforar: un producto de base alcohólica de la lista VAH, unos 3 ml (el hueco de la mano lleno), frotando 30 segundos según el método EN 1500 hasta que las manos estén secas. Después te pones guantes estériles. Los guantes se quedan puestos durante todo el procedimiento. Las manos con guantes no se desinfectan: si un guante toca algo que no forma parte del procedimiento (por ejemplo el cubo de basura, el móvil, el pomo de la puerta, tu propia cara o tu pelo) o si se daña, te quitas los guantes, te desinfectas las manos y te pones guantes estériles nuevos (módulo 9)." }
       ],
       fragen: [
         ["¿Qué debe eliminar sobre todo la desinfección higiénica de manos?", ["La flora cutánea transitoria", "La flora cutánea residente", "Las esporas bacterianas", "La suciedad visible"], "Evita la transmisión entre clientes.", "S. 19"],
         ["¿Cuándo realizas la desinfección higiénica de manos?", ["Antes y después del contacto con el cliente", "Solo antes del contacto con el cliente", "Solo después de quitarte los guantes", "Una vez por la mañana antes de empezar"], "Además, antes de tareas estériles y después de tocar material infeccioso.", "S. 19"],
         ["¿Qué zonas de la mano requieren especial atención?", ["Muñecas, pulgares, yemas y espacios entre los dedos", "Palmas y dorsos; el resto se moja solo", "Solo las yemas de los dedos y las uñas", "Solo los pliegues de las uñas y las palmas"], "Deben permanecer húmedas todo el tiempo.", "S. 19"],
-        ["¿Durante cuánto tiempo se frota?", ["Durante el tiempo de actuación recomendado por el fabricante", "Hasta que las manos estén secas, sin importar cuánto tarde", "Exactamente 10 segundos", "Hasta el codo y enseguida los guantes"], "Al menos 30 segundos.", "S. 19"],
+        ["¿Durante cuánto tiempo se frota?", ["Al menos 30 segundos o el tiempo de actuación del producto, hasta que las manos estén secas", "Solo unos segundos, hasta que ya no se note frío", "Exactamente 10 segundos", "Hasta el codo y enseguida los guantes"], "Al menos 30 segundos según el método EN 1500, hasta que las manos estén secas; el tiempo de actuación figura en el producto.", "S. 19"],
         ["Caso: Llevas guantes estériles, has tocado el cubo de basura y quieres preparar la cánula. ¿Qué haces?", ["Quitarme los guantes, desinfectarme las manos y ponerme guantes estériles nuevos", "Basta con cambiar los guantes sin desinfectar", "Desinfectar las manos con los guantes puestos y seguir", "Seguir trabajando, porque la tapa está desinfectada"], "Las manos con guantes no se desinfectan. Tras quitarte los guantes viene la desinfección higiénica de manos y después te pones guantes estériles nuevos (módulo 9).", "S. 19"]
       ]
     },
@@ -214,7 +214,7 @@ KURS.module.push({
         { typ: "merke", text: "Todos los instrumentos, aparatos, herramientas y superficies de trabajo reutilizables que se hayan contaminado o puedan haberse contaminado con sangre u otros fluidos corporales durante el tratamiento se desinfectan cuidadosamente después." }
       ],
       fragen: [
-        ["¿Quién puede estar en la zona de trabajo durante la perforación?", ["Solo el piercer y el cliente", "Un acompañante, si mantiene la distancia", "Aprendices sin guantes", "Un acompañante, si la clienta tiene miedo"], "Nada de espectadores. Única excepción: con menores, puede estar presente el padre, la madre o el tutor legal.", "S. 26"],
+        ["¿Quién puede estar en la zona de trabajo durante la perforación?", ["El piercer y el cliente; con menores, también el padre, la madre o el tutor legal", "Un acompañante, si mantiene la distancia", "Aprendices sin guantes", "Un acompañante, si la clienta tiene miedo"], "Nada de espectadores. Única excepción: con menores, puede estar presente el padre, la madre o el tutor legal.", "S. 26"],
         ["¿Qué debe estar en el estudio bien visible y de acceso rápido?", ["Un botiquín de primeros auxilios actualizado", "El plan marco de higiene", "La lista de precios", "La licencia comercial"], "Además, los números de emergencia.", "S. 26"],
         ["¿Qué superficie necesitan la camilla y los muebles?", ["Lisa y lavable", "De cuero sintético con costuras decorativas", "De tela con funda protectora", "De madera lacada con juntas"], "Eventualmente, fundas desechables para la camilla.", "S. 26"],
         ["¿Por qué se separan físicamente el tratamiento y el reprocesamiento?", ["Para que el instrumental usado y el material estéril no se crucen", "Para que los clientes no vean el reprocesamiento", "Para que tengas recorridos más cortos", "Porque el autoclave desprende calor"], "El lado sucio y el limpio se mantienen separados.", "Ergänzung"],
@@ -351,7 +351,7 @@ KURS.module.push({
         { typ: "schritte", punkte: [
           "Autoprotección: como mínimo gafas de protección, guantes y mascarilla, también durante la limpieza y hasta la esterilización.",
           "Limpiar el instrumental en el baño de ultrasonidos con un limpiador de instrumental bien dosificado (por ejemplo, ELMACLEAN), con el tiempo y la temperatura que indique el fabricante. Así se eliminan aceite, grasa, virutas, sangre y secreciones. Importante: no demasiado caliente. Por encima de unos 45 °C, los restos de sangre y proteínas se quedan adheridos al instrumental.",
-          "Secar a fondo para que no se formen manchas ni óxido.",
+          "Después aclarar a fondo y secar para que no se formen manchas ni óxido.",
           "Embolsar en unidades adecuadas en tubos de film o bolsas de esterilización permeables al vapor. Una tira indicadora lateral muestra el estado del envase.",
           "Esterilizar en el autoclave sin demora."
         ] },

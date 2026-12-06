@@ -46,7 +46,7 @@ KURS.module.push({
       seite: "S. 11–12",
       inhalt: [
         { typ: "achtung", text: "En el piercing es poco habitual, y en Alemania está prohibido, usar anestésicos y analgésicos que requieren receta médica, por ejemplo opiáceos. La anestesia regional de la médula espinal, de plexos nerviosos o de nervios individuales solo puede realizarla un médico. Están permitidos los preparados sin receta de uso externo de la farmacia, por ejemplo cremas con lidocaína como EMLA. Cualquier inyección está reservada a los médicos." },
-        { typ: "merke", text: "Trabajas exclusivamente en una sala separada y tranquila a la que solo tienen acceso el cliente y tú: por la higiene y para que no molesten factores de estrés como el ir y venir de personas, el teléfono o el timbre. En ese momento, nada es tan importante como para interrumpir esa calma." }
+        { typ: "merke", text: "Trabajas exclusivamente en una sala separada y tranquila a la que solo tienen acceso el cliente y tú (con menores, además uno de los padres o tutores legales): por la higiene y para que no molesten factores de estrés como el ir y venir de personas, el teléfono o el timbre. En ese momento, nada es tan importante como para interrumpir esa calma." }
       ],
       fragen: [
         ["¿Pueden los piercers usar anestésicos o analgésicos con receta, como los opiáceos?", ["No", "Sí, con consentimiento por escrito", "Solo en piercings íntimos", "Sí, si un médico los ha recetado"], "Poco habitual y prohibido en Alemania.", "S. 11"],

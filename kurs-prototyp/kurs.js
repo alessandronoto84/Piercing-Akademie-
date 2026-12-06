@@ -511,7 +511,7 @@
     return '<h2 class="k-h2" id="praxis-' + m.nr + '">' + tr("Praxisaufgaben") + "</h2>" +
       '<p class="fine">' + tr('Gestochen wird hier nie in Menschen. Was du an Material brauchst, steht in der <a href="#material">Materialliste</a>.') + "</p>" +
       eigene.map(function (a, i) { return laborAufgabeHtml(a, tr("Praxisaufgabe {n}", { n: i + 1 })); }).join("") +
-      (clips.length ? '<section class="k-lektion"><p>' + tr('Im <a href="#labor">Praxislabor</a> zeigen dir Clips, wie gestochen wird: {liste}.', { liste: clips.map(function (a) { return esc(a.titel); }).join(", ") }) + "</p></section>" : "");
+      (clips.length ? '<section class="k-lektion"><p>' + tr('Im <a href="#labor">Praxislabor</a> zeigen dir Animationen, wie gestochen wird: {liste}.', { liste: clips.map(function (a) { return esc(a.titel); }).join(", ") }) + "</p></section>" : "");
   }
 
   // ---------- Lektion: erst Erklärung, dann Pflichtfragen ----------

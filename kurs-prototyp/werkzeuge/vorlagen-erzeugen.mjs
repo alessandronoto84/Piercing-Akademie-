@@ -82,33 +82,31 @@ function checkliste(teil) {
 // ---------- 1. Pflegeblatt für Kunden ----------
 function pflegeblatt() {
   const zeiten = block(10, (b) => b.typ === "tabelle" && b.kopf[0] === "Piercing");
-  const pflege = checkliste("Pflegehinweise").punkte;
+  // Punkte aus Modul 10, Lektion „Pflege anleiten“ (Liste „Das erklärst du dem Kunden“); der Arzt-Punkt kommt in den Warnkasten.
+  const liste = block(10, (b) => b.typ === "liste" && b.titel === "Das erklärst du dem Kunden").punkte.map((t) => t.replace(/ \(welches, steht in der nächsten Lektion\)/, "").replace("danach spült der Kunde", "danach spülst du"));
+  const arzt = liste.find((t) => t.startsWith("Sofort zum Arzt"));
+  if (!arzt) throw new Error("Arzt-Punkt in Modul 10 fehlt");
+  const punkte = [];
+  for (const t of liste) {
+    if (t === arzt) continue;
+    punkte.push(t);
+    if (t.startsWith("Etwa 2 Wochen")) punkte.push("Geeignet: Kochsalzlösung oder Prontolind, im Mundbereich Chlorhexamed (nur wenige Tage bis etwa 2 Wochen).", "Octenisept nie bei Knorpelpiercings: alle Ohr- und Nasenknorpel (z. B. Helix, Tragus, Anti-Tragus, Conch, Rook, Daith, Snug, Industrial, Nasenflügel).");
+  }
   return seite("Pflegehinweise", "Pflegehinweise für dein neues Piercing", `
 <h1>Pflegehinweise für dein neues Piercing</h1>
 <p class="lead">Dein Piercing ist eine frische Wunde. Mit der richtigen Pflege heilt es schnell und ohne Probleme.</p>
 <div class="zwei">${feld("Piercing:")}${feld("Datum:")}${feld("Schmuck:")}${feld("Pflegemittel:")}</div>
 <h2>So pflegst du dein Piercing</h2>
-<ul class="punkte">
-<li>Vor jedem Berühren die Hände gründlich waschen. Den Schmuck nicht unnötig drehen oder bewegen.</li>
-<li>Etwa 2 Wochen lang 2- bis 3-mal täglich mit dem mitgegebenen Pflegemittel reinigen.</li>
-<li>Geeignet: Kochsalzlösung oder Prontolind, im Mundbereich Chlorhexamed (nur wenige Tage bis etwa 2 Wochen).</li>
-<li>Octenisept nie bei Knorpelpiercings: alle Ohr- und Nasenknorpel (z. B. Helix, Tragus, Anti-Tragus, Conch, Rook, Daith, Snug, Industrial, Nasenflügel).</li>
-<li>Nicht auf dem frischen Piercing schlafen, Druck und Reibung vermeiden (Kleidung, Haare, Kopfhörer, Telefon).</li>
-<li>In der Heilungszeit Schwimmbad, Badesee, Sauna und Solarium möglichst meiden.</li>
-<li>Nach Zungen- und Lippenpiercings: Eiswürfel (zum Beispiel aus Kamillentee) gegen die Schwellung; in der Heilungszeit möglichst nicht rauchen und keinen Alkohol trinken.</li>
-<li>Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit Pflaster schützen.</li>
-<li>Den Schmuck erst nach vollständiger Abheilung wechseln.</li>
-</ul>
+<ul class="punkte">${punkte.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
 <h2>Abheilzeiten (Richtwerte)</h2>
 <p>Jeder Mensch heilt anders. Die Zeiten gelten bei optimaler Heilung ohne Komplikationen; lieber zu lange warten als zu früh wechseln.</p>
 <table><tr><th>Piercing</th><th>Abheilzeit</th><th>Piercing</th><th>Abheilzeit</th></tr>
 ${(() => { const z = zeiten.zeilen, h = Math.ceil(z.length / 2); let r = ""; for (let i = 0; i < h; i++) r += `<tr><td>${esc(z[i][0])}</td><td>${esc(z[i][1])}</td><td>${z[i + h] ? esc(z[i + h][0]) : ""}</td><td>${z[i + h] ? esc(z[i + h][1]) : ""}</td></tr>`; return r; })()}
 </table>
-<div class="hinweis warn block"><strong>Sofort zum Arzt</strong> bei Fieber, sich ausbreitender Rötung, starker oder zunehmender Schwellung und Schmerzen, Eiter oder wenn am Ohrknorpel die ganze Ohrmuschel heiß und rot wird. Den Schmuck nicht selbst herausnehmen, das entscheidet der Arzt.</div>
+<div class="hinweis warn block"><strong>Sofort zum Arzt</strong> ${esc(arzt.replace(/^Sofort zum Arzt /, ""))}</div>
 <div class="hinweis block"><strong>Fragen oder Probleme?</strong> Komm vorbei oder melde dich bei deinem Studio:</div>
 ${feld("Studio und Telefon:")}
 `);
-  void pflege;
 }
 
 // ---------- 2. Einverständniserklärung (Muster) ----------
@@ -124,12 +122,13 @@ ${kaestchen(["Ich bin mindestens 18 Jahre alt."])}
 <h2>2. Erziehungsberechtigte bzw. rechtlicher Betreuer</h2>
 <p>Nur bei Minderjährigen oder bei Volljährigen unter rechtlicher Betreuung.</p>
 <div class="zwei">${feld("Vorname, Name:")}${feld("Ausweisnummer:")}${feld("Anschrift:")}${feld("Telefon:")}</div>
+${kaestchen(["Bei Minderjährigen: Ein Erziehungsberechtigter ist persönlich anwesend und unterschreibt vor Ort; sein Ausweis und der Ausweis des Jugendlichen wurden geprüft (füllt das Studio aus)."])}
 <h2>3. Angaben zur Gesundheit</h2>
 <table><tr><th style="width:62%">Frage</th><th>Ja</th><th>Nein</th></tr>
 ${["Hast du Krankheiten, zum Beispiel Diabetes, Herz-Kreislauf-Erkrankungen, Epilepsie, Blutgerinnungsstörungen oder Infektionskrankheiten?", "Hast du Allergien, zum Beispiel gegen Nickel, Latex, Desinfektionsmittel oder Pflaster?", "Nimmst du Medikamente, insbesondere blutverdünnende Mittel?", "Bist du schwanger oder stillst du?", "Neigst du zu Kreislaufproblemen, Ohnmacht oder Keloiden (wulstigen Narben)?"].map((q) => `<tr><td>${esc(q)}</td><td>☐</td><td>☐</td></tr>`).join("")}
 </table>
 ${feld("Wenn ja, welche:")}
-${kaestchen(["Ich habe heute ausreichend gegessen und getrunken.", "Ich habe in den letzten zwei Tagen keinen Alkohol und keine Drogen zu mir genommen."])}
+${kaestchen(["Ich habe heute ausreichend gegessen und getrunken.", "Ich habe in den letzten zwei Tagen keinen Alkohol und keine Drogen zu mir genommen.", "Ich willige ausdrücklich ein, dass das Studio meine Angaben zur Gesundheit (Abschnitt 3) verarbeitet. Gesundheitsdaten sind nach der DSGVO besonders geschützt; sie werden nur genutzt, um das Piercing sicher durchzuführen und die Aufklärung nachzuweisen."])}
 <div class="seite"></div>
 <h2>4. Angaben zur Behandlung (füllt das Studio aus)</h2>
 <div class="zwei">${feld("Art des Piercings:")}${feld("Körperstelle:")}${feld("Schmuck / Material:")}${feld("Datum:")}</div>
@@ -139,7 +138,7 @@ ${kaestchen(["Für das Piercing ist eine Rasur der Stelle nötig; ich bin damit 
 <ul class="punkte">${risiken.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
 <h2>6. Erklärung</h2>
 <p>Ich wurde verständlich aufgeklärt, hatte ausreichend Zeit für meine Entscheidung und konnte alle Fragen stellen. Ich stehe nicht unter dem Einfluss von Alkohol, Drogen oder beeinträchtigenden Medikamenten. Ich willige in das oben beschriebene Piercing ein und verpflichte mich, die Pflegehinweise einzuhalten.</p>
-<p style="font-size:9pt;color:#55524c">Datenschutz: Das Studio speichert diese Angaben, um die Einwilligung nachweisen zu können, und bewahrt sie sicher auf. Speicherdauer und Rechte: siehe Datenschutzhinweise des Studios.</p>
+<p style="font-size:9pt;color:#55524c">Datenschutz: Das Studio speichert diese Angaben, um die Einwilligung nachweisen zu können, und bewahrt sie mindestens 10 Jahre sicher auf. Weitere Rechte: siehe Datenschutzhinweise des Studios.</p>
 <div class="unterschrift"><div>Ort, Datum, Unterschrift Kunde</div><div>Unterschrift Erziehungsberechtigte bzw. Betreuer (falls nötig)</div></div>
 <div class="unterschrift"><div>Unterschrift Piercer</div><div></div></div>
 <h2>Freiwillig: Einwilligung in Fotos</h2>
@@ -154,14 +153,14 @@ function hygieneplan() {
   const zeilen = [
     ["Hände", "vor Dienstbeginn, nach Toilette, bei Verschmutzung", "Händewaschen mit Waschlotion, Einmalhandtuch", "", ""],
     ["Hände", "vor und nach jedem Kunden, vor dem Anziehen der Handschuhe, nach dem Ausziehen", "Hygienische Händedesinfektion (VAH-gelistet), Einwirkzeit nach Hersteller", "", ""],
-    ["Haut des Kunden", "vor dem Anzeichnen und vor dem Stich", "Hautantiseptikum (z. B. Alkoholtupfer, Kodan), Einwirkzeit beachten", "", ""],
+    ["Haut des Kunden", "vor dem Anzeichnen und nach dem Anzeichnen (9a)", "Alkoholtupfer, Einwirkzeit beachten; Kodan erst nach dem Einsetzen. Mund: vorher 1 Minute mit Chlorhexamed spülen lassen, kein Alkoholtupfer und kein Kodan im Mund", "", ""],
     ["Arbeitsflächen, Liege", "nach jedem Kunden; bei Blut sofort", "Flächendesinfektion (VAH-gelistet); Folie bzw. Einmalunterlage wechseln", "", ""],
     ["Arbeitsbereich, Boden", "arbeitstäglich", "Feucht reinigen; bei Blut sofort desinfizieren", "", ""],
     ["Handwaschplatz, Spender", "arbeitstäglich", "Reinigen, Spender auffüllen", "", ""],
     ["Toilette", "arbeitstäglich", "Reinigen und desinfizieren", "", ""],
-    ["Instrumente", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), trocknen, verpacken, autoklavieren", "", ""],
+    ["Instrumente", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren", "", ""],
     ["Werkzeuge ohne Hautkontakt", "nach Gebrauch", "Ultraschallbad, Desinfektionsbad (Metalle nicht mischen)", "", ""],
-    ["Autoklav", "täglich / halbjährlich / jährlich", "Bowie-Dick- bzw. Helix-Test / Sporenprobe / Geräteprüfung, Protokoll führen", "", ""],
+    ["Autoklav", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
     ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
     ["Kanülen", "sofort nach Gebrauch", "Ohne Zurückstecken in den verschließbaren Abwurfbehälter", "", ""],
     ["Abfall", "arbeitstäglich", "Flüssigkeitsdichte, widerstandsfähige Kunststoffsäcke", "", ""]
@@ -218,13 +217,13 @@ function uebungsvorlage() {
   pts.forEach(([dx, y], i) => { b += punkt(45 + dx, y) + `<text x="${45 + dx - 4}" y="${y + 1}" font-size="2.6">${i + 1}</text>`; });
   const svg = (w, h, inhalt) => `<svg width="${w}mm" height="${h}mm" viewBox="0 0 ${w} ${h}" font-family="I, Arial, sans-serif" fill="#16161a">${inhalt}</svg>`;
   const L = KURS.labor;
-  const ZUSATZ = ["7a", "8a", "9a", "13a"]; // Ergänzungen der Akademie zum Ablauf (Modul 9)
+  const ZUSATZ = ["4a", "8a", "9a", "13a"]; // Ergänzungen der Akademie zum Ablauf (Modul 9)
   const zeilen = (von, bis) => { let r = ""; for (let i = von; i <= bis; i++) { r += `<tr><td style="width:9mm">${i}</td><td></td></tr>`; if (ZUSATZ.includes(i + "a")) r += `<tr><td style="width:9mm">${i}a</td><td></td></tr>`; } return r; };
   return seite("Praxislabor · Übungsvorlage", "Übungsvorlage Praxislabor", `
 <h1>Übungsvorlage Praxislabor</h1>
 <p class="lead">In Originalgröße drucken (100 %, nicht „an Seite anpassen“). Prüfe zuerst die Kontrollstrecke mit dem Lineal.</p>
 ${svg(178, 10, mass)}
-<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. Ins Silikonohr stichst du nur mit dem Übungsset (Paket Komplett); in Menschen nie.</div>
+<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikon- oder Gummiohr (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht.</div>
 <h2>Übung A: Abstände übertragen</h2>
 <p>Links ist das Punktpaar vorgegeben. Miss den Abstand und setze rechts den zweiten Punkt auf die Linie. Erst danach nachmessen und die Abweichung eintragen. Ziel: höchstens 1 mm.</p>
 ${svg(178, 70, a)}
@@ -233,12 +232,12 @@ ${svg(178, 70, a)}
 ${svg(178, 60, b)}
 <div class="seite"></div>
 <h1>Übungsprotokoll</h1>
-<p class="lead">Trag ein, wann du welche Übung gemacht hast. Die Stichübungen gehören zum Paket Komplett (Übungsset). Bring das Blatt zum Praxistag mit, im Paket Komplett auch dein Silikonohr.</p>
+<p class="lead">Trag ein, wann du welche Übung gemacht hast. Die Stichübungen machst du in jedem Paket, nur ins Silikon: im Paket Komplett mit dem Übungsset, sonst mit selbst gekauftem Material. Hast du einen Praxistag gebucht, bring das Blatt und dein gestochenes Silikonohr mit.</p>
 <table><tr><th style="width:58mm">Aufgabe</th><th style="width:20mm">Datum</th><th style="width:22mm">Durchgänge</th><th style="width:26mm">Selbstkontrolle erfüllt</th><th>Notizen</th></tr>
 ${L.aufgaben.map((x, i) => `<tr><td>Trocken ${i + 1}: ${esc(x.titel)}</td><td></td><td></td><td>☐</td><td></td></tr>`).join("")}${(L.stich ? L.stich.aufgaben : []).map((x, i) => `<tr><td>Stich ${i + 1}: ${esc(x.titel)}</td><td></td><td></td><td>☐</td><td></td></tr>`).join("")}
 </table>
 <h2>Trockenübung 6: Der Ablauf aus dem Gedächtnis</h2>
-<p>Schreib alle 26 Schritte und die Ergänzungen der Akademie (7a, 8a, 9a, 13a) auf, ohne nachzuschauen. Dann mit Modul 9 vergleichen und Fehlendes in Rot ergänzen.</p>
+<p>Schreib alle 26 Schritte und die Ergänzungen der Akademie (4a, 8a, 9a, 13a) auf, ohne nachzuschauen. Dann mit Modul 9 vergleichen und Fehlendes in Rot ergänzen.</p>
 <div class="zwei"><table>${zeilen(1, 13)}</table><table>${zeilen(14, 26)}</table></div>
 `);
 }

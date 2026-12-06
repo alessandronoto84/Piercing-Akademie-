@@ -92,13 +92,13 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "El PTFE es un plástico que muchos conocen por su nombre comercial Teflon." },
         { typ: "liste", titel: "Características especiales", punkte: ["químicamente muy resistente", "muy liso, con muy poca fricción", "prácticamente nada se adhiere al PTFE, lo que lo convierte en la joya inicial ideal", "según la experiencia, los piercings con PTFE como joya inicial suelen cicatrizar más rápido que con titanio; no está demostrado por estudios", "gracias a su alta resistencia térmica, se puede esterilizar en autoclave sin problemas"] },
-        { typ: "merke", text: "Para las joyas iniciales, la Academia usa siempre titanio o PTFE." },
-        { typ: "achtung", text: "Excepción: no uses PTFE en el piercing de lengua (pág. 90)." }
+        { typ: "merke", text: "Para las joyas iniciales, la Academia usa siempre titanio o PTFE. Ambos están permitidos; si la ficha técnica no dice otra cosa, puedes elegir." },
+        { typ: "achtung", text: "Excepción: en la lengua usas siempre titanio, nunca PTFE. El PTFE es demasiado blando y se puede morder hasta romperlo (pág. 90)." }
       ],
       fragen: [
         ["¿Por qué el PTFE es una joya inicial ideal?", ["Prácticamente nada se adhiere al PTFE", "Es especialmente rígido y estable", "Libera iones de plata que matan gérmenes", "Pesa más que el titanio y queda más firme"], "Según la experiencia, el canal suele cicatrizar más rápido.", "S. 60"],
         ["¿Se puede esterilizar el PTFE en autoclave?", ["Sí, sin problemas", "No, se funde a 134 °C", "Solo a 121 °C", "Solo en esterilizador de aire caliente"], "Alta resistencia térmica.", "S. 60"],
-        ["¿En qué piercing no usas PTFE?", ["En el piercing de lengua", "En el Lobe", "En el Helix", "En el ombligo"], "Indicación en la ficha técnica de la lengua.", "S. 90"]
+        ["¿En qué piercing no usas PTFE?", ["En el piercing de lengua", "En el Lobe", "En el Helix", "En el ombligo"], "En la lengua siempre titanio: el PTFE es demasiado blando y se puede morder hasta romperlo (ficha técnica de la lengua).", "S. 90"]
       ]
     },
     {
@@ -178,13 +178,13 @@ KURS.module.push({
         { typ: "achtung", text: "La joya inicial debe tener siempre una longitud extra de unos 4 mm. El canal de la perforación recién hecho puede hincharse y nunca debe quedar cerrado ni oprimido por bolas o discos durante la fase de cicatrización. Esto vale para las barras; en los aros (por ejemplo helix, septum, Príncipe Alberto) lo que importa es un diámetro interior suficientemente grande." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Mide la zona con el calibre (una herramienta que mide joyas y distancias al milímetro; más en el módulo 7) y planifica la longitud extra antes de sacar la joya inicial de su envase estéril. Si el calibre toca la piel del cliente, debe ser estéril (módulo 9). Tras la cicatrización puede colocarse una segunda joya más corta." },
+        { typ: "praxis", text: "Mide la zona con el calibre (una herramienta que mide joyas y distancias al milímetro; más en el módulo 7) y planifica la longitud extra antes de sacar la joya inicial de su envase estéril. En el procedimiento (módulo 9) eliges el tipo de joya en el paso 7; la longitud exacta la fijas después de medir (entre el 9 y el 9a), y solo entonces abres el envase. Si el calibre toca la piel del cliente, debe ser estéril (módulo 9). Tras la cicatrización puede colocarse una segunda joya más corta." },
         { typ: "merke", text: "Regla práctica para aros: diámetro interior = el doble de la distancia del canal al borde + unos 2 mm, redondeado hacia arriba a la siguiente medida disponible. Valores iniciales de la Academia: septum herradura 1,2 mm de 8 mm (nariz grande: 9 mm), Smiley herradura 1,2 mm de 6 mm (frenillo alto: 8 mm), helix aro de bola cautiva 1,2 mm de 10 mm. Rook y daith llevan primero un barbell curvo; un aro (unos 8–10 mm), solo tras la cicatrización. La regla queda a propósito por encima de los valores de los piercings ya cicatrizados." }
       ],
       fragen: [
         ["¿Cuánta longitud extra necesita una joya inicial?", ["Unos 4 mm", "Aproximadamente 1 mm", "Unos 8 mm", "Aproximadamente 1 cm"], "El canal recién hecho puede hincharse.", "S. 74"],
         ["¿Por qué la joya inicial no debe ser demasiado corta?", ["Porque las bolas o discos oprimirían el canal hinchado", "Porque se caería con más facilidad", "Porque las barras cortas liberan más níquel", "Porque sería más difícil de limpiar"], "Si el canal se hincha, nada debe oprimirlo.", "S. 74"],
-        ["¿Con qué mides la zona para la joya?", ["Con el calibre", "Con una regla sobre la piel", "Con el tubo receptor", "A ojo y con el marcador cutáneo"], "Ver herramientas en el módulo 7.", "S. 68"]
+        ["¿Con qué mides la zona para la joya?", ["Con el calibre", "Con una cinta métrica no estéril sobre la piel", "Con el tubo receptor", "Con la punta de la cánula"], "Ver herramientas en el módulo 7. En el cliente el calibre es estéril; sin calibre estéril mides sin contacto con la piel con una regla estéril o a ojo (módulo 9).", "S. 68"]
       ]
     }
   ],

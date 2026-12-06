@@ -13,7 +13,7 @@ KURS.abschluss = {
   // Starterpaket der Akademie (Liste von Alessandro): [Artikel, Menge]
   starterpaket: [
     { gruppe: "Werkzeuge und Hilfsmittel", punkte: [
-      ["Kanülen 18G", "50"], ["Kanülen 16G", "50"], ["Snaptiles", "30"], ["Nadelauffangrohr", "1"], ["Klemmzangen", "2"], ["Schere", "1"],
+      ["Kanülen 18G", "50"], ["Kanülen 16G", "50"], ["Snaptiles", "50"], ["Nadelauffangrohr", "1"], ["Gazeklemmen, steril (Einweg) – für Zunge, Bauchnabel, Brustwarze und Christina", "5"], ["Septumzange", "2"], ["Klemmzangen", "2"], ["Schere", "1"],
       ["Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)", "100"], ["Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)", "50"], ["Einführhilfen", "1,2 mm und 1,6 mm"], ["Kugelgreifer", "2, 3, 4 und 5 mm"],
       ["Messschieber (steril, wenn er am Kunden die Haut berührt)", "1"], ["Ringöffnungszange und Ringschließzange", "je 1"], ["Alkoholtupfer", "1 Packung"], ["Einmalunterlagen", "1 Packung"],
       ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächendesinfektion", "1"], ["Instrumentendesinfektion", "1"], ["Kochsalzlösung", "20"],
@@ -23,13 +23,13 @@ KURS.abschluss = {
       ["Labret 1,2 × 7 mm", "5"], ["Labret 1,2 × 8 mm", "10"], ["Labret 1,2 × 9 mm", "5"], ["Labret 1,2 × 10 mm", "5"], ["Labret 1,2 × 12 mm", "3"],
       ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell Titan 1,6 × 20 mm (Zunge: kein PTFE)", "4"], ["Barbell 1,6 × 38 mm", "4"],
       ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane PTFE 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzerstein 1,6 × 14 mm (Stein gefasst, nicht geklebt)", "3"],
-      ["Hufeisen 1,2 mm, Innendurchmesser 6 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 8 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 9 mm", "4"]
+      ["Hufeisen 1,2 mm, Innendurchmesser 6 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 8 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 9 mm", "4"], ["Klemmkugelring Titan 1,2 mm, Innendurchmesser 10 mm (Helix)", "4"]
     ] },
     { gruppe: "Silikon-Übungsmodelle (Set)", punkte: [
       ["Silikon-Ohr", "1"], ["Silikon-Nase", "1"], ["Silikon-Mund", "1"], ["Silikon-Zunge", "1"], ["Silikon-Bauchnabel", "1"]
     ] },
     { gruppe: "Kugeln aus Titan", punkte: [
-      ["Silberfarben 1,2 × 3 mm", "20"], ["Silberfarben 1,6 × 4 mm", "10"], ["Silberfarben 1,6 × 5 mm", "10"], ["Silberfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm; Stein gefasst, nicht geklebt)", ""], ["Goldfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm; Stein gefasst, nicht geklebt)", ""]
+      ["Silberfarben 1,2 × 3 mm", "20"], ["Silberfarben 1,6 × 4 mm", "10"], ["Silberfarben 1,6 × 5 mm", "10"], ["Silberfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)", ""], ["Goldfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)", ""]
     ] }
   ],
   // Empfohlene Shops der Akademie
@@ -41,10 +41,7 @@ KURS.abschluss = {
   zusatzTitel: "Außerdem brauchst du für dein Studio",
   material: [
     { gruppe: "Klemmen und Instrumente", punkte: [
-      "Gazeklemme für Zunge, Bauchnabel, Brustwarze und Christina (steril: als Einweg-Gazeklemme oder nach jedem Kunden autoklaviert)",
-      "Septumzange",
-      "Pinzette für Klemmkugelringe",
-      "Klemmkugelringe aus Titan 1,2 mm, Innendurchmesser 10 mm (Helix)"
+      "Pinzette für Klemmkugelringe"
     ] },
     { gruppe: "Hygiene", punkte: [
       "Händedesinfektionsmittel",
@@ -198,10 +195,10 @@ KURS.abschluss = {
   "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht.": "This is what you need to work as a piercer. First the Academy's starter kit with quantities, below it what you also need for your studio. You do not need 14G (Prince Albert, tunnel) at the start.",
   "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig, Preise selbst vergleichen.": "The Academy's partner shop, for almost everything. Exceptions: needles/cannulas, jewellery and jewellery displays come from Murostar; instrument trays and saline solution are available cheaply from various suppliers, compare prices yourself.",
   "Bauchnabel-Banane mit Glitzerstein 1,6 × 14 mm (Stein gefasst, nicht geklebt)": "Navel curved barbell with sparkling stone 1.6 × 14 mm (stone set, not glued)",
-  "Silberfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm; Stein gefasst, nicht geklebt)": "Silver-coloured, glitter 1.2 × 3 mm (ball diameter 2.5 mm; stone set, not glued)",
-  "Goldfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm; Stein gefasst, nicht geklebt)": "Gold-coloured, glitter 1.2 × 3 mm (ball diameter 2.5 mm; stone set, not glued)",
-  "Gazeklemme für Zunge, Bauchnabel, Brustwarze und Christina (steril: als Einweg-Gazeklemme oder nach jedem Kunden autoklaviert)": "Gauze clamp for tongue, navel, nipple and Christina (sterile: single-use gauze clamp or autoclaved after every client)",
-  "Klemmkugelringe aus Titan 1,2 mm, Innendurchmesser 10 mm (Helix)": "Titanium ball closure rings 1.2 mm, inner diameter 10 mm (helix)",
+  "Silberfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)": "Silver-coloured, glitter, for 1.2 mm bars, ball diameter 2.5 mm (stone set, not glued)",
+  "Goldfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)": "Gold-coloured, glitter, for 1.2 mm bars, ball diameter 2.5 mm (stone set, not glued)",
+  "Gazeklemmen, steril (Einweg) – für Zunge, Bauchnabel, Brustwarze und Christina": "Gauze clamps, sterile (single-use) – for tongue, navel, nipple and Christina",
+  "Klemmkugelring Titan 1,2 mm, Innendurchmesser 10 mm (Helix)": "Titanium ball closure ring 1.2 mm, inner diameter 10 mm (helix)",
   "Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)": "Surgical pens (disposable skin markers, one per client)",
   "Messschieber (steril, wenn er am Kunden die Haut berührt)": "Caliper (sterile if it touches the client’s skin)",
   "Sterile Tupfer (zum Trockentupfen im Mund und als Schutz vor dem Mund beim Kodan an der Lippe)": "Sterile swabs (for dabbing dry in the mouth and to shield the mouth when spraying Kodan on the lip)"
@@ -329,10 +326,10 @@ KURS.abschluss = {
   "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht.": "Esto es lo que necesitas para trabajar como piercer. Primero el paquete inicial de la Academia con cantidades y, debajo, lo que necesitas además para tu estudio. El 14G (Príncipe Alberto, túnel) no lo necesitas al principio.",
   "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig, Preise selbst vergleichen.": "Tienda colaboradora de la Academia, para casi todo. Excepciones: las agujas o cánulas, las joyas y los expositores de joyas, en Murostar; las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios.",
   "Bauchnabel-Banane mit Glitzerstein 1,6 × 14 mm (Stein gefasst, nicht geklebt)": "Banana de ombligo con piedra brillante 1,6 × 14 mm (piedra engastada, no pegada)",
-  "Silberfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm; Stein gefasst, nicht geklebt)": "Color plata, con brillo 1,2 × 3 mm (diámetro de la bola 2,5 mm; piedra engastada, no pegada)",
-  "Goldfarben, Glitzer 1,2 × 3 mm (Kugeldurchmesser 2,5 mm; Stein gefasst, nicht geklebt)": "Color oro, con brillo 1,2 × 3 mm (diámetro de la bola 2,5 mm; piedra engastada, no pegada)",
-  "Gazeklemme für Zunge, Bauchnabel, Brustwarze und Christina (steril: als Einweg-Gazeklemme oder nach jedem Kunden autoklaviert)": "Pinza de gasa para lengua, ombligo, pezón y Christina (estéril: de un solo uso o autoclavada después de cada cliente)",
-  "Klemmkugelringe aus Titan 1,2 mm, Innendurchmesser 10 mm (Helix)": "Aros de bola cautiva de titanio 1,2 mm, diámetro interior 10 mm (hélix)",
+  "Silberfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)": "Color plata, con brillo, para barras de 1,2 mm, diámetro de la bola 2,5 mm (piedra engastada, no pegada)",
+  "Goldfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)": "Color oro, con brillo, para barras de 1,2 mm, diámetro de la bola 2,5 mm (piedra engastada, no pegada)",
+  "Gazeklemmen, steril (Einweg) – für Zunge, Bauchnabel, Brustwarze und Christina": "Pinzas de gasa, estériles (de un solo uso) – para lengua, ombligo, pezón y Christina",
+  "Klemmkugelring Titan 1,2 mm, Innendurchmesser 10 mm (Helix)": "Aro de bola cautiva de titanio 1,2 mm, diámetro interior 10 mm (hélix)",
   "Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)": "Rotuladores quirúrgicos (marcadores cutáneos desechables, uno por cliente)",
   "Messschieber (steril, wenn er am Kunden die Haut berührt)": "Calibre (estéril si toca la piel del cliente)",
   "Sterile Tupfer (zum Trockentupfen im Mund und als Schutz vor dem Mund beim Kodan an der Lippe)": "Gasas estériles (para secar dentro de la boca y para proteger la boca al rociar Kodan en el labio)"

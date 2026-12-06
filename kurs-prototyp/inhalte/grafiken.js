@@ -137,7 +137,7 @@ window.KURS = window.KURS || { module: [] };
   // Augenbraue: Foto 431 × 480, Ausschnitt bis y = 360. Außen links, Nase rechts außerhalb des Bildes.
   G.augenbraue = { w: 463, h: 500,
     alt: "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: Stirnnerv (N. supraorbitalis) etwa über der Pupille und innerer Stirnnerv (N. supratrochlearis) weiter innen.",
-    text: "Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.",
+    text: "Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel, mit etwa 8 mm Stichkanal.",
     svg: "" };
   Object.defineProperty(G.augenbraue, "svg", { get: function () {
     var X = 16, Y = 10, q = function (x, y) { return [x + X, y + Y]; };
@@ -154,7 +154,7 @@ window.KURS = window.KURS || { module: [] };
       "</g>",
       nrPunkt(st[0] + 4, st[1] + 4, 1, "fok"), nrPunkt(so[0] + 16, so[1] + 12, 2), nrPunkt(sth[0] - 16, sth[1] + 14, 3),
       fotoLegende([
-        ["Augenbrauenpiercing", "nur im äußeren Drittel und oberflächlich", "fok"],
+        ["Augenbrauenpiercing", "nur im äußeren Drittel, etwa 8 mm Stichkanal", "fok"],
         ["Stirnnerv (N. supraorbitalis)", "Gefühlsnerv, tritt etwa über der Pupille aus"],
         ["Innerer Stirnnerv (N. supratrochlearis)", "weiter innen, über dem inneren Augenwinkel"]
       ], X, Y + 360 + 26)

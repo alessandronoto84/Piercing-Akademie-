@@ -95,11 +95,11 @@ KURS.module.push({
         ] },
         { typ: "merke", text: "Only buy from suppliers who provide the proof listed above: material certificates for initial jewelry, VAH listing for disinfectants, sterile individual packaging for cannulas." },
         { typ: "liste", titel: "Preview: the Academy starter kit", punkte: [
-          "Cannulas: 50 × 18G and 50 × 16G, plus 30 Snaptiles and 1 receiving tube. You do not need 14G at the start.",
-          "Tools: 2 holding pliers, scissors, ball grabbers (2, 3, 4 and 5 mm), caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm.",
+          "Cannulas: 50 × 18G and 50 × 16G, plus 50 Snaptiles and 1 receiving tube. You do not need 14G at the start.",
+          "Tools: 5 sterile single-use gauze clamps (tongue, navel, nipple, Christina), 2 septum forceps, 2 holding pliers, scissors, ball grabbers (2, 3, 4 and 5 mm), caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm.",
           "Disposables: 100 pairs of sterile disposable gloves, 50 single-use skin markers (one per client), 50 disposable instrument trays, alcohol swabs, disposable pads, couch covers, sterile plasters.",
           "Disinfection and care: Kodan, surface and instrument disinfectant, 20 × saline solution, sharps container.",
-          "Initial jewelry, sterile, titanium or PTFE: labrets 1.2 mm (7 to 12 mm), barbells 1.2 and 1.6 mm (tongue: titanium 1.6 × 20 mm), curved barbells 1.2 and 1.6 mm, horseshoes 1.2 mm (6, 8 and 9 mm), plus titanium balls.",
+          "Initial jewelry, sterile, titanium or PTFE: labrets 1.2 mm (7 to 12 mm), barbells 1.2 and 1.6 mm (tongue: titanium 1.6 × 20 mm), curved barbells 1.2 and 1.6 mm, horseshoes 1.2 mm (6, 8 and 9 mm), 4 ball closure rings 1.2 mm with 10 mm inner diameter (helix), plus titanium balls.",
           "Silicone practice models: ear, nose, mouth, tongue, navel.",
           "Also: hand mirror, hair ties and hair clips, flashlight (ideally with green light)."
         ] },
@@ -117,7 +117,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "A written consent form before every piercing (module 2).",
-          "Check age (module 2): the Academy recommends ear lobes (lobe) from 10, other piercings from 14, cartilage, nipple and intimate piercings from 18; under 18 only with the written consent of the parents or legal guardians. You decide for your own studio from what age you pierce.",
+          "Check age (module 2): the Academy recommends ear lobes (lobe) from 10, other piercings from 14, cartilage, nipple and intimate piercings from 18; under 18 only with the written consent of the parents or legal guardians, and a parent or legal guardian is present in person and signs on site. You decide for your own studio from what age you pierce.",
           "No health claims, and no advertising based on them.",
           "You turn down piercings you have not safely mastered: as a beginner you only pierce Group A and turn down Group C; you never perform piercings marked “Do not perform” (Group D, module 8).",
           "If complications occur, you refer the client to a doctor."
@@ -128,7 +128,7 @@ KURS.module.push({
         ["What do you do with piercings marked “Do not perform”?", ["I never perform them", "I perform them only for regular clients", "I perform them with anesthesia", "I perform them after written consent"], "Risk of serious harm.", "S. 103–110"],
         ["Does the Academy’s certificate replace an official permit?", ["No, it is proof of participation and training", "Yes, in Niedersachsen", "Yes, together with the business registration", "Yes, it is state-recognized"], "The trade office and the local public health office decide.", "Akademie"],
         ["When do you publish photos of clients’ piercings?", ["Only after written consent", "Immediately, if the face can’t be seen", "After verbal agreement", "After the withdrawal period has expired"], "See module 2.", "S. 1"],
-        ["Case: A 16-year-old comes in alone and wants a piercing. What do you do?", ["Without the written consent of the parents or legal guardians you don’t pierce", "You pierce if he shows his ID", "You pierce a lobe, that is always allowed", "You pierce if he signs the consent form himself"], "Under 18 only with the written consent of the parents or legal guardians; the Academy recommends cartilage, nipple and intimate piercings only from 18 (module 2).", "Modul 2 und 8"]
+        ["Case: A 16-year-old comes in alone and wants a piercing. What do you do?", ["You don’t pierce; he comes back with a parent or legal guardian who signs on site", "You pierce if he shows his ID", "You pierce a lobe, that is always allowed", "You pierce if he signs the consent form himself"], "Under 18 only with the written consent of the parents or legal guardians, and a parent or legal guardian is present in person; a note brought along is not enough. The Academy recommends cartilage, nipple and intimate piercings only from 18 (module 2).", "Modul 2 und 8"]
       ]
     },
     {
@@ -139,8 +139,8 @@ KURS.module.push({
         { typ: "text", text: "Here you see the next steps after the course. The costs are rough guide values; what applies in your federal state you clarify with the local authorities." },
         { typ: "liste", titel: "Where to start", punkte: [
           "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril.",
-          "In the Basic package, practise on the silicone model first until you feel confident.",
-          "With the Practice or Complete package, you pierce under supervision on the practice day.",
+          "In the Basic package, you only pierce people once you have completed the course and practised on the silicone models until you feel confident.",
+          "With the Practice or Complete package, you first pierce under supervision on the practice day.",
           "Document every piercing: photo, date, healing."
         ] },
         { typ: "liste", titel: "Registering your business", punkte: [

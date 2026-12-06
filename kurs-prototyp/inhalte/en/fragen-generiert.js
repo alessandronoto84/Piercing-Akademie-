@@ -787,7 +787,7 @@ KURS.lektionsfragen = {
     "Segment ring",
     "Labret"
    ],
-   "Christina data sheet: Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm (long piercing channel: 16 mm).",
+   "Christina data sheet: Academy standard: 16G cannula, gauze clamp, curved barbell (banana) 1.6 mm of the right length (measured piercing channel + about 4 mm).",
    "S. 105"
   ],
   [
@@ -798,7 +798,7 @@ KURS.lektionsfragen = {
     "Biopsy punch",
     "20G cannula"
    ],
-   "Christina data sheet: Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm (long piercing channel: 16 mm).",
+   "Christina data sheet: Academy standard: 16G cannula, gauze clamp, curved barbell (banana) 1.6 mm of the right length (measured piercing channel + about 4 mm).",
    "S. 105"
   ],
   [
@@ -1012,7 +1012,7 @@ KURS.lektionsfragen = {
    [
     "Disinfect the area (alcohol swab)",
     "Disinfect your hands and put on fresh, sterile gloves for every client",
-    "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
+    "While the client fills in the consent form, prepare the workstation",
     "Apply the clamp or receiving tube"
    ],
    "Step 8: Disinfect the area (alcohol swab).",

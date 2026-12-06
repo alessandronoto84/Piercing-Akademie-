@@ -787,7 +787,7 @@ KURS.lektionsfragen = {
     "Segmentring",
     "Labret"
    ],
-   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm).",
+   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane 1,6 mm in passender Länge (gemessener Stichkanal + etwa 4 mm).",
    "S. 105"
   ],
   [
@@ -798,7 +798,7 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm).",
+   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane 1,6 mm in passender Länge (gemessener Stichkanal + etwa 4 mm).",
    "S. 105"
   ],
   [
@@ -1012,7 +1012,7 @@ KURS.lektionsfragen = {
    [
     "Die Stelle desinfizieren (Alkoholtupfer)",
     "Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
+    "Während der Kunde die Einverständniserklärung ausfüllt, den Arbeitsplatz vorbereiten",
     "Klemme bzw. Nadelauffangrohr anlegen"
    ],
    "Schritt 8: Die Stelle desinfizieren (Alkoholtupfer).",

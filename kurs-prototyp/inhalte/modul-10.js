@@ -56,7 +56,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Jeder Mensch heilt anders, und einige Umstände beeinflussen die Heilungszeit. Die folgenden Zeiten sind Richtwerte, wenn das Piercing optimal und ohne Komplikationen verheilt." },
         { typ: "tabelle", kopf: ["Piercing", "Abheilzeit"], zeilen: [
-          ["Knorpelpiercings", "mindestens 3 Monate"], ["Lobe", "ca. 2 Monate"], ["Bauchnabel", "ca. 4 bis 6 Monate"], ["Labret", "ca. 1 bis 2 Monate"], ["Lippenbändchen", "ca. 1 Monat"], ["Zunge", "ca. 1 Monat"], ["Brustwarze", "3 bis 12 Monate"], ["Augenbraue", "ca. 1 Monat"], ["Septum", "ca. 2 bis 3 Monate"], ["Nostril", "ca. 3 bis 6 Monate (wie Knorpel: mindestens 3 Monate)"], ["Surface", "6 bis 12 Monate, oft länger"], ["Intim", "2 bis 3 Monate (Ausnahmen: Frenulum schneller, etwa 1 bis 2 Monate; Christina und Pubic langsamer, wie Surface 6 bis 12 Monate)"]
+          ["Knorpelpiercings", "mindestens 3 Monate"], ["Lobe", "ca. 2 Monate"], ["Bauchnabel", "ca. 4 bis 6 Monate"], ["Labret", "ca. 1 bis 2 Monate"], ["Medusa, Monroe, Madonna", "wie Labret, ca. 1 bis 2 Monate"], ["Lippenbändchen", "ca. 1 Monat"], ["Zunge", "ca. 1 Monat"], ["Brustwarze", "3 bis 12 Monate"], ["Augenbraue", "ca. 1 Monat"], ["Septum", "ca. 2 bis 3 Monate"], ["Nostril", "ca. 3 bis 6 Monate (wie Knorpel: mindestens 3 Monate)"], ["Surface", "6 bis 12 Monate, oft länger"], ["Intim", "2 bis 3 Monate (Ausnahmen: Frenulum schneller, etwa 1 bis 2 Monate; Christina und Pubic langsamer, wie Surface 6 bis 12 Monate)"]
         ] },
         { typ: "diagramm", titel: "Abheilzeiten im Vergleich", einheit: "Monate, Richtwerte bei komplikationsfreier Heilung", max: 12, schritt: 1,
           alt: "Balkendiagramm der Abheilzeiten in Monaten: Zunge, Lippenbändchen und Augenbraue etwa 1, Labret 1 bis 2, Lobe etwa 2, Septum 2 bis 3, Intim 2 bis 3, Knorpel mindestens 3, Nostril 3 bis 6, Bauchnabel 4 bis 6, Surface 6 bis 12, Brustwarze 3 bis 12 Monate.",
@@ -143,7 +143,7 @@ KURS.module.push({
         { typ: "text", text: "Wildes Fleisch (Fachbegriff: Hypergranulation) entsteht durch dauerhafte Reizung der Wunde, zum Beispiel durch Druck, Reibung oder Bewegung des Schmucks: Das Granulationsgewebe wächst über den Wundrand hinaus und bildet eine rote, fleischähnliche Masse, sodass sich die Wunde nicht mehr mit Haut schließen kann." },
         { typ: "schritte", titel: "So kannst du vorgehen", punkte: [
           "Nichts tun: Es kann von selbst verschwinden; meist stößt der Körper es ab.",
-          "Dehydrieren: Kochsalzlösung oder Kamillentee können helfen, es zurückzudrängen. Teebaumöl oder Eukalyptusöl sind nicht sicher belegt, nur verdünnt (siehe Lektion „Entzündungen“). Kein Wasserstoffperoxid: Es schädigt auch gesundes Gewebe.",
+          "Keine Hausmittel: kein Kamillentee, kein Teebaumöl oder Eukalyptusöl und kein Wasserstoffperoxid (es schädigt auch gesundes Gewebe). Der Kunde pflegt weiter wie gewohnt, zum Beispiel mit Kochsalzlösung, und kommt zu dir als Piercer; du entscheidest über die nächsten Wege oder schickst ihn zum Arzt.",
           "Wildfleischdisk: eine Kunststoffscheibe, die auf den Schmuck gestülpt wird.",
           "Schmuckform oder Material ändern, zum Beispiel ein Titan-Labret gegen einen PTFE-Barbell tauschen. Das macht nur der Piercer, steril und mit Ersteinsatz-Material.",
           "Hilft nichts davon: Der Kunde geht zum Arzt oder Dermatologen, der das wilde Fleisch chirurgisch entfernt."

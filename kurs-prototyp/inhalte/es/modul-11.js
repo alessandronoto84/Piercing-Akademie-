@@ -95,11 +95,11 @@ KURS.module.push({
         ] },
         { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." },
         { typ: "liste", titel: "Vista previa: paquete inicial de la Academia", punkte: [
-          "Cánulas: 50 × 18G y 50 × 16G, además de 30 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
-          "Herramientas: 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm.",
+          "Cánulas: 50 × 18G y 50 × 16G, además de 50 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
+          "Herramientas: 5 pinzas de gasa estériles de un solo uso (lengua, ombligo, pezón, Christina), 2 pinzas de septum, 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm.",
           "Material desechable: 100 pares de guantes desechables estériles, 50 marcadores cutáneos desechables (uno por cliente), 50 bandejas de instrumental desechables, toallitas con alcohol, empapadores desechables, fundas para la camilla, apósitos estériles.",
           "Desinfección y cuidado: Kodan, desinfectante de superficies y de instrumental, 20 × solución salina, contenedor para objetos punzantes.",
-          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm, herraduras de 1,2 mm (6, 8 y 9 mm), además de bolas de titanio.",
+          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm, herraduras de 1,2 mm (6, 8 y 9 mm), 4 aros de bola cautiva de 1,2 mm con 10 mm de diámetro interior (hélix), además de bolas de titanio.",
           "Modelos de práctica de silicona: oreja, nariz, boca, lengua, ombligo.",
           "Además: espejo de mano, gomas y pinzas para el pelo, linterna (idealmente de luz verde)."
         ] },
@@ -117,7 +117,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Antes de cada piercing, un formulario de consentimiento por escrito (módulo 2).",
-          "Comprobar la edad (módulo 2): la Academia recomienda los agujeros en el lóbulo (lobe) a partir de los 10 años, los demás piercings a partir de los 14 y los de cartílago, pezón e íntimos a partir de los 18; a los menores de 18, solo con el consentimiento por escrito de los padres o tutores legales. A partir de qué edad perforas lo decides tú para tu estudio.",
+          "Comprobar la edad (módulo 2): la Academia recomienda los agujeros en el lóbulo (lobe) a partir de los 10 años, los demás piercings a partir de los 14 y los de cartílago, pezón e íntimos a partir de los 18; a los menores de 18, solo con el consentimiento por escrito de los padres o tutores legales, y uno de ellos está presente en persona y firma en el estudio. A partir de qué edad perforas lo decides tú para tu estudio.",
           "Ninguna promesa de curación, tampoco en la publicidad.",
           "Rechazas los piercings que no dominas con seguridad: como principiante solo perforas el grupo A y rechazas el grupo C; los piercings marcados con «No realizar» (grupo D) no los realizas nunca (módulo 8).",
           "Si hay complicaciones, remites al cliente a un médico."
@@ -128,7 +128,7 @@ KURS.module.push({
         ["¿Qué haces con los piercings marcados con «No realizar»?", ["No los realizo nunca", "Solo los realizo a clientes habituales", "Los realizo con anestesia", "Los realizo tras un consentimiento por escrito"], "Riesgo de daño grave.", "S. 103–110"],
         ["¿El certificado de la Academia sustituye a una autorización oficial?", ["No, es un justificante de participación y formación práctica", "Sí, en Niedersachsen", "Sí, junto con el registro comercial", "Sí, está reconocido por el Estado"], "Deciden la oficina de comercio y la oficina local de salud pública.", "Akademie"],
         ["¿Cuándo publicas fotos de piercings de clientes?", ["Solo tras un consentimiento por escrito", "Enseguida, si no se ve la cara", "Tras un consentimiento verbal", "Al terminar el plazo de desistimiento"], "Ver módulo 2.", "S. 1"],
-        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["Sin el consentimiento por escrito de los padres o tutores legales no perforas", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales; la Academia recomienda los piercings de cartílago, pezón e íntimos solo a partir de los 18 (módulo 2).", "Modul 2 und 8"]
+        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["No perforas; vuelve con uno de sus padres o tutores legales, que firma en el estudio", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales, y uno de ellos está presente en persona; no basta con una nota traída de casa. La Academia recomienda los piercings de cartílago, pezón e íntimos solo a partir de los 18 (módulo 2).", "Modul 2 und 8"]
       ]
     },
     {
@@ -139,8 +139,8 @@ KURS.module.push({
         { typ: "text", text: "Aquí ves los siguientes pasos después del curso. Los costes son valores orientativos aproximados; lo que rige en tu estado federado lo aclaras con las autoridades locales." },
         { typ: "liste", titel: "Por dónde empezar", punkte: [
           "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril.",
-          "En el Paquete Básico practicas antes en el modelo de silicona hasta que te sientas seguro.",
-          "Con el Paquete Práctica o Completo perforas bajo supervisión en el día de práctica.",
+          "Con el Paquete Básico solo perforas a personas cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro.",
+          "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica.",
           "Documenta cada piercing: foto, fecha, cicatrización."
         ] },
         { typ: "liste", titel: "Dar de alta la actividad", punkte: [

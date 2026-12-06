@@ -46,7 +46,7 @@ KURS.module.push({
       seite: "S. 11–12",
       inhalt: [
         { typ: "achtung", text: "In piercing it is unusual, and in Germany prohibited, to use prescription anesthetics and painkillers, for example opiates. Regional anesthesia of the spinal cord, nerve plexuses or individual nerves may only be performed by a doctor. Over-the-counter products for external use from the pharmacy are permitted, for example lidocaine creams such as EMLA. Any injection is reserved for doctors." },
-        { typ: "merke", text: "You only ever work in a separate, quiet room that only the client and you have access to: for hygiene and so that no stress factors such as people coming and going, the telephone or the doorbell get in the way. In that moment, nothing is important enough to disturb this calm." }
+        { typ: "merke", text: "You only ever work in a separate, quiet room that only the client and you have access to (for minors, also a parent or legal guardian): for hygiene and so that no stress factors such as people coming and going, the telephone or the doorbell get in the way. In that moment, nothing is important enough to disturb this calm." }
       ],
       fragen: [
         ["Are piercers allowed to use prescription anesthetics or painkillers such as opiates?", ["No", "Yes, with written consent", "Only for intimate piercings", "Yes, if a doctor has prescribed them"], "Unusual and prohibited in Germany.", "S. 11"],
