@@ -230,6 +230,26 @@ KURS.bilder = {
 "h": 269,
 "seite": 66
 },
+"snaptile": {
+"src": "inhalte/bilder/snaptile.webp",
+"w": 420,
+"h": 451
+},
+"gazeklemme": {
+"src": "inhalte/bilder/gazeklemme.webp",
+"w": 420,
+"h": 451
+},
+"septumzange": {
+"src": "inhalte/bilder/septumzange.webp",
+"w": 420,
+"h": 451
+},
+"pinzette": {
+"src": "inhalte/bilder/pinzette.webp",
+"w": 420,
+"h": 451
+},
 "klemmzange": {
 "src": "inhalte/bilder/klemmzange.webp",
 "w": 269,

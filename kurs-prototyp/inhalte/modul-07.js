@@ -86,7 +86,7 @@ KURS.module.push({
         { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septumzange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8). Die Klemme nimmst du erst ab, wenn die Stahlnadel herausgezogen und im Nadelabwurfbehälter ist (Modul 9, Schritte 13 und 13a)." },
         { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein steriles Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ebenfalls steril, entweder als Einweg-Gazeklemme oder als Dauerwerkzeug, das nach jedem Kunden sterilisiert wird (Autoklav oder Sterilisations-Dienstleister). Standard der Akademie ist das Snaptile; die Gazeklemme nimmst du dort, wo das Snaptile zu klein ist, zum Beispiel bei Zunge, Bauchnabel und Brustwarze. Was gilt, steht im Datenblatt." },
         { typ: "text", text: "Einige Piercings lassen sich nicht mit einer Zange stechen. Bei Piercings in der inneren Ohrmuschel, zum Beispiel Rook und Daith, nutzt man das Nadelauffangrohr (Receiving Tube). Es verhindert, dass die Kanüle das umliegende Gewebe verletzt." },
-        { typ: "galerie", titel: "Zangen und Nadelauffangrohr", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]] },
+        { typ: "galerie", titel: "Zangen und Nadelauffangrohr", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["snaptile", "Snaptile (steril, Einweg)"], ["gazeklemme", "Gazeklemme"], ["septumzange", "Septumzange"], ["nadelauffangrohr", "Nadelauffangrohr"]] },
         { typ: "praxis", text: "Bei manchen Piercings nennt das Datenblatt als Standard „freihand“, zum Beispiel beim Industrial (Gruppe B). Das setzt eine sichere Hand voraus, deshalb übst du das Freihandstechen am Übungsmodell (Silikonohr), bevor du es am Kunden machst." }
       ],
       fragen: [
@@ -111,7 +111,7 @@ KURS.module.push({
           ["Mini-Seitenschneider", "Trennt Schmuck auf, wenn sich eine Kugel nicht mehr lösen lässt"]
         ] },
         { typ: "achtung", text: "Mit der Einführhilfe immer sehr vorsichtig vorgehen, um eine Verletzung zu vermeiden." },
-        { typ: "galerie", titel: "Die Hilfswerkzeuge", bilder: [["einfuehrhilfe", "Einführhilfe"], ["klemmzange", "Klemmzange"], ["schere", "Schere"], ["kugelgreifer", "Kugelgreifer"], ["messschieber", "Messschieber"], ["ringoeffnungszange", "Ringöffnungszange"], ["ringschliesszange", "Ringschließzange"], ["taschenlampe", "Taschenlampe (mit Grünlicht-Modus bzw. -Aufsatz)"], ["seitenschneider", "Mini-Seitenschneider"]] }
+        { typ: "galerie", titel: "Die Hilfswerkzeuge", bilder: [["einfuehrhilfe", "Einführhilfe"], ["klemmzange", "Klemmzange"], ["schere", "Schere"], ["kugelgreifer", "Kugelgreifer"], ["pinzette", "Pinzette für Klemmkugelringe"], ["messschieber", "Messschieber"], ["ringoeffnungszange", "Ringöffnungszange"], ["ringschliesszange", "Ringschließzange"], ["taschenlampe", "Taschenlampe (mit Grünlicht-Modus bzw. -Aufsatz)"], ["seitenschneider", "Mini-Seitenschneider"]] }
       ],
       fragen: [
         ["Wofür ist die Schere beim Piercen da?", ["Zum Abschneiden des Kanülenansatzes nach dem Stich", "Zum Kürzen des Ersteinsatzes", "Zum Abschneiden von Haaren an der Stichstelle", "Zum Öffnen der Sterilverpackung"], "Nur das transparente Röhrchen bleibt im Stichkanal; in das Röhrchen wird der Schmuck gesteckt.", "S. 67"],

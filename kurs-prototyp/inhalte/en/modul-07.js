@@ -86,7 +86,7 @@ KURS.module.push({
         { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8). You only remove the clamp once the steel needle has been pulled out and is in the sharps container (module 9, steps 13 and 13a)." },
         { typ: "merke", text: "Single-use or reusable: the Snaptile is a sterile single-use tool and is thrown away after the client. The gauze clamp is sterile too, either as a single-use gauze clamp or as a reusable tool that is sterilised after every client (autoclave or sterilisation service provider). The Academy standard is the Snaptile; you use the gauze clamp where the Snaptile is too small, for example for tongue, navel and nipple. The data sheet tells you which applies." },
         { typ: "text", text: "Some piercings cannot be done with a clamp. For piercings in the inner part of the ear, for example Rook and Daith, you use the receiving tube. It prevents the cannula from injuring the surrounding tissue." },
-        { typ: "galerie", titel: "Clamps and receiving tube", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]] },
+        { typ: "galerie", titel: "Clamps and receiving tube", bilder: [["piercingzange", "Piercing clamps"], ["snaptile", "Snaptile (sterile, single-use)"], ["gazeklemme", "Gauze clamp"], ["septumzange", "Septum forceps"], ["nadelauffangrohr", "Receiving tube"]] },
         { typ: "praxis", text: "For some piercings the data sheet gives “freehand” as the standard, for example for the Industrial (Group B). That requires a steady hand, so you practice freehand piercing on the practice model (silicone ear) before you do it on a client." }
       ],
       fragen: [
@@ -111,7 +111,7 @@ KURS.module.push({
           ["Mini side cutter", "Cuts through jewelry when a ball can no longer be loosened"]
         ] },
         { typ: "achtung", text: "Always proceed very carefully with the insertion taper to avoid injury." },
-        { typ: "galerie", titel: "The auxiliary tools", bilder: [["einfuehrhilfe", "Insertion taper"], ["klemmzange", "Holding pliers"], ["schere", "Scissors"], ["kugelgreifer", "Ball grabber"], ["messschieber", "Caliper"], ["ringoeffnungszange", "Ring opening pliers"], ["ringschliesszange", "Ring closing pliers"], ["taschenlampe", "Flashlight (with green-light mode or attachment)"], ["seitenschneider", "Mini side cutter"]] }
+        { typ: "galerie", titel: "The auxiliary tools", bilder: [["einfuehrhilfe", "Insertion taper"], ["klemmzange", "Holding pliers"], ["schere", "Scissors"], ["kugelgreifer", "Ball grabber"], ["pinzette", "Tweezers for captive bead rings"], ["messschieber", "Caliper"], ["ringoeffnungszange", "Ring opening pliers"], ["ringschliesszange", "Ring closing pliers"], ["taschenlampe", "Flashlight (with green-light mode or attachment)"], ["seitenschneider", "Mini side cutter"]] }
       ],
       fragen: [
         ["What are the scissors for when piercing?", ["For cutting off the cannula hub after piercing", "For shortening the initial jewelry", "For cutting hair at the piercing site", "For opening the sterile packaging"], "Only the transparent tube stays in the piercing channel; the jewelry is inserted into the tube.", "S. 67"],
