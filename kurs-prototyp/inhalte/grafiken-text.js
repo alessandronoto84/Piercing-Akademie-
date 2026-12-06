@@ -261,7 +261,7 @@ en: {
 "Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.": "Colors of anodized titanium, from low to high voltage: bronze, purple, dark blue, blue, light blue, gold, pink, turquoise and green.",
 "Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.": "Anodizing colors titanium without dye: the higher the voltage, the thicker the oxide layer, and the light is refracted differently.",
 // studio3d
-"Arbeitsfläche mit Folie und Instrumentenschale": "Work surface with film and instrument tray",
+"Arbeitsfläche, Folie, Einmal-Instrumententray": "Work surface, film, disposable instrument tray",
 "Nadelabwurf in Griffweite": "Sharps container within reach",
 "Waschbecken, Spender ohne Handkontakt": "Sink, touch-free dispensers",
 "Trittmülleimer": "Step trash can",
@@ -269,7 +269,7 @@ en: {
 "Ultraschallbad (unrein)": "Ultrasonic bath (unclean)",
 "Autoklav": "Autoclave",
 "Sterilgut, geschlossen gelagert (rein)": "Sterile goods, stored closed (clean)",
-"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Instrumentenschale, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Isometric view of a piercing studio: treatment room with work surface, instrument tray, sharps container, sink, step trash can and couch; separated by a wall, the reprocessing room with ultrasonic bath, autoclave and sterile goods cabinet.",
+"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Einmal-Instrumententray, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Isometric view of a piercing studio: treatment room with work surface, disposable instrument tray, sharps container, sink, step trash can and couch; separated by a wall, the reprocessing room with ultrasonic bath, autoclave and sterile goods cabinet.",
 "So kann ein Studio aufgebaut sein (schematisch). Behandlung und Aufbereitung sind räumlich getrennt; benutzte Instrumente wandern von unrein (Ultraschallbad) über den Autoklav nach rein (Schrank) und kreuzen sich nicht mit Sterilgut.": "This is how a studio can be laid out (schematic). Treatment and reprocessing are physically separated; used instruments move from unclean (ultrasonic bath) via the autoclave to clean (cabinet) and never cross paths with sterile goods."
 },
 es: {
@@ -530,7 +530,7 @@ es: {
 "Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.": "Colores del titanio anodizado, de tensión baja a alta: bronce, violeta, azul oscuro, azul, celeste, dorado, rosa, turquesa y verde.",
 "Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.": "El anodizado colorea el titanio sin tintes: cuanto mayor es la tensión, más gruesa es la capa de óxido y la luz se refracta de otra forma.",
 // studio3d
-"Arbeitsfläche mit Folie und Instrumentenschale": "Superficie con film y bandeja de instrumental",
+"Arbeitsfläche, Folie, Einmal-Instrumententray": "Superficie, film y bandeja desechable",
 "Nadelabwurf in Griffweite": "Contenedor de punzantes al alcance",
 "Waschbecken, Spender ohne Handkontakt": "Lavabo, dispensadores sin contacto",
 "Trittmülleimer": "Cubo de pedal",
@@ -538,7 +538,7 @@ es: {
 "Ultraschallbad (unrein)": "Baño de ultrasonidos (sucio)",
 "Autoklav": "Autoclave",
 "Sterilgut, geschlossen gelagert (rein)": "Material estéril, cerrado (limpio)",
-"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Instrumentenschale, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Vista isométrica de un estudio de piercing: sala de tratamiento con superficie de trabajo, bandeja de instrumental, contenedor para objetos punzantes, lavabo, cubo de pedal y camilla; separada por una pared, la sala de reprocesamiento con baño de ultrasonidos, autoclave y armario de material estéril.",
+"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Einmal-Instrumententray, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Vista isométrica de un estudio de piercing: sala de tratamiento con superficie de trabajo, bandeja de instrumental desechable, contenedor para objetos punzantes, lavabo, cubo de pedal y camilla; separada por una pared, la sala de reprocesamiento con baño de ultrasonidos, autoclave y armario de material estéril.",
 "So kann ein Studio aufgebaut sein (schematisch). Behandlung und Aufbereitung sind räumlich getrennt; benutzte Instrumente wandern von unrein (Ultraschallbad) über den Autoklav nach rein (Schrank) und kreuzen sich nicht mit Sterilgut.": "Así puede organizarse un estudio (esquema). El tratamiento y el reprocesamiento están separados físicamente; los instrumentos usados pasan de la zona sucia (baño de ultrasonidos), a través del autoclave, a la zona limpia (armario) y no se cruzan con el material estéril."
 }
 };

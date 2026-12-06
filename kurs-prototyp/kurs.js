@@ -448,7 +448,7 @@
     html += '</div><h2 class="k-h2">' + tr("Training und Nachschlagen") + '</h2><div class="k-modulraster">' +
       '<a class="k-modulkarte" href="#fehler"><span class="label">' + tr("Training") + "</span><strong>" + tr("Fehler-Training") + '</strong><span class="k-meta">' + tr("{n} Fragen, die du falsch beantwortet hast", { n: anzahlFehler() }) + "</span></a>" +
       '<a class="k-modulkarte' + (simulationOffen() ? "" : " k-gesperrt") + '" href="#simulation"><span class="label">' + tr("Abschluss") + "</span><strong>" + tr("Prüfungssimulation") + '</strong><span class="k-meta">' + tr("{n} Fragen aus allen Modulen", { n: simulationsUmfang() }) + (simulationOffen() ? "" : " · " + tr("öffnet nach allen Modulprüfungen")) + "</span></a>" +
-      (LABOR ? '<a class="k-modulkarte" href="#labor"><span class="label">' + tr("Praxis") + "</span><strong>" + tr("Praxislabor") + '</strong><span class="k-meta">' + tr("{n} von {m} Übungen und Clips, wie gestochen wird", { n: laborAnzahl(), m: laborAlle().length }) + "</span></a>" : "") +
+      (LABOR ? '<a class="k-modulkarte" href="#labor"><span class="label">' + tr("Praxis") + "</span><strong>" + tr("Praxislabor") + '</strong><span class="k-meta">' + tr("{n} von {m} Übungen und Animationen, wie gestochen wird", { n: laborAnzahl(), m: laborAlle().length }) + "</span></a>" : "") +
       '<a class="k-modulkarte" href="#buch"><span class="label">' + tr("Nachschlagen") + "</span><strong>" + tr("Kursbuch") + '</strong><span class="k-meta">' + tr("Online lesen, durchsuchen, eigene Notizen ({n})", { n: anzahlNotizen() }) + "</span></a>" +
       '<a class="k-modulkarte" href="#glossar"><span class="label">' + tr("Nachschlagen") + "</span><strong>" + tr("Glossar") + '</strong><span class="k-meta">' + tr("{n} Fachbegriffe", { n: (KURS.glossar || []).length }) + "</span></a>" +
       '<a class="k-modulkarte" href="#checklisten"><span class="label">' + tr("Praxis") + "</span><strong>" + tr("Checklisten und Vorlagen") + '</strong><span class="k-meta">' + tr("{n} Checklisten, {m} Druckvorlagen als PDF", { n: (KURS.checklisten || []).length, m: VORLAGEN.length }) + "</span></a></div>" +
@@ -801,7 +801,7 @@
         '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + "</ul>" +
         '<div class="k-urkunde-fuss"><div><span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + '</div><div><span id="b-nr">' + (ausgestellt ? esc(ausgestellt.nr) : KONTO ? tr("wird vergeben") : pruefnummer(name, datum, sim.richtig)) + "</span>" + tr("Nummer") + "</div><div><span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
         (KONTO ? '<p class="fine" id="b-pruefen">' + (ausgestellt ? tr("Prüfbar unter {adresse}", { adresse: "piercingakademie.de/pruefen?nr=" + esc(ausgestellt.nr) }) : "") + "</p>" : "") +
-        '<p class="fine">' + tr("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Das Zertifikat der Piercing Akademie erhältst du nach den Praxistagen im Studio.") + "</p>" +
+        '<p class="fine">' + tr("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Das Zertifikat der Piercing Akademie erhältst du nach den Praxistagen im Studio. Im Paket Basis bleibt es bei dieser Bescheinigung; das Zertifikat gibt es mit einem Praxistag.") + "</p>" +
       "</article>";
     var feld = document.getElementById("b-name");
     feld.addEventListener("input", function () {
@@ -908,12 +908,12 @@
     var liste = function (xs) { return "<ul>" + xs.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>"; };
     app.innerHTML = '<section class="k-kopf"><p class="label">' + tr("Praxis") + "</p><h1>" + tr("Praxislabor") + '</h1><p class="lead">' + esc(L.einleitung) + "</p>" +
       '<p class="fine">' + tr("{n} von {m} Aufgaben mit erfüllter Selbstkontrolle.", { n: laborAnzahl(), m: laborAlle().length }) + "</p>" +
-      '<nav class="k-labor-sprung" aria-label="' + tr("Teile des Praxislabors") + '"><a href="#labor-teil-trocken">' + tr("Teil 1: Trockenübungen") + "</a>" + (L.stich ? ' · <a href="#labor-teil-stich">' + (ST ? tr("Teil 2: Stichübungen am Silikonohr") : tr("Teil 2: Zuschauen – so wird gestochen")) + "</a>" : "") + "</nav></section>" +
+      '<nav class="k-labor-sprung" aria-label="' + tr("Teile des Praxislabors") + '"><a href="#labor-teil-trocken">' + tr("Teil 1: Trockenübungen") + "</a>" + (L.stich ? ' · <a href="#labor-teil-stich">' + (ST ? tr("Teil 2: Stichübungen am Silikonmodell") : tr("Teil 2: Zuschauen – so wird gestochen")) + "</a>" : "") + "</nav></section>" +
       '<h2 class="k-h2" id="labor-teil-trocken">' + tr("Teil 1: Trockenübungen") + "</h2>" +
       '<div class="k-box k-achtung"><strong>' + tr("Sicherheit") + "</strong>" + liste(L.sicherheit) + "</div>" +
       einkaufHtml() +
       laborTrocken().map(function (a, i) { return aufgabe(a, tr("Trockenübung {n}", { n: i + 1 })); }).join("") +
-      (L.stich ? (ST ? '<h2 class="k-h2" id="labor-teil-stich">' + tr("Teil 2: Stichübungen am Silikonohr") + "</h2>" +
+      (L.stich ? (ST ? '<h2 class="k-h2" id="labor-teil-stich">' + tr("Teil 2: Stichübungen am Silikonmodell") + "</h2>" +
           '<section class="k-lektion"><p>' + esc(ST.einleitung) + "</p><h4>" + tr("In deinem Übungsset") + "</h4>" + liste(ST.set) + "</section>" +
           '<div class="k-box k-achtung"><strong>' + tr("Sicherheit bei den Stichübungen") + "</strong>" + liste(ST.sicherheit) + "</div>" +
           ST.aufgaben.map(function (a, i) { return aufgabe(a, tr("Stichübung {n}", { n: i + 1 })); }).join("")

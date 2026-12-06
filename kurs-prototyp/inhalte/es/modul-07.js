@@ -132,8 +132,8 @@ KURS.module.push({
           "Mascarilla: por tu propia seguridad y la del cliente",
           "Empapadores desechables: protectores de un solo uso como base en el puesto de trabajo"
         ] },
-        { typ: "text", text: "En la bandeja de instrumental preparas tus herramientas e instrumentos." },
-        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental"]] },
+        { typ: "text", text: "En la bandeja de instrumental desechable preparas tus herramientas e instrumentos estériles." },
+        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental desechable"]] },
         { typ: "text", text: "Existen innumerables herramientas, accesorios y modelos; aquí ves los más importantes." }
       ],
       fragen: [
@@ -154,12 +154,12 @@ KURS.module.push({
       fragen: [
         ["¿Qué debe ser estéril?", ["Todo lo que toca la piel, el canal o la joya inicial", "Solo las cánulas; todo lo demás se desinfecta", "Solo agujas y pinzas, no tijeras ni pinza para bolas", "Solo las joyas iniciales y sus bolas"], "Es decir, también las tijeras, la pinza para bolas y la pinza de sujeción. Solo se desinfectan los objetos sin contacto con el campo estéril.", "Ergänzung"],
         ["¿Cómo se reprocesa una pinza para bolas?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial, por eso debe estar estéril.", "Ergänzung"],
-        ["¿Adónde va una aguja de cánula usada?", ["Al contenedor para objetos punzantes", "A la bandeja de instrumental para reprocesarla", "Al cubo de basura con pedal", "A su capuchón y luego a la basura"], "Justo después de la perforación.", "S. 27"]
+        ["¿Adónde va una aguja de cánula usada?", ["Al contenedor para objetos punzantes", "A la bandeja de instrumental desechable para reprocesarla", "Al cubo de basura con pedal", "A su capuchón y luego a la basura"], "Justo después de la perforación.", "S. 27"]
       ]
     }
   ],
   uebung: [
-    "Prepara tu set de instrumental en la bandeja de instrumental y nombra cada pieza.",
+    "Prepara tu set de instrumental en la bandeja de instrumental desechable y nombra cada pieza.",
     "Asigna a cada calibre de cánula su color sin mirar.",
     "Clasifica tus herramientas en dos grupos: debe ser estéril / debe estar limpia y desinfectada."
   ]

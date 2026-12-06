@@ -153,9 +153,10 @@ KURS.checklisten = [
     "Kochsalzlösung oder Prontolind für alle Piercings; Chlorhexamed für den Mundbereich",
     "Octenisept nie bei Knorpelpiercings (Prontolind ist erlaubt)",
     "Schmuck erst nach vollständiger Abheilung wechseln (Abheilzeit nennen)",
-    "Nach den 2 Wochen bis zur Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen; Chlorhexamed im Mund absetzen, danach nach dem Essen mit Wasser oder alkoholfreier Mundspülung spülen",
+    "Nach den 2 Wochen bis zur Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen; bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook) bis zur Abheilung nur sterile Kochsalzlösung, nicht mit Leitungswasser abspülen; Chlorhexamed im Mund absetzen, danach nach dem Essen mit Wasser oder alkoholfreier Mundspülung spülen",
     "Bei Zunge und Lippe: Eiswürfel aus Kamillentee",
-    "Bei Bauchnabel und Brustwarze: 3 Tage frisches Pflaster; zum Schwimmen in der Heilungszeit ein wasserdichtes Wundpflaster",
+    "Bei Bauchnabel und Brustwarze: 3 Tage frisches Pflaster",
+    "In der Heilungszeit möglichst nicht baden, schwimmen, in die Sauna oder ins Solarium; lässt sich Schwimmen nicht vermeiden, mit wasserdichtem Wundpflaster",
     "Bei Problemen wiederkommen; bei Fieber oder sich ausbreitender Rötung zum Arzt"
   ] },
   { titel: "Der Stich (Ablauf aus Modul 9, zum Ausdrucken neben der Liege)", modul: 9, punkte: [

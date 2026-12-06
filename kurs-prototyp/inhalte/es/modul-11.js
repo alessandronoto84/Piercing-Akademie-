@@ -96,10 +96,10 @@ KURS.module.push({
         { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." },
         { typ: "liste", titel: "Vista previa: paquete inicial de la Academia", punkte: [
           "Cánulas: 50 × 18G y 50 × 16G, además de 50 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
-          "Herramientas: 5 pinzas de gasa estériles de un solo uso (lengua, ombligo, pezón, Christina), 2 pinzas de septum, 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm.",
+          "Herramientas: 5 pinzas de gasa estériles de un solo uso (lengua, ombligo, pezón, Christina), 2 pinzas de septum, 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm. Las pinzas de septum, las pinzas de sujeción, las tijeras, las pinzas para bolas, el tubo receptor y los alicates para aros son reutilizables: solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso. Compra más pinzas de gasa cuando las necesites.",
           "Material desechable: 100 pares de guantes desechables estériles, 50 marcadores cutáneos desechables (uno por cliente), 50 bandejas de instrumental desechables, toallitas con alcohol, empapadores desechables, fundas para la camilla, apósitos estériles.",
           "Desinfección y cuidado: Kodan, desinfectante de superficies y de instrumental, 20 × solución salina, contenedor para objetos punzantes.",
-          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm, herraduras de 1,2 mm (6, 8 y 9 mm), 4 aros de bola cautiva de 1,2 mm con 10 mm de diámetro interior (hélix), además de bolas de titanio.",
+          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm (los de 1,6 mm en 14 y 18 mm), herraduras de 1,2 mm (6, 8 y 9 mm), 4 aros de bola cautiva de 1,2 mm con 10 mm de diámetro interior (hélix), además de bolas de titanio.",
           "Modelos de práctica de silicona: oreja, nariz, boca, lengua, ombligo.",
           "Además: espejo de mano, gomas y pinzas para el pelo, linterna (idealmente de luz verde)."
         ] },
@@ -169,7 +169,7 @@ KURS.module.push({
         { typ: "liste", titel: "Costes aproximados", punkte: [
           "El paquete inicial (vista previa en la lección «Compras»).",
           "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril y producto de cuidado. Usa para ello tus propios precios de compra.",
-          "Más adelante, si hace falta, un autoclave (esterilizador de vapor clase B) y un baño de ultrasonidos, pero solo si usas instrumental reutilizable."
+          "Desde el primer cliente, todo instrumento que toque la piel, el canal o la joya debe estar estéril. Para ello tienes dos caminos: o usas instrumentos estériles de un solo uso (por ejemplo, tijeras y pinzas desechables), o usas instrumentos reutilizables. En ese caso necesitas desde el primer cliente un autoclave (esterilizador de vapor clase B) con baño de ultrasonidos, o haces esterilizar los instrumentos por una empresa de servicios."
         ] },
         { typ: "liste", titel: "Aspectos legales", punkte: [
           "Información y consentimiento por escrito; sin información, la intervención es una lesión corporal (módulo 2).",

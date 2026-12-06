@@ -17,10 +17,10 @@ KURS.module.push({
           "No girar ni mover la joya sin necesidad.",
           "Durante unas 2 semanas, limpiar 2 o 3 veces al día con el producto de cuidado entregado (cuál, lo ves en la lección siguiente).",
           "No dormir sobre el piercing recién hecho; evitar presión y roce (ropa, pelo, auriculares, teléfono).",
-          "Durante la cicatrización, evitar en lo posible piscinas, lagos, sauna y solárium.",
+          "Durante la cicatrización, en lo posible no bañarse, no nadar y no ir a la sauna ni al solárium; si no se puede evitar nadar, usar un apósito impermeable.",
           "Tras piercings de lengua y labio: cubitos de hielo (por ejemplo, de infusión de manzanilla) contra la hinchazón; durante la cicatrización, en lo posible no fumar ni beber alcohol.",
-          "En ombligo y pezón: proteger con un apósito nuevo los primeros 3 días, sobre todo del roce de la ropa. Si no se puede evitar nadar durante la cicatrización, usar un apósito impermeable.",
-          "Después de las 2 semanas y hasta la cicatrización completa: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable. Seguir sin girar ni cambiar la joya y sin bañarse ni nadar. En la boca, el Chlorhexamed se deja tras las 2 semanas; después, el cliente se enjuaga tras comer con agua o con un enjuague bucal sin alcohol.",
+          "En ombligo y pezón: proteger con un apósito nuevo los primeros 3 días, sobre todo del roce de la ropa.",
+          "Después de las 2 semanas y hasta la cicatrización completa: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable. En los piercings de cartílago (por ejemplo, hélix, trago, conch, rook), hasta la cicatrización solo solución salina estéril, no enjuagar con agua del grifo. Seguir sin girar ni cambiar la joya. En la boca, el Chlorhexamed se deja tras las 2 semanas; después, el cliente se enjuaga tras comer con agua o con un enjuague bucal sin alcohol.",
           "Cambiar la joya solo cuando haya cicatrizado por completo.",
           "Ir al médico de inmediato si hay fiebre, enrojecimiento que se extiende, hinchazón o dolor fuertes o en aumento, pus, o si en un piercing de cartílago de la oreja todo el pabellón se pone caliente y rojo. No quitar la joya uno mismo: lo decide el médico."
         ] },

@@ -153,9 +153,10 @@ KURS.checklisten = [
     "Solución salina o Prontolind para todos los piercings; Chlorhexamed para la zona de la boca",
     "Nunca Octenisept en piercings de cartílago (Prontolind está permitido)",
     "Cambiar la joya solo tras la cicatrización completa (indicar el tiempo de cicatrización)",
-    "Después de las 2 semanas y hasta la cicatrización: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable; dejar el Chlorhexamed en la boca y después enjuagar con agua o un enjuague sin alcohol tras comer",
+    "Después de las 2 semanas y hasta la cicatrización: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable; en los piercings de cartílago (por ejemplo, hélix, trago, conch, rook), hasta la cicatrización solo solución salina estéril, no enjuagar con agua del grifo; dejar el Chlorhexamed en la boca y después enjuagar con agua o un enjuague sin alcohol tras comer",
     "En lengua y labio: cubitos de hielo de infusión de manzanilla",
-    "En ombligo y pezón: apósito nuevo durante 3 días; para nadar durante la cicatrización, un apósito impermeable",
+    "En ombligo y pezón: apósito nuevo durante 3 días",
+    "Durante la cicatrización, en lo posible no bañarse, no nadar y no ir a la sauna ni al solárium; si no se puede evitar nadar, usar un apósito impermeable",
     "Volver si hay problemas; ir al médico si hay fiebre o enrojecimiento que se extiende"
   ] },
   { titel: "La perforación (procedimiento del módulo 9, para imprimir y tener junto a la camilla)", modul: 9, punkte: [

@@ -159,7 +159,7 @@ function hygieneplan() {
     ["Handwaschplatz, Spender", "arbeitstäglich", "Reinigen, Spender auffüllen", "", ""],
     ["Toilette", "arbeitstäglich", "Reinigen und desinfizieren", "", ""],
     ["Instrumente", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren", "", ""],
-    ["Werkzeuge ohne Hautkontakt", "nach Gebrauch", "Ultraschallbad, Desinfektionsbad (Metalle nicht mischen)", "", ""],
+    ["Werkzeuge ohne Hautkontakt außerhalb des Sterilfelds (z. B. Taschenlampe, Messschieber)", "nach Gebrauch", "Reinigen und wischdesinfizieren (VAH-gelistet)", "", ""],
     ["Autoklav", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
     ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
     ["Kanülen", "sofort nach Gebrauch", "Ohne Zurückstecken in den verschließbaren Abwurfbehälter", "", ""],
@@ -223,7 +223,7 @@ function uebungsvorlage() {
 <h1>Übungsvorlage Praxislabor</h1>
 <p class="lead">In Originalgröße drucken (100 %, nicht „an Seite anpassen“). Prüfe zuerst die Kontrollstrecke mit dem Lineal.</p>
 ${svg(178, 10, mass)}
-<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikon- oder Gummiohr (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht.</div>
+<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikonmodell (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht.</div>
 <h2>Übung A: Abstände übertragen</h2>
 <p>Links ist das Punktpaar vorgegeben. Miss den Abstand und setze rechts den zweiten Punkt auf die Linie. Erst danach nachmessen und die Abweichung eintragen. Ziel: höchstens 1 mm.</p>
 ${svg(178, 70, a)}
@@ -232,7 +232,7 @@ ${svg(178, 70, a)}
 ${svg(178, 60, b)}
 <div class="seite"></div>
 <h1>Übungsprotokoll</h1>
-<p class="lead">Trag ein, wann du welche Übung gemacht hast. Die Stichübungen machst du in jedem Paket, nur ins Silikon: im Paket Komplett mit dem Übungsset, sonst mit selbst gekauftem Material. Hast du einen Praxistag gebucht, bring das Blatt und dein gestochenes Silikonohr mit.</p>
+<p class="lead">Trag ein, wann du welche Übung gemacht hast. Die Stichübungen machst du in jedem Paket, nur ins Silikon: im Paket Komplett mit dem Übungsset, sonst mit selbst gekauftem Material. Hast du einen Praxistag gebucht, bring das Blatt und deine gestochenen Silikonmodelle mit.</p>
 <table><tr><th style="width:58mm">Aufgabe</th><th style="width:20mm">Datum</th><th style="width:22mm">Durchgänge</th><th style="width:26mm">Selbstkontrolle erfüllt</th><th>Notizen</th></tr>
 ${L.aufgaben.map((x, i) => `<tr><td>Trocken ${i + 1}: ${esc(x.titel)}</td><td></td><td></td><td>☐</td><td></td></tr>`).join("")}${(L.stich ? L.stich.aufgaben : []).map((x, i) => `<tr><td>Stich ${i + 1}: ${esc(x.titel)}</td><td></td><td></td><td>☐</td><td></td></tr>`).join("")}
 </table>

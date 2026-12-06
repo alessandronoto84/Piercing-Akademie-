@@ -132,8 +132,8 @@ KURS.module.push({
           "Face mask: for your own safety and the client’s safety",
           "Disposable underpads: single-use mats as a base at the workstation"
         ] },
-        { typ: "text", text: "You lay out your tools and instruments ready in the instrument tray." },
-        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Instrument tray"]] },
+        { typ: "text", text: "You lay out your sterile tools and instruments ready in the disposable instrument tray." },
+        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Disposable instrument tray"]] },
         { typ: "text", text: "There are countless tools, aids and versions; here you see the most important ones." }
       ],
       fragen: [
@@ -154,12 +154,12 @@ KURS.module.push({
       fragen: [
         ["What must be sterile?", ["Everything that touches skin, piercing channel or initial jewelry", "Only the cannulas; everything else is disinfected", "Only needles and clamps, not scissors and ball grabber", "Only the initial jewelry and its balls"], "So scissors, ball grabber and holding pliers too. Only items without contact with the sterile field are disinfected.", "Ergänzung"],
         ["How is a ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry, so it must be sterile.", "Ergänzung"],
-        ["Where does a used cannula needle go?", ["Into the sharps container", "Into the instrument tray for reprocessing", "Into the step trash can", "Into its protective cap, then into the trash"], "Right after piercing.", "S. 27"]
+        ["Where does a used cannula needle go?", ["Into the sharps container", "Into the disposable instrument tray for reprocessing", "Into the step trash can", "Into its protective cap, then into the trash"], "Right after piercing.", "S. 27"]
       ]
     }
   ],
   uebung: [
-    "Lay out your instrument set in the instrument tray and name every part.",
+    "Lay out your instrument set in the disposable instrument tray and name every part.",
     "Match each cannula size to its color without looking it up.",
     "Sort your tools into two groups: must be sterile / must be clean and disinfected."
   ]

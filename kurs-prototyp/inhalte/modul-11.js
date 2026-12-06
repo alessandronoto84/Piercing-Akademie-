@@ -96,10 +96,10 @@ KURS.module.push({
         { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." },
         { typ: "liste", titel: "Vorschau: Starterpaket der Akademie", punkte: [
           "Kanülen: 50 × 18G und 50 × 16G, dazu 50 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
-          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm.",
+          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm. Septumzangen, Klemmzangen, Schere, Kugelgreifer, Nadelauffangrohr und Ringzangen sind wiederverwendbar: nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen. Gazeklemmen bei Bedarf nachkaufen.",
           "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
           "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × Kochsalzlösung, Nadelabwurfbehälter.",
-          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm, Hufeisen 1,2 mm (6, 8 und 9 mm), 4 Klemmkugelringe 1,2 mm mit 10 mm Innendurchmesser (Helix), dazu Kugeln aus Titan.",
+          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm (1,6 mm in 14 und 18 mm), Hufeisen 1,2 mm (6, 8 und 9 mm), 4 Klemmkugelringe 1,2 mm mit 10 mm Innendurchmesser (Helix), dazu Kugeln aus Titan.",
           "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel.",
           "Außerdem: Handspiegel, Haargummis und Haarklammern, Taschenlampe (idealerweise mit Grünlicht)."
         ] },
@@ -169,7 +169,7 @@ KURS.module.push({
         { typ: "liste", titel: "Grobe Kosten", punkte: [
           "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
           "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Setz dafür deine eigenen Einkaufspreise ein.",
-          "Später gegebenenfalls ein Autoklav (Dampfsterilisator Klasse B) und ein Ultraschallbad, aber nur, wenn du wiederverwendbare Instrumente nutzt."
+          "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren."
         ] },
         { typ: "liste", titel: "Rechtliches", punkte: [
           "Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung (Modul 2).",

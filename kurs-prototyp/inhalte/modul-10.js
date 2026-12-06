@@ -17,10 +17,10 @@ KURS.module.push({
           "Den Schmuck nicht unnötig drehen oder bewegen.",
           "Etwa 2 Wochen lang 2- bis 3-mal täglich mit dem mitgegebenen Pflegemittel reinigen (welches, steht in der nächsten Lektion).",
           "Nicht auf dem frischen Piercing schlafen; Druck und Reibung vermeiden (Kleidung, Haare, Kopfhörer, Telefon).",
-          "In der Heilungszeit Schwimmbad, Badesee, Sauna und Solarium möglichst meiden.",
+          "In der Heilungszeit möglichst nicht baden, schwimmen, in die Sauna oder ins Solarium; lässt sich Schwimmen nicht vermeiden, mit wasserdichtem Wundpflaster.",
           "Nach Zungen- und Lippenpiercings: Eiswürfel (zum Beispiel aus Kamillentee) gegen die Schwellung; in der Heilungszeit möglichst nicht rauchen und keinen Alkohol trinken.",
-          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit frischem Pflaster schützen, vor allem gegen Reibung durch die Kleidung. Lässt sich Schwimmen in der Heilungszeit nicht vermeiden, ein wasserdichtes Wundpflaster nehmen.",
-          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen. Weiter nicht drehen, nicht wechseln, nicht baden oder schwimmen. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
+          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit frischem Pflaster schützen, vor allem gegen Reibung durch die Kleidung.",
+          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen. Bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook) bis zur Abheilung nur sterile Kochsalzlösung, nicht mit Leitungswasser abspülen. Weiter nicht drehen und nicht wechseln. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
           "Den Schmuck erst nach vollständiger Abheilung wechseln.",
           "Sofort zum Arzt bei Fieber, sich ausbreitender Rötung, starker oder zunehmender Schwellung und Schmerzen, Eiter oder wenn am Ohrknorpel die ganze Ohrmuschel heiß und rot wird. Den Schmuck nicht selbst herausnehmen, das entscheidet der Arzt."
         ] },

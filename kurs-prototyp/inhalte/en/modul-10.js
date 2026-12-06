@@ -17,10 +17,10 @@ KURS.module.push({
           "Do not turn or move the jewelry unnecessarily.",
           "Clean 2 to 3 times a day for about 2 weeks with the aftercare product provided (which one is in the next lesson).",
           "Do not sleep on the fresh piercing; avoid pressure and friction (clothing, hair, headphones, phone).",
-          "During healing, avoid swimming pools, lakes, saunas and solariums as far as possible.",
+          "During healing, if possible do not take baths, go swimming, use a sauna or a solarium; if swimming cannot be avoided, use a waterproof wound dressing.",
           "After tongue and lip piercings: ice cubes (for example made from chamomile tea) against the swelling; during healing, avoid smoking and alcohol as far as possible.",
-          "For navel and nipple: protect with a fresh bandage for the first 3 days, especially against friction from clothing. If swimming during healing cannot be avoided, use a waterproof wound dressing.",
-          "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper. Still do not turn or change the jewelry, and do not bathe or swim. In the mouth, Chlorhexamed is stopped after the 2 weeks; after that the client rinses with water or an alcohol-free mouthwash after eating.",
+          "For navel and nipple: protect with a fresh bandage for the first 3 days, especially against friction from clothing.",
+          "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper. For cartilage piercings (for example helix, tragus, conch, rook), use only sterile saline solution until fully healed, do not rinse with tap water. Still do not turn or change the jewelry. In the mouth, Chlorhexamed is stopped after the 2 weeks; after that the client rinses with water or an alcohol-free mouthwash after eating.",
           "Only change the jewelry once it has fully healed.",
           "See a doctor immediately in case of fever, spreading redness, severe or increasing swelling and pain, pus, or if the whole auricle becomes hot and red with an ear cartilage piercing. Do not remove the jewelry yourself; the doctor decides."
         ] },

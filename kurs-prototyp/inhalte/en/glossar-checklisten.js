@@ -153,9 +153,10 @@ KURS.checklisten = [
     "Saline solution or Prontolind for all piercings; Chlorhexamed for the mouth area",
     "Never Octenisept on cartilage piercings (Prontolind is allowed)",
     "Change jewelry only after complete healing (state the healing time)",
-    "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper; stop Chlorhexamed in the mouth, then rinse with water or an alcohol-free mouthwash after eating",
+    "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper; for cartilage piercings (for example helix, tragus, conch, rook) only sterile saline solution until fully healed, do not rinse with tap water; stop Chlorhexamed in the mouth, then rinse with water or an alcohol-free mouthwash after eating",
     "For tongue and lip: ice cubes made from chamomile tea",
-    "For navel and nipple: a fresh bandage for 3 days; for swimming during healing a waterproof wound dressing",
+    "For navel and nipple: a fresh bandage for 3 days",
+    "During healing, if possible do not take baths, go swimming, use a sauna or a solarium; if swimming cannot be avoided, use a waterproof wound dressing",
     "Come back if there are problems; see a doctor if there is fever or spreading redness"
   ] },
   { titel: "The piercing (procedure from Module 9, to print and keep next to the couch)", modul: 9, punkte: [

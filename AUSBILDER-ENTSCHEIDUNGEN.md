@@ -25,7 +25,7 @@ Recherche zu den offenen `[Ausbilder]`-Punkten aus LAIEN-TEST-BERICHT-3 und LAIE
 | **C – Als Anfänger ablehnen** | Bridge, Cheek, vertikales Labret, Surface, Dermal Anchor, jede Punch-Technik (auch Conch und Tragus mit Punch), Prinz Albert, Dydoe, Pubic |
 | **D – Nie** | Ampallang, Apadravya, Klitoris direkt, Prinzessin Albertina, Fourchette |
 
-**Was „mit Erfahrung“ heißt (Faustregel der Akademie).** Du hast mindestens 50 Piercings aus Gruppe A gestochen, und sie sind ohne Komplikationen abgeheilt. Gruppe B übst du zusätzlich am Silikonmodell, idealerweise mit einem Praxistag oder Coaching.
+**Was „mit Erfahrung“ heißt.** Du stichst die Piercings aus Gruppe A sicher und ohne Komplikationen. Eine feste Zahl gibt die Akademie bewusst nicht vor. Gruppe B übst du zusätzlich am Silikonmodell, idealerweise mit einem Praxistag oder Coaching.
 
 **Begründung.**
 - Gruppe A sind Stellen mit gut tastbarem, gut klemmbarem Gewebe und einer Standardtechnik (Klemme, gerader Stich).

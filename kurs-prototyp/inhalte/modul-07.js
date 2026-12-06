@@ -132,8 +132,8 @@ KURS.module.push({
           "Mund-Nasen-Schutz: zur eigenen Sicherheit und zur Sicherheit des Kunden",
           "Einmalunterlagen: Einweg-Matten als Unterlage am Arbeitsplatz"
         ] },
-        { typ: "text", text: "In der Instrumentenschale legst du dir Werkzeuge und Instrumente parat." },
-        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Instrumentenschale"]] },
+        { typ: "text", text: "Im Einmal-Instrumententray legst du dir die sterilen Werkzeuge und Instrumente parat." },
+        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Einmal-Instrumententray"]] },
         { typ: "text", text: "Es gibt unzählige Werkzeuge, Hilfsmittel und Ausführungen; hier siehst du die wichtigsten." }
       ],
       fragen: [
@@ -154,12 +154,12 @@ KURS.module.push({
       fragen: [
         ["Was muss steril sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt", "Nur die Kanülen, alles andere wird desinfiziert", "Nur Nadeln und Klemmen, nicht Schere und Kugelgreifer", "Nur die Ersteinsätze und ihre Kugeln"], "Also auch Schere, Kugelgreifer und Klemmzange. Nur Gegenstände ohne Kontakt zum Sterilfeld werden desinfiziert.", "Ergänzung"],
         ["Wie wird ein Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt, deshalb muss er steril sein.", "Ergänzung"],
-        ["Wohin kommt eine benutzte Kanülennadel?", ["In den Nadelabwurfbehälter", "In die Instrumentenschale zur Aufbereitung", "In den Trittmülleimer", "In die Schutzkappe und dann in den Müll"], "Direkt nach dem Stich.", "S. 27"]
+        ["Wohin kommt eine benutzte Kanülennadel?", ["In den Nadelabwurfbehälter", "Ins Einmal-Instrumententray zur Aufbereitung", "In den Trittmülleimer", "In die Schutzkappe und dann in den Müll"], "Direkt nach dem Stich.", "S. 27"]
       ]
     }
   ],
   uebung: [
-    "Lege dein Instrumentenset in der Instrumentenschale bereit und benenne jedes Teil.",
+    "Lege dein Instrumentenset im Einmal-Instrumententray bereit und benenne jedes Teil.",
     "Ordne jeder Kanülenstärke die Farbe zu, ohne nachzusehen.",
     "Sortiere deine Werkzeuge in zwei Gruppen: muss steril sein / muss sauber und desinfiziert sein."
   ]
