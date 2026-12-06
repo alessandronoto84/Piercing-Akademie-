@@ -74,7 +74,7 @@ KURS.module.push({
       ],
       fragen: [
         ["Wofür sind Biopsiestanzen konzipiert?", ["Für die einmalige Stanzung der Haut", "Für mehrfache Verwendung nach Autoklavieren", "Zum Dehnen abgeheilter Stichkanäle", "Zum Kürzen des Kunststoffüberzugs"], "In verschiedenen Durchmessern erhältlich.", "S. 65"],
-        ["Wofür werden Biopsiestanzen vor allem eingesetzt?", ["Dermal Anchor, Tunnel und Conch", "Lobe, Helix und Tragus", "Zunge und Lippenbändchen", "Bauchnabel und Brustwarze"], "Sie stanzen die Haut einmalig.", "S. 65"],
+        ["Wofür werden Biopsiestanzen vor allem eingesetzt?", ["Dermal Anchor, Tunnel und Conch", "Zunge, Lippe und Augenbraue", "Zunge und Lippenbändchen", "Bauchnabel und Brustwarze"], "Sie stanzen die Haut einmalig.", "S. 65"],
         ["Wie stark wird das Gewebe bei einer Stanzung traumatisiert?", ["Nur geringfügig", "Stärker als bei einer Kanüle", "Gar nicht, weil kein Gewebe entfernt wird", "So stark, dass immer genäht werden muss"], "So ist schnelle Heilung möglich.", "S. 65"]
       ]
     },

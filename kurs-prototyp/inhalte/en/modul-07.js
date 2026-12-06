@@ -74,7 +74,7 @@ KURS.module.push({
       ],
       fragen: [
         ["What are biopsy punches designed for?", ["For punching the skin once (single use)", "For repeated use after autoclaving", "For stretching healed piercing channels", "For shortening the plastic sheath"], "Available in various diameters.", "S. 65"],
-        ["What are biopsy punches mainly used for?", ["Dermal anchor, tunnel and Conch", "Lobe, Helix and Tragus", "Tongue and lip frenulum", "Navel and nipple"], "They punch the skin once.", "S. 65"],
+        ["What are biopsy punches mainly used for?", ["Dermal anchor, tunnel and Conch", "Tongue, lip and eyebrow", "Tongue and lip frenulum", "Navel and nipple"], "They punch the skin once.", "S. 65"],
         ["How much is the tissue traumatized by punching?", ["Only slightly", "More than with a cannula", "Not at all, because no tissue is removed", "So much that stitches are always needed"], "This allows quick healing.", "S. 65"]
       ]
     },

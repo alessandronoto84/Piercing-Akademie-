@@ -31,7 +31,7 @@ KURS.module.push({
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
           { nr: "4a", text: "Bevor du den Arbeitsplatz vorbereitest: Hände desinfizieren und frische, sterile Handschuhe anziehen. Die Handschuhe bleiben den ganzen Vorgang über an." },
-          "Währenddessen den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray mit Kugelgreifer, Stift, Nadel, Klemme und Schere (von links). Im großen Fach liegt der Alkoholtupfer, in den kleinen Fächern die Kugeln. Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben. Kodan, Tücher und ein Treteimer stehen griffbereit.",
+          "Währenddessen den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray mit Kugelgreifer, Stift, Nadel, Klemmzange und Schere (von links). Im großen Fach liegt der Alkoholtupfer, in den kleinen Fächern die Kugeln. Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben. Kodan, Tücher und ein Treteimer stehen griffbereit, der Nadelabwurfbehälter in Reichweite der Arbeitshand.",
           "Der Kunde betritt den Piercingraum: für eine angenehme Atmosphäre sorgen, dem Kunden die Angst nehmen.",
           "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!).",
           "Die Stelle desinfizieren (Alkoholtupfer).",
@@ -41,16 +41,16 @@ KURS.module.push({
           "Den Kunden schauen lassen, ob es so passt."
         ] },
         { typ: "merke", text: "Schritt 10 ist dein Sicherheitsnetz: Der Kunde sieht die Markierung, bevor gestochen wird. Was jetzt nicht passt, lässt sich noch ändern." },
-        { typ: "achtung", text: "Händedesinfektion und frische, sterile Handschuhe (4a), Rasur bei Bedarf (8a), Hautantiseptik nach dem Anzeichnen (9a) und der sofortige Nadelabwurf (13a) sind Pflicht. Lass keinen dieser Schritte aus." }
+        { typ: "achtung", text: "Händedesinfektion und frische, sterile Handschuhe (4a), Rasur bei Bedarf (8a), zweiter Alkoholtupfer nach dem Anzeichnen (9a) und der sofortige Nadelabwurf (13a) sind Pflicht. Lass keinen dieser Schritte aus." }
       ],
       fragen: [
         ["Wann bereitest du Arbeitsplatz und Instrumente vor?", ["Während der Kunde die Einverständniserklärung ausfüllt", "Bevor der Kunde das Studio betritt, für den ganzen Tag", "Nach dem Anzeichnen", "Wenn der Kunde schon auf der Liege liegt"], "Schritt 5.", "S. 111"],
         ["Worauf achtest du beim Wählen des Ersteinsatzes?", ["Auf die Überlänge", "Auf eine möglichst große Kugel", "Auf ein möglichst kurzes Modell", "Auf ein Außengewinde"], "Schritt 7.", "S. 111"],
-        ["Womit desinfizierst du die Stelle in Schritt 8?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Kodan erst nach dem Stich", "Mit Chlorhexamed"], "Ablauf Schritt 8.", "S. 111"],
+        ["Womit desinfizierst du die Stelle in Schritt 8?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Kodan", "Mit Chlorhexamed"], "Ablauf Schritt 8.", "S. 111"],
         ["Womit markierst du Ein- und Austrittsstelle?", ["Mit dem Einmalstift", "Mit einem desinfizierten Kugelschreiber", "Mit der Kanülenspitze", "Mit einem Kajalstift"], "Schritt 9.", "S. 111"],
         ["Warum lässt du den Kunden nach dem Anzeichnen schauen?", ["Damit er prüft, ob es so passt", "Damit er sich an die Nadel gewöhnt", "Damit die Desinfektion einwirkt", "Damit er die Pflegehinweise sieht"], "Schritt 10.", "S. 111"],
         ["Was tust du, bevor du den Arbeitsplatz vorbereitest?", ["Hände desinfizieren und frische, sterile Handschuhe anziehen", "Den Kunden die Pflegehinweise unterschreiben lassen", "Die Kanüle schon aus der Verpackung nehmen", "Die Stelle mit Kochsalzlösung abwaschen"], "Schritt 4a.", "Ergänzung"],
-        ["Was tust du nach dem Anzeichnen, bevor gestochen wird?", ["Mit Hautantiseptikum desinfizieren, ohne die Markierung abzuwischen", "Die Markierung mit Alkohol nachziehen, damit sie hält", "Sofort stechen, solange die Markierung frisch ist", "Die Stelle mit einem Pflaster abdecken"], "Schritt 9a: Einwirkzeit abwarten.", "Ergänzung"]
+        ["Was tust du nach dem Anzeichnen, bevor gestochen wird?", ["Nochmals mit einem Alkoholtupfer desinfizieren, ohne die Markierung abzuwischen", "Die Markierung mit Alkohol nachziehen, damit sie hält", "Sofort stechen, solange die Markierung frisch ist", "Die Stelle mit einem Pflaster abdecken"], "Schritt 9a: Einwirkzeit abwarten.", "Ergänzung"]
       ]
     },
     {
@@ -102,7 +102,7 @@ KURS.module.push({
       seite: "S. 113",
       inhalt: [
         { typ: "schritte", start: 22, punkte: [
-          "Eventuell mit Pflaster abkleben (Brustwarze, Bauchnabel).",
+          "Bei Brustwarze und Bauchnabel mit sterilem Pflaster abkleben.",
           "Bei Zungenpiercings einen Eiswürfel geben.",
           "Pflegemittel mitgeben und Pflegehinweise mündlich erklären.",
           "Pflegehinweise am besten auch schriftlich aushändigen.",
@@ -110,7 +110,7 @@ KURS.module.push({
         ] }
       ],
       fragen: [
-        ["Bei welchen Piercings wird eventuell mit Pflaster abgeklebt?", ["Zum Beispiel Brustwarze und Bauchnabel", "Zum Beispiel Lobe und Helix", "Zum Beispiel Zunge und Lippe", "Bei allen Knorpelpiercings"], "Schritt 22.", "S. 113"],
+        ["Bei welchen Piercings klebst du mit sterilem Pflaster ab?", ["Bei Brustwarze und Bauchnabel", "Bei Lobe und Helix", "Bei Zunge und Lippe", "Bei allen Knorpelpiercings"], "Schritt 22.", "S. 113"],
         ["Was bekommt der Kunde nach einem Zungenpiercing?", ["Einen Eiswürfel", "Ein steriles Pflaster", "Eine Lidocain-Lutschtablette", "Ein Glas warmen Tee"], "Schritt 23.", "S. 113"],
         ["Wie gibst du die Pflegehinweise weiter?", ["Mündlich und am besten auch schriftlich", "Nur mündlich", "Nur per Link auf die Website", "Nur auf Nachfrage"], "Schritte 24 und 25.", "S. 113"],
         ["Was soll der Kunde bei Wundheilstörungen tun?", ["Zur Beratung wiederkommen", "Den Schmuck selbst herausnehmen", "Mit Teebaumöl pur behandeln", "Den Schmuck gegen Stahl tauschen"], "Schritt 26.", "S. 113"]

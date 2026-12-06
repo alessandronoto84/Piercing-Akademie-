@@ -3,7 +3,7 @@ window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
   ["Anodisieren", "Elektrochemisches Verfahren, das auf Metallen wie Titan stabile, farbige Oxidschichten erzeugt.", 6],
-  ["Antisepsis", "Griechisch „gegen Fäulnis“: alle Maßnahmen zur Verminderung infektiöser Keime auf Oberflächen, Materialien und Wunden.", 5],
+  ["Antisepsis", "Griechisch „gegen Fäulnis“: alle Maßnahmen zur Verminderung infektiöser Keime auf Haut, Schleimhaut und Wunden. Bei Flächen und Instrumenten spricht man von Desinfektion.", 5],
   ["ASTM F136", "Norm für Implantat-Titan Ti6Al4V ELI (G23); entspricht ISO 5832-3.", 6],
   ["Autoklav", "Gas- und luftdicht verschließbarer Druckbehälter, der mit Wasserdampf und Überdruck sterilisiert.", 5],
   ["Ball Closure Ring (BCR)", "Klemmkugelring; die Kugel rastet in die Ringöffnung ein.", 6],

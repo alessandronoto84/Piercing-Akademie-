@@ -191,7 +191,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Surface",
         seite: "S. 96",
         inhalt: [
-          db("Surface", "Piercing de superficie en zonas que no son ni convexas ni cóncavas; los puntos de entrada y salida están en un mismo plano. Se rechaza con más frecuencia y se sale; la cicatrización tarda bastante más. Una joya adecuada y una colocación precisa reducen el riesgo.", "barra de superficie, barbell curvo (banana), Dermal Anchor", "16G, 18G, punch de biopsia", "a mano alzada, Snaptile, pinza de gasa", "", "S. 96")
+          db("Surface", "Piercing de superficie en zonas que no son ni convexas ni cóncavas; los puntos de entrada y salida están en un mismo plano. Se rechaza con más frecuencia y se sale; la cicatrización tarda bastante más. Una joya adecuada y una colocación precisa reducen el riesgo.", "barra de superficie, barbell curvo (banana), Dermal Anchor", "16G, 18G, punch de biopsia", "a mano alzada, Snaptile, pinza de gasa", "Dermal anchor: no es para principiantes.", "S. 96")
         ],
         fragen: [
           ["¿Qué es típico de los piercings Surface?", ["Se rechazan más a menudo y tardan bastante más en cicatrizar", "Cicatrizan más rápido que un Lobe", "Siempre están en zonas curvas", "Solo se perforan con tubo receptor"], "Entrada y salida en un mismo plano.", "S. 96"],

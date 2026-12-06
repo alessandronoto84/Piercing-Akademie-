@@ -17,15 +17,16 @@ window.KURS.labor = {
       id: "arbeitsplatz",
       titel: "Arbeitsplatz aufbauen",
       modul: 5,
-      material: ["Einmalunterlage", "Alles aus der Checkliste „Arbeitsplatz vor jedem Kunden“ (soweit vorhanden, sonst Platzhalter mit Beschriftung)"],
+      material: ["Händedesinfektionsmittel", "Sterile Handschuhe", "Einmalunterlage", "Alles aus der Checkliste „Arbeitsplatz vor jedem Kunden“ (soweit vorhanden, sonst Platzhalter mit Beschriftung)"],
       schritte: [
-        "Hände waschen und vollständig trocknen, Schmuck an Händen und Unterarmen ablegen.",
+        "Schmuck an Händen und Unterarmen ablegen. Zuerst Hände desinfizieren und sterile Handschuhe anziehen (Schritt 4a aus Modul 9, geübt in Aufgabe 2); sie bleiben beim Aufbau an. Erst dann den Arbeitsplatz aufbauen.",
         "Arbeitsfläche mit der Einmalunterlage abdecken.",
         "Alles aus der Checkliste „Arbeitsplatz vor jedem Kunden“ bereitlegen, ohne in die Liste zu schauen.",
         "Bei jeder Sterilgut-Verpackung den Blick üben: Verpackung unbeschädigt, Indikator umgeschlagen, Lagerfrist eingehalten.",
         "Foto von oben machen und mit der Checkliste vergleichen. Dreimal wiederholen."
       ],
       kontrolle: [
+        "Ich hatte Hände desinfiziert und sterile Handschuhe an, bevor ich mit dem Aufbau begonnen habe.",
         "Beim dritten Aufbau fehlte nichts aus der Checkliste.",
         "Der Nadelabwurfbehälter steht in Reichweite.",
         "Nichts liegt auf einer ungeschützten Fläche.",
@@ -539,7 +540,7 @@ window.KURS.labor.stich = {
       clipText: "Lobe am Silikonohr: anzeichnen, Klemme, 18G stechen, Nadel heraus, Klemme ab, Kanülenansatz abschneiden, Labret durchdrücken, Kugel aufdrehen.",
       material: ["Silikonohr", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Klemme", "Hautmarker", "Schere", "Labret", "Kugelgreifer", "Klemmzange"],
       schritte: [
-        "Das Ohrläppchen mit dem Alkoholtupfer abwischen (Schritt 8), dann Ein- und Austrittsstelle markieren (Schritt 9) und die Markierung prüfen (Schritt 10).",
+        "Das Ohrläppchen mit dem Alkoholtupfer abwischen (Schritt 8), dann Ein- und Austrittsstelle markieren (Schritt 9), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen (Schritt 9a), und die Markierung prüfen (Schritt 10).",
         "Klemme anlegen, die Markierung liegt im Fenster (Schritt 11).",
         "Sauber und kontrolliert in die sichtbare Seite stechen, also von vorn, wo später die Kugel sitzt (Schritt 12).",
         "Stahlnadel herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal. Die Nadel sofort entsorgen (Schritte 13 und 13a).",
@@ -561,9 +562,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-upper-lobe",
       clipText: "Drei Upper-Lobe-Punkte in gleichem Abstand anzeichnen, nachmessen und nacheinander stechen.",
-      material: ["Silikonohr", "drei 18G-Kanülen", "Klemme", "Hautmarker", "Messschieber oder Lineal", "drei Labrets"],
+      material: ["Silikonohr", "Alkoholtupfer", "drei 18G-Kanülen", "Klemme", "Hautmarker", "Messschieber oder Lineal", "drei Labrets"],
       schritte: [
-        "Drei Punkte im oberen Ohrläppchen in gleichem Abstand anzeichnen und mit dem Messschieber nachmessen.",
+        "Die Stelle mit dem Alkoholtupfer reinigen (Schritt 8). Drei Punkte im oberen Ohrläppchen in gleichem Abstand anzeichnen und mit dem Messschieber nachmessen. Dann nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierungen abzuwischen (Schritt 9a).",
         "Erst wenn die Abstände stimmen: jeden Punkt nach dem Ablauf aus der vorigen Aufgabe stechen und mit einem Labret versehen.",
         "Von vorn ein Foto machen und die Reihe beurteilen."
       ],
@@ -579,9 +580,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-helix",
       clipText: "Helix am Silikonohr stechen und einen Klemmkugelring einsetzen; die Kugel sitzt auf Spannung.",
-      material: ["Silikonohr", "18G-Kanüle", "Klemme", "Hautmarker", "Schere", "Klemmkugelring (BCR)", "Ringöffnungszange", "Pinzette"],
+      material: ["Silikonohr", "Alkoholtupfer", "18G-Kanüle", "Klemme", "Hautmarker", "Schere", "Klemmkugelring (BCR)", "Ringöffnungszange", "Pinzette"],
       schritte: [
-        "Stelle an der Ohrkante anzeichnen (Datenblatt Helix, Modul 8) und mit der Klemme fixieren.",
+        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen, dann die Stelle an der Ohrkante anzeichnen (Datenblatt Helix, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und mit der Klemme fixieren (Schritte 8, 9, 9a und 11).",
         "Stechen, Stahlnadel herausziehen, danach die Klemme abnehmen; Nadel sofort entsorgen, Kanülenansatz abschneiden.",
         "Ring mit der Ringöffnungszange vorsichtig öffnen, ein Ende in den Überzug stecken und durch den Stichkanal schieben.",
         "Röhrchen abziehen, den Ring mit der Ringöffnungszange wieder leicht öffnen und die Kugel mit der Pinzette einsetzen. Der Ring hält sie mit seiner Spannung; eine Ringschließzange brauchst du dafür nicht."
@@ -598,9 +599,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial am Silikonohr: beide Punkte so anzeichnen, dass ein 38-mm-Barbell gerade hindurchpasst, dann mit 16G stechen.",
-      material: ["Silikonohr", "zwei 16G-Kanülen", "Nadelabwurfbehälter", "Hautmarker", "Schere", "Barbell 38 mm", "Kugelgreifer", "Klemmzange"],
+      material: ["Silikonohr", "Alkoholtupfer", "zwei 16G-Kanülen", "Nadelabwurfbehälter", "Hautmarker", "Schere", "Barbell 38 mm", "Kugelgreifer", "Klemmzange"],
       schritte: [
-        "Beide Punkte am oberen Ohrrand anzeichnen (Datenblatt Industrial): nahe dem Kopf und gegenüber am äußeren Rand.",
+        "Beide Stellen mit dem Alkoholtupfer reinigen (Schritt 8). Dann beide Punkte am oberen Ohrrand anzeichnen (Datenblatt Industrial): nahe dem Kopf und gegenüber am äußeren Rand. Nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierungen abzuwischen (Schritt 9a).",
         "Den Barbell probehalber über die Markierungen halten: Er muss beide Punkte gerade verbinden, ohne das Ohr zu verbiegen.",
         "Beide Stellen mit der 16G-Kanüle stechen (Freihand, wie im Datenblatt). Nadeln jeweils sofort entsorgen.",
         "Nach jedem Stich den grauen Ansatz der Kanüle mit der Schere abschneiden, sodass nur das transparente Röhrchen im Stichkanal bleibt.",
@@ -657,7 +658,7 @@ window.KURS.labor.stich = {
       clipText: "Nostril an der Silikonnase: anzeichnen, Snaptile oder Gazeklemme, mit 18G von außen stechen, Nadel heraus, Klemme ab, Kanülenansatz abschneiden, Labret von innen durchschieben, Kugel außen aufdrehen.",
       material: ["Im Paket Komplett im Übungsset, sonst freiwillig selbst kaufen. Ansehen kannst du dir den Ablauf in jedem Fall in der Animation.", "Silikonnase", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Snaptile oder Gazeklemme", "Hautmarker", "Schere", "Labret", "Kugelgreifer", "Klemmzange"],
       schritte: [
-        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen, dann die Stelle am Nasenflügel anzeichnen (Datenblatt Nostril, Modul 8) und die Markierung prüfen (Schritte 8 bis 10).",
+        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen, dann die Stelle am Nasenflügel anzeichnen (Datenblatt Nostril, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10).",
         "Snaptile oder Gazeklemme anlegen, das Fenster liegt auf der Markierung; den Nasenflügel damit leicht nach oben biegen (Schritt 11).",
         "Mit der 18G-Kanüle sauber und kontrolliert von außen durch das Fenster stechen; die Spitze kommt innen im Nasenloch heraus (Schritt 12).",
         "Stahlnadel nach außen herausziehen, danach die Klemme abnehmen; das Röhrchen bleibt im Stichkanal. Die Nadel sofort in den Abwurfbehälter (Schritte 13 und 13a).",
@@ -680,7 +681,7 @@ window.KURS.labor.stich = {
       clipText: "Labret am Silikonmund: mittig unter der Unterlippe anzeichnen, Snaptile oder Gazeklemme, mit 18G von außen in den Mund stechen, Nadel heraus, Klemme ab, Labret mit etwa 4 mm Überlänge von innen durchschieben, Kugel außen aufdrehen.",
       material: ["Im Paket Komplett im Übungsset, sonst freiwillig selbst kaufen. Ansehen kannst du dir den Ablauf in jedem Fall in der Animation.", "Silikonmund", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Snaptile oder Gazeklemme", "Hautmarker", "Schere", "Labret mit etwa 4 mm Überlänge", "Kugelgreifer", "Klemmzange"],
       schritte: [
-        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen, dann die Stelle mittig unter der Unterlippe anzeichnen, mit mehr als 3 mm Abstand zum Lippenrot (Datenblatt Labret, Modul 8), und die Markierung prüfen (Schritte 8 bis 10).",
+        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen, dann die Stelle mittig unter der Unterlippe anzeichnen, mit mehr als 3 mm Abstand zum Lippenrot (Datenblatt Labret, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10).",
         "Snaptile oder Gazeklemme anlegen, das Fenster liegt auf der Markierung (Schritt 11).",
         "Mit der 18G-Kanüle sauber und kontrolliert von außen durch das Fenster in den Mund stechen. Dahinter liegt das Zahnfleisch (Schritt 12).",
         "Stahlnadel nach außen herausziehen, danach die Klemme abnehmen; das Röhrchen bleibt im Stichkanal. Die Nadel sofort in den Abwurfbehälter (Schritte 13 und 13a).",
@@ -726,7 +727,7 @@ window.KURS.labor.stich = {
       clipText: "Bauchnabel am Silikonmodell: zwei Punkte anzeichnen, Gazeklemme oder Snaptile, mit 16G von oben nach unten stechen, Nadel heraus, Klemme ab, Banane von unten durchschieben, obere Kugel aufdrehen, mit Pflaster abkleben.",
       material: ["Im Paket Komplett im Übungsset, sonst freiwillig selbst kaufen. Ansehen kannst du dir den Ablauf in jedem Fall in der Animation.", "Silikon-Bauchnabel", "Handschuhe", "Alkoholtupfer", "16G-Kanüle", "Nadelabwurfbehälter", "Gazeklemme oder Snaptile", "Hautmarker", "Lineal", "Schere", "Banane", "Kugelgreifer", "Klemmzange", "Steriles Pflaster"],
       schritte: [
-        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen. Einen Punkt oben im Nabel und einen zweiten 1 cm darüber anzeichnen, gerade auf der Körpermitte (Datenblatt Bauchnabel, Modul 8), und die Markierung prüfen (Schritte 8 bis 10). Beim Kunden zeichnest du im Stehen an und stichst im Liegen.",
+        "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen. Einen Punkt oben im Nabel und einen zweiten 1 cm darüber anzeichnen, gerade auf der Körpermitte (Datenblatt Bauchnabel, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10). Beim Kunden zeichnest du im Stehen an und stichst im Liegen.",
         "Gazeklemme oder Snaptile über beide Punkte anlegen (Schritt 11).",
         "Mit der 16G-Kanüle sauber und kontrolliert von oben nach unten durch beide Punkte stechen, bis die Spitze im Nabel herauskommt (Schritt 12).",
         "Stahlnadel nach oben herausziehen, danach die Klemme abnehmen; das Röhrchen bleibt im Stichkanal. Die Nadel sofort in den Abwurfbehälter (Schritte 13 und 13a).",

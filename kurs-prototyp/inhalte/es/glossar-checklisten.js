@@ -3,7 +3,7 @@ window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
   ["Anodizado", "Proceso electroquímico que crea capas de óxido estables y de color sobre metales como el titanio.", 6],
-  ["Antisepsia", "Del griego «contra la putrefacción»: todas las medidas para reducir los gérmenes infecciosos en superficies, materiales y heridas.", 5],
+  ["Antisepsia", "Del griego «contra la putrefacción»: todas las medidas para reducir los gérmenes infecciosos en la piel, las mucosas y las heridas. En superficies e instrumental se habla de desinfección.", 5],
   ["ASTM F136", "Norma para el titanio de implantes Ti6Al4V ELI (G23); equivale a ISO 5832-3.", 6],
   ["Autoclave", "Recipiente a presión con cierre hermético al gas y al aire que esteriliza con vapor de agua y sobrepresión.", 5],
   ["BCR (aro de bola cautiva, ball closure ring)", "Aro con bola a presión; la bola encaja en la abertura del aro.", 6],
