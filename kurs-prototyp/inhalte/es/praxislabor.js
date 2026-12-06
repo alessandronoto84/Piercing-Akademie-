@@ -708,7 +708,7 @@ window.KURS.labor.stich = {
         "Retirar la aguja de acero hacia el lado de entrada y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
         "En el lado de entrada, cortar el cono gris con las tijeras. Introducir el barbell (en este extremo la bola ya está puesta) solo 2–3 mm en el tubito desde el lado de salida (pasos 14 y 15).",
         "Empujar el barbell detrás, no tirar; él empuja el tubito hacia fuera por el lado de entrada. Retirar el tubito, enroscar la segunda bola con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19). Por último, cubrir con un apósito estéril (paso 22).",
-        "Repetir hasta que te sientas seguro. Si puedes, perfora tu primer pezón en el día de práctica bajo supervisión. En el paquete Básico sin día de práctica: practica especialmente a fondo en la almohadilla y perfora tu primer pezón solo cuando hagas la ceja con seguridad en la almohadilla de práctica. Puedes añadir un día de práctica después del curso: en la página final recibes una oferta para subir de paquete y se te descuenta el precio del curso que ya pagaste."
+        "Repetir hasta que te sientas seguro. Si puedes, perfora tu primer pezón en el día de práctica bajo supervisión. En el paquete Básico sin día de práctica: practica especialmente a fondo en la almohadilla y perfora tu primer pezón solo cuando hagas la ceja con seguridad en la almohadilla de práctica. Puedes añadir un día de práctica después del curso: en la página final lo recibes a un precio exclusivo para graduados."
       ],
       kontrolle: [
         "Los dos puntos están a la misma altura y el canal va en horizontal.",

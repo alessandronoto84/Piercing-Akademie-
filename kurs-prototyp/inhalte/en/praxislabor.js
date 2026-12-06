@@ -708,7 +708,7 @@ window.KURS.labor.stich = {
         "Pull the steel needle out towards the entry side and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the entry side, cut off the grey hub with the scissors. Insert the barbell (the ball is already on at this end) only 2–3 mm into the tube from the exit side (steps 14 and 15).",
         "Push the barbell through after it, don’t pull; it pushes the tube out on the entry side. Pull off the tube, screw on the second ball with the ball grabber while holding the bar with the holding pliers (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
-        "Repeat until you feel confident. If you can, pierce your first nipple on the practice day under supervision. In the Basic package without a practice day: practise especially thoroughly on the pad, and pierce your first nipple only once you pierce the eyebrow confidently on the practice pad. You can add a practice day after the course: on the final page you get an upgrade offer, and the course price you paid is credited."
+        "Repeat until you feel confident. If you can, pierce your first nipple on the practice day under supervision. In the Basic package without a practice day: practise especially thoroughly on the pad, and pierce your first nipple only once you pierce the eyebrow confidently on the practice pad. You can add a practice day after the course: on the final page you get it at an exclusive price for graduates."
       ],
       kontrolle: [
         "Both dots are at the same height, the piercing channel runs horizontally.",

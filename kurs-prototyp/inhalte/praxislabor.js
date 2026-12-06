@@ -708,7 +708,7 @@ window.KURS.labor.stich = {
         "Stahlnadel zur Einstichseite herausziehen und in derselben Bewegung sofort in den Abwurfbehälter, erst dann die Klemme abnehmen; das Röhrchen bleibt im Stichkanal (Schritte 13 und 13a).",
         "Auf der Einstichseite den grauen Ansatz mit der Schere abschneiden. Den Barbell (auf dieser Seite ist die Kugel schon drauf) nur 2–3 mm von der Austrittsseite in das Röhrchen stecken (Schritte 14 und 15).",
         "Den Barbell nachschieben, nicht ziehen; er schiebt das Röhrchen auf der Einstichseite hinaus. Röhrchen abziehen, die zweite Kugel mit dem Kugelgreifer aufdrehen und den Stab dabei mit der Klemmzange halten (Schritte 16 bis 19). Zum Schluss mit einem sterilen Pflaster abkleben (Schritt 22).",
-        "Wiederholen, bis du dich sicher fühlst. Wenn du kannst, stich deine erste Brustwarze am Praxistag unter Aufsicht. Im Paket Basis ohne Praxistag: übe am Pad besonders gründlich und stich die erste Brustwarze erst, wenn du die Augenbraue am Übungspad sicher stichst. Einen Praxistag kannst du nach dem Kurs dazubuchen: Auf der Abschluss-Seite bekommst du ein Upgrade-Angebot, dein bezahlter Kurspreis wird angerechnet."
+        "Wiederholen, bis du dich sicher fühlst. Wenn du kannst, stich deine erste Brustwarze am Praxistag unter Aufsicht. Im Paket Basis ohne Praxistag: übe am Pad besonders gründlich und stich die erste Brustwarze erst, wenn du die Augenbraue am Übungspad sicher stichst. Einen Praxistag kannst du nach dem Kurs dazubuchen: Auf der Abschluss-Seite bekommst du ihn als Absolvent zum Exklusivpreis."
       ],
       kontrolle: [
         "Beide Punkte liegen auf gleicher Höhe, der Stichkanal verläuft waagerecht.",
