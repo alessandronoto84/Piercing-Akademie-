@@ -30,7 +30,7 @@ KURS.module.push({
       seite: "S. 111",
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
-          "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen.",
+          "Währenddessen den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray mit Kugelgreifer, Stift, Nadel, Klemme und Schere (von links). Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben. Kodan, Tücher und ein Treteimer stehen griffbereit.",
           "Der Kunde betritt den Piercingraum: für eine angenehme Atmosphäre sorgen, dem Kunden die Angst nehmen.",
           "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!).",
           { nr: "7a", text: "Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen." },

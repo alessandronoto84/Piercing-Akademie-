@@ -259,6 +259,16 @@ window.KURS = window.KURS || { module: [] };
     freihand: { de: "freihand", en: "freehand", es: "a mano alzada" },
     kugelAuf: { de: "Kugel aufdrehen", en: "screw on the ball", es: "enroscar la bola" },
     snaptile: { de: "Snaptile", en: "Snaptile", es: "Snaptile" },
+    unterlage: { de: "Einmal-Unterlage", en: "disposable underpad", es: "empapador desechable" },
+    tray: { de: "Einmal-Instrumententray", en: "disposable instrument tray", es: "bandeja desechable" },
+    ersteinsatzSteril: { de: "Ersteinsatz (steril)", en: "initial jewelry (sterile)", es: "joya inicial (estéril)" },
+    stift: { de: "Stift", en: "marker", es: "rotulador" },
+    nadel: { de: "Nadel", en: "needle", es: "aguja" },
+    klemme: { de: "Klemme", en: "clamp", es: "pinza" },
+    schere: { de: "Schere", en: "scissors", es: "tijeras" },
+    kugelKodan: { de: "Kugel, mit Kodan desinfiziert", en: "ball, disinfected with Kodan", es: "bola, desinfectada con Kodan" },
+    tuecher: { de: "Tücher", en: "wipes", es: "toallitas" },
+    treteimer: { de: "Treteimer", en: "pedal bin", es: "cubo de pedal" },
     ohrInnen: { de: "Ohr / Gehörgang", en: "ear / ear canal", es: "oreja / conducto" },
     wegbiegen: { de: "Tragus leicht wegbiegen", en: "bend the tragus slightly away", es: "separar un poco el trago" },
     langsamKontrolliert: { de: "sauber und kontrolliert", en: "clean and controlled", es: "limpio y con control" },
@@ -653,6 +663,49 @@ window.KURS = window.KURS || { module: [] };
       '<path d="M' + (x - 22) + " " + (y - 30) + " l26 -14 M" + (x - 26) + " " + (y - 14) + ' l36 -20" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".8"/></g>';
   }
   function mini(dx, dy, sk, inhalt) { return '<g transform="translate(' + dx + " " + dy + ") scale(" + sk + ')">' + inhalt + "</g>"; }
+  function arbeitsplatz() {
+    // Arbeitsplatz von oben: Einmal-Unterlage, darauf Instrumententray (von links: Kugelgreifer, Stift, Nadel, Klemme, Schere),
+    // Snaptile oben über dem Tray, Ersteinsatz steril verpackt links daneben, rechts Kodan, Tücher und Treteimer
+    var k = "#A3B1BB", T = function (x, y, wort, anker) { return '<text x="' + x + '" y="' + y + '" text-anchor="' + (anker || "middle") + '" class="a-klein" font-size="11" style="font-size:11px" fill="#5A4632">{' + wort + "}</text>"; };
+    var g = '<g filter="url(#aSchatten)"><rect x="26" y="14" width="430" height="336" rx="6" fill="#DCEAF4" stroke="#B5CCDD"/></g>' +
+      '<path d="M26 60 H456 M26 120 H456 M26 180 H456 M26 240 H456 M26 300 H456" stroke="#CFE0EC" stroke-width="1"/>' + T(36, 340, "unterlage", "start");
+    // Snaptile oben, waagerecht, Spitze mit Loch rechts
+    g += '<g filter="url(#aSchatten)"><path d="M128 44 L392 47 Q404 50 392 53 L128 56 Z" fill="#F1F6F9" fill-opacity=".85" stroke="' + k + '" stroke-width="1.2"/>' +
+      '<path d="M128 46 L390 48" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="388" cy="50" r="3" fill="#DDE6EC" stroke="' + k + '"/>';
+    for (var r = 0; r < 8; r++) g += '<path d="M' + (190 + r * 8) + ' 45 L' + (191 + r * 8) + ' 55" stroke="' + k + '" stroke-width="1.2"/>';
+    g += "</g>" + T(410, 54, "snaptile", "start");
+    // Tray
+    g += '<g filter="url(#aSchatten)"><rect x="118" y="72" width="304" height="246" rx="10" fill="#FBFCFD" stroke="#C2CBD3" stroke-width="1.5"/></g>';
+    var fx = [128, 186, 244, 302, 360];
+    fx.forEach(function (x) {
+      g += '<rect x="' + x + '" y="84" width="52" height="166" rx="7" fill="#F1F4F7" stroke="#D3DAE0"/><rect x="' + x + '" y="260" width="52" height="46" rx="7" fill="#F1F4F7" stroke="#D3DAE0"/>';
+    });
+    // Kugelgreifer
+    g += '<g transform="translate(154 0)"><path d="M-6 108 L-2 230 M6 108 L2 230" stroke="#7D8792" stroke-width="3" stroke-linecap="round"/><circle cx="-6" cy="104" r="4" fill="none" stroke="#7D8792" stroke-width="2"/><circle cx="6" cy="104" r="4" fill="none" stroke="#7D8792" stroke-width="2"/></g>';
+    // Stift
+    g += '<g transform="translate(212 0)"><rect x="-6" y="100" width="12" height="96" rx="3" fill="#6B4E9B"/><rect x="-6" y="196" width="12" height="30" rx="3" fill="#FFFFFF" stroke="#6B4E9B"/><path d="M-3 100 L0 92 L3 100 Z" fill="#3E2A5E"/></g>';
+    // Nadel (Kanüle mit Schutzkappe)
+    g += '<g transform="translate(270 0)"><rect x="-5" y="96" width="10" height="70" rx="4" fill="#E8EEF2" fill-opacity=".9" stroke="#A9B4BC"/><rect x="-8" y="166" width="16" height="24" rx="4" fill="#2E8B57"/><path d="M-12 172 l-6 -8 M12 172 l6 -8" stroke="#2E8B57" stroke-width="4"/><rect x="-6" y="190" width="12" height="40" rx="3" fill="#F2F4F6" stroke="#B8C1C8"/></g>';
+    // Klemme (Moskito)
+    g += '<g transform="translate(328 0)"><path d="M-2 100 L-6 196 M2 100 L6 196" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="210" r="10" fill="none" stroke="#5F666D" stroke-width="3.5"/><circle cx="11" cy="210" r="10" fill="none" stroke="#5F666D" stroke-width="3.5"/><circle cx="0" cy="160" r="3" fill="#5F666D"/></g>';
+    // Schere
+    g += '<g transform="translate(386 0)"><path d="M-2 100 L-5 186 M2 100 L5 186" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="204" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="11" cy="204" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="0" cy="176" r="3" fill="#3E4650"/></g>';
+    g += T(154, 244, "kugelgreifer") .replace('font-size="11" style="font-size:11px"', 'font-size="8.5" style="font-size:8.5px"') +
+      T(212, 244, "stift") + T(270, 244, "nadel") + T(328, 244, "klemme") + T(386, 244, "schere");
+    // Kugel im kleinen Fach, mit Kodan
+    g += '<circle cx="154" cy="283" r="9" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/><g fill="#9FC8E0" opacity=".85"><circle cx="166" cy="274" r="2"/><circle cx="170" cy="282" r="1.6"/><circle cx="163" cy="292" r="1.6"/></g>';
+    g += hinweis(250, 334, 160, 290, "kugelKodan", 230).replace(/stroke="#FFFFFF"/g, 'stroke="#FFFFFF"');
+    // Ersteinsatz steril verpackt, links neben dem Tray
+    g += '<g filter="url(#aSchatten)"><rect x="44" y="110" width="62" height="150" rx="4" fill="#FFFFFF" stroke="#7FA9CC" stroke-width="1.5"/><rect x="50" y="116" width="50" height="138" fill="#EEF5FB" stroke="#C9DCEB" stroke-dasharray="3 2"/></g>' +
+      '<rect x="71" y="140" width="8" height="84" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/><rect x="57" y="222" width="36" height="8" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/>' +
+      '<circle cx="75" cy="132" r="9" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/>' +
+      '<text x="75" y="282" text-anchor="middle" class="a-klein" font-size="10" style="font-size:10px" fill="#5A4632">{ersteinsatzSteril}</text>';
+    // Rechts: Kodan, Tücher, Treteimer
+    g += mini(530, 40, .62, flasche(0, 0)) +
+      '<g filter="url(#aSchatten)"><rect x="572" y="30" width="54" height="50" rx="6" fill="#FFFFFF" stroke="#C9CFD5"/><path d="M586 30 q13 -14 26 0" fill="#FFFFFF" stroke="#C9CFD5"/></g>' + T(599, 98, "tuecher") +
+      '<g filter="url(#aSchatten)"><circle cx="558" cy="262" r="52" fill="#9AA3AC" stroke="#6F7984"/><circle cx="558" cy="262" r="44" fill="#B9C1C8"/><rect x="540" y="314" width="36" height="16" rx="5" fill="#5F666D"/></g>' + T(558, 200, "treteimer");
+    return g;
+  }
   function tablett() {
     return '<g filter="url(#aSchatten)"><rect x="70" y="110" width="500" height="170" rx="22" fill="#D9DEE3" stroke="#AEB7C0"/><rect x="84" y="124" width="472" height="142" rx="14" fill="#EEF1F4"/></g>' +
       mini(150, 40, .55, kanuele(390, true)) + '<g transform="translate(150 40) scale(.55)">' + schutzkappe(390) + "</g>" +
@@ -734,10 +787,10 @@ window.KURS = window.KURS || { module: [] };
         en: "Steps 1–4: greet, clarify which piercing is wanted, ease any fear. The client fills in the consent form.",
         es: "Pasos 1–4: saludar, aclarar qué piercing se quiere, quitar el miedo. El cliente rellena el consentimiento." },
       svg: szene(blatt(330, 80, "einverstaendnis", true) + blase(190, 120, "welchesPiercing", 220)) },
-    { text: { de: "Schritt 5: Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen.",
-        en: "Step 5: meanwhile, prepare the workstation and lay out all instruments.",
-        es: "Paso 5: mientras tanto, prepara el puesto de trabajo y deja todos los instrumentos a mano." },
-      svg: szene(tablett() + abwurf(false)) },
+    { text: { de: "Schritt 5: Währenddessen den Arbeitsplatz vorbereiten. Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray. In die Fächer von links: Kugelgreifer, Stift, Nadel, Klemme, Schere. Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben.",
+        en: "Step 5: meanwhile, prepare the workstation. Disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it. In the compartments from the left: ball grabber, marker, needle, clamp, scissors. The Snaptile goes above the tray, the initial jewelry to its left.",
+        es: "Paso 5: mientras tanto, prepara el puesto de trabajo. Desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable. En los compartimentos, de izquierda a derecha: pinza de bolas, rotulador, aguja, pinza y tijeras. El Snaptile va encima de la bandeja y la joya inicial a su izquierda." },
+      svg: szene(arbeitsplatz()) },
     { text: { de: "Schritte 6–7: Für eine ruhige Atmosphäre sorgen, die Stelle begutachten und den Ersteinsatz mit Überlänge wählen.",
         en: "Steps 6–7: create a calm atmosphere, examine the spot and choose the initial jewelry with extra length.",
         es: "Pasos 6–7: crea un ambiente tranquilo, examina la zona y elige la joya inicial con longitud extra." },
