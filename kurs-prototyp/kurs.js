@@ -779,6 +779,8 @@
       });
     });
   }
+  // Unterschrift von Alessandro (Bild mit durchsichtigem Hintergrund); fehlt die Datei, bleibt nur der Name
+  var UNTERSCHRIFT = '<img class="k-unterschrift" src="inhalte/bilder/unterschrift.png" alt="" onerror="this.remove()">';
   function bescheinigungSeite() {
     var sim = stand.simulation;
     if (!sim || !sim.bestanden) {
@@ -789,7 +791,7 @@
     var ausgestellt = KONTO && KONTO.bescheinigung;
     var name = (ausgestellt && ausgestellt.name) || stand.name || (KONTO && KONTO.name) || "";
     if (ausgestellt) datum = ausgestellt.datum;
-    app.innerHTML = '<section class="k-kopf k-nicht-drucken"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Bescheinigung über den Online-Teil") + '</h1><p class="lead">' + tr("Trag deinen Namen so ein, wie er auf der Bescheinigung stehen soll. Über „Drucken“ kannst du sie ausdrucken oder als PDF speichern.") + "</p>" +
+    app.innerHTML = '<section class="k-kopf k-nicht-drucken"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Bescheinigung über den Online-Teil") + '</h1><p class="lead">' + tr("Trag deinen Namen so ein, wie er auf der Bescheinigung und dem Zertifikat stehen soll. Über „Drucken“ kannst du beide ausdrucken oder als PDF speichern.") + "</p>" +
       '<div class="field k-suche"><label for="b-name">' + tr("Vor- und Nachname") + '</label><input id="b-name" type="text" autocomplete="name" maxlength="60" value="' + esc(name) + '"' + (ausgestellt ? " readonly" : "") + "></div>" +
       (KONTO && !ausgestellt ? '<p class="fine">' + tr("Beim ersten Drucken wird die Bescheinigung mit diesem Namen ausgestellt und eine prüfbare Nummer vergeben. Danach lässt sich der Name nicht mehr ändern.") + "</p>" : "") +
       '<p><button type="button" class="btn" id="b-drucken">' + tr("Drucken oder als PDF speichern") + "</button></p></section>" +
@@ -799,15 +801,24 @@
         '<p class="k-urkunde-name" id="b-ausgabe">' + (esc(name) || tr("Dein Name")) + "</p>" +
         "<p>" + tr("hat alle {n} Module des Online-Kurses der Piercing Akademie bearbeitet, jede Modulprüfung bestanden (Hygiene sowie Ablauf und Notfälle mit mindestens 85 %) und die Prüfungssimulation mit <strong>{r} von {g}</strong> richtigen Antworten abgeschlossen.", { n: MODULE.length, r: sim.richtig, g: sim.gesamt }) + "</p>" +
         '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + "</ul>" +
-        '<div class="k-urkunde-fuss"><div><span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + '</div><div><span id="b-nr">' + (ausgestellt ? esc(ausgestellt.nr) : KONTO ? tr("wird vergeben") : pruefnummer(name, datum, sim.richtig)) + "</span>" + tr("Nummer") + "</div><div><span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
+        '<div class="k-urkunde-fuss"><div><span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + '</div><div><span id="b-nr">' + (ausgestellt ? esc(ausgestellt.nr) : KONTO ? tr("wird vergeben") : pruefnummer(name, datum, sim.richtig)) + "</span>" + tr("Nummer") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
         (KONTO ? '<p class="fine" id="b-pruefen">' + (ausgestellt ? tr("Prüfbar unter {adresse}", { adresse: "piercingakademie.de/pruefen?nr=" + esc(ausgestellt.nr) }) : "") + "</p>" : "") +
-        '<p class="fine">' + tr("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Das Zertifikat der Piercing Akademie erhältst du nach den Praxistagen im Studio. Im Paket Basis bleibt es bei dieser Bescheinigung; das Zertifikat gibt es mit einem Praxistag.") + "</p>" +
+        '<p class="fine">' + tr("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Nach einem Praxistag im Studio erhältst du zusätzlich das Praxis-Zertifikat der Piercing Akademie.") + "</p>" +
+      "</article>" +
+      // Zertifikat Online-Fahrschule: ohne Ergebnis und ohne Nummer, zum Aufhängen
+      '<article class="k-urkunde k-zertifikat" aria-label="' + tr("Zertifikat") + '">' +
+        '<div class="k-urkunde-kopf"><img src="' + (document.querySelector(".brand img") || {}).src + '" alt="" width="44" height="44"><span>Die Piercing Akademie</span></div>' +
+        '<p class="label">' + tr("Zertifikat") + "</p><h2>" + tr("Online-Fahrschule") + "</h2>" +
+        '<p class="k-urkunde-name" id="z-ausgabe">' + (esc(name) || tr("Dein Name")) + "</p>" +
+        "<p>" + tr("hat die Online-Fahrschule der Piercing Akademie erfolgreich abgeschlossen und dabei diese Inhalte gelernt:") + "</p>" +
+        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + "</ul>" +
+        '<div class="k-urkunde-fuss k-zertifikat-fuss"><div><span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
       "</article>";
     var feld = document.getElementById("b-name");
     feld.addEventListener("input", function () {
       if (ausgestellt) return;
       stand.name = feld.value.trim(); speichern();
-      document.getElementById("b-ausgabe").textContent = stand.name || tr("Dein Name");
+      document.getElementById("b-ausgabe").textContent = stand.name || tr("Dein Name"); document.getElementById("z-ausgabe").textContent = stand.name || tr("Dein Name");
       if (!KONTO) document.getElementById("b-nr").textContent = pruefnummer(stand.name, datum, sim.richtig);
     });
     document.getElementById("b-drucken").addEventListener("click", function () {
