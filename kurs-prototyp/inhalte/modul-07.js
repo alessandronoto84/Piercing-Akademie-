@@ -147,8 +147,8 @@ KURS.module.push({
       titel: "Steril oder nur sauber?",
       seite: "S. 35",
       inhalt: [
-        { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Pinzette, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert." },
-        { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe oder der Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Ein Messschieber, der am Kunden die Haut berührt, ist steril und liegt im sterilen Tray. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
+        { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Pinzette, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente (Mehrweg) werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert, selbst oder über einen Sterilisations-Dienstleister. Ohne Autoklav und Dienstleister nimmst du sterile Einweg-Instrumente (Modul 11)." },
+        { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe, werden gereinigt und desinfiziert. Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert. Er liegt im sterilen Tray. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
         { typ: "text", text: "Warum auch Schere, Kugelgreifer und Klemmzange steril sein müssen: Die Schere schneidet den Kanülenansatz direkt am Überzug ab, der im frischen Stichkanal steckt, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
       ],
       fragen: [

@@ -147,8 +147,8 @@ KURS.module.push({
       titel: "Sterile or just clean?",
       seite: "S. 35",
       inhalt: [
-        { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, tweezers, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave." },
-        { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight or a caliper used outside the sterile field, are cleaned and disinfected. A caliper that touches the client’s skin is sterile and lies in the sterile tray. Used cannula needles go straight into the sharps container." },
+        { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, tweezers, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave, either by you or by a sterilisation service provider. Without an autoclave or a service provider you use sterile single-use instruments (module 11)." },
+        { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight, are cleaned and disinfected. On the client the caliper is always sterile: single-use plastic, sterile-packed, or stainless steel, autoclaved. It lies in the sterile tray. Used cannula needles go straight into the sharps container." },
         { typ: "text", text: "Why the scissors, ball grabber and holding pliers must be sterile too: the scissors cut off the cannula hub right at the sheath that sits in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
       ],
       fragen: [

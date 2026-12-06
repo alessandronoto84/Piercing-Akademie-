@@ -12,6 +12,8 @@ Recherche zu den offenen `[Ausbilder]`-Punkten aus LAIEN-TEST-BERICHT-3 und LAIE
 
 **Ein Grundsatz für alle Punkte.** Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür gibt es zwei Wege: **sterile Einweginstrumente** (Snaptile, Gazeklemme, Einwegschere, Einweg-Klemmen usw.; dann ist kein Autoklav nötig) oder **wiederverwendbare Instrumente** (Mehrweg). Mehrweg-Instrumente, zum Beispiel die Schere und die Klemmzangen aus dem Starterpaket, brauchen ab dem ersten Kunden einen Autoklav (mit Ultraschallbad) oder einen Sterilisations-Dienstleister mit Nachweis; sie müssen nach jedem Kunden validiert sterilisiert werden ([HygieneVO NRW § 2 Abs. 2](https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2004/07/12/7009f9/2024-05-15-verordnung-zur-verhuetung-uebertragbare.pdf); [Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf): „Es ist daher zu empfehlen, verpackt sterilisierte Einmalprodukte zu verwenden“).
 
+**Empfehlung für Anfänger (Festlegung der Akademie, Dezember 2026).** Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast. Steht in L11-7, auf der Abschluss-Seite und im Glossar („Einweg-/Mehrweg-Instrumente“). Der Autoklav (mit Ultraschallbad, Sterilisationsbeuteln) ist nur nötig, wenn du Mehrweg-Instrumente selbst aufbereitest; so steht es auf der Abschluss-Seite, in L7-7 und in der Checkliste „Instrumente aufbereiten“.
+
 ---
 
 ## 1. Anfänger-Liste
@@ -163,6 +165,8 @@ Behandschuhte Hände werden nicht desinfiziert. Ist ein Sterilteil (Kanüle, Sch
 **Ergänzung zu L9-2 Schritt 5.**
 - Sterilverpackungen öffnest du erst unmittelbar vor der Benutzung und legst den Inhalt ohne Berührung auf die sterile Unterlage oder ins Tray. Das verlangen die [Hamburger Hygieneregeln](https://www.hamburg.de/resource/blob/980518/ea163c1ccb2e9b18b0bef83b8080d0c3/hygieneregeln-taetowier-und-piercingbetriebe-data.pdf) und das [Merkblatt Baden-Württemberg](https://www.lallf.de/fileadmin/media/PDF/lebensm/2010BWMerkblTattoPierc.pdf).
 - Die Schutzkappe der Kanüle ziehst du erst direkt vor dem Stich ab.
+- Ausnahme Kugeln (feste Regel des Ausbilders): Die zum Ersteinsatz passenden Kugeln kommen beim Aufbau ausgepackt in die kleinen Fächer des Trays und werden dort mit Kodan desinfiziert.
+- Die Schmuckart besprichst du schon im Beratungsgespräch (Schritt 3), also vor dem Aufbau. In Schritt 5 legst du den Ersteinsatz in dieser Schmuckart noch verpackt links neben das Tray. In Schritt 7 prüfst du nur, ob die besprochene Schmuckart zur Stelle passt; die Länge legst du erst nach dem Messen fest.
 
 ---
 
@@ -186,11 +190,11 @@ Danach ziehst du sterile Handschuhe an. Die chirurgische Händedesinfektion (L5-
 
 ## 7. Messschieber am Kunden
 
-**Entscheidung.** Ein Messschieber, der die Haut berührt, ist steril. Das kann ein steriler Einweg-Messschieber aus Kunststoff sein oder ein Edelstahl-Messschieber, der im Sterilbeutel autoklaviert wurde. Er liegt im sterilen Tray.
+**Entscheidung.** Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert. Er liegt im sterilen Tray. Diesen Satz verwenden L5-1, L5-13, L7-7, L9-2, das Glossar und die Hygieneplan-Vorlage gleich; der Messschieber steht dort nicht mehr bei den Gegenständen, die nur desinfiziert werden.
 
 Gemessen wird nur zwischen Anzeichnen (9) und zweitem Alkoholtupfer (9a). Die Stelle wird danach also ohnehin nochmals desinfiziert.
 
-Wer keinen sterilen Messschieber hat, misst ohne Hautkontakt mit einem sterilen Lineal oder nach Augenmaß und fasst den Messschieber nicht mit den sterilen Handschuhen an.
+Wer keinen sterilen Messschieber hat, misst nicht an der Haut, sondern nach Augenmaß, und fasst den Messschieber nicht mit den sterilen Handschuhen an. (Das „sterile Lineal“ ist gestrichen; es stand in keiner Materialliste.)
 
 **Begründung.**
 - Instrumente, die nur intakte Haut berühren, müssen eigentlich nur gereinigt und desinfiziert werden ([Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf)).
@@ -446,9 +450,11 @@ Für Trays und Kochsalzlösung steht nur der Satz: „Gibt es bei verschiedenen 
 ### Neue Lektion „Wie geht es nach dem Kurs weiter?“ (Modul 11), Stichpunkte
 
 **1. Womit anfangen**
-- Nur Gruppe A aus Punkt 1, zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril.
+- Nur Gruppe A aus Punkt 1, zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast).
 - Bei Paket Basis vorher am Silikonmodell üben, bis du dich sicher fühlst.
+- Am Menschen nur Piercings, die vorher genau so am passenden Silikonmodell geübt wurden. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings tabu, bis sie geübt sind. Die Stichübungen 11–16 heißen deshalb „Pflicht, bevor du dieses Piercing am Menschen stichst“, nicht mehr „freiwillig“.
 - Mit Paket Praxis oder Komplett am Praxistag unter Aufsicht stechen.
+- Brustwarze im Paket Basis ohne Praxistag: am Pad besonders gründlich üben und die erste Brustwarze erst stechen, wenn Augenbraue und Bauchnabel sicher sitzen.
 - Jedes Piercing dokumentieren (Foto, Datum, Abheilung).
 
 **2. Gewerbe anmelden**
@@ -484,6 +490,8 @@ Für Trays und Kochsalzlösung steht nur der Satz: „Gibt es bei verschiedenen 
 - Starterpaket (siehe Materialliste).
 - Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Einen eigenen Wert aus der Akademie-Preisliste einsetzen.
 - Mit wiederverwendbaren Instrumenten (wie im Starterpaket) ab dem ersten Kunden ein Autoklav (Dampfsterilisator Klasse B, in NRW Pflicht für die Aufbereitung) mit Ultraschallbad oder ein Sterilisations-Dienstleister mit Nachweis. Mit reinen sterilen Einweginstrumenten ist kein Autoklav nötig.
+- Für den Anfang empfehlen wir sterile Einweg-Instrumente; die Mehrweg-Instrumente aus dem Starterpaket erst, wenn ein Autoklav (mit Sachkunde) oder ein Dienstleister da ist.
+- Einweg-Ausstattung pro Kunde: Klemme (Snaptile oder Gazeklemme), Schere, für Stäbe Kugelgreifer und Klemmzange, für Ringe Pinzette und Ringöffnungszange, Messschieber aus Kunststoff, bei Septum die Septumzange, Einführhilfe nur bei Bedarf.
 
 **8. Rechtliches**
 - Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung.

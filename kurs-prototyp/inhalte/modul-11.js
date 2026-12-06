@@ -138,7 +138,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
         { typ: "liste", titel: "Womit du anfängst", punkte: [
-          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril.",
+          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast).",
           "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst.",
           "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings für dich tabu, bis du sie geübt hast.",
           "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht.",
@@ -170,16 +170,16 @@ KURS.module.push({
         { typ: "liste", titel: "Grobe Kosten", punkte: [
           "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
           "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Setz dafür deine eigenen Einkaufspreise ein.",
-          "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren. Plane so viele Instrumenten-Sets, wie du Kunden zwischen zwei Autoklav-Durchläufen hast."
+          "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren. Plane so viele Instrumenten-Sets, wie du Kunden zwischen zwei Autoklav-Durchläufen hast. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast."
         ] },
         { typ: "liste", titel: "Einweg-Ausstattung pro Kunde (ohne Autoklav)", punkte: [
           "Sterile Einweg-Klemme bzw. Snaptile oder Gazeklemme",
           "Einwegschere",
-          "Einweg-Kugelgreifer oder Einweg-Pinzette",
-          "Einweg-Messschieber aus Kunststoff",
+          "Für Stäbe: Einweg-Kugelgreifer und Einweg-Klemmzange",
+          "Für Ringe: Einweg-Pinzette und Einweg-Ringöffnungszange",
+          "Einweg-Messschieber aus Kunststoff, steril verpackt",
           "Bei Septum: Einweg-Septumzange",
-          "Bei Ringen: Einweg-Ringöffnungszange",
-          "Einführhilfe, steril und einzeln verpackt"
+          "Einführhilfe, steril und einzeln verpackt (nur wenn du sie brauchst, zum Beispiel beim Schmuckwechsel)"
         ] },
         { typ: "liste", titel: "Rechtliches", punkte: [
           "Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung (Modul 2).",
@@ -191,7 +191,8 @@ KURS.module.push({
       fragen: [
         ["Mit welchen Piercings fängst du nach dem Kurs an?", ["Nur mit Gruppe A, zuerst Lobe und Upper Lobe", "Mit allen Piercings aus Modul 8", "Zuerst mit Gruppe B, weil man daran am meisten lernt", "Mit Surface und Dermal Anchor"], "Danach Helix, Tragus und Nostril. Gruppe B erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst.", "Akademie"],
         ["Was klärst du vor der Eröffnung mit dem Gesundheitsamt?", ["Hygieneplan, Hygieneschulung und die Abnahme der Räume", "Nur die Preise für deine Piercings", "Die Gewerbeanmeldung", "Nichts, das Amt meldet sich von selbst"], "Die Regeln sind Landesrecht. Das Studio wird nach dem Infektionsschutzgesetz überwacht, auch unangemeldet.", "Ergänzung"],
-        ["Ist eine Betriebshaftpflicht für Piercing gesetzlich vorgeschrieben?", ["Nein, aber sie ist dringend nötig; nicht jeder Versicherer deckt Piercing ab", "Ja, ohne sie gibt es keine Gewerbeanmeldung", "Nein, und sie ist auch nicht nötig", "Nur in Niedersachsen"], "Lass dich vor dem ersten Kunden beraten (Lektion „Versicherung und Preise“).", "Ergänzung"]
+        ["Ist eine Betriebshaftpflicht für Piercing gesetzlich vorgeschrieben?", ["Nein, aber sie ist dringend nötig; nicht jeder Versicherer deckt Piercing ab", "Ja, ohne sie gibt es keine Gewerbeanmeldung", "Nein, und sie ist auch nicht nötig", "Nur in Niedersachsen"], "Lass dich vor dem ersten Kunden beraten (Lektion „Versicherung und Preise“).", "Ergänzung"],
+        ["Du hast im Paket Basis keine Silikonzunge gekauft. Darfst du nach dem Kurs ein Zungenpiercing stechen?", ["Nein, erst wenn du es an einer Silikonzunge geübt hast", "Ja, die Animation zeigt dir den Ablauf", "Ja, wenn du Lobe und Helix schon sicher stichst", "Ja, wenn der Kunde schriftlich einwilligt"], "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast.", "Akademie"]
       ]
     }
   ],

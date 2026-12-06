@@ -111,7 +111,8 @@ ${feld("Studio und Telefon:")}
 
 // ---------- 2. Einverständniserklärung (Muster) ----------
 function einverstaendnis() {
-  const risiken = block(2, (b) => b.typ === "liste" && b.titel === "Auszug aus der Liste").punkte;
+  // Der Kunde hat keine Module: Verweis auf Modul 10 durch die Pflegehinweise ersetzen.
+  const risiken = block(2, (b) => b.typ === "liste" && b.titel === "Auszug aus der Liste").punkte.map((r) => r.replace("siehe Modul 10", "siehe Pflegehinweise"));
   return seite("Muster · Einverständniserklärung", "Einverständniserklärung Piercing", `
 <h1>Einverständniserklärung für ein Piercing</h1>
 <p class="lead">Bitte vollständig und wahrheitsgemäß ausfüllen. Falsche Angaben können zu gesundheitlichen Risiken führen.</p>
@@ -160,7 +161,7 @@ function hygieneplan() {
     ["Toilette", "arbeitstäglich", "Reinigen und desinfizieren", "", ""],
     ["Instrumente, Einweg", "nach jedem Gebrauch", "Nach Gebrauch entsorgen (nicht wiederverwenden)", "", ""],
     ["Instrumente, Mehrweg", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren (selbst oder über einen Sterilisations-Dienstleister mit Nachweis)", "", ""],
-    ["Werkzeuge ohne Hautkontakt außerhalb des Sterilfelds (z. B. Taschenlampe, Messschieber)", "nach Gebrauch", "Reinigen und wischdesinfizieren (VAH-gelistet)", "", ""],
+    ["Werkzeuge ohne Hautkontakt außerhalb des Sterilfelds (z. B. Taschenlampe)", "nach Gebrauch", "Reinigen und wischdesinfizieren (VAH-gelistet)", "", ""],
     ["Autoklav", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
     ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
     ["Kanülen", "sofort nach Gebrauch", "Ohne Zurückstecken in den verschließbaren Abwurfbehälter", "", ""],
@@ -177,6 +178,7 @@ ${zeilen.map((z) => `<tr>${z.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).j
 <h2>Weitere Regeln</h2>
 <ul class="punkte">
 <li>Schutzhandschuhe nach jedem Kunden entsorgen; kein Schmuck an Händen und Unterarmen, Nägel kurz.</li>
+<li>Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert.</li>
 <li>Sterilgut mit Sterilisierdatum und Chargennummer beschriften, geschützt lagern, Lagerfrist einhalten.</li>
 <li>Wer an einer ansteckenden Krankheit leidet, arbeitet nicht und meldet sich krank.</li>
 <li>Nach einer Nadelstichverletzung: Ablauf nach Checkliste, sofort zum Arzt bzw. Durchgangsarzt.</li>

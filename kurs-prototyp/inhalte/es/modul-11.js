@@ -138,7 +138,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Aquí ves los siguientes pasos después del curso. Los costes son valores orientativos aproximados; lo que rige en tu estado federado lo aclaras con las autoridades locales." },
         { typ: "liste", titel: "Por dónde empezar", punkte: [
-          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril.",
+          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril (el nostril, cuando lo hayas practicado en la nariz de silicona).",
           "Con el Paquete Básico solo perforas a personas cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro.",
           "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente. Sin nariz, boca, lengua u ombligo de silicona, estos piercings quedan prohibidos para ti hasta que los hayas practicado.",
           "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica.",
@@ -170,16 +170,16 @@ KURS.module.push({
         { typ: "liste", titel: "Costes aproximados", punkte: [
           "El paquete inicial (vista previa en la lección «Compras»).",
           "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril y producto de cuidado. Usa para ello tus propios precios de compra.",
-          "Desde el primer cliente, todo instrumento que toque la piel, el canal o la joya debe estar estéril. Para ello tienes dos caminos: o usas instrumentos estériles de un solo uso (por ejemplo, tijeras y pinzas desechables), o usas instrumentos reutilizables. En ese caso necesitas desde el primer cliente un autoclave (esterilizador de vapor clase B) con baño de ultrasonidos, o haces esterilizar los instrumentos por una empresa de servicios. Planifica tantos juegos de instrumentos como clientes tengas entre dos ciclos de autoclave."
+          "Desde el primer cliente, todo instrumento que toque la piel, el canal o la joya debe estar estéril. Para ello tienes dos caminos: o usas instrumentos estériles de un solo uso (por ejemplo, tijeras y pinzas desechables), o usas instrumentos reutilizables. En ese caso necesitas desde el primer cliente un autoclave (esterilizador de vapor clase B) con baño de ultrasonidos, o haces esterilizar los instrumentos por una empresa de servicios. Planifica tantos juegos de instrumentos como clientes tengas entre dos ciclos de autoclave. Para empezar te recomendamos instrumentos estériles de un solo uso. Los instrumentos reutilizables del paquete inicial los usas en cuanto tengas un autoclave (con certificado de competencia) o una empresa de servicios."
         ] },
         { typ: "liste", titel: "Material de un solo uso por cliente (sin autoclave)", punkte: [
-          "Pinza estéril de un solo uso, o Snaptile o pinza de gasa",
+          "Pinza de piercing estéril de un solo uso: Snaptile o pinza de gasa",
           "Tijeras de un solo uso",
-          "Pinza para bolas o pinzas de un solo uso",
-          "Calibre de plástico de un solo uso",
+          "Para barras: pinza para bolas y pinza de sujeción, de un solo uso",
+          "Para aros: pinzas (para piezas pequeñas) y alicates para abrir aros, de un solo uso",
+          "Calibre de plástico de un solo uso, en envase estéril",
           "Para el septum: pinza de septum de un solo uso",
-          "Para aros: alicates para abrir aros de un solo uso",
-          "Cónico de inserción, estéril y envasado individualmente"
+          "Cónico de inserción, estéril y envasado individualmente (solo si lo necesitas, por ejemplo al cambiar la joya)"
         ] },
         { typ: "liste", titel: "Aspectos legales", punkte: [
           "Información y consentimiento por escrito; sin información, la intervención es una lesión corporal (módulo 2).",
@@ -191,7 +191,8 @@ KURS.module.push({
       fragen: [
         ["¿Con qué piercings empiezas después del curso?", ["Solo con el grupo A, primero lobe y upper lobe", "Con todos los piercings del módulo 8", "Primero con el grupo B, porque es con el que más se aprende", "Con surface y dermal anchor"], "Después helix, tragus y nostril. El grupo B, solo cuando perfores los piercings del grupo A con seguridad y sin complicaciones.", "Akademie"],
         ["¿Qué aclaras con la oficina de salud pública antes de abrir?", ["Plan de higiene, formación en higiene y la inspección de los locales", "Solo los precios de tus piercings", "El alta de la actividad", "Nada, la oficina se pondrá en contacto sola"], "Las normas son derecho del estado federado. El estudio está sometido a vigilancia según la Ley de Protección contra Infecciones, también sin previo aviso.", "Ergänzung"],
-        ["¿Es obligatorio por ley un seguro de responsabilidad civil para piercing?", ["No, pero es muy necesario; no todas las aseguradoras cubren el piercing", "Sí, sin él no puedes dar de alta la actividad", "No, y tampoco hace falta", "Solo en Niedersachsen"], "Pide asesoramiento antes del primer cliente (lección «Seguro y precios»).", "Ergänzung"]
+        ["¿Es obligatorio por ley un seguro de responsabilidad civil para piercing?", ["No, pero es muy necesario; no todas las aseguradoras cubren el piercing", "Sí, sin él no puedes dar de alta la actividad", "No, y tampoco hace falta", "Solo en Niedersachsen"], "Pide asesoramiento antes del primer cliente (lección «Seguro y precios»).", "Ergänzung"],
+        ["Con el paquete Básico no compraste una lengua de silicona. ¿Puedes hacer un piercing de lengua después del curso?", ["No, solo cuando lo hayas practicado en una lengua de silicona", "Sí, la animación te muestra el procedimiento", "Sí, si ya haces lobe y helix con seguridad", "Sí, si el cliente da su consentimiento por escrito"], "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente.", "Akademie"]
       ]
     }
   ],

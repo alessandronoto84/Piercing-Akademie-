@@ -138,7 +138,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Here you see the next steps after the course. The costs are rough guide values; what applies in your federal state you clarify with the local authorities." },
         { typ: "liste", titel: "Where to start", punkte: [
-          "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril.",
+          "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril (nostril once you have practised it on the silicone nose).",
           "In the Basic package, you only pierce people once you have completed the course and practised on the silicone models until you feel confident.",
           "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand. Without a silicone nose, mouth, tongue or navel, these piercings are off-limits for you until you have practised them.",
           "With the Practice or Complete package, you first pierce under supervision on the practice day.",
@@ -170,16 +170,16 @@ KURS.module.push({
         { typ: "liste", titel: "Rough costs", punkte: [
           "The starter kit (preview in the lesson “Purchasing”).",
           "Material per piercing: cannula, Snaptile, tray, gloves, skin marker, swabs, sterile initial jewelry and aftercare product. Use your own purchase prices for this.",
-          "From the first client on, every instrument that touches the skin, the piercing channel or the jewelry must be sterile. You have two ways to do this: either you use sterile single-use instruments (for example single-use scissors and single-use clamps), or you use reusable instruments. In that case you need a class B autoclave (steam steriliser) with an ultrasonic bath from the first client on, or you have the instruments sterilised by a service provider. Plan as many instrument sets as you have clients between two autoclave cycles."
+          "From the first client on, every instrument that touches the skin, the piercing channel or the jewelry must be sterile. You have two ways to do this: either you use sterile single-use instruments (for example single-use scissors and single-use clamps), or you use reusable instruments. In that case you need a class B autoclave (steam steriliser) with an ultrasonic bath from the first client on, or you have the instruments sterilised by a service provider. Plan as many instrument sets as you have clients between two autoclave cycles. For the start we recommend sterile single-use instruments. You use the reusable instruments from the starter kit once you have an autoclave (with a certificate of competence) or a service provider."
         ] },
         { typ: "liste", titel: "Single-use equipment per client (without an autoclave)", punkte: [
           "Sterile single-use clamp, or Snaptile or gauze clamp",
           "Single-use scissors",
-          "Single-use ball grabber or single-use tweezers",
-          "Single-use plastic caliper",
+          "For bars: single-use ball grabber and single-use holding pliers",
+          "For rings: single-use tweezers and single-use ring-opening pliers",
+          "Single-use plastic caliper, sterile-packed",
           "For septum: single-use septum forceps",
-          "For rings: single-use ring-opening pliers",
-          "Insertion taper, sterile and individually packed"
+          "Insertion taper, sterile and individually packed (only if you need it, for example when changing jewelry)"
         ] },
         { typ: "liste", titel: "Legal matters", punkte: [
           "Written information and consent; without information the procedure is bodily harm (module 2).",
@@ -191,7 +191,8 @@ KURS.module.push({
       fragen: [
         ["Which piercings do you start with after the course?", ["Only Group A, starting with lobe and upper lobe", "All piercings from module 8", "Group B first, because you learn most from it", "Surface and dermal anchor"], "Then helix, tragus and nostril. Group B only once you pierce the Group A piercings confidently and without complications.", "Akademie"],
         ["What do you clarify with the public health office before opening?", ["Hygiene plan, hygiene training and the inspection of the premises", "Only the prices of your piercings", "Your business registration", "Nothing, the office will get in touch by itself"], "The rules are state law. The studio is monitored under the Infection Protection Act, including unannounced visits.", "Ergänzung"],
-        ["Is business liability insurance for piercing required by law?", ["No, but it is urgently needed; not every insurer covers piercing", "Yes, without it you cannot register your business", "No, and it is not needed either", "Only in Niedersachsen"], "Get advice before your first client (lesson “Insurance and prices”).", "Ergänzung"]
+        ["Is business liability insurance for piercing required by law?", ["No, but it is urgently needed; not every insurer covers piercing", "Yes, without it you cannot register your business", "No, and it is not needed either", "Only in Niedersachsen"], "Get advice before your first client (lesson “Insurance and prices”).", "Ergänzung"],
+        ["With the Basic package you did not buy a silicone tongue. May you pierce a tongue after the course?", ["No, only once you have practised it on a silicone tongue", "Yes, the animation shows you the procedure", "Yes, if you already pierce lobe and helix confidently", "Yes, if the client consents in writing"], "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand.", "Akademie"]
       ]
     }
   ],

@@ -29,7 +29,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Wer pflegt das frische Piercing nach dem Stechen?", ["Der Kunde selbst", "Der Piercer bei täglichen Terminen", "Der Hausarzt", "Niemand, es heilt von selbst"], "Deshalb muss er genau angeleitet werden.", "S. 48"],
-        ["Wie gibst du Pflegehinweise am besten weiter?", ["Mündlich und zusätzlich schriftlich, mit dem Pflegemittel", "Nur mündlich, damit der Kunde zuhört", "Nur per Social Media", "Erst beim Nachkontrolltermin"], "Wie im Ablauf, Schritte 24 und 25.", "S. 48"]
+        ["Wie gibst du Pflegehinweise am besten weiter?", ["Mündlich und zusätzlich schriftlich, mit dem Pflegemittel", "Nur mündlich, damit der Kunde zuhört", "Nur per Social Media", "Erst beim Nachkontrolltermin"], "Wie im Ablauf, Schritte 24 und 25.", "S. 48"],
+        ["Eine Kundin mit frischem Helix-Piercing fragt, ob sie das Piercing beim Duschen abspülen darf. Was sagst du?", ["Nicht direkt abbrausen; danach mit steriler Kochsalzlösung nachspülen und trocken tupfen", "Ja, klares Leitungswasser reicht ab dem ersten Tag", "Ja, nach den ersten 2 Wochen mit Leitungswasser", "Nein, bis zur Abheilung darf sie gar nicht duschen"], "Bei Knorpelpiercings bis zur Abheilung kein Leitungswasser an die Wunde, ab dem ersten Tag. Zum Abspülen nur sterile Kochsalzlösung; Prontolind bleibt erlaubt.", "Ergänzung"]
       ]
     },
     {

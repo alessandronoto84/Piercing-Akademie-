@@ -29,7 +29,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Who cares for the fresh piercing after it has been done?", ["The client themselves", "The piercer, at daily appointments", "The family doctor", "No one, it heals by itself"], "That is why the client must be instructed precisely.", "S. 48"],
-        ["What is the best way to pass on aftercare instructions?", ["Verbally and also in writing, with the aftercare product", "Only verbally, so the client listens", "Only via social media", "Only at the check-up appointment"], "As in the procedure, steps 24 and 25.", "S. 48"]
+        ["What is the best way to pass on aftercare instructions?", ["Verbally and also in writing, with the aftercare product", "Only verbally, so the client listens", "Only via social media", "Only at the check-up appointment"], "As in the procedure, steps 24 and 25.", "S. 48"],
+        ["A client with a fresh helix piercing asks whether she may rinse the piercing in the shower. What do you say?", ["Do not hold it directly under the shower; afterwards rinse with sterile saline and pat dry", "Yes, clear tap water is fine from the first day", "Yes, with tap water after the first 2 weeks", "No, she must not shower at all until it has healed"], "For cartilage piercings: no tap water on the wound until it has healed, from the first day. Rinse only with sterile saline; Prontolind is still allowed.", "Ergänzung"]
       ]
     },
     {

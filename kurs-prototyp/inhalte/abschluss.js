@@ -9,7 +9,7 @@ KURS.abschluss = {
     komplett: { cent: 249000, name: "Paket Komplett", inhalt: "Online-Kurs mit Kursbuch, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause" }
   },
   reihenfolge: ["basis", "praxis", "komplett"],
-  materialEinleitung: "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht.",
+  materialEinleitung: "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast.",
   // Starterpaket der Akademie (Liste von Alessandro): [Artikel, Menge]
   starterpaket: [
     { gruppe: "Werkzeuge und Hilfsmittel", punkte: [
@@ -50,7 +50,7 @@ KURS.abschluss = {
       "Chlorhexamed zum Spülen vor Zungen- und Mundpiercings",
       "Sterile Tupfer (zum Trockentupfen im Mund und als Schutz vor dem Mund beim Kodan an der Lippe)"
     ] },
-    { gruppe: "Aufbereitung wiederverwendbarer Instrumente", punkte: [
+    { gruppe: "Nur wenn du Mehrweg-Instrumente selbst aufbereitest (sonst Einweg-Instrumente oder ein Sterilisations-Dienstleister, Modul 11)", punkte: [
       "Ultraschallbad mit Instrumenten-Reinigungsmittel",
       "Autoklav",
       "Sterilisationsbeutel mit Indikatorstreifen",
@@ -102,7 +102,7 @@ KURS.abschluss = {
   "Hautantiseptikum, zum Beispiel Kodan": "Skin antiseptic, for example Kodan",
   "Flächendesinfektionsmittel": "Surface disinfectant",
   "Chlorhexamed zum Spülen vor Zungen- und Mundpiercings": "Chlorhexamed for rinsing before tongue and mouth piercings",
-  "Aufbereitung wiederverwendbarer Instrumente": "Reprocessing reusable instruments",
+  "Nur wenn du Mehrweg-Instrumente selbst aufbereitest (sonst Einweg-Instrumente oder ein Sterilisations-Dienstleister, Modul 11)": "Only if you reprocess reusable instruments yourself (otherwise single-use instruments or a sterilisation service provider, module 11)",
   "Ultraschallbad mit Instrumenten-Reinigungsmittel": "Ultrasonic bath with instrument cleaner",
   "Autoklav": "Autoclave",
   "Sterilisationsbeutel mit Indikatorstreifen": "Sterilisation pouches with indicator strips",
@@ -196,7 +196,7 @@ KURS.abschluss = {
   "Silberfarben 1,2 × 3 mm": "Silver-coloured 1.2 × 3 mm",
   "Silberfarben 1,6 × 4 mm": "Silver-coloured 1.6 × 4 mm",
   "Silberfarben 1,6 × 5 mm": "Silver-coloured 1.6 × 5 mm",
-  "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht.": "This is what you need to work as a piercer. First the Academy's starter kit with quantities, below it what you also need for your studio. You do not need 14G (Prince Albert, tunnel) at the start.",
+  "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast.": "This is what you need to work as a piercer. First the Academy's starter kit with quantities, below it what you also need for your studio. You do not need 14G (Prince Albert, tunnel) at the start. For the start we recommend sterile single-use instruments. You use the reusable instruments from the starter kit once you have an autoclave (with a certificate of competence) or a service provider.",
   "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig, Preise selbst vergleichen.": "The Academy's partner shop, for almost everything. Exceptions: needles/cannulas, jewellery and jewellery displays come from Murostar; instrument trays and saline solution are available cheaply from various suppliers, compare prices yourself.",
   "Bauchnabel-Banane mit Glitzerstein 1,6 × 14 mm (Stein gefasst, nicht geklebt)": "Navel curved barbell with sparkling stone 1.6 × 14 mm (stone set, not glued)",
   "Silberfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)": "Silver-coloured, glitter, for 1.2 mm bars, ball diameter 2.5 mm (stone set, not glued)",
@@ -237,7 +237,7 @@ KURS.abschluss = {
   "Hautantiseptikum, zum Beispiel Kodan": "Antiséptico cutáneo, por ejemplo Kodan",
   "Flächendesinfektionsmittel": "Desinfectante de superficies",
   "Chlorhexamed zum Spülen vor Zungen- und Mundpiercings": "Chlorhexamed para enjuagar antes de piercings en la lengua y la boca",
-  "Aufbereitung wiederverwendbarer Instrumente": "Reprocesamiento de instrumentos reutilizables",
+  "Nur wenn du Mehrweg-Instrumente selbst aufbereitest (sonst Einweg-Instrumente oder ein Sterilisations-Dienstleister, Modul 11)": "Solo si reprocesas tú mismo instrumentos reutilizables (si no, instrumentos de un solo uso o una empresa de servicios de esterilización, módulo 11)",
   "Ultraschallbad mit Instrumenten-Reinigungsmittel": "Baño de ultrasonidos con limpiador de instrumentos",
   "Autoklav": "Autoclave",
   "Sterilisationsbeutel mit Indikatorstreifen": "Bolsas de esterilización con tira indicadora",
@@ -331,7 +331,7 @@ KURS.abschluss = {
   "Silberfarben 1,2 × 3 mm": "Color plata 1,2 × 3 mm",
   "Silberfarben 1,6 × 4 mm": "Color plata 1,6 × 4 mm",
   "Silberfarben 1,6 × 5 mm": "Color plata 1,6 × 5 mm",
-  "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht.": "Esto es lo que necesitas para trabajar como piercer. Primero el paquete inicial de la Academia con cantidades y, debajo, lo que necesitas además para tu estudio. El 14G (Príncipe Alberto, túnel) no lo necesitas al principio.",
+  "Das brauchst du, um als Piercer zu arbeiten. Zuerst das Starterpaket der Akademie mit Mengen, darunter, was du zusätzlich für dein Studio brauchst. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast.": "Esto es lo que necesitas para trabajar como piercer. Primero el paquete inicial de la Academia con cantidades y, debajo, lo que necesitas además para tu estudio. El 14G (Príncipe Alberto, túnel) no lo necesitas al principio. Para empezar te recomendamos instrumentos estériles de un solo uso. Los instrumentos reutilizables del paquete inicial los usas en cuanto tengas un autoclave (con certificado de competencia) o una empresa de servicios.",
   "Partner-Shop der Akademie, für fast alles. Ausnahmen: Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays gibt es bei Murostar; Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig, Preise selbst vergleichen.": "Tienda colaboradora de la Academia, para casi todo. Excepciones: las agujas o cánulas, las joyas y los expositores de joyas, en Murostar; las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios.",
   "Bauchnabel-Banane mit Glitzerstein 1,6 × 14 mm (Stein gefasst, nicht geklebt)": "Banana de ombligo con piedra brillante 1,6 × 14 mm (piedra engastada, no pegada)",
   "Silberfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)": "Color plata, con brillo, para barras de 1,2 mm, diámetro de la bola 2,5 mm (piedra engastada, no pegada)",

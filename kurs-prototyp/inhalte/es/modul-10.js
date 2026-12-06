@@ -29,7 +29,8 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Quién cuida el piercing recién hecho después de la perforación?", ["El propio cliente", "El piercer, en citas diarias", "El médico de cabecera", "Nadie, se cura solo"], "Por eso hay que darle instrucciones precisas.", "S. 48"],
-        ["¿Cuál es la mejor forma de transmitir las instrucciones de cuidado?", ["De palabra y además por escrito, con el producto de cuidado", "Solo de palabra, para que el cliente escuche", "Solo por redes sociales", "Solo en la cita de control"], "Como en el procedimiento, pasos 24 y 25.", "S. 48"]
+        ["¿Cuál es la mejor forma de transmitir las instrucciones de cuidado?", ["De palabra y además por escrito, con el producto de cuidado", "Solo de palabra, para que el cliente escuche", "Solo por redes sociales", "Solo en la cita de control"], "Como en el procedimiento, pasos 24 y 25.", "S. 48"],
+        ["Una clienta con un piercing helix recién hecho pregunta si puede enjuagarlo en la ducha. ¿Qué le dices?", ["No dirigir el chorro directamente al piercing; después enjuagar con solución salina estéril y secar a toques", "Sí, el agua del grifo basta desde el primer día", "Sí, con agua del grifo después de las 2 primeras semanas", "No, hasta la cicatrización no puede ducharse"], "En los piercings de cartílago, nada de agua del grifo en la herida hasta la cicatrización, desde el primer día. Para enjuagar, solo solución salina estéril; Prontolind sigue permitido.", "Ergänzung"]
       ]
     },
     {
