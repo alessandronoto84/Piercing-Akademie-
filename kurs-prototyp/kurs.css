@@ -344,6 +344,8 @@
 @media (max-width:560px){.k-urkunde-fuss,.k-urkunde-module{grid-template-columns:minmax(0,1fr)}}
 .k-unterschrift{display:block;height:76px;width:auto;margin:-84px auto 8px;object-fit:contain}
 .k-urkunde-fuss{margin-top:86px}
+.k-mit-stempel{position:relative}
+.k-stempel{position:absolute;width:118px;height:118px;left:50%;bottom:calc(100% - 12px);margin-left:-59px;transform:rotate(-14deg);opacity:.82;mix-blend-mode:multiply;pointer-events:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .k-zertifikat-fuss{grid-template-columns:repeat(2,1fr);max-width:560px;margin-left:auto;margin-right:auto;width:100%}
 @media print{.k-zertifikat{break-before:page;page-break-before:always}}
 
