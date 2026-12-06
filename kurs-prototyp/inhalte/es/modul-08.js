@@ -73,6 +73,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 79, 82",
         inhalt: [
           db("Conch", "A través de la concha interna o externa.", "labret 1,2 × 9 mm", "18G", "Snaptile", "Grupo A – como principiante: sí. Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 9 mm. Por regla general se perfora de delante, el lado visible, hacia atrás. Solo con la cánula: un conch con punch pertenece al grupo C.", "S. 79"),
+          { typ: "animation", id: "labor-conch" },
           db("Snug", "A través del cartílago en el pliegue interno, paralelo al borde de la oreja. Solo es posible si esa zona del pabellón está suficientemente pronunciada.", "barbell curvo (banana) 1,2 × 10 mm", "18G", "tubo receptor", "Grupo B – solo cuando perfores los piercings del grupo A con seguridad y sin complicaciones. Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.", "S. 82")
         ],
         fragen: [
@@ -114,6 +115,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           { typ: "grafik", id: "augenbraue" },
           db("Ceja", "Solo en vertical, es decir, recto o ligeramente inclinado siguiendo la dirección del vello. Los dos puntos están a unos 8 mm de distancia (canal de unos 8 mm).", "barbell curvo (banana) 1,2 × 12 mm", "18G", "Snaptile", "Grupo A – como principiante: sí. Estándar de la Academia: cánula 18G, Snaptile, barbell curvo (banana) 1,2 × 12 mm. Se perfora en vertical, por regla general de abajo arriba. Perfora solo en el tercio externo de la ceja: en la parte interna emergen nervios y vasos (ver módulo 3). En horizontal es un piercing de superficie (grupo C).", "S. 89"),
+          { typ: "animation", id: "labor-augenbraue" },
           db("Bridge", "También llamado Erl. En la parte alta del dorso de la nariz, en horizontal sobre el hueso nasal entre los ojos. Si es demasiado profundo puede presionar vías nerviosas; si es demasiado superficial, se sale.", "barbell 1,2 × 12 mm", "18G", "Snaptile", "Grupo C – recházalo como principiante y deriva al cliente a un piercer con experiencia. Estándar de la Academia (solo para piercers con experiencia): cánula 18G, Snaptile, barbell 1,2 × 12 mm (no incluido en el paquete inicial).", "S. 91")
         ],
         fragen: [
@@ -128,6 +130,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Labret", "En sentido estricto, un piercing del labio inferior; en el labio superior se llama Medusa (en el centro del filtrum, el surco bajo la nariz) o Madonna o Monroe (desplazado hacia un lado). A más de 3 mm del borde bermellón.", "labret 1,2 × 10 mm", "18G", "Snaptile", "Grupo A – como principiante: sí. Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 10 mm. Medusa, Monroe y Madonna se perforan como el labret: 18G, Snaptile, labret 1,2 × 10 mm, perforación desde fuera, disco por dentro, bola por fuera. La Medusa va en el centro del filtrum, la Monroe sobre el labio superior en el lado izquierdo de la cara del cliente, la Madonna en el derecho. A más de 3 mm del borde bermellón; el disco no debe presionar la encía. Boca: antes, el cliente se enjuaga 1 minuto con Chlorhexamed y secas el interior con toques. Por fuera desinfectas la piel con toallitas con alcohol (también en el 9a), por dentro no. El Kodan lo pulverizas solo por fuera sobre la piel, con una gasa delante de la boca; el cliente mantiene la boca cerrada.", "S. 86"),
           { typ: "animation", id: "labor-labret" },
+          { typ: "animation", id: "labor-medusa" },
           db("Labret vertical", "En vertical por el centro del labio inferior: un extremo queda sobre el labio y el otro por debajo del labio. Si se perfora mal, el labio puede desgarrarse o hundirse de forma permanente.", "barbell curvo (banana) 1,2 × 10 mm", "18G", "a mano alzada", "Grupo C – recházalo como principiante y deriva al cliente a un piercer con experiencia. Estándar de la Academia (solo para piercers con experiencia): cánula 18G, a mano alzada, barbell curvo (banana) 1,2 × 10 mm. Como aprendiz no perforas el bermellón.", "S. 93")
         ],
         fragen: [

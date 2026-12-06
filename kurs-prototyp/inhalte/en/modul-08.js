@@ -73,6 +73,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 79, 82",
         inhalt: [
           db("Conch", "Through the inner or outer concha.", "labret 1.2 × 9 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 9 mm. As a rule you pierce from the front, the visible side, to the back. Only with the cannula: a conch done with a biopsy punch belongs to Group C.", "S. 79"),
+          { typ: "animation", id: "labor-conch" },
           db("Snug", "Through the ear cartilage in the inner cartilage ridge, parallel to the rim of the ear. Only possible if this area of the ear is sufficiently pronounced.", "curved barbell (banana) 1.2 × 10 mm", "18G", "receiving tube", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.", "S. 82")
         ],
         fragen: [
@@ -114,6 +115,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           { typ: "grafik", id: "augenbraue" },
           db("Eyebrow", "Vertical only, i.e. straight up and down or slightly slanted following the direction of hair growth. The two points are about 8 mm apart (piercing channel about 8 mm).", "curved barbell (banana) 1.2 × 12 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, curved barbell (banana) 1.2 × 12 mm. You pierce vertically, as a rule from the bottom up. Only pierce in the outer third of the eyebrow: nerves and vessels emerge on the inner side (see module 3). Done horizontally, it is a surface piercing (Group C).", "S. 89"),
+          { typ: "animation", id: "labor-augenbraue" },
           db("Bridge", "Also called Erl. At the top of the bridge of the nose, horizontally on the nasal bone between the eyes. If it is too deep, it can press on nerve pathways; if it is too shallow, it grows out.", "barbell 1.2 × 12 mm", "18G", "Snaptile", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 18G cannula, Snaptile, barbell 1.2 × 12 mm (not in the starter kit).", "S. 91")
         ],
         fragen: [
@@ -128,6 +130,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Labret", "Strictly speaking, a piercing of the lower lip; on the upper lip it is called Medusa (centered in the philtrum, the groove below the nose) or Madonna or Monroe (offset to the side). More than 3 mm away from the vermilion border.", "labret 1.2 × 10 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 10 mm. You pierce Medusa, Monroe and Madonna like the labret: 18G, Snaptile, labret 1.2 × 10 mm, pierced from the outside, disc inside, ball outside. The Medusa sits in the center of the philtrum, the Monroe above the upper lip on the left side of the client’s face, the Madonna on the right. More than 3 mm from the vermilion border; the disc must not press on the gum. Mouth: first the client rinses with Chlorhexamed for 1 minute and you dab the inside dry. Outside you disinfect the skin with alcohol swabs (including 9a), inside you do not. You spray Kodan only on the skin outside, holding a swab in front of the mouth; the client keeps their mouth closed.", "S. 86"),
           { typ: "animation", id: "labor-labret" },
+          { typ: "animation", id: "labor-medusa" },
           db("Vertical labret", "Straight down through the center of the lower lip: one end sits on top of the lip, the other below the lip. If pierced incorrectly, the lip can tear or sink in permanently.", "curved barbell (banana) 1.2 × 10 mm", "18G", "freehand", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 18G cannula, freehand, curved barbell (banana) 1.2 × 10 mm. As a trainee you do not pierce into the vermilion.", "S. 93")
         ],
         fragen: [

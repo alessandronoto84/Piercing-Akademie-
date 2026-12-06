@@ -73,6 +73,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 79, 82",
         inhalt: [
           db("Conch", "Durch die innere oder äußere Ohrmuschel.", "Labret 1,2 × 9 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 9 mm. Gestochen wird in der Regel von vorn, von der sichtbaren Seite, nach hinten. Nur mit der Kanüle: Ein Conch mit Punch gehört zu Gruppe C.", "S. 79"),
+          { typ: "animation", id: "labor-conch" },
           db("Snug", "Durch den Ohrknorpel in der inneren Knorpelauswölbung parallel zur Ohrkante. Nur möglich, wenn der Bereich der Ohrmuschel ausreichend ausgeprägt ist.", "Banane 1,2 × 10 mm", "18G", "Nadelauffangrohr", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.", "S. 82")
         ],
         fragen: [
@@ -114,6 +115,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           { typ: "grafik", id: "augenbraue" },
           db("Augenbraue", "Nur vertikal, also senkrecht oder leicht schräg der Wuchsrichtung folgend. Die beiden Punkte liegen etwa 8 mm auseinander (etwa 8 mm Stichkanal).", "Banane 1,2 × 12 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Banane 1,2 × 12 mm. Gestochen wird vertikal, in der Regel von unten nach oben. Nur im äußeren Drittel der Augenbraue stechen: Innen treten Nerven und Gefäße aus (siehe Modul 3). Horizontal ist es ein Surface-Piercing (Gruppe C).", "S. 89"),
+          { typ: "animation", id: "labor-augenbraue" },
           db("Bridge", "Auch Erl. Am oberen Ende des Nasenrückens, waagerecht auf dem Nasenbein zwischen den Augen. Zu tief kann es auf Nervenbahnen drücken, zu oberflächlich wächst es heraus.", "Barbell 1,2 × 12 mm", "18G", "Snaptile", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Barbell 1,2 × 12 mm (nicht im Starterpaket).", "S. 91")
         ],
         fragen: [
@@ -128,6 +130,7 @@ window.KURS = window.KURS || { module: [] };
         inhalt: [
           db("Labret", "Im engeren Sinn ein Piercing der Unterlippe; an der Oberlippe heißt es Medusa (mittig im Philtrum, der Rinne unter der Nase) bzw. Madonna oder Monroe (seitlich versetzt). Mehr als 3 mm Abstand zum Lippenrot.", "Labret 1,2 × 10 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 10 mm. Medusa, Monroe und Madonna stichst du wie das Labret: 18G, Snaptile, Labret 1,2 × 10 mm, Stich von außen, Platte innen, Kugel außen. Medusa sitzt mittig im Philtrum, Monroe über der Oberlippe auf der linken Gesichtsseite des Kunden, Madonna auf der rechten. Abstand zum Lippenrot mehr als 3 mm; die Platte darf nicht auf das Zahnfleisch drücken. Mund: Vorher spült der Kunde 1 Minute mit Chlorhexamed, innen tupfst du trocken. Außen desinfizierst du die Haut mit Alkoholtupfern (auch 9a), innen nicht. Kodan sprühst du nur außen auf die Haut, mit einem Tupfer vor dem Mund; der Kunde hält den Mund geschlossen.", "S. 86"),
           { typ: "animation", id: "labor-labret" },
+          { typ: "animation", id: "labor-medusa" },
           db("Vertikales Labret", "Senkrecht durch die Mitte der Unterlippe: ein Ende sitzt oben auf der Lippe, das andere unterhalb der Lippe. Falsch gestochen kann die Lippe einreißen oder dauerhaft einfallen.", "Banane 1,2 × 10 mm", "18G", "Freihand", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 18G-Kanüle, freihand, Banane 1,2 × 10 mm. Als Lernender stichst du nicht ins Lippenrot.", "S. 93")
         ],
         fragen: [

@@ -360,6 +360,20 @@ window.KURS = window.KURS || { module: [] };
     g16: { de: "16G, freihand", en: "16G, freehand", es: "16G, a mano alzada" },
     ansichtVorn: { de: "Ansicht von vorn", en: "front view", es: "vista frontal" },
     gesicht: { de: "Gesicht", en: "face", es: "cara" },
+    hinterDemOhr: { de: "hinten (hinter dem Ohr)", en: "back (behind the ear)", es: "detrás (tras la oreja)" },
+    kopf: { de: "Kopf", en: "head", es: "cabeza" },
+    knorpelConch: { de: "Knorpel (Conch)", en: "cartilage (conch)", es: "cartílago (concha)" },
+    conchStelle: { de: "Mitte der Ohrmuschel", en: "middle of the conch", es: "centro de la concha" },
+    obenAustritt: { de: "oben: Austritt", en: "top: exit", es: "arriba: salida" },
+    augenbraue: { de: "Augenbraue", en: "eyebrow", es: "ceja" },
+    stirn: { de: "Stirn", en: "forehead", es: "frente" },
+    auge: { de: "Auge", en: "eye", es: "ojo" },
+    knochen: { de: "Knochen", en: "bone", es: "hueso" },
+    nase: { de: "Nase", en: "nose", es: "nariz" },
+    aeussDrittel: { de: "äußeres Drittel", en: "outer third", es: "tercio exterior" },
+    innenNerven: { de: "innen: Nerven, nicht stechen", en: "inner part: nerves, do not pierce", es: "dentro: nervios, no perforar" },
+    vonUntenNachOben: { de: "von unten nach oben", en: "from below to the top", es: "de abajo hacia arriba" },
+    philtrumMitte: { de: "mittig im Philtrum", en: "centred in the philtrum", es: "centrado en el filtrum" },
     gewinde: { de: "Klemmzange kurz vor dem Gewinde", en: "forceps just before the thread", es: "pinzas justo antes de la rosca" }
   };
 
@@ -1698,7 +1712,159 @@ window.KURS = window.KURS || { module: [] };
   ].concat(tragusBasis.slice(3));
 
 
-  var UEBUNG = { christina: "Übungsmodell", brustwarze: "Silikon-Brust", nostril: "Silikonnase", septum: "Silikonnase", labret: "Silikonmund", zunge: "Silikonzunge", bauchnabel: "Silikon-Bauchnabel", brustwarze: "Silikon-Brust", intim: "Übungsmodell" };
+  // ---------- Conch: innere Ohrmuschel, von vorn nach hinten, Snaptile, Labret mit Platte hinten ----------
+  var CP = [334, 204];
+  var conchO = {
+    d: 48, unten: Y + 96, knorpel: true, gewebeWort: "knorpelConch", links: "vorne", rechts: "hinterDemOhr", wand: 480, wandWort: "kopf",
+    werkzeug: "snaptile", werkzeugWort: "snaptile", gauge: "kan18", schmuck: "labret", ueberVorn: 24, vorn: "",
+    texte: {
+      lage: { de: "Ansicht von vorn: Die Stelle mitten in der inneren Ohrmuschel anzeichnen, in der Mulde vor dem Gehörgang. Hinten am Ohr die Austrittsstelle gegenüber anzeichnen. Dann nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierungen abzuwischen. Der Kunde schaut im Spiegel.",
+        en: "Front view: mark the spot in the middle of the inner conch, in the bowl in front of the ear canal. Mark the exit opposite it on the back of the ear. Then dab over them again with an alcohol swab without wiping off the marks. The client checks in the mirror.",
+        es: "Vista frontal: marca el punto en el centro de la concha interior, en la cavidad delante del conducto auditivo. Marca la salida enfrente, en la parte de atrás de la oreja. Luego vuelve a dar toquecitos encima con una toallita con alcohol, sin borrar las marcas. El cliente lo mira en el espejo." },
+      halt: { de: "", en: "", es: "" },
+      stich: { de: "Im Querschnitt: Mit der 18G-Kanüle von vorn gerade durch den Knorpel nach hinten stechen. Hinter dem Ohr liegt der Kopf, deshalb nur so weit, dass die Spitze hinten sicher herauskommt.",
+        en: "In cross-section: pierce straight through the cartilage from front to back with the 18G cannula. The head is behind the ear, so only go far enough for the tip to come out safely at the back.",
+        es: "En corte: perfora recto el cartílago de delante hacia atrás con la cánula 18G. Detrás de la oreja está la cabeza, así que solo hasta que la punta salga con seguridad por detrás." },
+      abwurf: { de: "Die Stahlnadel nach vorn herausziehen und in derselben Bewegung sofort in den Abwurfbehälter werfen. Erst danach das Snaptile abnehmen. Das Röhrchen bleibt im Stichkanal.",
+        en: "Pull the steel needle out towards the front and, in the same movement, drop it straight into the sharps container. Only then take off the Snaptile. The tube stays in the channel.",
+        es: "Saca la aguja de acero hacia delante y, en el mismo movimiento, échala directamente al contenedor. Solo entonces quita el Snaptile. El tubo se queda en el canal." },
+      ansatz: { de: "Vorn den grünen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
+        en: "At the front, cut off the green hub with scissors so only the tube is left.",
+        es: "Delante, corta el cono verde con las tijeras para que solo quede el tubo." },
+      einsetzen: { de: "Das Ohr leicht nach vorn klappen. Das Labret nur 2–3 mm von hinten in das Röhrchen stecken. Die flache Platte bleibt hinten am Ohr.",
+        en: "Fold the ear forward a little. Insert the labret only 2–3 mm into the tube from the back. The flat disc stays at the back of the ear.",
+        es: "Dobla un poco la oreja hacia delante. Introduce el labret solo 2–3 mm en el tubo por detrás. El disco plano se queda detrás de la oreja." },
+      schieben: { de: "Das Labret durchschieben, nicht ziehen. Es schiebt das Röhrchen vorn hinaus. Den Kunden dabei ausatmen lassen.",
+        en: "Push the labret through, do not pull. It pushes the tube out at the front. Have the client breathe out.",
+        es: "Empuja el labret, no tires. Saca el tubo por delante. Pide al cliente que espire." },
+      kugel: { de: "Röhrchen abziehen. Die Kugel vorn mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
+        en: "Pull off the tube. Screw the ball on at the front with the ball grabber, holding the bar with the clamp just before the thread.",
+        es: "Retira el tubo. Enrosca la bola delante con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
+      fertig: { de: "Fertig: Kugel vorn in der Ohrmuschel, Platte hinten am Ohr, mit Überlänge für die Schwellung. Mit Kodan einsprühen und im Spiegel zeigen.",
+        en: "Done: ball at the front in the conch, disc at the back of the ear, with extra length for swelling. Spray with Kodan and show it in the mirror.",
+        es: "Listo: bola delante en la concha, disco detrás de la oreja, con longitud extra para la hinchazón. Rocía con Kodan y muéstralo en el espejo." }
+    }
+  };
+  var conchBasis = piercingSchritte(conchO);
+  var conch = [
+    { text: conchO.texte.lage, svg: vornOhr([CP], hinweis(530, 250, CP[0] + 6, CP[1] + 4, "conchStelle", 210)) },
+    { text: { de: "Am ganzen Ohr: Das Snaptile an der Ohrmuschel anlegen, das Loch liegt genau auf der Markierung. Der Griff zeigt nach unten aus dem Ohr heraus.",
+        en: "On the whole ear: apply the Snaptile to the conch with the hole exactly over the mark. The grip points down and out of the ear.",
+        es: "En toda la oreja: coloca el Snaptile en la concha con el agujero justo sobre la marca. El mango apunta hacia abajo, fuera de la oreja." },
+      svg: bildVorn(punkt(CP[0], CP[1]) + bewegt(-50, 0, klemmeAn(CP, 40, 130)) + hinweis(530, 300, CP[0] + 40, 320, "snaptile", 140)) },
+    { text: { de: "Sauber und kontrolliert von vorn durch das Loch des Snaptiles stechen, gerade nach hinten.",
+        en: "Pierce cleanly and under control from the front through the hole of the Snaptile, straight towards the back.",
+        es: "Perfora con limpieza y control desde delante por el agujero del Snaptile, recto hacia atrás." },
+      svg: bildVorn(klemmeAn(CP, 40, 130) + kanueleAuf(CP, 20, .4, true) + hinweis(150, 300, CP[0] - 4, CP[1] + 6, "langsamKontrolliert", 230)) }
+  ].concat(conchBasis.slice(2));
+
+  // ---------- Augenbraue: vertikal im äußeren Drittel, von unten nach oben, Snaptile, Banane ----------
+  var AB1 = [400, 168], AB2 = [396, 134];
+  function augeVorn() {
+    var haare = "";
+    for (var k = 0; k < 34; k++) {
+      var s = k / 33, x = 210 + s * 240, y = 160 - Math.sin(s * Math.PI * 0.9) * 26 + (s > .8 ? (s - .8) * 60 : 0);
+      haare += '<path d="M' + x.toFixed(1) + " " + (y + 9).toFixed(1) + " q" + (6 + s * 4).toFixed(1) + " -10 " + (14 + s * 6).toFixed(1) + ' -14" stroke="#5B3A33" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".8"/>';
+    }
+    return '<g filter="url(#aWeich)" opacity=".35"><rect x="150" y="0" width="340" height="360" rx="90" fill="#EBC3AE"/></g>' +
+      '<g filter="url(#aSchatten)"><path d="M170 20 C200 10 440 10 470 20 L480 340 C420 352 220 352 160 340 Z" fill="url(#aHaut)" opacity=".95"/></g>' +
+      '<path d="M226 236 C266 204 372 200 414 232 C372 262 270 266 226 236 Z" fill="#FFFDF9" stroke="#B9876F" stroke-width="2"/>' +
+      '<circle cx="318" cy="233" r="22" fill="#7A5A3E"/><circle cx="318" cy="233" r="10" fill="#2B1E16"/><circle cx="311" cy="226" r="4" fill="#FFFFFF" opacity=".8"/>' +
+      '<path d="M222 222 C270 186 376 184 420 220" fill="none" stroke="' + F.hautRand + '" stroke-width="1.8" opacity=".6"/>' + haare +
+      '<path d="M176 120 C186 180 190 260 200 330" fill="none" stroke="#E8DCCB" stroke-width="2" stroke-dasharray="5 6"/>' +
+      '<text x="168" y="250" class="a-klein" fill="#9A8E7E" transform="rotate(-90 168 250)">{nase}</text>';
+  }
+  function bildAuge(inhalt) { return '<svg viewBox="0 0 ' + W + " " + H + '" role="img">' + DEFS + buehne() + etikett(530, "ansichtVorn", 170) + augeVorn() + inhalt + "</svg>"; }
+  var augenbraueO = {
+    d: 60, unten: Y + 100, knorpel: false, gewebeWort: "augenbraue", form: "augenbraue", dreh: -90, links: "untenEinstich", rechts: "obenAustritt",
+    werkzeug: "snaptile", werkzeugWort: "snaptile", gauge: "kan18", schmuck: "barbell", schmuckWort: "banane", ueberVorn: 22, vorn: "",
+    texte: {
+      lage: { de: "Ansicht von vorn: Nur im äußeren Drittel der Augenbraue stechen, also zur Schläfe hin. Weiter innen treten Nerven und Gefäße aus. Zwei Punkte senkrecht übereinander anzeichnen, etwa 8 mm auseinander: unten der Einstich, oben der Austritt. Dann nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierungen abzuwischen. Der Kunde schaut im Spiegel.",
+        en: "Front view: only pierce in the outer third of the eyebrow, towards the temple. Further in, nerves and blood vessels come out. Mark two dots one above the other, about 8 mm apart: the entry below, the exit above. Then dab over them again with an alcohol swab without wiping off the marks. The client checks in the mirror.",
+        es: "Vista frontal: perfora solo en el tercio exterior de la ceja, hacia la sien. Más hacia dentro salen nervios y vasos. Marca dos puntos uno encima del otro, a unos 8 mm: abajo la entrada, arriba la salida. Luego vuelve a dar toquecitos encima con una toallita con alcohol, sin borrar las marcas. El cliente lo mira en el espejo." },
+      halt: { de: "", en: "", es: "" },
+      stich: { de: "Im Querschnitt: Das Snaptile hebt die Hautfalte der Augenbraue an. Mit der 18G-Kanüle von unten durch beide Markierungen stechen, bis die Spitze oben herauskommt.",
+        en: "In cross-section: the Snaptile lifts the skin fold of the eyebrow. Pierce from below through both marks with the 18G cannula until the tip comes out at the top.",
+        es: "En corte: el Snaptile levanta el pliegue de piel de la ceja. Perfora desde abajo por ambas marcas con la cánula 18G hasta que la punta salga por arriba." },
+      abwurf: { de: "Die Stahlnadel nach unten herausziehen und in derselben Bewegung sofort in den Abwurfbehälter werfen. Erst danach das Snaptile abnehmen. Das Röhrchen bleibt im Stichkanal.",
+        en: "Pull the steel needle out downwards and, in the same movement, drop it straight into the sharps container. Only then take off the Snaptile. The tube stays in the channel.",
+        es: "Saca la aguja de acero hacia abajo y, en el mismo movimiento, échala directamente al contenedor. Solo entonces quita el Snaptile. El tubo se queda en el canal." },
+      ansatz: { de: "Unten den grünen Ansatz mit der Schere abschneiden, sodass nur das Röhrchen bleibt.",
+        en: "At the bottom, cut off the green hub with scissors so only the tube is left.",
+        es: "Abajo, corta el cono verde con las tijeras para que solo quede el tubo." },
+      einsetzen: { de: "Die Banane nur 2–3 mm von oben in das Röhrchen stecken. Die obere Kugel ist schon aufgedreht.",
+        en: "Insert the curved barbell only 2–3 mm into the tube from the top. The upper ball is already screwed on.",
+        es: "Introduce la banana solo 2–3 mm en el tubo por arriba. La bola de arriba ya está enroscada." },
+      schieben: { de: "Die Banane durchschieben, nicht ziehen. Sie schiebt das Röhrchen unten hinaus. Den Kunden dabei ausatmen lassen.",
+        en: "Push the curved barbell through, do not pull. It pushes the tube out at the bottom. Have the client breathe out.",
+        es: "Empuja la banana, no tires. Saca el tubo por abajo. Pide al cliente que espire." },
+      kugel: { de: "Röhrchen abziehen. Die untere Kugel mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
+        en: "Pull off the tube. Screw on the lower ball with the ball grabber, holding the bar with the clamp just before the thread.",
+        es: "Retira el tubo. Enrosca la bola de abajo con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
+      fertig: { de: "Fertig: Die Banane sitzt senkrecht in der Augenbraue, mit Überlänge für die Schwellung. Mit Kodan einsprühen, dabei das Auge mit einem Tupfer abdecken. Dann im Spiegel zeigen.",
+        en: "Done: the curved barbell sits vertically in the eyebrow, with extra length for swelling. Spray with Kodan while covering the eye with a swab. Then show it in the mirror.",
+        es: "Listo: la banana queda vertical en la ceja, con longitud extra para la hinchazón. Rocía con Kodan tapando el ojo con una gasa. Después muéstralo en el espejo." }
+    }
+  };
+  FORMEN.augenbraue = function (o) {
+    // Augenbraue im Längsschnitt (Gesicht nach links): das Snaptile hebt eine Hautfalte an, oben die Stirn, unten das Auge, rechts der Knochen
+    var t = Y - o.d / 2, u = Y + o.d / 2;
+    var um = "M384 -10 C378 40 372 " + (t - 40) + " 356 " + (t - 14) + " C344 " + t + " 300 " + t + " 272 " + (t + 2) + " C248 " + (t + 4) + " 238 " + Y + " 246 " + (u - 8) +
+      " C254 " + u + " 292 " + u + " 330 " + u + " C350 " + u + " 358 " + (u + 24) + " 364 " + (u + 60) + " C368 300 330 316 334 340 L340 370 L650 370 L650 -10 Z";
+    var innen = '<rect width="650" height="370" fill="#F7DCCB"/>' + fettLappen(30, 91, 372, 0, 470, 360) +
+      '<path d="M480 -10 C462 80 456 ' + Y + ' 470 260 C478 300 500 330 520 370 L650 370 L650 -10 Z" fill="#EFE6D6" stroke="#C9BBA2" stroke-width="2"/>';
+    var haare = streuung(10, 17, 0, t + 8, 1, u - 8, function (x, y, q) { return '<path d="M' + (250 + q * 6).toFixed(1) + " " + y.toFixed(1) + " q-10 " + (4 + q * 4).toFixed(1) + " -20 " + (12 + q * 4).toFixed(1) + '" stroke="#5B3A33" stroke-width="2" fill="none" stroke-linecap="round" opacity=".75"/>'; });
+    return formRahmen("aKlipBraue", um, innen) + haare +
+      klein(440, 40, "stirn", "#9A6B5B", "start") + klein(210, 262, "auge", "#9A6B5B", "middle") + klein(560, 300, "knochen", "#8A8170", "middle") + klein(420, Y + 4, o.gewebeWort, "#9A6B5B", "start");
+  };
+  var augenbraueBasis = piercingSchritte(augenbraueO);
+  var augenbraue = [
+    { text: augenbraueO.texte.lage, svg: bildAuge('<g class="a-erscheinen">' + punkt(AB1[0], AB1[1]) + punkt(AB2[0], AB2[1]) + "</g>" + hinweis(540, 110, AB2[0] + 6, AB2[1], "aeussDrittel", 190) + hinweis(150, 80, 226, 150, "innenNerven", 220)) },
+    { text: { de: "Das Snaptile anlegen und die Augenbraue damit als kleine Falte leicht anheben. Beide Markierungen liegen im Loch übereinander.",
+        en: "Apply the Snaptile and use it to lift the eyebrow slightly as a small fold. Both marks lie one above the other in the hole.",
+        es: "Coloca el Snaptile y con él levanta un poco la ceja formando un pequeño pliegue. Las dos marcas quedan una encima de otra en el agujero." },
+      svg: bildAuge(punkt(AB1[0], AB1[1]) + punkt(AB2[0], AB2[1]) + bewegt(-50, 0, klemmeAn([398, 151], 150, 40)) + hinweis(540, 300, 520, 186, "snaptile", 140)) },
+    { text: { de: "Sauber und kontrolliert von unten nach oben stechen, durch beide Markierungen.",
+        en: "Pierce cleanly and under control from below to the top, through both marks.",
+        es: "Perfora con limpieza y control de abajo hacia arriba, por ambas marcas." },
+      svg: bildAuge(klemmeAn([398, 151], 150, 40) + kanueleAuf(AB2, -95, .5, true) + hinweis(150, 300, AB1[0] - 4, AB1[1] + 6, "vonUntenNachOben", 220)) }
+  ].concat(augenbraueBasis.slice(2));
+
+  // ---------- Medusa: mittig im Philtrum, wie das Labret ----------
+  var MP = [320, 128];
+  FORMEN.medusa = function (o) {
+    // Oberlippe im Profil: die Unterlippen-Zeichnung gespiegelt, oben die Nase, unten das Lippenrot
+    var s = FORMEN.labret(o).replace(/<text[^>]*>[^<]*<\/text>/g, "").split("aKlipLip").join("aKlipMed");
+    return '<g transform="translate(0 360) scale(1 -1)">' + s + "</g>" +
+      klein(320 - o.d / 2 - 28, 272, "lippenrot", "#B65A55", "end") + klein(320 - o.d / 2 - 18, 128, "muskel", "#A84E44", "end") + klein(488, 214, "zahn", "#8A8170") + klein(520, 64, "zahnfleisch", "#9A5A52") + klein(200, 34, "nase", "#9A6B5B", "end");
+  };
+  var medusaO = Object.assign({}, labretO, { gewebeWort: "oberlippe", form: "medusa" });
+  medusaO.texte = Object.assign({}, labretO.texte, {
+    lage: { de: "Ansicht von vorn: Die Stelle mittig im Philtrum anzeichnen, der Rinne zwischen Nase und Oberlippe, mit mehr als 3 mm Abstand zum Lippenrot. Innen prüfen: Das Lippenbändchen darf nicht im Weg sein, sonst lehnst du ab. Dann nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen. Der Kunde schaut im Spiegel.",
+      en: "Front view: mark the spot centred in the philtrum, the groove between nose and upper lip, more than 3 mm from the red of the lip. Check inside: the lip frenulum must not be in the way, otherwise you decline. Then dab over it again with an alcohol swab without wiping off the mark. The client checks in the mirror.",
+      es: "Vista frontal: marca el punto centrado en el filtrum, el surco entre la nariz y el labio superior, a más de 3 mm del rojo del labio. Comprueba por dentro: el frenillo del labio no debe estorbar; si estorba, rechazas. Luego vuelve a dar toquecitos encima con una toallita con alcohol, sin borrar la marca. El cliente lo mira en el espejo." },
+    stich: { de: "Im Querschnitt: Mit der 18G-Kanüle von außen durch die Oberlippe in den Mund stechen. Dahinter liegen Zähne und Zahnfleisch, deshalb kontrolliert stechen.",
+      en: "In cross-section: pierce from the outside through the upper lip into the mouth with the 18G cannula. The teeth and gums are behind it, so pierce under control.",
+      es: "En corte: perfora desde fuera a través del labio superior hacia la boca con la cánula 18G. Detrás están los dientes y la encía, así que perfora con control." },
+    fertig: { de: "Fertig: Kugel außen im Philtrum, flache Platte innen im Mund, mit etwa vier Millimetern Überlänge, weil die Lippe stark anschwellen kann. Die Platte darf nicht auf das Zahnfleisch drücken. Kodan nur außen auf die Haut sprühen, mit einem Tupfer vor dem Mund; der Kunde hält den Mund geschlossen. Dann im Spiegel zeigen und einen Eiswürfel zum Kühlen geben. Monroe und Madonna stichst du genauso, nur seitlich versetzt über der Oberlippe.",
+      en: "Done: ball outside in the philtrum, flat disc inside the mouth, with about four millimeters of extra length because the lip can swell a lot. The disc must not press on the gums. Spray Kodan only on the skin outside, holding a swab in front of the mouth; the client keeps their mouth closed. Then show it in the mirror and give an ice cube for cooling. You pierce Monroe and Madonna the same way, just off to the side above the upper lip.",
+      es: "Listo: bola por fuera en el filtrum, disco plano dentro de la boca, con unos cuatro milímetros de longitud extra porque el labio puede hincharse mucho. El disco no debe presionar la encía. Rocía Kodan solo por fuera sobre la piel, con una gasa delante de la boca; el cliente mantiene la boca cerrada. Después muéstralo en el espejo y dale un cubito de hielo para enfriar. Monroe y Madonna se perforan igual, solo que desplazados a un lado sobre el labio superior." }
+  });
+  var medusaBasis = piercingSchritte(medusaO);
+  var medusa = [
+    { text: medusaO.texte.lage, svg: bildMund('<g class="a-erscheinen">' + punkt(MP[0], MP[1]) + "</g>" + hinweis(510, 90, MP[0] + 6, MP[1], "philtrumMitte", 200) + hinweis(510, 270, MP[0] + 10, 166, "abstandLippenrot", 220)) },
+    { text: { de: "Das Snaptile anlegen, das Loch liegt auf der Markierung. Die Oberlippe damit leicht nach vorn ziehen, weg von den Zähnen.",
+        en: "Apply the Snaptile with the hole over the mark. Use it to pull the upper lip forward slightly, away from the teeth.",
+        es: "Coloca el Snaptile con el agujero sobre la marca. Con él, tira un poco del labio superior hacia delante, lejos de los dientes." },
+      svg: bildMund(punkt(MP[0], MP[1]) + bewegt(-50, 0, klemmeAn(MP, -70, -70)) + hinweis(150, 300, MP[0] - 4, MP[1] + 6, "snaptile", 140)) },
+    { text: { de: "Sauber und kontrolliert von außen durch das Loch in den Mund hinein stechen.",
+        en: "Pierce cleanly and under control from the outside through the hole into the mouth.",
+        es: "Perfora con limpieza y control desde fuera por el agujero hacia la boca." },
+      svg: bildMund(klemmeAn(MP, -70, -70) + kanueleAuf(MP, 30, .42, true) + hinweis(510, 270, MP[0] + 6, MP[1] + 2, "vonAussenInDenMund", 230)) }
+  ].concat(medusaBasis.slice(2));
+
+
+  var UEBUNG = { christina: "Übungsmodell", brustwarze: "Silikon-Brust", nostril: "Silikonnase", septum: "Silikonnase", labret: "Silikonmund", medusa: "Silikonmund", augenbraue: "Übungsmodell", zunge: "Silikonzunge", bauchnabel: "Silikon-Bauchnabel", brustwarze: "Silikon-Brust", intim: "Übungsmodell" };
   KURS.animationen = {
     "labor-lobe": {
       ton: "inhalte/ton/lobe/",
@@ -1835,6 +2001,33 @@ window.KURS = window.KURS || { module: [] };
       schritte: christina,
       woerter: T
     },
+    "labor-conch": {
+      ton: "inhalte/ton/conch/",
+      titel: { de: "Animation: Conch mit Labret", en: "Animation: conch with a labret", es: "Animación: conch con labret" },
+      hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
+        en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
+        es: "Ilustración esquemática, no a escala. Pronto estará el vídeo real del estudio." },
+      schritte: conch,
+      woerter: T
+    },
+    "labor-augenbraue": {
+      ton: "inhalte/ton/augenbraue/",
+      titel: { de: "Animation: Augenbraue mit Banane", en: "Animation: eyebrow with a curved barbell", es: "Animación: ceja con banana" },
+      hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
+        en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
+        es: "Ilustración esquemática, no a escala. Pronto estará el vídeo real del estudio." },
+      schritte: augenbraue,
+      woerter: T
+    },
+    "labor-medusa": {
+      ton: "inhalte/ton/medusa/",
+      titel: { de: "Animation: Medusa mit Labret", en: "Animation: medusa with a labret", es: "Animación: medusa con labret" },
+      hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
+        en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
+        es: "Ilustración esquemática, no a escala. Pronto estará el vídeo real del estudio." },
+      schritte: medusa,
+      woerter: T
+    },
     "labor-industrial": {
       ton: "inhalte/ton/industrial/",
       titel: { de: "Animation: Industrial – zwei Stichkanäle auf einer Linie", en: "Animation: industrial – two channels on one line", es: "Animación: industrial – dos canales en una línea" },
@@ -1858,6 +2051,9 @@ window.KURS = window.KURS || { module: [] };
     "labor-zunge": null,
     "labor-bauchnabel": bildBauch(false, tupfer(BN1[0], (BN1[1] + BN2[1]) / 2) + TH(BN1[0], BN1[1] + 20)),
     "labor-brustwarze": bildBrust(tupfer(320, 190) + TH(320, 190)),
+    "labor-conch": bildVorn(tupfer(CP[0], CP[1]) + TH(CP[0], CP[1])),
+    "labor-augenbraue": bildAuge(tupfer(AB1[0], AB1[1] - 16) + TH(AB1[0], AB1[1] - 16)),
+    "labor-medusa": bildMund(tupfer(MP[0], MP[1]) + TH(MP[0], MP[1])),
     "labor-christina": bildSchema(tupfer(CH1[0], CH1[1] + 28) + TH(CH1[0], CH1[1] + 28))
   };
   var MARK = {
@@ -1880,6 +2076,7 @@ window.KURS = window.KURS || { module: [] };
   KURS.animationen["labor-labret"].schritte[0].text = { de: "Vorbereitung im Mund: Den Kunden eine Minute mit Chlorhexamed spülen lassen und die Innenseite der Lippe mit einem sterilen Tupfer trocken tupfen. Innen kein Alkoholtupfer. Außen die Haut mit einem Alkoholtupfer reinigen. Erst danach wird angezeichnet und gestochen.",
     en: "Preparation in the mouth: have the client rinse with Chlorhexamed for one minute and dab the inside of the lip dry with a sterile swab. No alcohol swab inside. Clean the skin outside with an alcohol swab. Only then mark and pierce.",
     es: "Preparación en la boca: el cliente se enjuaga un minuto con Chlorhexamed y secas el interior del labio con una gasa estéril. Por dentro, sin toallita de alcohol. Por fuera, limpia la piel con una toallita de alcohol. Solo después se marca y se perfora." };
+  KURS.animationen["labor-medusa"].schritte[0].text = KURS.animationen["labor-labret"].schritte[0].text;
   // 16G-Kanülen haben einen grauen Ansatz (18G grün)
   ["labor-zunge", "labor-bauchnabel", "labor-brustwarze", "labor-industrial"].forEach(function (k) {
     KURS.animationen[k].schritte.forEach(function (st) { if (st.svg) st.svg = st.svg.split("url(#aAnsatz)").join("url(#aGrau)").split("#1F6E40").join("#4A5157"); });
