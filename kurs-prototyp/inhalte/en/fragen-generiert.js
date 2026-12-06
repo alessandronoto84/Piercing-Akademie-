@@ -1008,7 +1008,7 @@ KURS.lektionsfragen = {
  ],
  "9-1": [
   [
-   "Procedure, step 7: “Examine the area and choose suitable initial jewelry (extra length!)”. What comes next?",
+   "Procedure, step 7: “Examine the area and check the prepared initial jewelry (extra length!)”. What comes next?",
    [
     "Disinfect the area (alcohol swab)",
     "Disinfect your hands and put on fresh, sterile gloves for every client",

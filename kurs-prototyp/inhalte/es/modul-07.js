@@ -153,7 +153,7 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Qué debe ser estéril?", ["Todo lo que toca la piel, el canal o la joya inicial", "Solo las cánulas; todo lo demás se desinfecta", "Solo agujas y pinzas, no tijeras ni pinza para bolas", "Solo las joyas iniciales y sus bolas"], "Es decir, también las tijeras, la pinza para bolas y la pinza de sujeción. Solo se desinfectan los objetos sin contacto con el campo estéril.", "Ergänzung"],
-        ["¿Cómo se reprocesa una pinza para bolas?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial, por eso debe estar estéril.", "Ergänzung"],
+        ["¿Cómo se reprocesa una pinza para bolas reutilizable?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial, por eso debe estar estéril. Una pinza para bolas de un solo uso se desecha después del cliente.", "Ergänzung"],
         ["¿Adónde va una aguja de cánula usada?", ["Al contenedor para objetos punzantes", "A la bandeja de instrumental desechable para reprocesarla", "Al cubo de basura con pedal", "A su capuchón y luego a la basura"], "Justo después de la perforación.", "S. 27"]
       ]
     }

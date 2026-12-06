@@ -201,6 +201,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "schritte": [
       "Print the sample consent form from the templates section.",
       "Role-play the briefing: explain the complications from the lesson “Informing clients about complications” in your own words before your “client” signs anything.",
+      "Also discuss the type of jewelry with your “client”, for example a ball closure ring or a labret for the helix, and explain your choice using the data sheet from module 8. In the studio you do this before setting up (module 9, step 3).",
       "Have the form filled in. Use made-up ID details for the exercise, not real ones.",
       "At the end, check field by field: is everything filled in, has the age been checked, is it signed?"
     ],
@@ -675,7 +676,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-augenbraue",
       clipText: "Eyebrow: two dots one above the other, about 8 mm apart, lift a small fold with the Snaptile, pierce with 18G from the bottom up, needle out and into the sharps container, clamp off, cut off the cannula hub, push the curved barbell through from the top, screw on the lower ball.",
-      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Ruler or caliper", "Scissors", "Curved barbell 1.2 × 12 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile", "Skin marker", "Ruler or caliper (ruler only on the model; on a client, the sterile caliper)", "Scissors", "Curved barbell 1.2 × 12 mm", "Ball grabber", "Holding pliers"],
       schritte: [
         "On a client, you only pierce in the outer third of the eyebrow, towards the temple. Do not shave the eyebrow hairs, just smooth them flat. On the practice pad: clean the entry and exit points with an alcohol swab and mark two dots one above the other, about 8 mm apart: entry at the bottom, exit at the top (eyebrow data sheet, module 8). Measure, dab over it again with an alcohol swab without wiping off the markings, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile and use it to lift the pad slightly into a small fold; both markings lie one above the other in the window (step 11).",
@@ -698,7 +699,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-brustwarze",
       clipText: "Nipple: mark two dots at the same height, gauze clamp, pierce horizontally with 16G through both dots, needle out and into the sharps container, clamp off, cut off the cannula hub, push the barbell through from the exit side, screw on the second ball, cover with a plaster.",
-      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler", "Scissors", "Barbell 1.6 × 16 mm", "Ball grabber", "Holding pliers", "Sterile plaster"],
+      material: ["Silicone practice pad (practice skin)", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler (only on the model; on the client the sterile caliper)", "Scissors", "Barbell 1.6 × 16 mm", "Ball grabber", "Holding pliers", "Sterile plaster"],
       schritte: [
         "With a client, they uncover their upper body and you mark at the base of the nipple, where it meets the areola. On the practice pad: clean the entry and exit points with an alcohol swab, mark one dot on the left and one on the right at the same height (nipple data sheet, module 8), dab over it again with an alcohol swab without wiping off the markings, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the gauze clamp over both dots; on the pad, use it to lift a fold, just like the nipple later (step 11).",
@@ -706,7 +707,7 @@ window.KURS.labor.stich = {
         "Pull the steel needle out towards the entry side and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the entry side, cut off the grey hub with the scissors. Insert the barbell (the ball is already on at this end) only 2–3 mm into the tube from the exit side (steps 14 and 15).",
         "Push the barbell through after it, don’t pull; it pushes the tube out on the entry side. Pull off the tube, screw on the second ball with the ball grabber while holding the bar with the holding pliers (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
-        "Repeat until you feel confident. If you can, pierce your first nipple on the practice day under supervision. In the Basic package without a practice day: practise especially thoroughly on the pad, and pierce your first nipple only once you pierce the eyebrow and navel confidently."
+        "Repeat until you feel confident. If you can, pierce your first nipple on the practice day under supervision. In the Basic package without a practice day: practise especially thoroughly on the pad, and pierce your first nipple only once you pierce the eyebrow confidently on the practice pad."
       ],
       kontrolle: [
         "Both dots are at the same height, the piercing channel runs horizontally.",
@@ -874,7 +875,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-bauchnabel",
       clipText: "Navel on the silicone model: mark two dots, gauze clamp, pierce with 16G from the top down, needle out and into the sharps container, clamp off, push the curved barbell through from below, screw on the upper ball, cover with a plaster.",
-      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler", "Scissors", "Curved barbell 1.6 × 14 mm", "Ball grabber", "Holding pliers", "Sterile plaster"],
+      material: ["In the practice set with the Complete package; with the Basic and Practice packages you get the model yourself if you want to do this piercing. The animation shows you the procedure. But you only pierce this piercing on people once you have practised it on the matching model.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Ruler (only on the model; on the client the sterile caliper)", "Scissors", "Curved barbell 1.6 × 14 mm", "Ball grabber", "Holding pliers", "Sterile plaster"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10). With a client, you mark while they are standing and pierce while they are lying down.",
         "Apply the gauze clamp over both dots (step 11).",

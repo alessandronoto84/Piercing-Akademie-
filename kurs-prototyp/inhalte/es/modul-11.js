@@ -55,14 +55,14 @@ KURS.module.push({
         { typ: "liste", titel: "Lo que llevas por escrito", punkte: [
           "Plan marco de higiene con plan de limpieza y desinfección (acordarlo con la oficina local de salud pública)",
           "Material estéril: cada lote con fecha de esterilización y número de lote",
-          "Registros de control del autoclave (pruebas y revisiones según el manual del equipo y las indicaciones de la autoridad sanitaria)",
+          "Registros de control del autoclave (solo si esterilizas tú mismo en autoclave; pruebas y revisiones según el manual del equipo y las indicaciones de la autoridad sanitaria)",
           "Formularios de consentimiento de cada cliente, guardados de forma segura (en el caso de menores, al menos 10 años)",
           "Consentimientos para fotos, antes de publicar imágenes de clientes"
         ] }
       ],
       fragen: [
         ["¿Qué documentas en cada lote de material estéril?", ["Fecha de esterilización y número de lote", "Solo la fecha de esterilización", "El nombre del cliente", "La temperatura del baño de ultrasonidos"], "Así se puede rastrear cada lote.", "S. 46"],
-        ["¿Qué forma parte de la documentación de tu estudio?", ["Plan de higiene, lotes de material estéril, controles del autoclave, consentimientos", "Solo los formularios de consentimiento de los clientes", "Solo facturas, libro de caja y documentos fiscales", "Solo los informes de control del autoclave"], "En caso de duda, la oficina local de salud pública y la aseguradora querrán verlo todo sin lagunas.", "Entwurf"],
+        ["¿Qué forma parte de la documentación de tu estudio?", ["Plan de higiene, lotes de material estéril, controles del autoclave (solo si esterilizas tú mismo en autoclave), consentimientos", "Solo los formularios de consentimiento de los clientes", "Solo facturas, libro de caja y documentos fiscales", "Solo los informes de control del autoclave"], "En caso de duda, la oficina local de salud pública y la aseguradora querrán verlo todo sin lagunas.", "Entwurf"],
         ["¿A quién presentas los controles del autoclave si te lo piden?", ["A las autoridades locales", "A los clientes", "Al fabricante", "Al seguro médico"], "Ver módulo 5.", "S. 47"]
       ]
     },
@@ -96,7 +96,7 @@ KURS.module.push({
         { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." },
         { typ: "liste", titel: "Vista previa: paquete inicial de la Academia", punkte: [
           "Cánulas: 50 × 18G y 50 × 16G, además de 50 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
-          "Herramientas: 5 pinzas de gasa estériles de un solo uso (lengua, ombligo, pezón, Christina), 2 pinzas de septum, 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre de acero inoxidable, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm. Las pinzas de septum, las pinzas de sujeción, las tijeras, las pinzas para bolas, el tubo receptor, los alicates para aros, el calibre y los cónicos de inserción son reutilizables: solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso. Lo mismo vale para las pinzas para aros de bola cautiva, que compras aparte. Compra más pinzas de gasa cuando las necesites.",
+          "Herramientas: 5 pinzas de gasa estériles de un solo uso (lengua, ombligo, pezón, Christina), 2 pinzas de septum, 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre de acero inoxidable, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm. Las pinzas de septum, las pinzas de sujeción, las tijeras, las pinzas para bolas, el tubo receptor, los alicates para aros, el calibre y los cónicos de inserción son reutilizables: solo con autoclave o empresa de servicios de esterilización desde el primer cliente; si no, usa material estéril de un solo uso. Lo mismo vale para las pinzas para aros de bola cautiva, que compras aparte. Compra más pinzas de gasa cuando las necesites.",
           "Material desechable: 100 pares de guantes desechables estériles, 50 marcadores cutáneos desechables (uno por cliente), 50 bandejas de instrumental desechables, toallitas con alcohol, empapadores desechables, fundas para la camilla, apósitos estériles.",
           "Desinfección y cuidado: Kodan, desinfectante de superficies y de instrumental, 20 × solución salina estéril, contenedor para objetos punzantes.",
           "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm (los de 1,6 mm en 14 y 18 mm), herraduras de 1,2 mm (6, 8 y 9 mm), 4 aros de bola cautiva de 1,2 mm con 10 mm de diámetro interior (hélix), además de bolas de titanio.",
@@ -139,9 +139,9 @@ KURS.module.push({
         { typ: "text", text: "Aquí ves los siguientes pasos después del curso. Los costes son valores orientativos aproximados; lo que rige en tu estado federado lo aclaras con las autoridades locales." },
         { typ: "liste", titel: "Por dónde empezar", punkte: [
           "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril (el nostril, cuando lo hayas practicado en la nariz de silicona).",
-          "Con el Paquete Básico solo perforas a personas cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro.",
+          "Con el Paquete Básico solo perforas a personas cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro. Tu primer pezón solo lo perforas cuando hagas la ceja con seguridad en la almohadilla de práctica.",
           "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente. Sin nariz, boca, lengua u ombligo de silicona, estos piercings quedan prohibidos para ti hasta que los hayas practicado.",
-          "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica.",
+          "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica; allí no se aplica la regla de práctica, porque el instructor está a tu lado.",
           "Documenta cada piercing: foto, fecha, cicatrización."
         ] },
         { typ: "liste", titel: "Dar de alta la actividad", punkte: [
@@ -169,16 +169,16 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Costes aproximados", punkte: [
           "El paquete inicial (vista previa en la lección «Compras»).",
-          "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril y producto de cuidado. Usa para ello tus propios precios de compra.",
+          "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril, producto de cuidado y, mientras trabajes sin autoclave ni empresa de servicios, los instrumentos estériles de un solo uso (lista más abajo). Usa para ello tus propios precios de compra.",
           "Desde el primer cliente, todo instrumento que toque la piel, el canal o la joya debe estar estéril. Para ello tienes dos caminos: o usas instrumentos estériles de un solo uso (por ejemplo, tijeras y pinzas desechables), o usas instrumentos reutilizables. En ese caso necesitas desde el primer cliente un autoclave (esterilizador de vapor clase B) con baño de ultrasonidos, o haces esterilizar los instrumentos por una empresa de servicios. Planifica tantos juegos de instrumentos como clientes tengas entre dos ciclos de autoclave. Para empezar te recomendamos instrumentos estériles de un solo uso. Los instrumentos reutilizables del paquete inicial los usas en cuanto tengas un autoclave (con certificado de competencia) o una empresa de servicios."
         ] },
         { typ: "liste", titel: "Material de un solo uso por cliente (sin autoclave)", punkte: [
           "Pinza de piercing estéril de un solo uso: Snaptile o pinza de gasa",
           "Tijeras de un solo uso",
           "Para barras: pinza para bolas y pinza de sujeción, de un solo uso",
-          "Para aros: pinzas (para piezas pequeñas) y alicates para abrir aros, de un solo uso",
+          "Para aros (aro de bola cautiva, hélix): pinzas (para piezas pequeñas) y alicates para abrir aros, de un solo uso",
           "Calibre de plástico de un solo uso, en envase estéril",
-          "Para el septum: pinza de septum de un solo uso",
+          "Para el septum: pinza de septum de un solo uso; para la herradura, la pinza para bolas de un solo uso",
           "Cónico de inserción, estéril y envasado individualmente (solo si lo necesitas, por ejemplo al cambiar la joya)"
         ] },
         { typ: "liste", titel: "Aspectos legales", punkte: [

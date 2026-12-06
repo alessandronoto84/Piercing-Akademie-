@@ -1008,7 +1008,7 @@ KURS.lektionsfragen = {
  ],
  "9-1": [
   [
-   "Ablauf, Schritt 7: „Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 7: „Die Stelle begutachten und den bereitgelegten Ersteinsatz prüfen (Überlänge!)“. Was kommt als Nächstes?",
    [
     "Die Stelle desinfizieren (Alkoholtupfer)",
     "Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen",

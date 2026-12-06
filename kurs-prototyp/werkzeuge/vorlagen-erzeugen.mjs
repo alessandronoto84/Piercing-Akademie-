@@ -162,7 +162,7 @@ function hygieneplan() {
     ["Instrumente, Einweg", "nach jedem Gebrauch", "Nach Gebrauch entsorgen (nicht wiederverwenden)", "", ""],
     ["Instrumente, Mehrweg", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren (selbst oder über einen Sterilisations-Dienstleister mit Nachweis)", "", ""],
     ["Werkzeuge ohne Hautkontakt außerhalb des Sterilfelds (z. B. Taschenlampe)", "nach Gebrauch", "Reinigen und wischdesinfizieren (VAH-gelistet)", "", ""],
-    ["Autoklav", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
+    ["Autoklav (nur wenn du selbst autoklavierst)", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
     ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
     ["Kanülen", "sofort nach Gebrauch", "Ohne Zurückstecken in den verschließbaren Abwurfbehälter", "", ""],
     ["Abfall", "arbeitstäglich", "Flüssigkeitsdichte, widerstandsfähige Kunststoffsäcke", "", ""]

@@ -201,6 +201,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "schritte": [
       "Imprime el modelo de consentimiento de la sección de plantillas.",
       "Representa la conversación informativa: explica con tus palabras las complicaciones de la lección «Información sobre complicaciones» antes de que tu «cliente» firme nada.",
+      "Comenta también con tu «cliente» el tipo de joya, por ejemplo para el helix un aro de bola cautiva o un labret, y justifica tu elección con la ficha técnica del módulo 8. En el estudio lo haces antes del montaje (módulo 9, paso 3).",
       "Haz que rellene el formulario. Para el ejercicio, usa datos de documento inventados, no reales.",
       "Al final, revisa campo por campo: ¿está todo rellenado, se ha comprobado la edad, está firmado?"
     ],
@@ -675,7 +676,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-augenbraue",
       clipText: "Ceja: dos puntos uno encima del otro, a unos 8 mm, levantar un pequeño pliegue con el Snaptile, perforar con 18G de abajo arriba, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar la banana desde arriba, enroscar la bola de abajo.",
-      material: ["Almohadilla de práctica de silicona (piel de práctica)", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Regla o pie de rey", "Tijeras", "Banana 1,2 × 12 mm", "Pinza para bolas", "Pinza de sujeción"],
+      material: ["Almohadilla de práctica de silicona (piel de práctica)", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Regla o pie de rey (regla solo en el modelo; en el cliente, el pie de rey estéril)", "Tijeras", "Banana 1,2 × 12 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "En un cliente, solo perforas en el tercio externo de la ceja, hacia la sien. No afeites los pelos de la ceja, solo alísalos. En la almohadilla: limpiar los puntos de entrada y de salida con una toallita con alcohol y marcar dos puntos uno encima del otro, a unos 8 mm: abajo la entrada, arriba la salida (ficha técnica Ceja, módulo 8). Medir, volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas y comprobar la marca (pasos 8, 9, 9a y 10).",
         "Colocar el Snaptile y levantar con él la almohadilla formando un pequeño pliegue; las dos marcas quedan una encima de la otra en la ventana (paso 11).",
@@ -698,7 +699,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-brustwarze",
       clipText: "Pezón: marcar dos puntos a la misma altura, pinza de gasa, perforar en horizontal con 16G por los dos puntos, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el barbell desde el lado de salida, enroscar la segunda bola, cubrir con un apósito.",
-      material: ["Almohadilla de práctica de silicona (piel de práctica)", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Regla", "Tijeras", "Barbell 1,6 × 16 mm", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
+      material: ["Almohadilla de práctica de silicona (piel de práctica)", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Regla (solo en el modelo; en el cliente, el calibre estéril)", "Tijeras", "Barbell 1,6 × 16 mm", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
       schritte: [
         "En un cliente, este se descubre el torso y tú marcas en la base del pezón, donde se une a la areola. En la almohadilla: limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar un punto a la izquierda y otro a la derecha a la misma altura (ficha técnica Pezón, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas y comprobar la marca (pasos 8, 9, 9a y 10).",
         "Colocar la pinza de gasa sobre los dos puntos; en la almohadilla, levantar con ella un pliegue, como luego el pezón (paso 11).",
@@ -706,7 +707,7 @@ window.KURS.labor.stich = {
         "Retirar la aguja de acero hacia el lado de entrada y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
         "En el lado de entrada, cortar el cono gris con las tijeras. Introducir el barbell (en este extremo la bola ya está puesta) solo 2–3 mm en el tubito desde el lado de salida (pasos 14 y 15).",
         "Empujar el barbell detrás, no tirar; él empuja el tubito hacia fuera por el lado de entrada. Retirar el tubito, enroscar la segunda bola con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19). Por último, cubrir con un apósito estéril (paso 22).",
-        "Repetir hasta que te sientas seguro. Si puedes, perfora tu primer pezón en el día de práctica bajo supervisión. En el paquete Básico sin día de práctica: practica especialmente a fondo en la almohadilla y perfora tu primer pezón solo cuando hagas la ceja y el ombligo con seguridad."
+        "Repetir hasta que te sientas seguro. Si puedes, perfora tu primer pezón en el día de práctica bajo supervisión. En el paquete Básico sin día de práctica: practica especialmente a fondo en la almohadilla y perfora tu primer pezón solo cuando hagas la ceja con seguridad en la almohadilla de práctica."
       ],
       kontrolle: [
         "Los dos puntos están a la misma altura y el canal va en horizontal.",
@@ -874,7 +875,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-bauchnabel",
       clipText: "Ombligo en el modelo de silicona: marcar dos puntos, pinza de gasa, perforar con 16G de arriba abajo, retirar la aguja y tirarla al contenedor, quitar la pinza, empujar la banana desde abajo, enroscar la bola de arriba, cubrir con un apósito.",
-      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado.", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Regla", "Tijeras", "Banana 1,6 × 14 mm", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado.", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Regla (solo en el modelo; en el cliente, el calibre estéril)", "Tijeras", "Banana 1,6 × 14 mm", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Marcar un punto arriba dentro del ombligo y otro 1 cm por encima, recto sobre la línea media del cuerpo (ficha técnica Ombligo, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10). Con un cliente, marcas con él de pie y perforas con él tumbado.",
         "Colocar la pinza de gasa sobre los dos puntos (paso 11).",

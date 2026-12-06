@@ -453,8 +453,8 @@ Für Trays und Kochsalzlösung steht nur der Satz: „Gibt es bei verschiedenen 
 - Nur Gruppe A aus Punkt 1, zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast).
 - Bei Paket Basis vorher am Silikonmodell üben, bis du dich sicher fühlst.
 - Am Menschen nur Piercings, die vorher genau so am passenden Silikonmodell geübt wurden. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings tabu, bis sie geübt sind. Die Stichübungen 11–16 heißen deshalb „Pflicht, bevor du dieses Piercing am Menschen stichst“, nicht mehr „freiwillig“.
-- Mit Paket Praxis oder Komplett am Praxistag unter Aufsicht stechen.
-- Brustwarze im Paket Basis ohne Praxistag: am Pad besonders gründlich üben und die erste Brustwarze erst stechen, wenn Augenbraue und Bauchnabel sicher sitzen.
+- Mit Paket Praxis oder Komplett am Praxistag unter Aufsicht stechen; dort gilt die Übungsregel nicht, weil der Ausbilder daneben steht.
+- Brustwarze im Paket Basis ohne Praxistag: am Pad besonders gründlich üben und die erste Brustwarze erst stechen, wenn die Augenbraue am Übungspad sicher gestochen wird.
 - Jedes Piercing dokumentieren (Foto, Datum, Abheilung).
 
 **2. Gewerbe anmelden**

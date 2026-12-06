@@ -1008,7 +1008,7 @@ KURS.lektionsfragen = {
  ],
  "9-1": [
   [
-   "Procedimiento, paso 7: «Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!)». ¿Qué viene después?",
+   "Procedimiento, paso 7: «Examinar la zona y comprobar la joya inicial preparada (¡longitud extra!)». ¿Qué viene después?",
    [
     "Desinfectar la zona (toallita con alcohol)",
     "Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente",

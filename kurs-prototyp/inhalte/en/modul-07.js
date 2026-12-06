@@ -153,7 +153,7 @@ KURS.module.push({
       ],
       fragen: [
         ["What must be sterile?", ["Everything that touches skin, piercing channel or initial jewelry", "Only the cannulas; everything else is disinfected", "Only needles and clamps, not scissors and ball grabber", "Only the initial jewelry and its balls"], "So scissors, ball grabber and holding pliers too. Only items without contact with the sterile field are disinfected.", "Ergänzung"],
-        ["How is a ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry, so it must be sterile.", "Ergänzung"],
+        ["How is a reusable ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry, so it must be sterile. A single-use ball grabber is disposed of after the client.", "Ergänzung"],
         ["Where does a used cannula needle go?", ["Into the sharps container", "Into the disposable instrument tray for reprocessing", "Into the step trash can", "Into its protective cap, then into the trash"], "Right after piercing.", "S. 27"]
       ]
     }

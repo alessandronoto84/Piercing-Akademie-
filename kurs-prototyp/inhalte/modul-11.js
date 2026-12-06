@@ -55,14 +55,14 @@ KURS.module.push({
         { typ: "liste", titel: "Das führst du schriftlich", punkte: [
           "Rahmenhygieneplan mit Reinigungs- und Desinfektionsplan (mit dem Gesundheitsamt abstimmen)",
           "Sterilgut: jede Charge mit Sterilisierdatum und Chargennummer",
-          "Prüfprotokolle des Autoklaven (Tests und Prüfungen nach Anleitung des Geräts und Vorgabe des Gesundheitsamts)",
+          "Prüfprotokolle des Autoklaven (nur wenn du selbst autoklavierst; Tests und Prüfungen nach Anleitung des Geräts und Vorgabe des Gesundheitsamts)",
           "Einverständniserklärungen jedes Kunden, sicher aufbewahrt (bei Minderjährigen mindestens 10 Jahre)",
           "Foto-Einwilligungen, bevor du Kundenbilder veröffentlichst"
         ] }
       ],
       fragen: [
         ["Was dokumentierst du für jede Sterilgut-Charge?", ["Sterilisierdatum und Chargennummer", "Nur das Sterilisierdatum", "Den Namen des Kunden", "Die Temperatur des Ultraschallbads"], "So lässt sich jede Charge nachverfolgen.", "S. 46"],
-        ["Was gehört in die Dokumentation deines Studios?", ["Hygieneplan, Sterilgut-Chargen, Autoklav-Prüfungen, Einverständniserklärungen", "Nur die Einverständniserklärungen der Kunden", "Nur Rechnungen, Kassenbuch und Steuerunterlagen", "Nur die Prüfprotokolle des Autoklaven"], "Gesundheitsamt und Versicherung wollen im Zweifel alles lückenlos sehen.", "Entwurf"],
+        ["Was gehört in die Dokumentation deines Studios?", ["Hygieneplan, Sterilgut-Chargen, Autoklav-Prüfungen (nur wenn du selbst autoklavierst), Einverständniserklärungen", "Nur die Einverständniserklärungen der Kunden", "Nur Rechnungen, Kassenbuch und Steuerunterlagen", "Nur die Prüfprotokolle des Autoklaven"], "Gesundheitsamt und Versicherung wollen im Zweifel alles lückenlos sehen.", "Entwurf"],
         ["Wem legst du die Prüfungen des Autoklavs auf Verlangen vor?", ["Den örtlichen Behörden", "Den Kunden", "Dem Hersteller", "Der Krankenkasse"], "Siehe Modul 5.", "S. 47"]
       ]
     },
@@ -96,7 +96,7 @@ KURS.module.push({
         { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." },
         { typ: "liste", titel: "Vorschau: Starterpaket der Akademie", punkte: [
           "Kanülen: 50 × 18G und 50 × 16G, dazu 50 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
-          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber aus Edelstahl, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm. Septumzangen, Klemmzangen, Schere, Kugelgreifer, Nadelauffangrohr, Ringzangen, Messschieber und Einführhilfen sind wiederverwendbar: nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen. Das gilt auch für die Pinzette für Klemmkugelringe, die du dazukaufst. Gazeklemmen bei Bedarf nachkaufen.",
+          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber aus Edelstahl, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm. Septumzangen, Klemmzangen, Schere, Kugelgreifer, Nadelauffangrohr, Ringzangen, Messschieber und Einführhilfen sind wiederverwendbar: nur mit Autoklav oder Sterilisations-Dienstleister ab dem ersten Kunden; sonst sterile Einwegware nutzen. Das gilt auch für die Pinzette für Klemmkugelringe, die du dazukaufst. Gazeklemmen bei Bedarf nachkaufen.",
           "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
           "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × sterile Kochsalzlösung, Nadelabwurfbehälter.",
           "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm (1,6 mm in 14 und 18 mm), Hufeisen 1,2 mm (6, 8 und 9 mm), 4 Klemmkugelringe 1,2 mm mit 10 mm Innendurchmesser (Helix), dazu Kugeln aus Titan.",
@@ -139,9 +139,9 @@ KURS.module.push({
         { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
         { typ: "liste", titel: "Womit du anfängst", punkte: [
           "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast).",
-          "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst.",
+          "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst. Die erste Brustwarze stichst du erst, wenn du die Augenbraue am Übungspad sicher stichst.",
           "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings für dich tabu, bis du sie geübt hast.",
-          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht.",
+          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht; dort gilt die Übungsregel nicht, weil der Ausbilder neben dir steht.",
           "Jedes Piercing dokumentieren: Foto, Datum, Abheilung."
         ] },
         { typ: "liste", titel: "Gewerbe anmelden", punkte: [
@@ -169,16 +169,16 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Grobe Kosten", punkte: [
           "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
-          "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Setz dafür deine eigenen Einkaufspreise ein.",
+          "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz, Pflegemittel und, solange du ohne Autoklav oder Dienstleister arbeitest, die sterilen Einweg-Instrumente (Liste unten). Setz dafür deine eigenen Einkaufspreise ein.",
           "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren. Plane so viele Instrumenten-Sets, wie du Kunden zwischen zwei Autoklav-Durchläufen hast. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast."
         ] },
         { typ: "liste", titel: "Einweg-Ausstattung pro Kunde (ohne Autoklav)", punkte: [
-          "Sterile Einweg-Klemme bzw. Snaptile oder Gazeklemme",
+          "Sterile Einweg-Klemme: Snaptile oder Gazeklemme",
           "Einwegschere",
           "Für Stäbe: Einweg-Kugelgreifer und Einweg-Klemmzange",
-          "Für Ringe: Einweg-Pinzette und Einweg-Ringöffnungszange",
+          "Für Ringe (Klemmkugelring, Helix): Einweg-Pinzette und Einweg-Ringöffnungszange",
           "Einweg-Messschieber aus Kunststoff, steril verpackt",
-          "Bei Septum: Einweg-Septumzange",
+          "Bei Septum: Einweg-Septumzange; für das Hufeisen den Einweg-Kugelgreifer",
           "Einführhilfe, steril und einzeln verpackt (nur wenn du sie brauchst, zum Beispiel beim Schmuckwechsel)"
         ] },
         { typ: "liste", titel: "Rechtliches", punkte: [

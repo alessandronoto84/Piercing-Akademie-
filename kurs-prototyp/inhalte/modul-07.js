@@ -153,7 +153,7 @@ KURS.module.push({
       ],
       fragen: [
         ["Was muss steril sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt", "Nur die Kanülen, alles andere wird desinfiziert", "Nur Nadeln und Klemmen, nicht Schere und Kugelgreifer", "Nur die Ersteinsätze und ihre Kugeln"], "Also auch Schere, Kugelgreifer und Klemmzange. Nur Gegenstände ohne Kontakt zum Sterilfeld werden desinfiziert.", "Ergänzung"],
-        ["Wie wird ein Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt, deshalb muss er steril sein.", "Ergänzung"],
+        ["Wie wird ein wiederverwendbarer Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt, deshalb muss er steril sein. Ein Einweg-Kugelgreifer wird nach dem Kunden entsorgt.", "Ergänzung"],
         ["Wohin kommt eine benutzte Kanülennadel?", ["In den Nadelabwurfbehälter", "Ins Einmal-Instrumententray zur Aufbereitung", "In den Trittmülleimer", "In die Schutzkappe und dann in den Müll"], "Direkt nach dem Stich.", "S. 27"]
       ]
     }
