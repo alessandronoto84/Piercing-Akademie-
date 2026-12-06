@@ -4,7 +4,7 @@
 window.KURS = window.KURS || { module: [] };
 KURS.abschluss = {
   pakete: {
-    basis: { cent: 9900, name: "Paket Basis", inhalt: "Online-Kurs mit Kursbuch" },
+    basis: { cent: 19900, name: "Paket Basis", inhalt: "Online-Kurs mit Kursbuch" },
     praxis: { cent: 99900, name: "Paket Praxis", inhalt: "Online-Kurs mit Kursbuch + 1 Praxistag im Studio" },
     komplett: { cent: 249000, name: "Paket Komplett", inhalt: "Online-Kurs mit Kursbuch, 2 Praxistage, 1:1-Coaching und Übungsset für zu Hause" }
   },
