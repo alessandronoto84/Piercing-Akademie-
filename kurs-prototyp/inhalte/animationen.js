@@ -56,6 +56,24 @@ window.KURS = window.KURS || { module: [] };
     return [286, 354].map(function (x) { return '<circle cx="' + x + '" cy="' + Y + '" r="8" fill="#FFFFFF" opacity=".8"/><circle cx="' + x + '" cy="' + Y + '" r="5" fill="' + F.mark + '"/>'; }).join("");
   }
   function klemme() {
+    // Snaptile: Einweg-Pinzette aus klarem Kunststoff. Zwei lange Arme, vorn je ein Loch genau auf der Markierung,
+    // in der Mitte geriffelter Griff, hinten (außerhalb des Bildes) sind die Arme verbunden.
+    function arm(x, innen) {
+      var xu = x + innen * 14, k = "#A3B1BB";
+      var g = '<path d="M' + (x - 6) + ' ' + (Y - 18) + ' Q' + x + ' ' + (Y - 30) + ' ' + (x + 6) + ' ' + (Y - 18) + ' L' + (xu + 6) + ' ' + (H + 30) + ' L' + (xu - 6) + ' ' + (H + 30) + ' Z" fill="#F1F6F9" fill-opacity=".82" stroke="' + k + '" stroke-width="1.2"/>' +
+        '<path d="M' + (x - 1) + ' ' + (Y - 20) + ' L' + (xu - 1) + ' ' + (H + 30) + '" stroke="#FFFFFF" stroke-width="2" opacity=".9"/>' +
+        '<ellipse cx="' + x + '" cy="' + Y + '" rx="5" ry="9" fill="#DDE6EC" stroke="' + k + '" stroke-width="1.2"/>';
+      for (var y = 262; y <= 340; y += 9) {
+        var xa = x + innen * 14 * (y - Y + 18) / (H + 48), aussen = xa - innen * 6;
+        g += '<path d="M' + (xa - 6) + ' ' + y + ' L' + (xa + 6) + ' ' + (y + 2) + '" stroke="' + k + '" stroke-width="1.3"/>' +
+          '<path d="M' + aussen + ' ' + (y - 2) + ' q' + (-innen * 4) + ' 3 0 6" fill="#F1F6F9" stroke="' + k + '" stroke-width="1"/>';
+      }
+      return g;
+    }
+    return '<g class="a-klemme" filter="url(#aSchatten)">' + arm(276, 1) + arm(364, -1) +
+      '<text x="420" y="300" class="a-klein" fill="#5A4632">Snaptile</text></g>';
+  }
+  function klemmeStahl() {
     // Snaptile: flache Edelstahlzunge, U-förmig gebogen; die beiden Blätter liegen vorn und hinten am Ohrläppchen,
     // jedes mit einem Loch genau auf der Markierung. Unten federt der Bogen.
     function blatt(x) {
@@ -938,7 +956,7 @@ window.KURS = window.KURS || { module: [] };
   function zangeQ(o, wort, klasse) {
     // Klemme bzw. Zange mit Fenster im Querschnitt (Form wie das Snaptile), Beschriftung je nach Werkzeug
     var dx = o.d / 2 - 33.5, x1 = 320 - o.d / 2, x2 = 320 + o.d / 2;
-    var k = klemme().replace(">Snaptile<", ">{" + wort + "}<");
+    var k = (wort === "snaptile" ? klemme() : klemmeStahl()).replace(">Snaptile<", ">{" + wort + "}<");
     k = k.replace(/(<g class="a-klemme"[^>]*>)/, "$1");
     return '<g' + (klasse ? ' class="' + klasse + '"' : "") + '><g transform="translate(' + (320 - (276 + 364) / 2) + ' 0)">' +
       '<g transform="translate(320 0) scale(' + ((o.d + 22) / 88).toFixed(3) + ' 1) translate(-320 0)">' + k + "</g></g></g>";
@@ -1101,11 +1119,17 @@ window.KURS = window.KURS || { module: [] };
     return '<svg viewBox="0 0 ' + W + " " + H + '" role="img">' + DEFS + buehne() + etikett(530, "ansichtVorn", 170) + nase(gebogen) + inhalt + "</svg>";
   }
   function klemmeAn(p, dx, dy, klasse) {
-    // Snaptile von vorn: Fensterbacke am Punkt, Bügel in Richtung (dx, dy)
-    return '<g' + (klasse ? ' class="' + klasse + '"' : "") + ' filter="url(#aSchatten)">' +
-      '<path d="M' + p[0] + " " + p[1] + " L" + (p[0] + dx) + " " + (p[1] + dy) + '" stroke="#6F7984" stroke-width="10" stroke-linecap="round"/>' +
-      '<path d="M' + p[0] + " " + p[1] + " L" + (p[0] + dx) + " " + (p[1] + dy) + '" stroke="url(#aStahlV)" stroke-width="7" stroke-linecap="round"/>' +
-      '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="#FFFFFF" fill-opacity=".15" stroke="#6F7984" stroke-width="7"/><circle cx="' + p[0] + '" cy="' + p[1] + '" r="13" fill="none" stroke="url(#aStahl)" stroke-width="4.5"/></g>';
+    // Snaptile von vorn: Kunststoff-Pinzette, Loch an der Spitze über dem Punkt, langer Arm mit geriffeltem Griff in Richtung (dx, dy)
+    var len = Math.sqrt(dx * dx + dy * dy) || 1, ux = dx / len, uy = dy / len, nx = -uy, ny = ux, L = 240, k = "#A3B1BB";
+    function pt(t, q) { return (p[0] + ux * t + nx * q).toFixed(1) + " " + (p[1] + uy * t + ny * q).toFixed(1); }
+    function arm(off, deck) {
+      var o = off;
+      return '<path d="M' + pt(-12, o - 9) + ' Q' + pt(-22, o) + ' ' + pt(-12, o + 9) + ' L' + pt(L, o + 13) + ' L' + pt(L, o - 13) + ' Z" fill="' + (deck ? "#F1F6F9" : "#E3EBF0") + '" fill-opacity=".8" stroke="' + k + '" stroke-width="1.2"/>';
+    }
+    var g = '<g' + (klasse ? ' class="' + klasse + '"' : "") + ' filter="url(#aSchatten)">' + arm(5, false) + arm(0, true) +
+      '<path d="M' + pt(-8, -4) + ' L' + pt(L, -8) + '" stroke="#FFFFFF" stroke-width="2" opacity=".9"/>';
+    for (var t = 95; t <= 165; t += 9) g += '<path d="M' + pt(t, -11) + ' L' + pt(t + 3, 11) + '" stroke="' + k + '" stroke-width="1.4"/>';
+    return g + '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="6" fill="#FFFFFF" fill-opacity=".25" stroke="' + k + '" stroke-width="1.6"/></g>';
   }
   var nostrilO = {
     d: 40, unten: Y + 80, knorpel: false, gewebeWort: "nasenfluegel", form: "nostril", links: "aussenSichtbar", rechts: "nasenloch",
@@ -1553,11 +1577,8 @@ window.KURS = window.KURS || { module: [] };
   function gehoergangVorn() { return '<ellipse cx="296" cy="226" rx="9" ry="13" fill="#B97F69" opacity=".75"/>'; }
   function tragusGebogen() { return '<g transform="translate(-7 0)"><path d="' + OHR.tragus + '" fill="#F3CDB8" stroke="' + F.hautRand + '" stroke-width="1.6"/></g>'; }
   function snaptileVorn(klasse) {
-    // Snaptile von vorn: Fensterbacke über dem Tragus, Bügel nach unten zum Gesicht hin
-    return '<g' + (klasse ? ' class="' + klasse + '"' : "") + ' filter="url(#aSchatten)">' +
-      '<path d="M' + (TP[0] - 7) + ' ' + (TP[1] + 13) + ' L' + (TP[0] - 16) + ' 330" stroke="#6F7984" stroke-width="10" stroke-linecap="round"/>' +
-      '<path d="M' + (TP[0] - 7) + ' ' + (TP[1] + 13) + ' L' + (TP[0] - 16) + ' 330" stroke="url(#aStahlV)" stroke-width="7" stroke-linecap="round"/>' +
-      '<circle cx="' + (TP[0] - 7) + '" cy="' + TP[1] + '" r="13" fill="none" stroke="#6F7984" stroke-width="7"/><circle cx="' + (TP[0] - 7) + '" cy="' + TP[1] + '" r="13" fill="none" stroke="url(#aStahl)" stroke-width="4.5"/></g>';
+    // Snaptile von vorn: Loch über dem Tragus, Arm nach unten zum Gesicht hin
+    return klemmeAn([TP[0] - 7, TP[1]], -9, 330 - TP[1], klasse);
   }
   function kanueleSchraeg(langsam) {
     // Kanüle schräg von vorn auf den Tragus zu (verkürzt gezeichnet, sie zeigt in die Bildebene hinein)
