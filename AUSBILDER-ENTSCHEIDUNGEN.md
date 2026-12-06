@@ -149,7 +149,7 @@ Damit gilt die Regel des Ausbilders („Klemme nach dem Herausziehen der Nadel a
 
 ## 5. Handschuh berührt etwas Unsteriles
 
-**Entscheidung.** Berührt ein Handschuh etwas Unsteriles, wird er gewechselt. Unsteril sind zum Beispiel Mülleimer, Telefon, Spiegel, Liege, Haare, Kleidung oder ein Stift außerhalb des Trays. So gehst du vor:
+**Entscheidung.** Berührt ein Handschuh etwas Unsteriles, wird er gewechselt. Unsteril sind zum Beispiel Mülleimer, Telefon, Spiegel, Liege, Haare, Kleidung oder ein unsteriler Stift (ein normaler Stift oder ein unsteriler Hautmarker; im Tray liegt nur der steril verpackte Einmal-Hautmarker). So gehst du vor:
 
 1. Handschuhe ausziehen.
 2. Hygienische Händedesinfektion.
@@ -423,7 +423,7 @@ So läuft der Wechsel ab:
 
 ### Hautmarker-Menge
 
-**Entscheidung.** Pro Kunde nimmst du einen sterilen Einmal-Hautmarker, danach wird er entsorgt. Im Starterpaket stehen deshalb 50 Stück statt 5, passend zu den 50 Instrumententrays.
+**Entscheidung.** Pro Kunde nimmst du einen steril verpackten Einmal-Hautmarker, danach wird er entsorgt. Es gibt auch unsterile Hautmarker; du nimmst die sterilen. Bei Übungen am Silikonmodell darf es ein normaler Stift sein. Im Starterpaket stehen deshalb 50 Stück statt 5, passend zu den 50 Instrumententrays.
 
 **Quelle.** Die Münchner Checkliste verlangt sterile Hautschreiber. Unsterile Stifte können Erreger in die Stichstelle bringen ([Checkliste München, Teil II, 3.2](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf)).
 

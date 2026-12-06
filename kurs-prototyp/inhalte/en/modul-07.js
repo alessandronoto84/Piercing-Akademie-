@@ -125,7 +125,7 @@ KURS.module.push({
       seite: "S. 69–72",
       inhalt: [
         { typ: "liste", titel: "New for every client", punkte: [
-          "Single-use skin marker (surgical marker): mark the entry and exit points before piercing",
+          "Sterile-packed single-use skin marker (surgical marker; there are also non-sterile ones – take the sterile ones): mark the entry and exit points before piercing",
           "Alcohol swab: disinfect the area to be pierced",
           "Disposable razor: remove hair from the area where possible, because hair always carries germs and can impair healing",
           "Disposable gloves: always work on the client with disinfected hands and fresh, sterile disposable gloves",
@@ -133,12 +133,12 @@ KURS.module.push({
           "Disposable underpads: single-use mats as a base at the workstation"
         ] },
         { typ: "text", text: "You lay out your sterile tools and instruments ready in the disposable instrument tray." },
-        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Disposable instrument tray"]] },
+        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Sterile single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Disposable instrument tray"]] },
         { typ: "text", text: "There are countless tools, aids and versions; here you see the most important ones." }
       ],
       fragen: [
         ["Why is hair removed from the piercing site?", ["Hair carries germs and can impair healing", "So the skin marker holds better", "So the client feels less pain", "Because otherwise the clamp slips"], "That is what disposable razors are for.", "S. 70"],
-        ["What do you use to mark the entry and exit points?", ["A single-use skin marker", "A disinfected ballpoint pen", "A kohl pencil", "Iodine solution"], "Surgical marker.", "S. 69"],
+        ["What do you use to mark the entry and exit points?", ["A sterile single-use skin marker", "A disinfected ballpoint pen", "A kohl pencil", "Iodine solution"], "Sterile-packed surgical marker.", "S. 69"],
         ["What do you use to disinfect the area to be pierced?", ["An alcohol swab", "Saline solution", "Octenisept for every piercing", "Surface disinfectant"], "See single-use materials.", "S. 70"],
         ["How do you work on the client?", ["Always with disinfected hands and fresh, sterile disposable gloves", "With disposable gloves; hands need not be disinfected", "With disinfected hands, without gloves", "With reusable, disinfected gloves"], "Gloves do not replace hand disinfection: disinfect first, then put on gloves.", "S. 71"]
       ]

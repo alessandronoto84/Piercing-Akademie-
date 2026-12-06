@@ -126,7 +126,7 @@ KURS.checklisten = [
     "Bolas adecuadas a la joya inicial desenvasadas en los compartimentos pequeños de la bandeja, desinfectadas allí con Kodan",
     "Toallitas con alcohol, cuchilla de afeitar desechable, guantes estériles, mascarilla",
     "Kodan (solo después de colocar la joya) y tiritas",
-    "Pinza para bolas, rotulador (marcador cutáneo desechable), pinza de sujeción y tijeras y, si hace falta, el calibre estéril: en su envase estéril dentro de la bandeja; cada envase se abre justo antes de usarlo; según el piercing, la ficha técnica añade más instrumentos, por ejemplo para el helix las pinzas de precisión y los alicates para abrir aros (además de la pinza para bolas y la pinza de sujeción)",
+    "Pinza para bolas, rotulador (marcador cutáneo desechable estéril), pinza de sujeción y tijeras y, si hace falta, el calibre estéril: en su envase estéril dentro de la bandeja; cada envase se abre justo antes de usarlo; según el piercing, la ficha técnica añade más instrumentos, por ejemplo para el helix las pinzas de precisión y los alicates para abrir aros (además de la pinza para bolas y la pinza de sujeción)",
     "Contenedor para objetos punzantes al alcance",
     "En piercings bucales: Chlorhexamed para enjuagar y gasas estériles",
     "Producto de cuidado e instrucciones de cuidado por escrito para entregar"
@@ -168,7 +168,7 @@ KURS.checklisten = [
     "Examinar la zona; en el cartílago de la oreja, el ala de la nariz y el labio, transiluminar con la linterna (luz verde); en la lengua, iluminar la parte inferior; comprobar la joya inicial preparada: ¿encaja el tipo de joya?",
     "Desinfectar la zona con una toallita con alcohol (boca: antes, enjuague de 1 minuto con Chlorhexamed y secar; sin toallita con alcohol en la lengua ni en la mucosa bucal)",
     "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar",
-    "Marcar los puntos de entrada y de salida con el marcador desechable; si hace falta, medir ahora con el calibre estéril de la bandeja y fijar la longitud de la joya inicial, solo entonces desenvasar la joya inicial",
+    "Marcar los puntos de entrada y de salida con el marcador desechable estéril; si hace falta, medir ahora con el calibre estéril de la bandeja y fijar la longitud de la joya inicial, solo entonces desenvasar la joya inicial",
     "Desinfectar de nuevo con una toallita con alcohol sin borrar la marca; esperar el tiempo de actuación",
     "Dejar que el cliente compruebe: ¿está bien la marca? El espejo lo sujeta el propio cliente",
     "Colocar la pinza o el tubo receptor",

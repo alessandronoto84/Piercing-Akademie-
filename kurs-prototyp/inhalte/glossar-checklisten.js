@@ -126,7 +126,7 @@ KURS.checklisten = [
     "Kugeln passend zum Ersteinsatz ausgepackt in den kleinen Fächern des Trays, dort mit Kodan desinfiziert",
     "Alkoholtupfer, Einmalrasierer, sterile Handschuhe, Mundschutz",
     "Kodan (erst nach dem Einsetzen) und Pflaster",
-    "Kugelgreifer, Stift (Einmal-Hautmarker), Klemmzange und Schere, bei Bedarf der sterile Messschieber: in ihrer Sterilverpackung im Tray; jede Verpackung erst unmittelbar vor der Benutzung öffnen; je nach Piercing kommen laut Datenblatt weitere Instrumente dazu, zum Beispiel beim Helix Pinzette und Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange)",
+    "Kugelgreifer, Stift (steriler Einmal-Hautmarker), Klemmzange und Schere, bei Bedarf der sterile Messschieber: in ihrer Sterilverpackung im Tray; jede Verpackung erst unmittelbar vor der Benutzung öffnen; je nach Piercing kommen laut Datenblatt weitere Instrumente dazu, zum Beispiel beim Helix Pinzette und Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange)",
     "Nadelabwurfbehälter in Reichweite",
     "Bei Mundpiercings: Chlorhexamed zum Spülen und sterile Tupfer",
     "Pflegemittel und schriftliche Pflegehinweise zum Mitgeben"
@@ -168,7 +168,7 @@ KURS.checklisten = [
     "Stelle begutachten; bei Ohrknorpel, Nasenflügel und Lippe mit der Taschenlampe (Grünlicht) durchleuchten, bei der Zunge die Unterseite ableuchten; den bereitgelegten Ersteinsatz prüfen: Passt die Schmuckart?",
     "Stelle mit dem Alkoholtupfer desinfizieren (Mund: vorher 1 Minute mit Chlorhexamed spülen lassen und trocken tupfen; an Zunge und Mundschleimhaut kein Alkoholtupfer)",
     "Bei Bedarf rasieren (Einmalrasierer), danach erneut desinfizieren",
-    "Ein- und Austrittsstelle mit dem Einmalstift markieren; bei Bedarf jetzt mit dem sterilen Messschieber aus dem Tray messen und die Länge des Ersteinsatzes festlegen, erst dann den Ersteinsatz auspacken",
+    "Ein- und Austrittsstelle mit dem sterilen Einmalstift markieren; bei Bedarf jetzt mit dem sterilen Messschieber aus dem Tray messen und die Länge des Ersteinsatzes festlegen, erst dann den Ersteinsatz auspacken",
     "Nochmals mit einem Alkoholtupfer desinfizieren, Markierung nicht abwischen, Einwirkzeit abwarten",
     "Kunden schauen lassen: Passt die Markierung? Den Spiegel hält der Kunde selbst",
     "Klemme bzw. Nadelauffangrohr anlegen",

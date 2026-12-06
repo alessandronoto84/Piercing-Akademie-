@@ -125,7 +125,7 @@ KURS.module.push({
       seite: "S. 69–72",
       inhalt: [
         { typ: "liste", titel: "Nuevo para cada cliente", punkte: [
-          "Marcador cutáneo desechable (rotulador quirúrgico): marcar los puntos de entrada y salida antes de perforar",
+          "Marcador cutáneo desechable en envase estéril (rotulador quirúrgico; también los hay no estériles: usa los estériles): marcar los puntos de entrada y salida antes de perforar",
           "Toallita con alcohol: desinfectar la zona que se va a perforar",
           "Maquinilla de afeitar desechable: eliminar en lo posible el vello de la zona, porque el vello siempre contiene gérmenes y puede perjudicar la cicatrización",
           "Guantes desechables: trabajar siempre con el cliente con las manos desinfectadas y guantes desechables estériles nuevos",
@@ -133,12 +133,12 @@ KURS.module.push({
           "Empapadores desechables: protectores de un solo uso como base en el puesto de trabajo"
         ] },
         { typ: "text", text: "En la bandeja de instrumental desechable preparas tus herramientas e instrumentos estériles." },
-        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental desechable"]] },
+        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable estéril"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental desechable"]] },
         { typ: "text", text: "Existen innumerables herramientas, accesorios y modelos; aquí ves los más importantes." }
       ],
       fragen: [
         ["¿Por qué se elimina el vello de la zona de perforación?", ["El vello contiene gérmenes y puede perjudicar la cicatrización", "Para que el marcador se adhiera mejor", "Para que el cliente sienta menos dolor", "Porque si no la pinza resbala"], "Para eso están las maquinillas desechables.", "S. 70"],
-        ["¿Con qué marcas los puntos de entrada y salida?", ["Con un marcador cutáneo desechable", "Con un bolígrafo desinfectado", "Con un lápiz kohl", "Con solución yodada"], "Rotulador quirúrgico.", "S. 69"],
+        ["¿Con qué marcas los puntos de entrada y salida?", ["Con un marcador cutáneo desechable estéril", "Con un bolígrafo desinfectado", "Con un lápiz kohl", "Con solución yodada"], "Rotulador quirúrgico en envase estéril.", "S. 69"],
         ["¿Con qué desinfectas la zona que se va a perforar?", ["Con una toallita con alcohol", "Con solución salina", "Con Octenisept en cada piercing", "Con desinfectante de superficies"], "Ver material desechable.", "S. 70"],
         ["¿Cómo trabajas con el cliente?", ["Siempre con manos desinfectadas y guantes desechables estériles nuevos", "Con guantes desechables, sin necesidad de desinfectar las manos", "Con manos desinfectadas, sin guantes", "Con guantes reutilizables desinfectados"], "Los guantes no sustituyen la desinfección de manos: primero desinfectar, luego ponerse los guantes.", "S. 71"]
       ]

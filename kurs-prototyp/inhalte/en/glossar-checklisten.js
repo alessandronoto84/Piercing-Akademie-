@@ -126,7 +126,7 @@ KURS.checklisten = [
     "Balls matching the initial jewelry unpacked in the small compartments of the tray, disinfected there with Kodan",
     "Alcohol swabs, disposable razor, sterile gloves, face mask",
     "Kodan (only after inserting the jewelry) and plasters",
-    "Ball grabber, marker (single-use skin marker), holding pliers and scissors, and the sterile caliper if needed: in their sterile packaging in the tray; open each package only immediately before use; depending on the piercing, the data sheet adds further instruments, for example tweezers and ring-opening pliers for the helix (in addition to the ball grabber and holding pliers)",
+    "Ball grabber, marker (sterile single-use skin marker), holding pliers and scissors, and the sterile caliper if needed: in their sterile packaging in the tray; open each package only immediately before use; depending on the piercing, the data sheet adds further instruments, for example tweezers and ring-opening pliers for the helix (in addition to the ball grabber and holding pliers)",
     "Sharps container within reach",
     "For mouth piercings: Chlorhexamed for rinsing and sterile swabs",
     "Aftercare product and written aftercare instructions to hand to the client"
@@ -168,7 +168,7 @@ KURS.checklisten = [
     "Examine the area; for ear cartilage, the side of the nose and the lip shine the flashlight (green light) through it, for the tongue light up the underside; check the initial jewelry you laid out: does the type of jewelry fit?",
     "Disinfect the area with an alcohol swab (mouth: have the client rinse with Chlorhexamed for 1 minute first and dab dry; no alcohol swab on the tongue or oral mucosa)",
     "Shave if necessary (disposable razor), then disinfect again",
-    "Mark the entry and exit points with the single-use marker; if needed, measure now with the sterile caliper from the tray and fix the length of the initial jewelry, only then unpack the initial jewelry",
+    "Mark the entry and exit points with the sterile single-use marker; if needed, measure now with the sterile caliper from the tray and fix the length of the initial jewelry, only then unpack the initial jewelry",
     "Disinfect again with an alcohol swab without wiping off the marking; wait for the contact time",
     "Let the client check: is the marking right? The client holds the mirror",
     "Apply the clamp or receiving tube",

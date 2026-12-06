@@ -125,7 +125,7 @@ KURS.module.push({
       seite: "S. 69–72",
       inhalt: [
         { typ: "liste", titel: "Bei jedem Kunden neu", punkte: [
-          "Einmal-Hautmarker (Chirurgenstift): Ein- und Ausstichpunkt vor dem Stechen markieren",
+          "Steril verpackter Einmal-Hautmarker (Chirurgenstift; es gibt auch unsterile – nimm die sterilen): Ein- und Ausstichpunkt vor dem Stechen markieren",
           "Alkoholtupfer: die zu piercende Stelle desinfizieren",
           "Einmalrasierer: Haare an der Stelle möglichst entfernen, denn Haare enthalten stets Keime und können die Heilung beeinträchtigen",
           "Einmalhandschuhe: die Arbeit am Kunden stets mit desinfizierten Händen und frischen, sterilen Einmalhandschuhen durchführen",
@@ -133,12 +133,12 @@ KURS.module.push({
           "Einmalunterlagen: Einweg-Matten als Unterlage am Arbeitsplatz"
         ] },
         { typ: "text", text: "Im Einmal-Instrumententray legst du dir die sterilen Werkzeuge und Instrumente parat." },
-        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Einmal-Instrumententray"]] },
+        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Steriler Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Einmal-Instrumententray"]] },
         { typ: "text", text: "Es gibt unzählige Werkzeuge, Hilfsmittel und Ausführungen; hier siehst du die wichtigsten." }
       ],
       fragen: [
         ["Warum werden Haare an der Stichstelle entfernt?", ["Haare enthalten Keime und können die Heilung stören", "Damit der Hautmarker besser hält", "Damit der Kunde weniger Schmerz spürt", "Weil die Klemme sonst abrutscht"], "Dafür gibt es Einmalrasierer.", "S. 70"],
-        ["Womit markierst du Ein- und Ausstichpunkt?", ["Mit einem Einmal-Hautmarker", "Mit einem desinfizierten Kugelschreiber", "Mit einem Kajalstift", "Mit Jodlösung"], "Chirurgenstift.", "S. 69"],
+        ["Womit markierst du Ein- und Ausstichpunkt?", ["Mit einem sterilen Einmal-Hautmarker", "Mit einem desinfizierten Kugelschreiber", "Mit einem Kajalstift", "Mit Jodlösung"], "Steril verpackter Chirurgenstift.", "S. 69"],
         ["Womit desinfizierst du die zu piercende Stelle?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Octenisept bei jedem Piercing", "Mit Flächendesinfektionsmittel"], "Siehe Einmalmaterial.", "S. 70"],
         ["Wie arbeitest du am Kunden?", ["Stets mit desinfizierten Händen und frischen, sterilen Einmalhandschuhen", "Mit Einmalhandschuhen, die Hände müssen nicht desinfiziert sein", "Mit desinfizierten Händen ohne Handschuhe", "Mit wiederverwendbaren, desinfizierten Handschuhen"], "Handschuhe ersetzen die Händedesinfektion nicht: erst desinfizieren, dann Handschuhe anziehen.", "S. 71"]
       ]
