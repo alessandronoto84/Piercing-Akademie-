@@ -26,6 +26,30 @@ GEMEINSAM = [
 ]
 
 INDEX = [
+    # Abschnitt „Ohr“ (Piercings setzen sich beim Scrollen ans Ohr)
+    ('aria-label="Gezeichnetes Ohr, an das sich beim Scrollen die Piercings aus dem Kurs setzen"',
+     'aria-label="Drawn ear that gains the piercings from the course as you scroll"',
+     'aria-label="Oreja dibujada a la que se añaden los piercings del curso al desplazarte"'),
+    ('<p class="label">Was du lernst</p>', '<p class="label">What you learn</p>', '<p class="label">Lo que aprendes</p>'),
+    ('Stich für Stich zum fertigen Ohr.', 'Piercing by piercing to the finished ear.', 'Perforación a perforación hasta la oreja terminada.'),
+    ('Der Klassiker im Ohrläppchen. Hier sitzt jeder Handgriff, bevor es weitergeht.',
+     'The classic in the earlobe. Every move is mastered here before you go further.',
+     'El clásico en el lóbulo. Aquí dominas cada gesto antes de seguir.'),
+    ('Drei Punkte im Bogen, gleiche Abstände, sauber nachgemessen.',
+     'Three points in a curve, equal gaps, carefully measured.',
+     'Tres puntos en curva, distancias iguales, bien medidas.'),
+    ('Langsam und kontrolliert, damit die Nadel nicht ins Ohr geht.',
+     'Slowly and under control, so the needle does not go into the ear.',
+     'Despacio y con control, para que la aguja no entre en el oído.'),
+    ('Von oben durch die Knorpelfalte, mit Nadelauffangrohr.',
+     'From the top through the cartilage fold, with a receiving tube.',
+     'Desde arriba a través del pliegue de cartílago, con tubo receptor.'),
+    ('Der Ring am Ohrrand, offen eingesetzt, die Kugel mit der Pinzette.',
+     'The ring on the ear rim, inserted open, the ball placed with tweezers.',
+     'El aro en el borde de la oreja, colocado abierto, la bola con pinzas.'),
+    ('Zwei Stiche, ein langer Stab, alles auf einer Linie.',
+     'Two piercings, one long bar, all on one line.',
+     'Dos perforaciones, una barra larga, todo en una línea.'),
     # Kopf
     ('<title>Piercing-Kurs online und Praxistage in Lingen | Die Piercing Akademie</title>',
      '<title>Online piercing course and practice days in Lingen | Die Piercing Akademie</title>',
