@@ -203,7 +203,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "The workstation is clearly separated from the rest of the studio, ideally a separate room.",
-          "You keep treatment and reprocessing in separate areas so that used instruments and sterile goods never cross paths (unclean and clean side).",
+          "You keep treatment and reprocessing (only with reusable instruments) in separate areas so that used instruments and sterile goods never cross paths (unclean and clean side).",
           "The work area contains only the furniture and objects that are absolutely necessary for piercing.",
           "During piercing, only the piercer and the client are there: no pets or onlookers. Exception: for minors, the parent or legal guardian may be present.",
           "The couch and furniture that may come into contact with blood or secretions have a smooth, washable surface (possibly disposable couch covers).",

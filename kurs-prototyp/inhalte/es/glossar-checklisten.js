@@ -25,7 +25,7 @@ KURS.glossar = [
   ["A mano alzada", "Perforar sin pinza ni tubo receptor.", 8],
   ["Titanio G23", "Ti6Al4V ELI, titanio de grado 23; prácticamente sin níquel, normalizado como material de implantes (ASTM F136).", 6],
   ["Gauge (G)", "Medida del grosor de la cánula: cuanto mayor es el número, más fina es la cánula (18G 1,3 mm, 16G 1,7 mm, 14G 2,2 mm). Las joyas tienen su propia numeración: la joya de 1,2 mm se vende como 16G, pero se perfora con una cánula 18G.", 7],
-  ["Pinza de gasa", "Pinza de piercing para sujetar la zona donde el Snaptile es demasiado pequeño, por ejemplo en lengua, ombligo y pezón. Estéril: de un solo uso o autoclavada después de cada cliente.", 7],
+  ["Pinza de gasa", "Pinza de piercing para sujetar la zona donde el Snaptile es demasiado pequeño, por ejemplo en lengua, ombligo y pezón. Estéril: de un solo uso o esterilizada después de cada cliente (autoclave o empresa de servicios de esterilización).", 7],
   ["Tejido de granulación", "Tejido delicado y húmedo que rellena el canal de la perforación durante la cicatrización.", 3],
   ["Promesa de curación", "Afirmación de un efecto curativo; prohibida para los piercers, también en la publicidad.", 2],
   ["Herradura (circular barbell)", "Aro abierto con rosca en ambos extremos.", 6],
@@ -126,7 +126,7 @@ KURS.checklisten = [
     "Bolas adecuadas a la joya inicial desenvasadas en los compartimentos pequeños de la bandeja, desinfectadas allí con Kodan",
     "Toallitas con alcohol, cuchilla de afeitar desechable, guantes estériles, mascarilla",
     "Kodan (solo después de colocar la joya) y tiritas",
-    "Pinza para bolas, rotulador (marcador cutáneo desechable), pinza de sujeción y tijeras y, si hace falta, el calibre estéril: en su envase estéril dentro de la bandeja; cada envase se abre justo antes de usarlo; según el piercing, la ficha técnica añade más instrumentos, por ejemplo para el helix las pinzas de precisión y los alicates para abrir aros",
+    "Pinza para bolas, rotulador (marcador cutáneo desechable), pinza de sujeción y tijeras y, si hace falta, el calibre estéril: en su envase estéril dentro de la bandeja; cada envase se abre justo antes de usarlo; según el piercing, la ficha técnica añade más instrumentos, por ejemplo para el helix las pinzas de precisión y los alicates para abrir aros (además de la pinza para bolas y la pinza de sujeción)",
     "Contenedor para objetos punzantes al alcance",
     "En piercings bucales: Chlorhexamed para enjuagar y gasas estériles",
     "Producto de cuidado e instrucciones de cuidado por escrito para entregar"
@@ -165,7 +165,7 @@ KURS.checklisten = [
   ] },
   { titel: "La perforación (procedimiento del módulo 9, para imprimir y tener junto a la camilla)", modul: 9, punkte: [
     "Ya antes de preparar el puesto de trabajo: manos desinfectadas y guantes estériles nuevos puestos. Se quedan puestos durante todo el procedimiento, también al desinfectar y rasurar. Si tocan algo que no forma parte del procedimiento (cubo de basura, móvil, pomo de la puerta, tu propia cara o tu pelo) o se dañan: quitárselos, desinfectarse las manos y ponerse guantes estériles nuevos.",
-    "Examinar la zona; en el cartílago de la oreja, el ala de la nariz y el labio, transiluminar con la linterna (luz verde); en la lengua, iluminar la parte inferior",
+    "Examinar la zona; en el cartílago de la oreja, el ala de la nariz y el labio, transiluminar con la linterna (luz verde); en la lengua, iluminar la parte inferior; comprobar la joya inicial preparada: ¿encaja el tipo de joya?",
     "Desinfectar la zona con una toallita con alcohol (boca: antes, enjuague de 1 minuto con Chlorhexamed y secar; sin toallita con alcohol en la lengua ni en la mucosa bucal)",
     "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar",
     "Marcar los puntos de entrada y de salida con el marcador desechable; si hace falta, medir ahora con el calibre estéril de la bandeja y fijar la longitud de la joya inicial, solo entonces desenvasar la joya inicial",
@@ -180,7 +180,7 @@ KURS.checklisten = [
     "Introducir la joya inicial 2–3 mm en el tubito (por qué lado depende del piercing)",
     "Empujar la joya a través del canal, no tirar de ella; el cliente exhala",
     "Retirar con cuidado el tubito de la joya",
-    "Tomar la bola, sujetar la joya con la pinza de sujeción y enroscar la bola firmemente",
+    "Tomar la bola, sujetar la joya con la pinza de sujeción y enroscar la bola firmemente o, en el aro de bola cautiva, colocar la bola con las pinzas de precisión",
     "Rociar con Kodan (no en la boca; en piercings de labio solo por fuera)",
     "Mostrar al cliente el piercing en el espejo"
   ] }

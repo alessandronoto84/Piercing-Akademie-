@@ -23,7 +23,7 @@ KURS.glossar = [
   ["Freehand", "Piercing without a clamp or receiving tube.", 8],
   ["G23 titanium", "Ti6Al4V ELI, grade 23 titanium; practically nickel-free, standardized as an implant material (ASTM F136).", 6],
   ["Gauge (G)", "Measure of cannula thickness: the higher the number, the thinner the cannula (18G 1.3 mm, 16G 1.7 mm, 14G 2.2 mm). Jewelry uses its own numbering: 1.2 mm jewelry is sold as 16G but is pierced with an 18G cannula.", 7],
-  ["Gauze clamp", "Piercing clamp for holding the area where the Snaptile is too small, e.g. for tongue, navel and nipple. Sterile: as a single-use gauze clamp or autoclaved after every client.", 7],
+  ["Gauze clamp", "Piercing clamp for holding the area where the Snaptile is too small, e.g. for tongue, navel and nipple. Sterile: as a single-use gauze clamp or sterilised after every client (autoclave or sterilisation service provider).", 7],
   ["Granulation tissue", "Delicate, moist tissue that fills the piercing channel during healing.", 3],
   ["Health claim", "Claim of a healing effect; prohibited for piercers, including in advertising.", 2],
   ["Horseshoe (circular barbell)", "Open ring with a thread at both ends.", 6],
@@ -126,7 +126,7 @@ KURS.checklisten = [
     "Balls matching the initial jewelry unpacked in the small compartments of the tray, disinfected there with Kodan",
     "Alcohol swabs, disposable razor, sterile gloves, face mask",
     "Kodan (only after inserting the jewelry) and plasters",
-    "Ball grabber, marker (single-use skin marker), holding pliers and scissors, and the sterile caliper if needed: in their sterile packaging in the tray; open each package only immediately before use; depending on the piercing, the data sheet adds further instruments, for example tweezers and ring-opening pliers for the helix",
+    "Ball grabber, marker (single-use skin marker), holding pliers and scissors, and the sterile caliper if needed: in their sterile packaging in the tray; open each package only immediately before use; depending on the piercing, the data sheet adds further instruments, for example tweezers and ring-opening pliers for the helix (in addition to the ball grabber and holding pliers)",
     "Sharps container within reach",
     "For mouth piercings: Chlorhexamed for rinsing and sterile swabs",
     "Aftercare product and written aftercare instructions to hand to the client"
@@ -165,7 +165,7 @@ KURS.checklisten = [
   ] },
   { titel: "The piercing (procedure from Module 9, to print and keep next to the couch)", modul: 9, punkte: [
     "Already before setting up the workstation: hands disinfected, fresh, sterile gloves on. Keep them on for the whole procedure, including disinfecting and shaving. If they touch something that is not part of the procedure (bin, phone, door handle, your own face or hair) or are damaged: take them off, disinfect your hands, put on new sterile gloves.",
-    "Examine the area; for ear cartilage, the side of the nose and the lip shine the flashlight (green light) through it, for the tongue light up the underside",
+    "Examine the area; for ear cartilage, the side of the nose and the lip shine the flashlight (green light) through it, for the tongue light up the underside; check the initial jewelry you laid out: does the type of jewelry fit?",
     "Disinfect the area with an alcohol swab (mouth: have the client rinse with Chlorhexamed for 1 minute first and dab dry; no alcohol swab on the tongue or oral mucosa)",
     "Shave if necessary (disposable razor), then disinfect again",
     "Mark the entry and exit points with the single-use marker; if needed, measure now with the sterile caliper from the tray and fix the length of the initial jewelry, only then unpack the initial jewelry",
@@ -180,7 +180,7 @@ KURS.checklisten = [
     "Insert the initial jewelry 2–3 mm into the tube (which side depends on the piercing)",
     "Push the jewelry through the piercing channel, don’t pull; the client breathes out",
     "Carefully pull the tube off the jewelry",
-    "Pick up the ball, hold the jewelry with the holding pliers, screw the ball on firmly",
+    "Pick up the ball, hold the jewelry with the holding pliers, screw the ball on firmly, or with a ball closure ring insert the ball with the tweezers",
     "Spray with Kodan (not in the mouth; for lip piercings only outside)",
     "Show the client the piercing in the mirror"
   ] }

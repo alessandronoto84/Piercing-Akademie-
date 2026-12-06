@@ -11,7 +11,7 @@ window.KURS.labor = {
     "Bei den Trockenübungen (Teil 1) benutzt du Kanülen nur mit aufgesetzter Schutzkappe. Gebrauchte oder offene Kanülen gehören sofort in den Nadelabwurfbehälter.",
     "Ein Praxistag mit Anleitung ist der sicherste Weg zum ersten Stich am Menschen; im Paket Basis übst du dafür besonders gründlich am Silikon."
   ],
-  material: "Silikon-Übungsmodell (z. B. Silikon- oder Gummiohr oder Übungshaut aus dem Fachhandel für Piercing- und Tattoobedarf; im Paket Komplett ist ein Übungsset dabei, mit Silikonmodellen von Ohr, Nase, Mund, Zunge und Bauchnabel und einem Silikon-Übungspad (Übungshaut)), Einmal-Hautmarker, Lineal mit Millimetereinteilung, Klemme (Snaptile, Gazeklemme oder Septum-Zange), Kanüle mit Schutzkappe, Einmalunterlage, Handschuhe, die Übungsvorlage zum Ausdrucken.",
+  material: "Silikon-Übungsmodell (z. B. Silikon-Übungsohr und Übungspad (Übungshaut) aus dem Fachhandel für Piercing- und Tattoobedarf; im Paket Komplett ist ein Übungsset dabei, mit Silikonmodellen von Ohr, Nase, Mund, Zunge und Bauchnabel und einem Silikon-Übungspad (Übungshaut)), Einmal-Hautmarker, Lineal mit Millimetereinteilung, Klemme (Snaptile, Gazeklemme oder Septumzange), Kanüle mit Schutzkappe, Einmalunterlage, Handschuhe, die Übungsvorlage zum Ausdrucken.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -209,7 +209,8 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
       "Ich habe die Komplikationen erklärt, bevor unterschrieben wurde.",
       "Ich habe das Alter geprüft und weiß, was bei Minderjährigen zusätzlich nötig wäre.",
       "Alle Felder sind ausgefüllt und unterschrieben.",
-      "Auf dem Übungsbogen stehen keine echten Ausweisdaten."
+      "Auf dem Übungsbogen stehen keine echten Ausweisdaten.",
+      "Ich habe die Schmuckart besprochen und mit dem Datenblatt begründet."
     ]
   },
   {
@@ -310,7 +311,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "schritte": [
       "Schreib alles auf, was du für ein Helix-Piercing verbrauchst: Schmuck, Kanüle, Einmalmaterial, Pflegemittel.",
       "Such die aktuellen Preise heraus und rechne die Materialkosten für ein Piercing aus.",
-      "Schätz deine Arbeitszeit mit Beratung, Einverständniserklärung und Aufbereitung und setz einen Stundensatz an.",
+      "Schätz deine Arbeitszeit mit Beratung, Einverständniserklärung und Aufbereitung (nur bei Mehrweg-Instrumenten) und setz einen Stundensatz an.",
       "Rechne einen Anteil für laufende Kosten dazu (Raum, Geräte, Prüfungen, Versicherung) und vergleiche das Ergebnis mit deinem geplanten Preis."
     ],
     "kontrolle": [
@@ -335,7 +336,7 @@ window.KURS.labor.einkauf = {
   "knopf": "Zum Shop von Youlindo",
   "liste": [
     {
-      "name": "Silikon-Übungsohr oder Übungshaut",
+      "name": "Silikon-Übungsohr und Übungspad (Übungshaut)",
       "wofuer": "Anzeichnen, Klemme setzen und in den Stichübungen hineinstechen",
       "module": [
         3,
@@ -364,7 +365,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Snaptiles (Einweg)",
-      "wofuer": "Gewebe fixieren bei Lobe, Upper Lobe, Helix, Tragus, Conch, Augenbraue, Nostril, Labret und Medusa",
+      "wofuer": "Gewebe fixieren bei Lobe, Upper Lobe, Helix, Tragus, Conch, Augenbraue, Nostril, Labret, Medusa, Monroe und Madonna",
       "module": [
         7,
         8
@@ -381,7 +382,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Septum-Zange",
+      "name": "Septumzange",
       "wofuer": "Die Nasenscheidewand beim Septum fixieren",
       "module": [
         7,
@@ -470,7 +471,7 @@ window.KURS.labor.einkauf = {
       "imSet": false
     },
     {
-      "name": "Lineal mit Millimetereinteilung",
+      "name": "Lineal mit Millimetereinteilung (nur am Modell)",
       "wofuer": "Abstände und Symmetrie anzeichnen",
       "module": [
         8,
@@ -507,7 +508,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Silikon-Nase, -Mund, -Zunge und -Bauchnabel",
-      "wofuer": "Stichübungen Nostril, Septum, Labret, Medusa/Monroe/Madonna, Zunge und Bauchnabel: im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du die Modelle selbst, wenn du diese Piercings stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du diese Piercings aber erst, wenn du sie am passenden Modell geübt hast.",
+      "wofuer": "Stichübungen Nostril, Septum, Labret, Medusa/Monroe/Madonna, Zunge und Bauchnabel: im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du die Modelle selbst, wenn du diese Piercings stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du diese Piercings aber erst, wenn du sie am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).",
       "module": [
         8
       ],
@@ -531,16 +532,16 @@ window.KURS.labor.einkauf = {
    Drehliste für die Clips: CLIPS-PRAXISLABOR.md im Hauptordner. */
 window.KURS.labor.stich = {
   pakete: ["basis", "praxis", "komplett"],
-  einleitung: "Jetzt stichst du selbst, im Praxislabor nur ins Silikonmodell (Übungsmodell), nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Im Paket Komplett nimmst du dein Übungsset, in den Paketen Basis und Praxis das Material aus der Materialliste. Schau dir zuerst die Animation an (der echte Clip folgt), dann übst du. Am Silikonmodell übst du so lange, bis du dich sicher fühlst. Für Augenbraue und Brustwarze übst du am Silikon-Übungspad (Übungshaut). Am Ende findest du Übungen für Nase (Nostril, Septum), Mund (Labret, Medusa, Monroe, Madonna), Zunge und Bauchnabel am jeweiligen Silikonmodell: Im Paket Komplett sind diese Modelle im Übungsset; in den Paketen Basis und Praxis besorgst du die Modelle selbst, wenn du diese Piercings stechen willst. Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings für dich tabu, bis du sie geübt hast. Die Animation zeigt dir den Ablauf, sie ersetzt das Üben aber nicht. Ganz am Schluss steht das Industrial: Es gehört zu Gruppe B, am Menschen stichst du es erst mit Erfahrung. Hast du einen Praxistag gebucht, bring deine gestochenen Silikonmodelle und das Übungsprotokoll mit: Dort schauen wir uns deine Stichkanäle gemeinsam an.",
+  einleitung: "Jetzt stichst du selbst, im Praxislabor nur ins Silikonmodell (Übungsmodell), nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Im Paket Komplett nimmst du dein Übungsset, in den Paketen Basis und Praxis das Material aus der Materialliste. Schau dir zuerst die Animation an (der echte Clip folgt), dann übst du. Am Silikonmodell übst du so lange, bis du dich sicher fühlst. Für Augenbraue und Brustwarze übst du am Silikon-Übungspad (Übungshaut). Am Ende findest du Übungen für Nase (Nostril, Septum), Mund (Labret, Medusa, Monroe, Madonna), Zunge und Bauchnabel am jeweiligen Silikonmodell: Im Paket Komplett sind diese Modelle im Übungsset; in den Paketen Basis und Praxis besorgst du die Modelle selbst, wenn du diese Piercings stechen willst. Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast: Ohr-Piercings am Silikonohr, Nase, Mund, Zunge und Bauchnabel am jeweiligen Modell, Augenbraue und Brustwarze am Übungspad (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Ohne das passende Modell bleiben diese Piercings für dich tabu, bis du sie geübt hast. Die Animation zeigt dir den Ablauf, sie ersetzt das Üben aber nicht. Ganz am Schluss steht das Industrial: Es gehört zu Gruppe B, am Menschen stichst du es erst mit Erfahrung. Hast du einen Praxistag gebucht, bring deine gestochenen Silikonmodelle und das Übungsprotokoll mit: Dort schauen wir uns deine Stichkanäle gemeinsam an.",
   zuschauen: "In diesen Animationen (der echte Clip folgt) siehst du, wie gestochen wird: am Silikonmodell, Schritt für Schritt nach dem Ablauf aus Modul 9 und den Datenblättern aus Modul 8. Schau genau hin und sprich die Schritte mit. Selbst stichst du im Praxislabor nur ins Silikonmodell. Am Menschen stichst du im Paket Basis erst, wenn du den Kurs abgeschlossen und am Silikon geübt hast, bis du dich sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht.",
   sicherheit: [
     "Im Praxislabor wird nur ins Silikonmodell (Übungsmodell) gestochen, in jedem Paket: nicht in dich, nicht in andere und nicht in Tiere, auch nicht „nur zum Ausprobieren“.",
     "Kanülen nie zurück in die Schutzkappe stecken. Die Stahlnadel kommt direkt nach dem Herausziehen in den Nadelabwurfbehälter; der volle Behälter wird fest verschlossen im Restmüll entsorgt.",
     "Arbeite mit Handschuhen auf einer Einmalunterlage, ohne Ablenkung und außer Reichweite von Kindern. Kanülen und Abwurfbehälter bewahrst du verschlossen auf.",
     "Stichst du dich doch einmal, gilt die Checkliste „Nach einer Nadelstichverletzung“ aus Modul 5.",
-    "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings für dich tabu, bis du sie geübt hast."
+    "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast: Ohr-Piercings am Silikonohr, Nase, Mund, Zunge und Bauchnabel am jeweiligen Modell, Augenbraue und Brustwarze am Übungspad (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Ohne das passende Modell bleiben diese Piercings für dich tabu, bis du sie geübt hast."
   ],
-  set: ["Silikonohr", "Silikonmodelle Nase, Mund, Zunge und Bauchnabel", "Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze", "Venenverweilkanülen: mindestens 30 × 18G und 10 × 16G", "kleiner Nadelabwurfbehälter", "Snaptiles", "Gazeklemmen", "Septum-Zange", "Einmal-Hautmarker", "Einmalhandschuhe und Einmalunterlage", "Übungsschmuck: 5 Labrets 1,2 × 8 mm (3 für Upper Lobe, je 1 für Lobe und Tragus), 1 Labret 1,2 × 7 mm (Nostril), 2 Labrets 1,2 × 9 mm (Conch innen und außen), 4 Labrets 1,2 × 10 mm (Labret, Medusa, Monroe, Madonna), 1 Klemmkugelring (BCR) 1,2 mm, Innendurchmesser 10 mm (Helix), 1 Hufeisen 1,2 mm, Innendurchmesser 8 mm (Septum), 1 Banane 1,2 × 12 mm (Augenbraue), 1 Barbell Titan 1,6 × 20 mm (Zunge), 1 Banane 1,6 × 14 mm (Bauchnabel), 1 Barbell 1,6 × 16 mm (Brustwarze), 1 Barbell 1,6 × 38 mm (Industrial)", "Schere für den Kanülenansatz", "Klemmzange", "Kugelgreifer", "Ringöffnungs- und Ringschließzange", "Pinzette"],
+  set: ["Silikonohr", "Silikonmodelle Nase, Mund, Zunge und Bauchnabel", "Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze", "Venenverweilkanülen: mindestens 30 × 18G und 10 × 16G", "kleiner Nadelabwurfbehälter", "Snaptiles", "Gazeklemmen", "Septumzange", "Einmal-Hautmarker", "Einmalhandschuhe und Einmalunterlage", "Übungsschmuck: 5 Labrets 1,2 × 8 mm (3 für Upper Lobe, je 1 für Lobe und Tragus), 1 Labret 1,2 × 7 mm (Nostril), 2 Labrets 1,2 × 9 mm (Conch innen und außen), 4 Labrets 1,2 × 10 mm (Labret, Medusa, Monroe, Madonna), 1 Klemmkugelring (BCR) 1,2 mm, Innendurchmesser 10 mm (Helix), 1 Hufeisen 1,2 mm, Innendurchmesser 8 mm (Septum), 1 Banane 1,2 × 12 mm (Augenbraue), 1 Barbell Titan 1,6 × 20 mm (Zunge), 1 Banane 1,6 × 14 mm (Bauchnabel), 1 Barbell 1,6 × 16 mm (Brustwarze), 1 Barbell 1,6 × 38 mm (Industrial)", "Schere für den Kanülenansatz", "Klemmzange", "Kugelgreifer", "Ringöffnungs- und Ringschließzange", "Pinzette"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -759,7 +760,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-nostril",
       clipText: "Nostril an der Silikonnase: anzeichnen, Snaptile, mit 18G von außen stechen, Nadel heraus und in den Abwurf, Klemme ab, Kanülenansatz abschneiden, Labret von innen durchschieben, Kugel außen aufdrehen.",
-      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast.", "Silikonnase", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Snaptile", "Hautmarker", "Schere", "Labret 1,2 × 7 mm", "Kugelgreifer", "Klemmzange"],
+      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).", "Silikonnase", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Snaptile", "Hautmarker", "Schere", "Labret 1,2 × 7 mm", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen, dann die Stelle am Nasenflügel anzeichnen (Datenblatt Nostril, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10).",
         "Snaptile anlegen, das Fenster liegt auf der Markierung; den Nasenflügel damit leicht nach oben biegen (Schritt 11).",
@@ -781,13 +782,13 @@ window.KURS.labor.stich = {
       titel: "Septum an der Silikonnase (Pflicht, bevor du dieses Piercing am Menschen stichst)",
       modul: 8,
       clip: "labor-septum",
-      clipText: "Septum an der Silikonnase: Sweet Spot ertasten und anzeichnen, Septum-Zange, mit 18G von rechts nach links stechen, Nadel heraus und in den Abwurf, Zange ab, Kanülenansatz abschneiden, Hufeisen von der Austrittsseite durchschieben, zweite Kugel aufdrehen.",
-      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast.", "Silikonnase", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Septum-Zange", "Hautmarker", "Schere", "Hufeisen 1,2 mm, Innendurchmesser 8 mm", "Kugelgreifer", "Klemmzange"],
+      clipText: "Septum an der Silikonnase: Sweet Spot ertasten und anzeichnen, Septumzange, mit 18G von rechts nach links stechen, Nadel heraus und in den Abwurf, Zange ab, Kanülenansatz abschneiden, Hufeisen von der Austrittsseite durchschieben, zweite Kugel aufdrehen.",
+      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).", "Silikonnase", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Septumzange", "Hautmarker", "Schere", "Hufeisen 1,2 mm, Innendurchmesser 8 mm", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen. Den Sweet Spot ertasten, die dünne Stelle zwischen dem Knorpel der Nasenscheidewand und der Nasenspitze, und anzeichnen (Datenblatt Septum, Modul 8). Nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10).",
-        "Die Septum-Zange gerade in den Sweet Spot anlegen, das Fenster liegt genau auf der dünnen Stelle (Schritt 11).",
+        "Die Septumzange gerade in den Sweet Spot anlegen, das Fenster liegt genau auf der dünnen Stelle (Schritt 11).",
         "Mit der 18G-Kanüle sauber und kontrolliert von rechts nach links durch das Fenster stechen (Schritt 12).",
-        "Stahlnadel zur Einstichseite herausziehen und in derselben Bewegung sofort in den Abwurfbehälter, erst dann die Septum-Zange abnehmen; das Röhrchen bleibt im Stichkanal (Schritte 13 und 13a).",
+        "Stahlnadel zur Einstichseite herausziehen und in derselben Bewegung sofort in den Abwurfbehälter, erst dann die Septumzange abnehmen; das Röhrchen bleibt im Stichkanal (Schritte 13 und 13a).",
         "Auf der Einstichseite den grünen Ansatz mit der Schere abschneiden. Am Hufeisen ist auf einer Seite schon eine Kugel drauf: das freie Ende nur 2–3 mm von der Austrittsseite in das Röhrchen stecken (Schritte 14 und 15).",
         "Das Hufeisen durch den Stichkanal schieben, nicht ziehen; das Röhrchen geht auf der Einstichseite hinaus. Röhrchen abziehen und die zweite Kugel mit dem Kugelgreifer aufdrehen (Schritte 16 bis 19). Die Kugeln zeigen nach unten.",
         "Wiederholen, bis du dich sicher fühlst."
@@ -795,7 +796,7 @@ window.KURS.labor.stich = {
       kontrolle: [
         "Der Stichkanal liegt im Sweet Spot, nicht im Knorpel.",
         "Ich habe gerade von rechts nach links gestochen.",
-        "Ich habe die Stahlnadel herausgezogen und sofort in den Abwurf geworfen, erst danach die Septum-Zange abgenommen.",
+        "Ich habe die Stahlnadel herausgezogen und sofort in den Abwurf geworfen, erst danach die Septumzange abgenommen.",
         "Das Hufeisen sitzt, die Kugeln zeigen nach unten."
       ]
     },
@@ -805,7 +806,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-labret",
       clipText: "Labret am Silikonmund: mittig unter der Unterlippe anzeichnen, Snaptile, mit 18G von außen in den Mund stechen, Nadel heraus und in den Abwurf, Klemme ab, Labret mit etwa 4 mm Überlänge von innen durchschieben, Kugel außen aufdrehen.",
-      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast.", "Silikonmund", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Snaptile", "Hautmarker", "Schere", "Labret 1,2 × 10 mm (etwa 4 mm Überlänge)", "Kugelgreifer", "Klemmzange"],
+      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).", "Silikonmund", "Handschuhe", "Alkoholtupfer", "18G-Kanüle", "Nadelabwurfbehälter", "Snaptile", "Hautmarker", "Schere", "Labret 1,2 × 10 mm (etwa 4 mm Überlänge)", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Beim Kunden spült er vorher 1 Minute mit Chlorhexamed, und du tupfst die Innenseite mit einem sterilen Tupfer trocken. Außen die Haut mit dem Alkoholtupfer reinigen, innen im Mund nicht. Dann die Stelle mittig unter der Unterlippe anzeichnen, mit mehr als 3 mm Abstand zum Lippenrot (Datenblatt Labret, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10).",
         "Snaptile anlegen, das Fenster liegt auf der Markierung (Schritt 11).",
@@ -828,7 +829,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-medusa",
       clipText: "Medusa am Silikonmund: mittig im Philtrum anzeichnen, Snaptile, mit 18G von außen in den Mund stechen, Nadel heraus und in den Abwurf, Klemme ab, Kanülenansatz abschneiden, Labret mit etwa 4 mm Überlänge von innen durchschieben, Kugel außen aufdrehen. Monroe und Madonna genauso, nur seitlich versetzt.",
-      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du diese Piercings stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du diese Piercings aber erst, wenn du sie am passenden Modell geübt hast.", "Silikonmund", "Handschuhe", "Alkoholtupfer", "Steriler Tupfer", "18G-Kanülen (je Piercing eine)", "Nadelabwurfbehälter", "Snaptile", "Hautmarker", "Schere", "Labrets 1,2 × 10 mm (je Piercing eins)", "Kugelgreifer", "Klemmzange"],
+      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du diese Piercings stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du diese Piercings aber erst, wenn du sie am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).", "Silikonmund", "Handschuhe", "Alkoholtupfer", "Steriler Tupfer", "18G-Kanülen (je Piercing eine)", "Nadelabwurfbehälter", "Snaptile", "Hautmarker", "Schere", "Labrets 1,2 × 10 mm (je Piercing eins)", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Beim Kunden spült er vorher 1 Minute mit Chlorhexamed, und du tupfst die Innenseite der Lippe mit einem sterilen Tupfer trocken; innen kein Alkoholtupfer. Prüf innen das Lippenbändchen: Ist es im Weg, lehnst du ab. Außen die Haut mit dem Alkoholtupfer reinigen. Dann die Stelle mittig im Philtrum anzeichnen, der Rinne zwischen Nase und Oberlippe, mit mehr als 3 mm Abstand zum Lippenrot (Datenblatt Labret, Modul 8). Nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10).",
         "Snaptile anlegen, das Fenster liegt auf der Markierung; die Oberlippe damit leicht nach vorn ziehen, weg von den Zähnen (Schritt 11).",
@@ -852,7 +853,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-zunge",
       clipText: "Zunge am Silikonmodell: Punkt mittig anzeichnen, Gazeklemme, mit 16G von unten vor dem Zungenbändchen stechen, Nadel heraus und in den Abwurf, Klemme ab, Barbell (mindestens 19 mm, wir nehmen 20 mm) von unten durchschieben, Kugel oben aufdrehen.",
-      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast.", "Silikonzunge", "Handschuhe", "Steriler Tupfer", "16G-Kanüle", "Nadelabwurfbehälter", "Gazeklemme", "Hautmarker", "Schere", "Barbell Titan 1,6 × 20 mm (mindestens 19 mm)", "Kugelgreifer", "Klemmzange"],
+      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).", "Silikonzunge", "Handschuhe", "Steriler Tupfer", "16G-Kanüle", "Nadelabwurfbehälter", "Gazeklemme", "Hautmarker", "Schere", "Barbell Titan 1,6 × 20 mm (mindestens 19 mm)", "Kugelgreifer", "Klemmzange"],
       schritte: [
         "Beim Kunden spült er zuerst 1 Minute mit Chlorhexamed, danach tupfst du die Zunge mit einem sterilen Tupfer trocken; an der Zunge kein Alkoholtupfer und kein Kodan. Am Modell tupfst du sie nur trocken. Dann einen Punkt mittig auf die Zunge zeichnen, etwa 1,5–2 cm hinter der Zungenspitze (Datenblatt Zunge, Modul 8). Nur dieser Punkt oben wird markiert; den Einstich unten zeichnest du nicht an. Die Markierung prüfen (Schritte 9 und 10).",
         "Die Gazeklemme auf den Punkt anlegen, oben und unten mittig (Schritt 11).",
@@ -875,7 +876,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-bauchnabel",
       clipText: "Bauchnabel am Silikonmodell: zwei Punkte anzeichnen, Gazeklemme, mit 16G von oben nach unten stechen, Nadel heraus und in den Abwurf, Klemme ab, Banane von unten durchschieben, obere Kugel aufdrehen, mit Pflaster abkleben.",
-      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast.", "Silikon-Bauchnabel", "Handschuhe", "Alkoholtupfer", "16G-Kanüle", "Nadelabwurfbehälter", "Gazeklemme", "Hautmarker", "Lineal (nur am Modell; am Kunden der sterile Messschieber)", "Schere", "Banane 1,6 × 14 mm", "Kugelgreifer", "Klemmzange", "Steriles Pflaster"],
+      material: ["Im Paket Komplett im Übungsset; in den Paketen Basis und Praxis besorgst du das Modell selbst, wenn du dieses Piercing stechen willst. Die Animation zeigt dir den Ablauf. Am Menschen stichst du dieses Piercing aber erst, wenn du es am passenden Modell geübt hast (Ausnahme: am Praxistag unter Aufsicht des Ausbilders).", "Silikon-Bauchnabel", "Handschuhe", "Alkoholtupfer", "16G-Kanüle", "Nadelabwurfbehälter", "Gazeklemme", "Hautmarker", "Lineal (nur am Modell; am Kunden der sterile Messschieber)", "Schere", "Banane 1,6 × 14 mm", "Kugelgreifer", "Klemmzange", "Steriles Pflaster"],
       schritte: [
         "Ein- und Austrittsstelle mit dem Alkoholtupfer reinigen. Einen Punkt oben im Nabel und einen zweiten 1 cm darüber anzeichnen, gerade auf der Körpermitte (Datenblatt Bauchnabel, Modul 8), nochmals mit einem Alkoholtupfer darüber tupfen, ohne die Markierung abzuwischen, und die Markierung prüfen (Schritte 8, 9, 9a und 10). Beim Kunden zeichnest du im Stehen an und stichst im Liegen.",
         "Gazeklemme über beide Punkte anlegen (Schritt 11).",

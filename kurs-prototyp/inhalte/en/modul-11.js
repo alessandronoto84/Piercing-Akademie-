@@ -38,7 +38,7 @@ KURS.module.push({
           "First aid kit and emergency numbers clearly visible."
         ] },
         { typ: "grafik", id: "studio3d" },
-        { typ: "praxis", text: "Plan the routes: from the reprocessing area (unclean) to the sterile goods storage (clean), clean and used instruments should never cross paths." }
+        { typ: "praxis", text: "Plan the routes (only with reusable instruments): from the reprocessing area (unclean) to the sterile goods storage (clean), clean and used instruments should never cross paths." }
       ],
       fragen: [
         ["How is the workstation separated from the waiting area?", ["Structurally or at least by a partition wall", "By a curtain", "By a marking on the floor", "By a fabric-covered folding screen"], "According to the information sheets of the local public health offices.", "S. 26"],
@@ -74,7 +74,7 @@ KURS.module.push({
         { typ: "text", text: "Get advice on business or professional liability insurance for piercing before you pierce your first client." },
         { typ: "liste", titel: "What belongs in your price calculation", punkte: [
           "Materials: jewelry, cannula, disposables, aftercare products",
-          "Your working time, including consultation, consent form and reprocessing",
+          "Your working time, including consultation, consent form and reprocessing (only with reusable instruments)",
           "Running costs: premises, equipment, inspections, insurance"
         ] }
       ],
@@ -103,7 +103,7 @@ KURS.module.push({
           "Silicone practice models: ear, nose, mouth, tongue, navel, plus a silicone practice pad (practice skin) for eyebrow and nipple.",
           "Also: hand mirror, hair ties and hair clips, flashlight (ideally with green light)."
         ] },
-        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. With the silicone practice models and the practice pad, you practice until you feel confident." }
+        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. With the silicone practice models and the practice pad, you practice until you feel confident. The silicone models are included in the starter kit and in the practice set (Complete package). Without either, you get them yourself." }
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],
@@ -138,10 +138,10 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Here you see the next steps after the course. The costs are rough guide values; what applies in your federal state you clarify with the local authorities." },
         { typ: "liste", titel: "Where to start", punkte: [
-          "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril (nostril once you have practised it on the silicone nose).",
+          "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril (nostril once you have practised it on the silicone nose). After that we recommend this order: conch, labret, Medusa/Monroe/Madonna, septum, eyebrow, navel, tongue and finally nipple.",
           "In the Basic package, you only pierce people once you have completed the course and practised on the silicone models until you feel confident. You only pierce your first nipple once you pierce the eyebrow confidently on the practice pad.",
-          "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand. Without a silicone nose, mouth, tongue or navel, these piercings are off-limits for you until you have practised them.",
-          "With the Practice or Complete package, you first pierce under supervision on the practice day; the practice rule does not apply there, because the instructor is standing next to you.",
+          "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand: ear piercings on the silicone ear, nose, mouth, tongue and navel on the matching model, eyebrow and nipple on the practice pad (exception: on the practice day under the supervision of the instructor). Without the matching model, these piercings are off-limits for you until you have practised them.",
+          "With the Practice or Complete package, you first pierce under supervision on the practice day; the practice rule does not apply there, because the instructor is standing next to you. After the practice day, only the practice rule applies again: anything you pierce on your own, you must first have practised on the matching model, even if you already pierced it on the practice day.",
           "Document every piercing: photo, date, healing."
         ] },
         { typ: "liste", titel: "Registering your business", punkte: [
@@ -169,14 +169,14 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Rough costs", punkte: [
           "The starter kit (preview in the lesson “Purchasing”).",
-          "Material per piercing: cannula, Snaptile, tray, gloves, skin marker, swabs, sterile initial jewelry, aftercare product and, as long as you work without an autoclave or service provider, the sterile single-use instruments (list below). Use your own purchase prices for this.",
+          "Material per piercing: cannula, clamp as per the data sheet (Snaptile, gauze clamp or septum forceps), tray, gloves, skin marker, swabs, sterile initial jewelry, aftercare product and, as long as you work without an autoclave or service provider, the other sterile single-use instruments (list below). Use your own purchase prices for this.",
           "From the first client on, every instrument that touches the skin, the piercing channel or the jewelry must be sterile. You have two ways to do this: either you use sterile single-use instruments (for example single-use scissors and single-use clamps), or you use reusable instruments. In that case you need a class B autoclave (steam steriliser) with an ultrasonic bath from the first client on, or you have the instruments sterilised by a service provider. Plan as many instrument sets as you have clients between two autoclave cycles. For the start we recommend sterile single-use instruments. You use the reusable instruments from the starter kit once you have an autoclave (with a certificate of competence) or a service provider."
         ] },
-        { typ: "liste", titel: "Single-use equipment per client (without an autoclave)", punkte: [
+        { typ: "liste", titel: "Single-use equipment per client (without an autoclave or service provider)", punkte: [
           "Sterile single-use clamp: Snaptile or gauze clamp",
           "Single-use scissors",
           "For bars: single-use ball grabber and single-use holding pliers",
-          "For rings (ball closure ring, helix): single-use tweezers and single-use ring-opening pliers",
+          "For rings (ball closure ring, helix): single-use tweezers and single-use ring-opening pliers (in addition to the ball grabber and holding pliers)",
           "Single-use plastic caliper, sterile-packed",
           "For septum: single-use septum forceps; for the horseshoe, the single-use ball grabber",
           "Insertion taper, sterile and individually packed (only if you need it, for example when changing jewelry)"

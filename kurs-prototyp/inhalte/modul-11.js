@@ -38,7 +38,7 @@ KURS.module.push({
           "Erste-Hilfe-Kasten und Notfallnummern gut sichtbar."
         ] },
         { typ: "grafik", id: "studio3d" },
-        { typ: "praxis", text: "Plane Wege: Vom Aufbereitungsplatz (unrein) zum Sterilgutlager (rein) sollen sich saubere und benutzte Instrumente nicht kreuzen." }
+        { typ: "praxis", text: "Plane Wege (nur bei Mehrweg-Instrumenten): Vom Aufbereitungsplatz (unrein) zum Sterilgutlager (rein) sollen sich saubere und benutzte Instrumente nicht kreuzen." }
       ],
       fragen: [
         ["Wie wird der Arbeitsplatz vom Wartebereich getrennt?", ["Baulich oder mindestens durch eine Trennwand", "Durch einen Vorhang", "Durch eine Markierung am Boden", "Durch einen Paravent mit Stoffbespannung"], "Laut den Merkblättern der Gesundheitsämter.", "S. 26"],
@@ -74,7 +74,7 @@ KURS.module.push({
         { typ: "text", text: "Lass dich zu einer Betriebs- bzw. Berufshaftpflicht für Piercing beraten, bevor du den ersten Kunden stichst." },
         { typ: "liste", titel: "In die Preiskalkulation gehören", punkte: [
           "Material: Schmuck, Kanüle, Einmalmaterial, Pflegemittel",
-          "Deine Arbeitszeit, inklusive Beratung, Einverständniserklärung und Aufbereitung",
+          "Deine Arbeitszeit, inklusive Beratung, Einverständniserklärung und Aufbereitung (nur bei Mehrweg-Instrumenten)",
           "Laufende Kosten: Raum, Geräte, Prüfungen, Versicherung"
         ] }
       ],
@@ -103,7 +103,7 @@ KURS.module.push({
           "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel, dazu ein Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze.",
           "Außerdem: Handspiegel, Haargummis und Haarklammern, Taschenlampe (idealerweise mit Grünlicht)."
         ] },
-        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Mit den Silikon-Übungsmodellen und dem Übungspad übst du so lange, bis du dich sicher fühlst." }
+        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Mit den Silikon-Übungsmodellen und dem Übungspad übst du so lange, bis du dich sicher fühlst. Die Silikonmodelle sind im Starterpaket und im Übungsset (Paket Komplett) enthalten. Ohne beides besorgst du sie selbst." }
       ],
       fragen: [
         ["Welche Ersteinsätze kaufst du ein?", ["G23-Titan oder PTFE mit Materialnachweis", "316L, weil er günstiger ist", "Zirkon-Gold-Titan", "303er Stahl"], "Siehe Modul 6.", "S. 56"],
@@ -138,10 +138,10 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
         { typ: "liste", titel: "Womit du anfängst", punkte: [
-          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast).",
+          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast). Danach empfehlen wir diese Reihenfolge: Conch, Labret, Medusa/Monroe/Madonna, Septum, Augenbraue, Bauchnabel, Zunge und zuletzt Brustwarze.",
           "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst. Die erste Brustwarze stichst du erst, wenn du die Augenbraue am Übungspad sicher stichst.",
-          "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings für dich tabu, bis du sie geübt hast.",
-          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht; dort gilt die Übungsregel nicht, weil der Ausbilder neben dir steht.",
+          "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast: Ohr-Piercings am Silikonohr, Nase, Mund, Zunge und Bauchnabel am jeweiligen Modell, Augenbraue und Brustwarze am Übungspad (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Ohne das passende Modell bleiben diese Piercings für dich tabu, bis du sie geübt hast.",
+          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht; dort gilt die Übungsregel nicht, weil der Ausbilder neben dir steht. Nach dem Praxistag gilt allein wieder die Übungsregel: Was du allein stichst, musst du vorher am passenden Modell geübt haben, auch wenn du es am Praxistag schon gestochen hast.",
           "Jedes Piercing dokumentieren: Foto, Datum, Abheilung."
         ] },
         { typ: "liste", titel: "Gewerbe anmelden", punkte: [
@@ -169,14 +169,14 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Grobe Kosten", punkte: [
           "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
-          "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz, Pflegemittel und, solange du ohne Autoklav oder Dienstleister arbeitest, die sterilen Einweg-Instrumente (Liste unten). Setz dafür deine eigenen Einkaufspreise ein.",
+          "Material pro Piercing: Kanüle, Klemme laut Datenblatt (Snaptile, Gazeklemme oder Septumzange), Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz, Pflegemittel und, solange du ohne Autoklav oder Dienstleister arbeitest, die übrigen sterilen Einweg-Instrumente (Liste unten). Setz dafür deine eigenen Einkaufspreise ein.",
           "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren. Plane so viele Instrumenten-Sets, wie du Kunden zwischen zwei Autoklav-Durchläufen hast. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast."
         ] },
-        { typ: "liste", titel: "Einweg-Ausstattung pro Kunde (ohne Autoklav)", punkte: [
+        { typ: "liste", titel: "Einweg-Ausstattung pro Kunde (ohne Autoklav oder Dienstleister)", punkte: [
           "Sterile Einweg-Klemme: Snaptile oder Gazeklemme",
           "Einwegschere",
           "Für Stäbe: Einweg-Kugelgreifer und Einweg-Klemmzange",
-          "Für Ringe (Klemmkugelring, Helix): Einweg-Pinzette und Einweg-Ringöffnungszange",
+          "Für Ringe (Klemmkugelring, Helix): Einweg-Pinzette und Einweg-Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange)",
           "Einweg-Messschieber aus Kunststoff, steril verpackt",
           "Bei Septum: Einweg-Septumzange; für das Hufeisen den Einweg-Kugelgreifer",
           "Einführhilfe, steril und einzeln verpackt (nur wenn du sie brauchst, zum Beispiel beim Schmuckwechsel)"

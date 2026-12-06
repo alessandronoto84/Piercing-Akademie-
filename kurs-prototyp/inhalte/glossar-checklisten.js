@@ -23,7 +23,7 @@ KURS.glossar = [
   ["Freihand", "Stechen ohne Klemme oder Nadelauffangrohr.", 8],
   ["G23-Titan", "Ti6Al4V ELI, Titan der Güteklasse 23; praktisch nickelfrei, genormt als Implantatwerkstoff (ASTM F136).", 6],
   ["Gauge (G)", "Maß der Kanülenstärke: Je größer die Zahl, desto dünner die Kanüle (18G 1,3 mm, 16G 1,7 mm, 14G 2,2 mm). Beim Schmuck gilt eine eigene Zählung: 1,2-mm-Schmuck heißt im Handel 16G, wird aber mit der 18G-Kanüle gestochen.", 7],
-  ["Gazeklemme", "Piercingklemme zum Halten der Stelle, wo das Snaptile zu klein ist, z. B. bei Zunge, Bauchnabel und Brustwarze. Steril: als Einweg-Gazeklemme oder nach jedem Kunden autoklaviert.", 7],
+  ["Gazeklemme", "Piercingklemme zum Halten der Stelle, wo das Snaptile zu klein ist, z. B. bei Zunge, Bauchnabel und Brustwarze. Steril: als Einweg-Gazeklemme oder nach jedem Kunden sterilisiert (Autoklav oder Sterilisations-Dienstleister).", 7],
   ["Granulationsgewebe", "Zartes, feuchtes Gewebe, das in der Heilung den Stichkanal füllt.", 3],
   ["Heilversprechen", "Zusage einer heilenden Wirkung; für Piercer verboten, auch in der Werbung.", 2],
   ["Hufeisen (Threaded Ring)", "Offener Ring mit Gewinde an beiden Enden.", 6],
@@ -65,7 +65,7 @@ KURS.glossar = [
   ["Daith", "Knorpelpiercing durch die Helixwurzel, die Knorpelfalte direkt über dem Gehörgang; gestochen mit Nadelauffangrohr. Keine Heilversprechen (Migräne).", 8],
   ["Industrial", "Auch Scaffold: zwei Stichkanäle am oberen Ohrrand, durch die ein langer Barbell (38 mm) geht; gestochen freihand. Gruppe B: erst mit Erfahrung.", 8],
   ["Nostril", "Nasenpiercing durch den Nasenflügel.", 8],
-  ["Septum", "Nasenpiercing durch das Bindegewebe unterhalb des Nasenscheidewandknorpels; gestochen mit der Septum-Zange.", 8],
+  ["Septum", "Nasenpiercing durch das Bindegewebe unterhalb des Nasenscheidewandknorpels; gestochen mit der Septumzange.", 8],
   ["Sweet Spot", "Beim Septum die Stelle, an der gestochen wird: das Bindegewebe unterhalb des Nasenscheidewandknorpels. Du ertastest sie vor dem Stich.", 8],
   ["Labret (Piercing)", "Im engeren Sinn ein Piercing der Unterlippe, mehr als 3 mm vom Lippenrot entfernt. Labret heißt auch der Schmuck (Labret Stud), der zum Beispiel beim Lobe als Ersteinsatz dient.", 8],
   ["Lippenrot", "Der rote Teil der Lippe. Beim Labret bleibst du mehr als 3 mm davon entfernt; ins Lippenrot stichst du nicht.", 8],
@@ -94,7 +94,7 @@ KURS.glossar = [
   ["Kochsalzlösung", "Pflegemittel zum Reinigen des frischen Piercings; für alle Piercings geeignet. Bei Knorpelpiercings bis zur Abheilung zum Abspülen nur sterile Kochsalzlösung, kein Leitungswasser.", 10],
   ["Octenisept", "Pflegemittel mit dem Wirkstoff Octenidin; nie bei Knorpelpiercings empfehlen, weil es Knorpelzellen schädigen kann.", 10],
   ["Sachkundenachweis", "Nachweis, dass du Instrumente fachgerecht aufbereiten und sterilisieren kannst; wird für den Betrieb eines Autoklavs immer häufiger verlangt. Was genau gilt, erfragst du beim Gesundheitsamt.", 5],
-  ["Septum-Zange", "Zange, die beim Septum-Piercing die Stelle hält.", 7],
+  ["Septumzange", "Zange, die beim Septum-Piercing die Stelle hält.", 7],
   ["Traguszange", "Zange, die beim Tragus-Piercing die Stelle hält. Standard der Akademie ist das Snaptile, die Traguszange ist eine Alternative.", 7],
   ["Tyrosur", "Salbe aus der Apotheke, die bei einer leichten Entzündung helfen kann; wird es nach einigen Tagen nicht besser, schickst du den Kunden zum Arzt.", 10],
   ["Bauchnabel-Banane", "Banane mit großer unterer Kugel oder großem Stein. Sie ist für den Bauchnabel gemacht und für das Christina ungeeignet.", 8],
@@ -126,7 +126,7 @@ KURS.checklisten = [
     "Kugeln passend zum Ersteinsatz ausgepackt in den kleinen Fächern des Trays, dort mit Kodan desinfiziert",
     "Alkoholtupfer, Einmalrasierer, sterile Handschuhe, Mundschutz",
     "Kodan (erst nach dem Einsetzen) und Pflaster",
-    "Kugelgreifer, Stift (Einmal-Hautmarker), Klemmzange und Schere, bei Bedarf der sterile Messschieber: in ihrer Sterilverpackung im Tray; jede Verpackung erst unmittelbar vor der Benutzung öffnen; je nach Piercing kommen laut Datenblatt weitere Instrumente dazu, zum Beispiel beim Helix Pinzette und Ringöffnungszange",
+    "Kugelgreifer, Stift (Einmal-Hautmarker), Klemmzange und Schere, bei Bedarf der sterile Messschieber: in ihrer Sterilverpackung im Tray; jede Verpackung erst unmittelbar vor der Benutzung öffnen; je nach Piercing kommen laut Datenblatt weitere Instrumente dazu, zum Beispiel beim Helix Pinzette und Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange)",
     "Nadelabwurfbehälter in Reichweite",
     "Bei Mundpiercings: Chlorhexamed zum Spülen und sterile Tupfer",
     "Pflegemittel und schriftliche Pflegehinweise zum Mitgeben"
@@ -165,7 +165,7 @@ KURS.checklisten = [
   ] },
   { titel: "Der Stich (Ablauf aus Modul 9, zum Ausdrucken neben der Liege)", modul: 9, punkte: [
     "Schon vor dem Aufbau des Arbeitsplatzes: Hände desinfiziert, frische, sterile Handschuhe an. Sie bleiben den ganzen Vorgang über an, auch beim Desinfizieren und Rasieren. Berühren sie etwas, das nicht zum Ablauf gehört (Mülleimer, Handy, Türklinke, eigenes Gesicht oder Haare), oder sind sie beschädigt: ausziehen, Hände desinfizieren, neue sterile Handschuhe.",
-    "Stelle begutachten; bei Ohrknorpel, Nasenflügel und Lippe mit der Taschenlampe (Grünlicht) durchleuchten, bei der Zunge die Unterseite ableuchten",
+    "Stelle begutachten; bei Ohrknorpel, Nasenflügel und Lippe mit der Taschenlampe (Grünlicht) durchleuchten, bei der Zunge die Unterseite ableuchten; den bereitgelegten Ersteinsatz prüfen: Passt die Schmuckart?",
     "Stelle mit dem Alkoholtupfer desinfizieren (Mund: vorher 1 Minute mit Chlorhexamed spülen lassen und trocken tupfen; an Zunge und Mundschleimhaut kein Alkoholtupfer)",
     "Bei Bedarf rasieren (Einmalrasierer), danach erneut desinfizieren",
     "Ein- und Austrittsstelle mit dem Einmalstift markieren; bei Bedarf jetzt mit dem sterilen Messschieber aus dem Tray messen und die Länge des Ersteinsatzes festlegen, erst dann den Ersteinsatz auspacken",
@@ -180,7 +180,7 @@ KURS.checklisten = [
     "Ersteinsatz 2–3 mm ins Röhrchen stecken (von welcher Seite, hängt vom Piercing ab)",
     "Schmuck durch den Stichkanal drücken, nicht ziehen; Kunde atmet aus",
     "Röhrchen vorsichtig vom Schmuck abziehen",
-    "Kugel greifen, Schmuck mit der Klemmzange halten, Kugel fest aufdrehen",
+    "Kugel greifen, Schmuck mit der Klemmzange halten, Kugel fest aufdrehen bzw. beim Klemmkugelring die Kugel mit der Pinzette einsetzen",
     "Mit Kodan einsprühen (nicht im Mund; bei Lippenpiercings nur außen)",
     "Dem Kunden das Piercing im Spiegel zeigen"
   ] }

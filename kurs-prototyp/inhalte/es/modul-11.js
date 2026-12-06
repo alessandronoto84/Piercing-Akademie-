@@ -38,7 +38,7 @@ KURS.module.push({
           "Botiquín de primeros auxilios y números de emergencia bien visibles."
         ] },
         { typ: "grafik", id: "studio3d" },
-        { typ: "praxis", text: "Planifica los recorridos: desde la zona de reprocesamiento (sucia) hasta el almacén de material estéril (limpio), los instrumentos limpios y los usados no deben cruzarse." }
+        { typ: "praxis", text: "Planifica los recorridos (solo con instrumentos reutilizables): desde la zona de reprocesamiento (sucia) hasta el almacén de material estéril (limpio), los instrumentos limpios y los usados no deben cruzarse." }
       ],
       fragen: [
         ["¿Cómo se separa el puesto de trabajo de la sala de espera?", ["Mediante obra o, como mínimo, con un tabique", "Con una cortina", "Con una marca en el suelo", "Con un biombo forrado de tela"], "Según las hojas informativas de las oficinas locales de salud pública.", "S. 26"],
@@ -74,7 +74,7 @@ KURS.module.push({
         { typ: "text", text: "Infórmate sobre un seguro de responsabilidad civil empresarial o profesional para piercing antes de perforar a tu primer cliente." },
         { typ: "liste", titel: "Qué incluir en el cálculo del precio", punkte: [
           "Material: joya, cánula, material desechable, productos de cuidado",
-          "Tu tiempo de trabajo, incluidos asesoramiento, formulario de consentimiento y reprocesamiento",
+          "Tu tiempo de trabajo, incluidos asesoramiento, formulario de consentimiento y reprocesamiento (solo con instrumentos reutilizables)",
           "Costes fijos: local, equipos, controles, seguro"
         ] }
       ],
@@ -103,7 +103,7 @@ KURS.module.push({
           "Modelos de práctica de silicona: oreja, nariz, boca, lengua, ombligo, y además una almohadilla de práctica de silicona (piel de práctica) para ceja y pezón.",
           "Además: espejo de mano, gomas y pinzas para el pelo, linterna (idealmente de luz verde)."
         ] },
-        { typ: "praxis", text: "Arriba ya ves una vista previa del paquete inicial. La lista completa de materiales con cantidades y la oferta para cambiar de paquete están en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) para casi todo y Murostar (www.murostar.com) para agujas o cánulas, joyas y expositores de joyas. Las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores; compara tú mismo los precios. Con los modelos de práctica de silicona y la almohadilla de práctica practicas hasta que te sientas seguro." }
+        { typ: "praxis", text: "Arriba ya ves una vista previa del paquete inicial. La lista completa de materiales con cantidades y la oferta para cambiar de paquete están en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) para casi todo y Murostar (www.murostar.com) para agujas o cánulas, joyas y expositores de joyas. Las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores; compara tú mismo los precios. Con los modelos de práctica de silicona y la almohadilla de práctica practicas hasta que te sientas seguro. Los modelos de silicona vienen en el paquete inicial y en el kit de práctica (Paquete Completo). Sin ninguno de los dos, te los consigues tú mismo." }
       ],
       fragen: [
         ["¿Qué joyas iniciales compras?", ["Titanio G23 o PTFE con certificado de material", "316L, porque es más barato", "Titanio oro circonio", "Acero 303"], "Ver módulo 6.", "S. 56"],
@@ -138,10 +138,10 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Aquí ves los siguientes pasos después del curso. Los costes son valores orientativos aproximados; lo que rige en tu estado federado lo aclaras con las autoridades locales." },
         { typ: "liste", titel: "Por dónde empezar", punkte: [
-          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril (el nostril, cuando lo hayas practicado en la nariz de silicona).",
+          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril (el nostril, cuando lo hayas practicado en la nariz de silicona). Después te recomendamos este orden: conch, labret, Medusa/Monroe/Madonna, septum, ceja, ombligo, lengua y, por último, pezón.",
           "Con el Paquete Básico solo perforas a personas cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro. Tu primer pezón solo lo perforas cuando hagas la ceja con seguridad en la almohadilla de práctica.",
-          "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente. Sin nariz, boca, lengua u ombligo de silicona, estos piercings quedan prohibidos para ti hasta que los hayas practicado.",
-          "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica; allí no se aplica la regla de práctica, porque el instructor está a tu lado.",
+          "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente: los piercings de oreja en la oreja de silicona; nariz, boca, lengua y ombligo en su modelo; ceja y pezón en la almohadilla de práctica (excepción: el día de práctica bajo la supervisión del instructor). Sin el modelo correspondiente, estos piercings quedan prohibidos para ti hasta que los hayas practicado.",
+          "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica; allí no se aplica la regla de práctica, porque el instructor está a tu lado. Después del día de práctica vuelve a valer solo la regla de práctica: lo que perforas tú solo, antes tienes que haberlo practicado en el modelo correspondiente, aunque ya lo hayas perforado el día de práctica.",
           "Documenta cada piercing: foto, fecha, cicatrización."
         ] },
         { typ: "liste", titel: "Dar de alta la actividad", punkte: [
@@ -169,14 +169,14 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Costes aproximados", punkte: [
           "El paquete inicial (vista previa en la lección «Compras»).",
-          "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril, producto de cuidado y, mientras trabajes sin autoclave ni empresa de servicios, los instrumentos estériles de un solo uso (lista más abajo). Usa para ello tus propios precios de compra.",
+          "Material por piercing: cánula, pinza según la ficha técnica (Snaptile, pinza de gasa o pinza de septum), bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril, producto de cuidado y, mientras trabajes sin autoclave ni empresa de servicios, los demás instrumentos estériles de un solo uso (lista más abajo). Usa para ello tus propios precios de compra.",
           "Desde el primer cliente, todo instrumento que toque la piel, el canal o la joya debe estar estéril. Para ello tienes dos caminos: o usas instrumentos estériles de un solo uso (por ejemplo, tijeras y pinzas desechables), o usas instrumentos reutilizables. En ese caso necesitas desde el primer cliente un autoclave (esterilizador de vapor clase B) con baño de ultrasonidos, o haces esterilizar los instrumentos por una empresa de servicios. Planifica tantos juegos de instrumentos como clientes tengas entre dos ciclos de autoclave. Para empezar te recomendamos instrumentos estériles de un solo uso. Los instrumentos reutilizables del paquete inicial los usas en cuanto tengas un autoclave (con certificado de competencia) o una empresa de servicios."
         ] },
-        { typ: "liste", titel: "Material de un solo uso por cliente (sin autoclave)", punkte: [
+        { typ: "liste", titel: "Material de un solo uso por cliente (sin autoclave ni empresa de servicios)", punkte: [
           "Pinza de piercing estéril de un solo uso: Snaptile o pinza de gasa",
           "Tijeras de un solo uso",
           "Para barras: pinza para bolas y pinza de sujeción, de un solo uso",
-          "Para aros (aro de bola cautiva, hélix): pinzas (para piezas pequeñas) y alicates para abrir aros, de un solo uso",
+          "Para aros (aro de bola cautiva, hélix): pinzas (para piezas pequeñas) y alicates para abrir aros, de un solo uso (además de la pinza para bolas y la pinza de sujeción)",
           "Calibre de plástico de un solo uso, en envase estéril",
           "Para el septum: pinza de septum de un solo uso; para la herradura, la pinza para bolas de un solo uso",
           "Cónico de inserción, estéril y envasado individualmente (solo si lo necesitas, por ejemplo al cambiar la joya)"

@@ -203,7 +203,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "El puesto de trabajo está claramente separado del resto del estudio, idealmente en una sala propia.",
-          "El tratamiento y el reprocesamiento se hacen en zonas separadas para que los instrumentos usados y el material estéril no se crucen (lado sucio y lado limpio).",
+          "El tratamiento y el reprocesamiento (solo con instrumentos reutilizables) se hacen en zonas separadas para que los instrumentos usados y el material estéril no se crucen (lado sucio y lado limpio).",
           "En la zona de trabajo solo están los muebles y objetos estrictamente necesarios para perforar.",
           "Durante la perforación solo están allí el piercer y el cliente: ni mascotas ni espectadores. Excepción: con menores, puede estar presente el padre, la madre o el tutor legal.",
           "La camilla y el mobiliario que puedan entrar en contacto con sangre o secreciones tienen una superficie lisa y lavable (eventualmente, fundas desechables para la camilla).",

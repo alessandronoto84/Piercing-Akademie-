@@ -27,7 +27,7 @@ const T = {
     info: (n, e, k, kl) => `Datenblatt ${n}: Ersteinsatz ${e}; Kanüle ${k}; ${kl}.`,
     schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Banane (Curved Barbell)", BCR: "BCR (Klemmkugelring)", Hufeisen: "Hufeisen (Threaded Ring)", Bar: "Surface Bar", "Dermal Anchor": "Dermal Anchor", Segmentring: "Segmentring", Clicker: "Clicker-Ring" },
     kanueleText: k => k === "Punch" ? "Biopsiestanze (Punch)" : k + "-Kanüle",
-    instrumentText: { Traguszange: "Traguszange", Nadelauffangrohr: "Nadelauffangrohr", "Septum-Zange": "Septum-Zange", Zungenklemme: "Zungenklemme", Snaptile: "Snaptile", Gazeklemme: "Gazeklemme" },
+    instrumentText: { Traguszange: "Traguszange", Nadelauffangrohr: "Nadelauffangrohr", "Septumzange": "Septumzange", Zungenklemme: "Zungenklemme", Snaptile: "Snaptile", Gazeklemme: "Gazeklemme" },
     farbe: f => `Eine Kanüle hat einen ${{ Grün: "grünen", Grau: "grauen", Orange: "orangefarbenen" }[f]} Ansatz. Welche Stärke hat sie?`,
     mm: s => s, farbeErkl: "Grün 18G (1,3 mm), grau 16G (1,7 mm), orange 14G (2,2 mm). Herstellerangaben.",
     werkzeug: { "Schere": "Wozu brauchst du beim Piercen die Schere?", "Kugelgreifer": "Wozu dient der Kugelgreifer?", "Messschieber": "Wozu dient der Messschieber?", "Ringöffnungs- und Ringschließzange": "Wozu dient die Ringöffnungs- und Ringschließzange?", "Taschenlampe (grünes Licht)": "Wozu dient die Taschenlampe mit grünem Licht?", "Mini-Seitenschneider": "Wozu dient der Mini-Seitenschneider?" },
@@ -46,7 +46,7 @@ const T = {
     info: (n, e, k, kl) => `${n} data sheet: initial jewelry ${e}; cannula ${k}; ${kl}.`,
     schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Curved barbell (banana)", BCR: "BCR (ball closure ring)", Hufeisen: "Horseshoe (circular barbell)", Bar: "Surface bar", "Dermal Anchor": "Dermal anchor", Segmentring: "Segment ring", Clicker: "Clicker ring" },
     kanueleText: k => k === "Punch" ? "Biopsy punch" : k + " cannula",
-    instrumentText: { Traguszange: "Tragus forceps", Nadelauffangrohr: "Receiving tube", "Septum-Zange": "Septum forceps", Zungenklemme: "Tongue forceps", Snaptile: "Snaptile", Gazeklemme: "Gauze clamp" },
+    instrumentText: { Traguszange: "Tragus forceps", Nadelauffangrohr: "Receiving tube", "Septumzange": "Septum forceps", Zungenklemme: "Tongue forceps", Snaptile: "Snaptile", Gazeklemme: "Gauze clamp" },
     farbe: f => `A cannula has a ${{ Grün: "green", Grau: "gray", Orange: "orange" }[f]} hub. What gauge is it?`,
     mm: s => s.replace(",", "."), farbeErkl: "Green 18G (1.3 mm), gray 16G (1.7 mm), orange 14G (2.2 mm). Manufacturer data; rounded in the book.",
     werkzeug: { "Schere": "What do you need the scissors for when piercing?", "Kugelgreifer": "What is the ball grabber for?", "Messschieber": "What is the caliper for?", "Ringöffnungs- und Ringschließzange": "What are the ring opening and ring closing pliers for?", "Taschenlampe (grünes Licht)": "What is the flashlight with green light for?", "Mini-Seitenschneider": "What is the mini side cutter for?" },
@@ -64,7 +64,7 @@ const T = {
     info: (n, e, k, kl) => `Ficha técnica ${n}: joya inicial ${e}; cánula ${k}; ${kl}.`,
     schmuckText: { Labret: "Labret", Barbell: "Barbell", Banane: "Barbell curvo (banana)", BCR: "BCR (aro de bola cautiva)", Hufeisen: "Herradura (circular barbell)", Bar: "Barra de superficie", "Dermal Anchor": "Dermal anchor", Segmentring: "Aro segmento", Clicker: "Aro clicker" },
     kanueleText: k => k === "Punch" ? "Punch de biopsia" : "Cánula " + k,
-    instrumentText: { Traguszange: "Pinza para tragus", Nadelauffangrohr: "Tubo receptor", "Septum-Zange": "Pinza para septum", Zungenklemme: "Pinza para lengua", Snaptile: "Snaptile", Gazeklemme: "Pinza de gasa" },
+    instrumentText: { Traguszange: "Pinza para tragus", Nadelauffangrohr: "Tubo receptor", "Septumzange": "Pinza para septum", Zungenklemme: "Pinza para lengua", Snaptile: "Snaptile", Gazeklemme: "Pinza de gasa" },
     farbe: f => `Una cánula tiene el conector de color ${{ Grün: "verde", Grau: "gris", Orange: "naranja" }[f]}. ¿Qué calibre tiene?`,
     mm: s => s, farbeErkl: "Verde 18G (1,3 mm), gris 16G (1,7 mm), naranja 14G (2,2 mm). Datos del fabricante; redondeados en el libro.",
     werkzeug: { "Schere": "¿Para qué necesitas las tijeras al perforar?", "Kugelgreifer": "¿Para qué sirve la pinza para bolas?", "Messschieber": "¿Para qué sirve el calibre?", "Ringöffnungs- und Ringschließzange": "¿Para qué sirven las pinzas para abrir y cerrar aros?", "Taschenlampe (grünes Licht)": "¿Para qué sirve la linterna de luz verde?", "Mini-Seitenschneider": "¿Para qué sirve el alicate de corte mini?" },
@@ -86,7 +86,7 @@ const SCHMUCK = ["Labret", "Barbell", "Banane", "BCR", "Hufeisen", "Bar", "Derma
 // Segmentring und Clicker-Ring stehen in keinem Datenblatt und dienen nur als Ablenker.
 const SCHMUCK_ANTWORT = ["Labret", "Barbell", "Banane", "BCR", "Hufeisen", "Segmentring", "Clicker"];
 const KANUELEN = ["20G", "18G", "16G", "14G", "12G", "Punch"];
-const SPEZIAL = ["Traguszange", "Nadelauffangrohr", "Septum-Zange", "Zungenklemme"];
+const SPEZIAL = ["Traguszange", "Nadelauffangrohr", "Septumzange", "Zungenklemme"];
 const INSTRUMENTE = SPEZIAL.concat(["Snaptile", "Gazeklemme"]);
 const schmuckVon = t => [...new Set(t.split(",").map(x => SCHMUCK.find(sm => new RegExp("\\b" + sm + "\\b").test(x))).filter(Boolean))];
 const kanuelenVon = t => [...new Set(t.split(",").map(x => KANUELEN.find(k => x.includes(k))).filter(Boolean))];

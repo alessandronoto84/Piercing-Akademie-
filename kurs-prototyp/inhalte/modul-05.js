@@ -203,7 +203,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Der Arbeitsplatz ist deutlich vom übrigen Studio getrennt, am besten ein eigener Raum.",
-          "Behandlung und Aufbereitung trennst du räumlich, damit sich benutzte Instrumente und Sterilgut nicht kreuzen (unreine und reine Seite).",
+          "Behandlung und Aufbereitung (nur bei Mehrweg-Instrumenten) trennst du räumlich, damit sich benutzte Instrumente und Sterilgut nicht kreuzen (unreine und reine Seite).",
           "Im Arbeitsbereich stehen nur die Möbel und Gegenstände, die für das Piercen unbedingt nötig sind.",
           "Während des Piercens halten sich nur Piercer und Kunde dort auf, keine Haustiere oder Zuschauer. Ausnahme: Bei Minderjährigen darf der Erziehungsberechtigte dabei sein.",
           "Liege und Mobiliar, die mit Blut oder Sekreten in Kontakt kommen können, haben eine glatte, abwaschbare Oberfläche (eventuell Einweg-Liegenbezüge).",
