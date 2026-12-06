@@ -15,6 +15,13 @@
   var fehler = document.getElementById("b-fehler"), summe = document.getElementById("b-summe");
   var knopf = document.getElementById("b-bestellen"), nichtBereit = document.getElementById("b-nicht-bereit");
   var KNOPF_TEXT = knopf.textContent;
+  // Verkauf noch nicht gestartet (Server ohne Stripe-Schlüssel oder Vorschau): „In Kürze erhältlich“ statt Bestellen
+  var BALD = { de: "In Kürze erhältlich", en: "Available soon", es: "Disponible en breve" }[SPRACHE] || "In Kürze erhältlich";
+  var baldHinweis = document.getElementById("b-bald");
+  function baldZeigen() { knopf.disabled = true; knopf.textContent = BALD; KNOPF_TEXT = BALD; if (baldHinweis) baldHinweis.hidden = false; }
+  if (!/^https?:$/.test(window.location.protocol) || window.PA_VORSCHAU) baldZeigen();
+  else fetch("/api/bestellen", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { aktiv: false }; })
+    .then(function (d) { if (!d || !d.aktiv) baldZeigen(); }).catch(baldZeigen);
 
   function gewaehlt() { var r = form.querySelector("input[name=paket]:checked"); return r ? r.value : ""; }
   // Art des gewählten Produkts: kurs (Online-Kurs-Pakete), digital (Kursbuch); „ware“ bleibt für künftige Versandprodukte
