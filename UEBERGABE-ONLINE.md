@@ -35,7 +35,7 @@ Stand: 06.12.2026. Für einen neuen Chat auf dem Computer von Alessandro (Claude
    - `CODE_PFEFFER` (zufälliger langer Text, einmal erzeugen, nie ändern)
    - `STRIPE_WEBHOOK_SECRET` (kommt aus Schritt 5)
    Schlüssel nie in den Chat, nie ins Repository.
-5. **Stripe-Webhook** im Testmodus anlegen: Endpunkt `https://piercing-akademie.alessandronoto84.workers.dev/api/stripe-webhook` (Pfad in `server/src/index.js` prüfen), Ereignisse wie im Code verarbeitet (`checkout.session.completed` usw.). Das Signing Secret als `STRIPE_WEBHOOK_SECRET` setzen.
+5. **Stripe-Webhook** im Testmodus anlegen: Endpunkt `https://piercing-akademie.alessandronoto84.workers.dev/api/stripe`, Ereignisse `checkout.session.completed` und `checkout.session.async_payment_succeeded` (siehe `server/src/index.js`). Das Signing Secret als `STRIPE_WEBHOOK_SECRET` setzen.
 6. **Resend**: Domain piercingakademie.de anlegen, die angezeigten DNS-Einträge in Cloudflare eintragen, verifizieren.
 7. **Testkauf** mit Stripe-Testkarte von Anfang bis Ende: Bestellung → Webhook → E-Mail mit Zugang → Login-Code → Fahrschule → Bescheinigung. Server-Tests: `BASIS=<url> node --test test/server.test.mjs`.
 8. **Erst wenn die Fahrschule abgenommen ist:** Worker an `piercingakademie.de` hängen (Custom Domain), Weiterleitung diepiercingakademie.de → piercingakademie.de, `deploy` ohne `--var DOMAIN`, Stripe auf Live-Schlüssel und Live-Webhook umstellen, Auftragsverarbeitungsverträge (Cloudflare, Resend) abschließen, Impressum/Datenschutz/AGB final prüfen.
