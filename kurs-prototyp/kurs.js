@@ -429,11 +429,13 @@
 
   // ---------- Übersicht ----------
   function uebersicht() {
+    // Praxis und Komplett haben einen Praxistag, Basis nicht (im Prototyp wie Basis)
+    var mitPraxistag = !!KONTO && (KONTO.admin || KONTO.paket === "praxis" || KONTO.paket === "komplett");
     var erledigt = Object.keys(stand.erledigt).filter(function (k) { return stand.erledigt[k]; }).length;
     var html = '<section class="k-kopf"><p class="label">' + tr("Online-Kurs") + "</p><h1>" + tr("Dein Weg zum Bodypiercer") + "</h1>" +
-      '<p class="lead">' + tr("{module} Module, {lektionen} Lektionen und {fragen} Fragen auf Grundlage des Kursbuchs „Die Piercing Akademie – Dein Weg zum Bodypiercer“.", { module: MODULE.length, lektionen: GESAMT_LEKTIONEN, fragen: GESAMT_FRAGEN }) + "</p></section>" +
+      '<p class="lead">' + tr("{module} Module, {lektionen} Lektionen und {fragen} Fragen.", { module: MODULE.length, lektionen: GESAMT_LEKTIONEN, fragen: GESAMT_FRAGEN }) + "</p></section>" +
       '<ol class="k-prinzip" aria-label="' + tr("So funktioniert der Kurs") + '"><li>' + tr("Erklärung lesen") + "</li><li>" + tr("Fragen beantworten") + "</li><li>" + tr("Nächste Lektion") + "</li><li>" + tr("Modulprüfung") + "</li><li>" + tr("Nächstes Modul") + "</li><li>" + tr("Prüfungssimulation") + "</li></ol>" +
-      '<div class="k-box k-praxis"><strong>' + tr("Wissen ist nicht Können") + "</strong><p>" + tr("Der Online-Kurs ersetzt keine praktische Anleitung. Gestochen wird erst am Praxistag, unter Aufsicht. Steche nach dem Online-Kurs niemanden allein.") + (LABOR ? " " + tr('Die Handgriffe übst du im <a href="#labor">Praxislabor</a>: erst ohne zu stechen, dann am Silikonmodell, nie an Menschen.') : "") + "</p></div>" +
+      '<div class="k-box k-praxis"><strong>' + tr("Erst üben, dann stechen") + "</strong><p>" + (mitPraxistag ? tr("Der Online-Kurs vermittelt das Wissen. Gestochen wird erst am Praxistag, unter Aufsicht.") : tr("Fang erst an zu stechen, wenn du den Online-Kurs abgeschlossen und an den Silikonmodellen geübt hast. Und erst dann, wenn du dich sicher fühlst.")) + (LABOR ? " " + tr('Die Handgriffe übst du im <a href="#labor">Praxislabor</a>: erst ohne zu stechen, dann am Silikonmodell, nie an Menschen.') : "") + "</p></div>" +
       '<div class="k-fortschritt">' + balken(erledigt, GESAMT_LEKTIONEN, tr("Erledigte Lektionen")) +
       "<p>" + tr("<strong>{n} von {m}</strong> Lektionen", { n: erledigt, m: GESAMT_LEKTIONEN }) + " · " + tr("<strong>{n} von {m}</strong> Modulprüfungen bestanden", { n: anzahlBestanden(), m: MODULE.length }) + (stand.simulation && stand.simulation.bestanden ? " · " + tr("Prüfungssimulation bestanden") : "") + "</p></div>" +
       weiterLernen() + '<h2 class="k-h2">' + tr("Module") + '</h2><div class="k-modulraster">';
