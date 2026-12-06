@@ -259,7 +259,7 @@ KURS.module.push({
       ],
       fragen: [
         ["Against which blood-borne disease is there a vaccination?", ["Hepatitis B", "Hepatitis C", "HIV", "Against all three"], "Have a doctor check that the vaccination has worked.", "Ergänzung"],
-        ["What do you do with a used cannula?", ["Straight into the sharps container, never back into the cap", "Back into the protective cap, then into the container", "Secure the jewelry first, then dispose of it", "Put it in the instrument tray"], "Putting it back into the protective cap is a common cause of needlestick injuries.", "S. 27"],
+        ["What do you do with a used cannula?", ["Straight into the sharps container, never back into the cap", "Back into the protective cap, then into the container", "Secure the jewelry first, then dispose of it", "Put it in the disposable instrument tray"], "Putting it back into the protective cap is a common cause of needlestick injuries.", "S. 27"],
         ["What do you do after a needlestick injury, once you have stopped working?", ["Encourage bleeding by pressing on the tissue around the wound", "Immediately tie off the wound tightly", "Squeeze hard directly at the puncture site", "Suck out the wound"], "Then disinfect.", "Ergänzung"],
         ["What do you disinfect a puncture wound with?", ["An alcohol-based skin antiseptic", "Surface disinfectant", "Saline solution", "Hydrogen peroxide"], "Then see a doctor immediately.", "Ergänzung"],
         ["Who do you go to after a needlestick injury at work?", ["A doctor immediately; after an accident at work, an accident insurance doctor (D-Arzt)", "Your family doctor on the next working day", "The local public health office, which records the report", "A doctor only if symptoms appear later"], "HIV prevention works best within a few hours.", "Ergänzung"],
@@ -374,7 +374,7 @@ KURS.module.push({
         { typ: "video", id: "autoklav", text: "Benchtop autoclave in the studio, next to it packaged sterile goods with indicator strips.", schleife: true },
         { typ: "text", text: "An autoclave is a gas- and airtight pressure vessel in which instruments and jewelry are sterilized with moist heat, i.e. with saturated steam under pressure. The basic principle is similar to a pressure cooker. A cycle runs automatically: remove the air, heat up, sterilize, dry." },
         { typ: "foto", id: "autoklav", text: "Autoclave in the studio." },
-        { typ: "merke", text: "If you don’t work with single-use instruments, you need an autoclave with pre-vacuum and an automatic recorder; for packaged and hollow instruments, Type B is the standard. What is binding is set by your federal state’s hygiene ordinance and the public health office." },
+        { typ: "merke", text: "If you don’t work with single-use instruments, you need an autoclave with pre-vacuum and an automatic recorder; for packaged and hollow instruments, Type B is the standard. Or you have the instruments sterilised by a sterilisation service provider who gives you written proof of the sterilisation. What is binding is set by your federal state’s hygiene ordinance and the public health office." },
         { typ: "liste", titel: "Your duties as the operator", punkte: [
           "Expertise: proof of competence (Sachkundenachweis) is increasingly required for operating an autoclave, i.e. proof that you can properly reprocess and sterilize instruments. Ask your public health office what it requires.",
           "Only completely dry sterile goods count as sterile after removal.",

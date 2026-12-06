@@ -43,7 +43,7 @@ KURS.module.push({
         ] },
         { typ: "grafik", id: "ohr" },
         { typ: "text", text: "El cartílago no tiene vasos sanguíneos propios. Por eso cicatriza despacio y es sensible a la irritación." },
-        { typ: "achtung", text: "Nunca recomiendes Octenisept en piercings de cartílago: puede dañar las células del cartílago. Prontolind está permitido en cartílago." }
+        { typ: "achtung", text: "Nunca recomiendes Octenisept en piercings de cartílago: puede dañar las células del cartílago. Prontolind está permitido en cartílago. Para enjuagar, solo solución salina estéril, nada de agua del grifo, desde el primer día hasta la cicatrización." }
       ],
       fragen: [
         ["¿Por qué los piercings de cartílago cicatrizan más despacio que un lobe (lóbulo)?", ["El cartílago no tiene vasos sanguíneos propios", "El cartílago tiene una cantidad especialmente alta de nervios", "El cartílago es más fino que el lóbulo", "El cartílago se aplasta más al perforar"], "Sin vasos sanguíneos propios, cicatriza despacio.", "Entwurf"],

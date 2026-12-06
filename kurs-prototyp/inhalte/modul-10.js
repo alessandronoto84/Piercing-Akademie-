@@ -16,11 +16,12 @@ KURS.module.push({
           "Vor jedem Berühren die Hände gründlich waschen.",
           "Den Schmuck nicht unnötig drehen oder bewegen.",
           "Etwa 2 Wochen lang 2- bis 3-mal täglich mit dem mitgegebenen Pflegemittel reinigen (welches, steht in der nächsten Lektion).",
+          "Bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook, Nasenflügel) bis zur Abheilung kein Leitungswasser an die Wunde: zum Abspülen nur sterile Kochsalzlösung; Prontolind bleibt erlaubt. Ab dem ersten Tag. Beim Duschen das Piercing nicht direkt abbrausen; danach mit steriler Kochsalzlösung nachspülen und trocken tupfen.",
           "Nicht auf dem frischen Piercing schlafen; Druck und Reibung vermeiden (Kleidung, Haare, Kopfhörer, Telefon).",
           "In der Heilungszeit möglichst nicht baden, schwimmen, in die Sauna oder ins Solarium; lässt sich Schwimmen nicht vermeiden, mit wasserdichtem Wundpflaster.",
           "Nach Zungen- und Lippenpiercings: Eiswürfel (zum Beispiel aus Kamillentee) gegen die Schwellung; in der Heilungszeit möglichst nicht rauchen und keinen Alkohol trinken.",
           "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit frischem Pflaster schützen, vor allem gegen Reibung durch die Kleidung.",
-          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen. Bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook) bis zur Abheilung nur sterile Kochsalzlösung, nicht mit Leitungswasser abspülen. Weiter nicht drehen und nicht wechseln. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
+          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen (bei Knorpelpiercings nur sterile Kochsalzlösung, siehe oben). Weiter nicht drehen und nicht wechseln. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
           "Den Schmuck erst nach vollständiger Abheilung wechseln.",
           "Sofort zum Arzt bei Fieber, sich ausbreitender Rötung, starker oder zunehmender Schwellung und Schmerzen, Eiter oder wenn am Ohrknorpel die ganze Ohrmuschel heiß und rot wird. Den Schmuck nicht selbst herausnehmen, das entscheidet der Arzt."
         ] },
@@ -39,10 +40,10 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Pflegemittel", "Einsatz"], zeilen: [
           ["Prontolind (Polihexanid)", "Für alle Piercings geeignet, auch für Knorpel"],
           ["Octenisept (Octenidin)", "Nicht auf Knorpel anwenden: Es kann Knorpelzellen schädigen"],
-          ["Einfache Kochsalzlösung", "Für alle Piercings geeignet"],
+          ["Sterile Kochsalzlösung", "Für alle Piercings geeignet; bei Knorpelpiercings zum Abspülen die einzige Wahl, kein Leitungswasser"],
           ["Chlorhexamed (Chlorhexidin)", "Für den Mundbereich; nur wenige Tage bis etwa 2 Wochen, längere Anwendung kann Zähne und Zunge verfärben"]
         ] },
-        { typ: "praxis", text: "Frag vor der Empfehlung immer, wo das Piercing sitzt. Beim Knorpel sind Kochsalzlösung und Prontolind die richtige Wahl, Octenisept nie." }
+        { typ: "praxis", text: "Frag vor der Empfehlung immer, wo das Piercing sitzt. Beim Knorpel sind sterile Kochsalzlösung und Prontolind die richtige Wahl, Octenisept nie. Und bis zur Abheilung kein Leitungswasser an die Wunde, ab dem ersten Tag." }
       ],
       fragen: [
         ["Welches Pflegemittel empfiehlst du bei einem Knorpelpiercing nie?", ["Octenisept", "Prontolind", "Kochsalzlösung", "Keins davon, alle sind am Knorpel erlaubt"], "Octenisept kann Knorpelzellen schädigen. Am Knorpel nimmst du Kochsalzlösung oder Prontolind.", "S. 48"],

@@ -68,7 +68,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Al perforar y durante el cuidado posterior hay que mantener una higiene suficiente; de lo contrario, el piercing puede inflamarse. La sala de piercing debe estar tan limpia como un quirófano de hospital: limpiada a fondo y desinfectada. Todo lo que entra en contacto con el canal de la perforación es estéril, también los instrumentos." },
         { typ: "text", text: "Es obligatorio que informes al cliente sobre el cuidado correcto y los tiempos de cicatrización. Durante unas dos semanas, el propio cliente debe limpiar el piercing nuevo dos o tres veces al día con un producto adecuado, por ejemplo, solución salina, Prontolind u Octenisept." },
-        { typ: "achtung", text: "Nunca recomiendes Octenisept en piercings de cartílago: puede dañar las células del cartílago. Prontolind, en cambio, sí puedes recomendarlo también en piercings de cartílago." },
+        { typ: "achtung", text: "Nunca recomiendes Octenisept en piercings de cartílago: puede dañar las células del cartílago. Prontolind, en cambio, sí puedes recomendarlo también en piercings de cartílago. En los piercings de cartílago, hasta la cicatrización nada de agua del grifo en la herida: para enjuagar, solo solución salina estéril, desde el primer día (más en el módulo 10)." },
         { typ: "text", text: "La joya no debe cambiarse hasta varios meses después de la perforación. Un cambio demasiado temprano puede alterar la cicatrización y provocar infecciones." }
       ],
       fragen: [

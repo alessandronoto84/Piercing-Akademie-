@@ -90,7 +90,7 @@ function pflegeblatt() {
   for (const t of liste) {
     if (t === arzt) continue;
     punkte.push(t);
-    if (t.startsWith("Etwa 2 Wochen")) punkte.push("Geeignet: Kochsalzlösung oder Prontolind, im Mundbereich Chlorhexamed (nur wenige Tage bis etwa 2 Wochen).", "Octenisept nie bei Knorpelpiercings: alle Ohr- und Nasenknorpel (z. B. Helix, Tragus, Anti-Tragus, Conch, Rook, Daith, Snug, Industrial, Nasenflügel).");
+    if (t.startsWith("Etwa 2 Wochen")) punkte.push("Geeignet: sterile Kochsalzlösung oder Prontolind (auch bei Knorpel), im Mundbereich Chlorhexamed (nur wenige Tage bis etwa 2 Wochen).", "Octenisept nie bei Knorpelpiercings: alle Ohr- und Nasenknorpel (z. B. Helix, Tragus, Anti-Tragus, Conch, Rook, Daith, Snug, Industrial, Nasenflügel).");
   }
   return seite("Pflegehinweise", "Pflegehinweise für dein neues Piercing", `
 <h1>Pflegehinweise für dein neues Piercing</h1>
@@ -158,7 +158,8 @@ function hygieneplan() {
     ["Arbeitsbereich, Boden", "arbeitstäglich", "Feucht reinigen; bei Blut sofort desinfizieren", "", ""],
     ["Handwaschplatz, Spender", "arbeitstäglich", "Reinigen, Spender auffüllen", "", ""],
     ["Toilette", "arbeitstäglich", "Reinigen und desinfizieren", "", ""],
-    ["Instrumente", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren", "", ""],
+    ["Instrumente, Einweg", "nach jedem Gebrauch", "Nach Gebrauch entsorgen (nicht wiederverwenden)", "", ""],
+    ["Instrumente, Mehrweg", "nach jedem Gebrauch", "Ultraschallbad mit Instrumentenreiniger (Herstellerangabe, nicht über etwa 45 °C), spülen, trocknen, verpacken, autoklavieren (selbst oder über einen Sterilisations-Dienstleister mit Nachweis)", "", ""],
     ["Werkzeuge ohne Hautkontakt außerhalb des Sterilfelds (z. B. Taschenlampe, Messschieber)", "nach Gebrauch", "Reinigen und wischdesinfizieren (VAH-gelistet)", "", ""],
     ["Autoklav", "nach Anleitung des Geräts und Vorgabe des Gesundheitsamts", "Bowie-Dick- bzw. Helix-Test, Sporenprobe, Geräteprüfung; Protokoll führen", "", ""],
     ["Arbeitskleidung", "bei Verschmutzung, täglich", "Wechseln; mindestens 30 Minuten bei 90 °C waschen", "", ""],
@@ -223,7 +224,7 @@ function uebungsvorlage() {
 <h1>Übungsvorlage Praxislabor</h1>
 <p class="lead">In Originalgröße drucken (100 %, nicht „an Seite anpassen“). Prüfe zuerst die Kontrollstrecke mit dem Lineal.</p>
 ${svg(178, 10, mass)}
-<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikonmodell (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht.</div>
+<div class="hinweis warn">Bei den Trockenübungen wird nicht gestochen. In den Stichübungen stichst du in jedem Paket, auch im Paket Basis, nur ins Silikonmodell (Übungsmodell). Am Menschen stichst du im Paket Basis erst nach dem Kurs und wenn du dich am Silikon sicher fühlst; mit Paket Praxis oder Komplett zuerst am Praxistag unter Aufsicht. Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings für dich tabu, bis du sie geübt hast.</div>
 <h2>Übung A: Abstände übertragen</h2>
 <p>Links ist das Punktpaar vorgegeben. Miss den Abstand und setze rechts den zweiten Punkt auf die Linie. Erst danach nachmessen und die Abweichung eintragen. Ziel: höchstens 1 mm.</p>
 ${svg(178, 70, a)}

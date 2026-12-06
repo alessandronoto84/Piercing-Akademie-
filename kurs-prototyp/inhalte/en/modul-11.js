@@ -96,14 +96,14 @@ KURS.module.push({
         { typ: "merke", text: "Only buy from suppliers who provide the proof listed above: material certificates for initial jewelry, VAH listing for disinfectants, sterile individual packaging for cannulas." },
         { typ: "liste", titel: "Preview: the Academy starter kit", punkte: [
           "Cannulas: 50 × 18G and 50 × 16G, plus 50 Snaptiles and 1 receiving tube. You do not need 14G at the start.",
-          "Tools: 5 sterile single-use gauze clamps (tongue, navel, nipple, Christina), 2 septum forceps, 2 holding pliers, scissors, ball grabbers (2, 3, 4 and 5 mm), caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm. Septum forceps, holding pliers, scissors, ball grabbers, receiving tube and ring pliers are reusable: only with an autoclave from the first client on; otherwise use sterile single-use items. Buy more gauze clamps as needed.",
+          "Tools: 5 sterile single-use gauze clamps (tongue, navel, nipple, Christina), 2 septum forceps, 2 holding pliers, scissors, ball grabbers (2, 3, 4 and 5 mm), stainless steel caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm. Septum forceps, holding pliers, scissors, ball grabbers, receiving tube, ring pliers, caliper and insertion tapers are reusable: only with an autoclave from the first client on; otherwise use sterile single-use items. The same applies to the tweezers for ball closure rings, which you buy separately. Buy more gauze clamps as needed.",
           "Disposables: 100 pairs of sterile disposable gloves, 50 single-use skin markers (one per client), 50 disposable instrument trays, alcohol swabs, disposable pads, couch covers, sterile plasters.",
-          "Disinfection and care: Kodan, surface and instrument disinfectant, 20 × saline solution, sharps container.",
+          "Disinfection and care: Kodan, surface and instrument disinfectant, 20 × sterile saline solution, sharps container.",
           "Initial jewelry, sterile, titanium or PTFE: labrets 1.2 mm (7 to 12 mm), barbells 1.2 and 1.6 mm (tongue: titanium 1.6 × 20 mm), curved barbells 1.2 and 1.6 mm (1.6 mm in 14 and 18 mm), horseshoes 1.2 mm (6, 8 and 9 mm), 4 ball closure rings 1.2 mm with 10 mm inner diameter (helix), plus titanium balls.",
-          "Silicone practice models: ear, nose, mouth, tongue, navel.",
+          "Silicone practice models: ear, nose, mouth, tongue, navel, plus a silicone practice pad (practice skin) for eyebrow and nipple.",
           "Also: hand mirror, hair ties and hair clips, flashlight (ideally with green light)."
         ] },
-        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. With the silicone practice models, you practice until you feel confident." }
+        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. With the silicone practice models and the practice pad, you practice until you feel confident." }
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],
@@ -140,6 +140,7 @@ KURS.module.push({
         { typ: "liste", titel: "Where to start", punkte: [
           "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril.",
           "In the Basic package, you only pierce people once you have completed the course and practised on the silicone models until you feel confident.",
+          "On people you only pierce piercings that you have practised in exactly this way on the matching silicone model beforehand. Without a silicone nose, mouth, tongue or navel, these piercings are off-limits for you until you have practised them.",
           "With the Practice or Complete package, you first pierce under supervision on the practice day.",
           "Document every piercing: photo, date, healing."
         ] },
@@ -169,7 +170,16 @@ KURS.module.push({
         { typ: "liste", titel: "Rough costs", punkte: [
           "The starter kit (preview in the lesson “Purchasing”).",
           "Material per piercing: cannula, Snaptile, tray, gloves, skin marker, swabs, sterile initial jewelry and aftercare product. Use your own purchase prices for this.",
-          "From the first client on, every instrument that touches the skin, the piercing channel or the jewelry must be sterile. You have two ways to do this: either you use sterile single-use instruments (for example single-use scissors and single-use clamps), or you use reusable instruments. In that case you need a class B autoclave (steam steriliser) with an ultrasonic bath from the first client on, or you have the instruments sterilised by a service provider."
+          "From the first client on, every instrument that touches the skin, the piercing channel or the jewelry must be sterile. You have two ways to do this: either you use sterile single-use instruments (for example single-use scissors and single-use clamps), or you use reusable instruments. In that case you need a class B autoclave (steam steriliser) with an ultrasonic bath from the first client on, or you have the instruments sterilised by a service provider. Plan as many instrument sets as you have clients between two autoclave cycles."
+        ] },
+        { typ: "liste", titel: "Single-use equipment per client (without an autoclave)", punkte: [
+          "Sterile single-use clamp, or Snaptile or gauze clamp",
+          "Single-use scissors",
+          "Single-use ball grabber or single-use tweezers",
+          "Single-use plastic caliper",
+          "For septum: single-use septum forceps",
+          "For rings: single-use ring-opening pliers",
+          "Insertion taper, sterile and individually packed"
         ] },
         { typ: "liste", titel: "Legal matters", punkte: [
           "Written information and consent; without information the procedure is bodily harm (module 2).",

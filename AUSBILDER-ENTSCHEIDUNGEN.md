@@ -10,7 +10,7 @@ Recherche zu den offenen `[Ausbilder]`-Punkten aus LAIEN-TEST-BERICHT-3 und LAIE
 - Das Procedure Manual der APP (Association of Professional Piercers) ist nicht frei zugänglich. Genutzt wurden die frei verfügbaren APP-Seiten und -Broschüren.
 - Die deutschen Hygieneregeln sind Ländersache. Zitiert werden beispielhaft die Hygieneverordnung NRW, die Hamburger Hygieneregeln, die Checkliste „Piercen“ des Gesundheitsreferats München und das Merkblatt Baden-Württemberg.
 
-**Ein Grundsatz für alle Punkte.** Die Akademie wählt für Anfänger wo möglich **Einwegwerkzeug** (Snaptile, sterile Einweg-Instrumente). Dann ist zum Start kein Autoklav nötig. Wiederverwendbare Instrumente, zum Beispiel eine Gazeklemme aus Stahl, müssen nach jedem Kunden validiert sterilisiert werden ([HygieneVO NRW § 2 Abs. 2](https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2004/07/12/7009f9/2024-05-15-verordnung-zur-verhuetung-uebertragbare.pdf); [Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf): „Es ist daher zu empfehlen, verpackt sterilisierte Einmalprodukte zu verwenden“).
+**Ein Grundsatz für alle Punkte.** Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür gibt es zwei Wege: **sterile Einweginstrumente** (Snaptile, Gazeklemme, Einwegschere, Einweg-Klemmen usw.; dann ist kein Autoklav nötig) oder **wiederverwendbare Instrumente** (Mehrweg). Mehrweg-Instrumente, zum Beispiel die Schere und die Klemmzangen aus dem Starterpaket, brauchen ab dem ersten Kunden einen Autoklav (mit Ultraschallbad) oder einen Sterilisations-Dienstleister mit Nachweis; sie müssen nach jedem Kunden validiert sterilisiert werden ([HygieneVO NRW § 2 Abs. 2](https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2004/07/12/7009f9/2024-05-15-verordnung-zur-verhuetung-uebertragbare.pdf); [Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf): „Es ist daher zu empfehlen, verpackt sterilisierte Einmalprodukte zu verwenden“).
 
 ---
 
@@ -229,8 +229,10 @@ Im Kurs steht bei „Intim“ der Zusatz „Ausnahmen: Frenulum schneller, Chris
 ## 9. Pflege nach den ersten 2 Wochen
 
 **Entscheidung.** Nach den 2 Wochen bis zur vollständigen Abheilung gilt:
-- Einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen.
-- Weiter nicht drehen, nicht wechseln, nicht baden oder schwimmen.
+- Einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen (bei Knorpelpiercings nur sterile Kochsalzlösung, siehe unten).
+- Weiter nicht drehen und nicht wechseln.
+- In der Heilungszeit möglichst nicht baden, schwimmen, in die Sauna oder ins Solarium; lässt sich Schwimmen nicht vermeiden, mit wasserdichtem Wundpflaster.
+- Knorpelregel (gilt ab dem ersten Tag, nicht erst nach den 2 Wochen): Bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook, Nasenflügel) bis zur Abheilung kein Leitungswasser an die Wunde: zum Abspülen nur sterile Kochsalzlösung; Prontolind bleibt erlaubt. Beim Duschen das Piercing nicht direkt abbrausen; danach mit steriler Kochsalzlösung nachspülen und trocken tupfen.
 - Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt. Danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.
 
 **Begründung.**
@@ -481,7 +483,7 @@ Für Trays und Kochsalzlösung steht nur der Satz: „Gibt es bei verschiedenen 
 **7. Grobe Kosten, Rest**
 - Starterpaket (siehe Materialliste).
 - Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Einen eigenen Wert aus der Akademie-Preisliste einsetzen.
-- Später gegebenenfalls ein Autoklav (Dampfsterilisator Klasse B, in NRW Pflicht für die Aufbereitung) und ein Ultraschallbad, nur wenn wiederverwendbare Instrumente genutzt werden.
+- Mit wiederverwendbaren Instrumenten (wie im Starterpaket) ab dem ersten Kunden ein Autoklav (Dampfsterilisator Klasse B, in NRW Pflicht für die Aufbereitung) mit Ultraschallbad oder ein Sterilisations-Dienstleister mit Nachweis. Mit reinen sterilen Einweginstrumenten ist kein Autoklav nötig.
 
 **8. Rechtliches**
 - Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung.

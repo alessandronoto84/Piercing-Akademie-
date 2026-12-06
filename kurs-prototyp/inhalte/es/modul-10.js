@@ -16,11 +16,12 @@ KURS.module.push({
           "Lavarse bien las manos antes de cada contacto.",
           "No girar ni mover la joya sin necesidad.",
           "Durante unas 2 semanas, limpiar 2 o 3 veces al día con el producto de cuidado entregado (cuál, lo ves en la lección siguiente).",
+          "En los piercings de cartílago (por ejemplo, hélix, trago, conch, rook, ala de la nariz), hasta la cicatrización nada de agua del grifo en la herida: para enjuagar, solo solución salina estéril; Prontolind sigue permitido. Desde el primer día. En la ducha, no dirigir el chorro directamente al piercing; después enjuagarlo con solución salina estéril y secarlo a toques.",
           "No dormir sobre el piercing recién hecho; evitar presión y roce (ropa, pelo, auriculares, teléfono).",
           "Durante la cicatrización, en lo posible no bañarse, no nadar y no ir a la sauna ni al solárium; si no se puede evitar nadar, usar un apósito impermeable.",
           "Tras piercings de lengua y labio: cubitos de hielo (por ejemplo, de infusión de manzanilla) contra la hinchazón; durante la cicatrización, en lo posible no fumar ni beber alcohol.",
           "En ombligo y pezón: proteger con un apósito nuevo los primeros 3 días, sobre todo del roce de la ropa.",
-          "Después de las 2 semanas y hasta la cicatrización completa: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable. En los piercings de cartílago (por ejemplo, hélix, trago, conch, rook), hasta la cicatrización solo solución salina estéril, no enjuagar con agua del grifo. Seguir sin girar ni cambiar la joya. En la boca, el Chlorhexamed se deja tras las 2 semanas; después, el cliente se enjuaga tras comer con agua o con un enjuague bucal sin alcohol.",
+          "Después de las 2 semanas y hasta la cicatrización completa: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable (en los piercings de cartílago, solo solución salina estéril; ver arriba). Seguir sin girar ni cambiar la joya. En la boca, el Chlorhexamed se deja tras las 2 semanas; después, el cliente se enjuaga tras comer con agua o con un enjuague bucal sin alcohol.",
           "Cambiar la joya solo cuando haya cicatrizado por completo.",
           "Ir al médico de inmediato si hay fiebre, enrojecimiento que se extiende, hinchazón o dolor fuertes o en aumento, pus, o si en un piercing de cartílago de la oreja todo el pabellón se pone caliente y rojo. No quitar la joya uno mismo: lo decide el médico."
         ] },
@@ -39,10 +40,10 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Producto de cuidado", "Uso"], zeilen: [
           ["Prontolind (polihexanida)", "Adecuado para todos los piercings, también para cartílago"],
           ["Octenisept (octenidina)", "No aplicar en cartílago: puede dañar las células del cartílago"],
-          ["Solución salina simple", "Adecuada para todos los piercings"],
+          ["Solución salina estéril", "Adecuada para todos los piercings; en los piercings de cartílago, la única opción para enjuagar, nada de agua del grifo"],
           ["Chlorhexamed (clorhexidina)", "Para la zona de la boca; solo unos pocos días hasta unas 2 semanas, un uso más prolongado puede manchar los dientes y la lengua"]
         ] },
-        { typ: "praxis", text: "Antes de recomendar algo, pregunta siempre dónde está el piercing. En el cartílago, la solución salina y Prontolind son la opción correcta; Octenisept, nunca." }
+        { typ: "praxis", text: "Antes de recomendar algo, pregunta siempre dónde está el piercing. En el cartílago, la solución salina estéril y Prontolind son la opción correcta; Octenisept, nunca. Y hasta la cicatrización nada de agua del grifo en la herida, desde el primer día." }
       ],
       fragen: [
         ["¿Qué producto de cuidado no recomiendas nunca para un piercing de cartílago?", ["Octenisept", "Prontolind", "Solución salina", "Ninguno, todos están permitidos en el cartílago"], "Octenisept puede dañar las células del cartílago. En el cartílago usas solución salina o Prontolind.", "S. 48"],

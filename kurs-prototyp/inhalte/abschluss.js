@@ -14,9 +14,9 @@ KURS.abschluss = {
   starterpaket: [
     { gruppe: "Werkzeuge und Hilfsmittel", punkte: [
       ["Kanülen 18G", "50"], ["Kanülen 16G", "50"], ["Snaptiles", "50"], ["Nadelauffangrohr (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "1"], ["Gazeklemmen, steril (Einweg) – für Zunge, Bauchnabel, Brustwarze und Christina; bei Bedarf nachkaufen", "5"], ["Septumzangen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "2"], ["Klemmzangen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "2"], ["Schere (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "1"],
-      ["Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)", "100"], ["Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)", "50"], ["Einführhilfen", "1,2 mm und 1,6 mm"], ["Kugelgreifer (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "2, 3, 4 und 5 mm"],
-      ["Messschieber (steril, wenn er am Kunden die Haut berührt)", "1"], ["Ringöffnungszange und Ringschließzange (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "je 1"], ["Alkoholtupfer", "1 Packung"], ["Einmalunterlagen", "1 Packung"],
-      ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächendesinfektion", "1"], ["Instrumentendesinfektion", "1"], ["Kochsalzlösung", "20"],
+      ["Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)", "100"], ["Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)", "50"], ["Einführhilfen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "1,2 mm und 1,6 mm"], ["Kugelgreifer (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "2, 3, 4 und 5 mm"],
+      ["Messschieber aus Edelstahl (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "1"], ["Ringöffnungszange und Ringschließzange (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)", "je 1"], ["Alkoholtupfer", "1 Packung"], ["Einmalunterlagen", "1 Packung"],
+      ["Liegenüberzüge", "1 Packung"], ["Kodan", "1"], ["Flächendesinfektion", "1"], ["Instrumentendesinfektion", "1"], ["Sterile Kochsalzlösung", "20"],
       ["Nadelabwurfbehälter", "1"], ["Sterile Pflaster 5 × 7 cm", "20"], ["Haargummis und Haarklammern", "1 Set"], ["Einmal-Instrumententrays", "50"], ["Handspiegel", "1"], ["Taschenlampe, idealerweise mit Grünlicht (Adern sieht man besser)", "1"]
     ] },
     { gruppe: "Ersteinsätze, steril (Titan oder PTFE)", punkte: [
@@ -26,7 +26,7 @@ KURS.abschluss = {
       ["Hufeisen 1,2 mm, Innendurchmesser 6 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 8 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 9 mm", "4"], ["Klemmkugelring Titan 1,2 mm, Innendurchmesser 10 mm (Helix)", "4"]
     ] },
     { gruppe: "Silikon-Übungsmodelle (Set)", punkte: [
-      ["Silikon-Ohr", "1"], ["Silikon-Nase", "1"], ["Silikon-Mund", "1"], ["Silikon-Zunge", "1"], ["Silikon-Bauchnabel", "1"]
+      ["Silikon-Ohr", "1"], ["Silikon-Nase", "1"], ["Silikon-Mund", "1"], ["Silikon-Zunge", "1"], ["Silikon-Bauchnabel", "1"], ["Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze", "1"]
     ] },
     { gruppe: "Kugeln aus Titan", punkte: [
       ["Silberfarben 1,2 × 3 mm", "20"], ["Silberfarben 1,6 × 4 mm", "10"], ["Silberfarben 1,6 × 5 mm", "10"], ["Silberfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)", "1 Set"], ["Goldfarben, Glitzer, für Stäbe 1,2 mm, Kugeldurchmesser 2,5 mm (Stein gefasst, nicht geklebt)", "1 Set"]
@@ -41,7 +41,7 @@ KURS.abschluss = {
   zusatzTitel: "Außerdem brauchst du für dein Studio",
   material: [
     { gruppe: "Klemmen und Instrumente", punkte: [
-      "Pinzette für Klemmkugelringe"
+      "Pinzette für Klemmkugelringe (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)"
     ] },
     { gruppe: "Hygiene", punkte: [
       "Händedesinfektionsmittel",
@@ -59,7 +59,7 @@ KURS.abschluss = {
     { gruppe: "Für den Kunden", punkte: [
       "Einverständniserklärungen",
       "Schriftliche Pflegehinweise zum Mitgeben",
-      "Pflegemittel: Kochsalzlösung oder Prontolind, Chlorhexamed für den Mundbereich",
+      "Pflegemittel: sterile Kochsalzlösung oder Prontolind (bei Knorpelpiercings kein Leitungswasser an die Wunde), Chlorhexamed für den Mundbereich",
       "Erste-Hilfe-Kasten, Traubenzucker und ein Getränk"
     ] },
     { gruppe: "Zum Üben", punkte: [
@@ -118,7 +118,7 @@ KURS.abschluss = {
   "Für den Kunden": "For the client",
   "Einverständniserklärungen": "Consent forms",
   "Schriftliche Pflegehinweise zum Mitgeben": "Written aftercare instructions to hand out",
-  "Pflegemittel: Kochsalzlösung oder Prontolind, Chlorhexamed für den Mundbereich": "Aftercare products: saline solution or Prontolind, Chlorhexamed for the mouth",
+  "Pflegemittel: sterile Kochsalzlösung oder Prontolind (bei Knorpelpiercings kein Leitungswasser an die Wunde), Chlorhexamed für den Mundbereich": "Aftercare products: sterile saline solution or Prontolind (for cartilage piercings, no tap water on the wound), Chlorhexamed for the mouth",
   "Handspiegel zum Abstimmen der Stelle": "Hand mirror for agreeing on the spot",
   "Erste-Hilfe-Kasten, Traubenzucker und ein Getränk": "First-aid kit, glucose and a drink",
   "Zum Üben": "For practising",
@@ -143,7 +143,7 @@ KURS.abschluss = {
   "Schere (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Scissors (reusable – only with an autoclave from the first client on; otherwise use sterile single-use items)",
   "Septumzangen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Septum forceps (reusable – only with an autoclave from the first client on; otherwise use sterile single-use items)",
   "Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)": "Sterile disposable gloves (packed in pairs, in your size)",
-  "Einführhilfen": "Insertion tapers",
+  "Einführhilfen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Insertion tapers (reusable – only with an autoclave from the first client on; otherwise use sterile single-use items)",
   "1,2 mm und 1,6 mm": "1.2 mm and 1.6 mm",
   "Kugelgreifer (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Ball grabbers (reusable – only with an autoclave from the first client on; otherwise use sterile single-use items)",
   "2, 3, 4 und 5 mm": "2, 3, 4 and 5 mm",
@@ -157,7 +157,7 @@ KURS.abschluss = {
   "Kodan": "Kodan",
   "Flächendesinfektion": "Surface disinfectant",
   "Instrumentendesinfektion": "Instrument disinfectant",
-  "Kochsalzlösung": "Saline solution",
+  "Sterile Kochsalzlösung": "Sterile saline solution",
   "Nadelabwurfbehälter": "Sharps container",
   "Sterile Pflaster 5 × 7 cm": "Sterile plasters 5 × 7 cm",
   "Haargummis und Haarklammern": "Hair ties and hair clips",
@@ -171,8 +171,9 @@ KURS.abschluss = {
   "Silikon-Mund": "Silicone mouth",
   "Silikon-Zunge": "Silicone tongue",
   "Silikon-Bauchnabel": "Silicone navel",
+  "Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze": "Silicone practice pad (practice skin) for eyebrow and nipple",
   "Kugeln aus Titan": "Titanium balls",
-  "Pinzette für Klemmkugelringe": "Tweezers for ball closure rings",
+  "Pinzette für Klemmkugelringe (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Tweezers for ball closure rings (reusable – only with an autoclave from the first client on; otherwise use sterile single-use items)",
   "Hygiene": "Hygiene",
   "Labret 1,2 × 7 mm": "Labret 1.2 × 7 mm",
   "Labret 1,2 × 8 mm": "Labret 1.2 × 8 mm",
@@ -203,7 +204,7 @@ KURS.abschluss = {
   "Gazeklemmen, steril (Einweg) – für Zunge, Bauchnabel, Brustwarze und Christina; bei Bedarf nachkaufen": "Gauze clamps, sterile (single-use) – for tongue, navel, nipple and Christina; buy more as needed",
   "Klemmkugelring Titan 1,2 mm, Innendurchmesser 10 mm (Helix)": "Titanium ball closure ring 1.2 mm, inner diameter 10 mm (helix)",
   "Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)": "Surgical pens (disposable skin markers, one per client)",
-  "Messschieber (steril, wenn er am Kunden die Haut berührt)": "Caliper (sterile if it touches the client’s skin)",
+  "Messschieber aus Edelstahl (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Stainless steel caliper (reusable – only with an autoclave from the first client on; otherwise use sterile single-use items)",
   "Sterile Tupfer (zum Trockentupfen im Mund und als Schutz vor dem Mund beim Kodan an der Lippe)": "Sterile swabs (for dabbing dry in the mouth and to shield the mouth when spraying Kodan on the lip)"
  },
  "es": {
@@ -252,7 +253,7 @@ KURS.abschluss = {
   "Für den Kunden": "Para el cliente",
   "Einverständniserklärungen": "Declaraciones de consentimiento",
   "Schriftliche Pflegehinweise zum Mitgeben": "Instrucciones de cuidado por escrito para entregar",
-  "Pflegemittel: Kochsalzlösung oder Prontolind, Chlorhexamed für den Mundbereich": "Productos de cuidado: solución salina o Prontolind, Chlorhexamed para la boca",
+  "Pflegemittel: sterile Kochsalzlösung oder Prontolind (bei Knorpelpiercings kein Leitungswasser an die Wunde), Chlorhexamed für den Mundbereich": "Productos de cuidado: solución salina estéril o Prontolind (en piercings de cartílago, nada de agua del grifo en la herida), Chlorhexamed para la boca",
   "Handspiegel zum Abstimmen der Stelle": "Espejo de mano para acordar el punto",
   "Erste-Hilfe-Kasten, Traubenzucker und ein Getränk": "Botiquín de primeros auxilios, glucosa y una bebida",
   "Zum Üben": "Para practicar",
@@ -277,7 +278,7 @@ KURS.abschluss = {
   "Schere (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Tijeras (material reutilizable – solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso)",
   "Septumzangen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Pinzas de septum (material reutilizable – solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso)",
   "Sterile Einmalhandschuhe (paarweise verpackt, in deiner Größe)": "Guantes desechables estériles (envasados por pares, de tu talla)",
-  "Einführhilfen": "Cónicos de inserción",
+  "Einführhilfen (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Cónicos de inserción (material reutilizable – solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso)",
   "1,2 mm und 1,6 mm": "1,2 mm y 1,6 mm",
   "Kugelgreifer (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Pinzas para bolas (material reutilizable – solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso)",
   "2, 3, 4 und 5 mm": "2, 3, 4 y 5 mm",
@@ -291,7 +292,7 @@ KURS.abschluss = {
   "Kodan": "Kodan",
   "Flächendesinfektion": "Desinfectante de superficies",
   "Instrumentendesinfektion": "Desinfectante de instrumental",
-  "Kochsalzlösung": "Solución salina",
+  "Sterile Kochsalzlösung": "Solución salina estéril",
   "Nadelabwurfbehälter": "Contenedor para objetos punzantes",
   "Sterile Pflaster 5 × 7 cm": "Apósitos estériles 5 × 7 cm",
   "Haargummis und Haarklammern": "Gomas y pinzas para el pelo",
@@ -305,8 +306,9 @@ KURS.abschluss = {
   "Silikon-Mund": "Boca de silicona",
   "Silikon-Zunge": "Lengua de silicona",
   "Silikon-Bauchnabel": "Ombligo de silicona",
+  "Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze": "Almohadilla de práctica de silicona (piel de práctica) para ceja y pezón",
   "Kugeln aus Titan": "Bolas de titanio",
-  "Pinzette für Klemmkugelringe": "Pinzas para aros de bola cautiva",
+  "Pinzette für Klemmkugelringe (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Pinzas para aros de bola cautiva (material reutilizable – solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso)",
   "Hygiene": "Higiene",
   "Labret 1,2 × 7 mm": "Labret 1,2 × 7 mm",
   "Labret 1,2 × 8 mm": "Labret 1,2 × 8 mm",
@@ -337,7 +339,7 @@ KURS.abschluss = {
   "Gazeklemmen, steril (Einweg) – für Zunge, Bauchnabel, Brustwarze und Christina; bei Bedarf nachkaufen": "Pinzas de gasa, estériles (de un solo uso) – para lengua, ombligo, pezón y Christina; compra más cuando las necesites",
   "Klemmkugelring Titan 1,2 mm, Innendurchmesser 10 mm (Helix)": "Aro de bola cautiva de titanio 1,2 mm, diámetro interior 10 mm (hélix)",
   "Chirurgenstifte (Einmal-Hautmarker, einer pro Kunde)": "Rotuladores quirúrgicos (marcadores cutáneos desechables, uno por cliente)",
-  "Messschieber (steril, wenn er am Kunden die Haut berührt)": "Calibre (estéril si toca la piel del cliente)",
+  "Messschieber aus Edelstahl (wiederverwendbar – nur mit Autoklav ab dem ersten Kunden; sonst sterile Einwegware nutzen)": "Calibre de acero inoxidable (material reutilizable – solo con autoclave desde el primer cliente; si no, usa material estéril de un solo uso)",
   "Sterile Tupfer (zum Trockentupfen im Mund und als Schutz vor dem Mund beim Kodan an der Lippe)": "Gasas estériles (para secar dentro de la boca y para proteger la boca al rociar Kodan en el labio)"
  }
 }

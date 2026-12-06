@@ -259,7 +259,7 @@ KURS.module.push({
       ],
       fragen: [
         ["Gegen welche durch Blut übertragbare Krankheit gibt es eine Impfung?", ["Hepatitis B", "Hepatitis C", "HIV", "Gegen alle drei"], "Impferfolg beim Arzt kontrollieren lassen.", "Ergänzung"],
-        ["Was tust du mit einer benutzten Kanüle?", ["Sofort in den Abwurfbehälter, nie zurück in die Schutzkappe", "Zurück in die Schutzkappe, dann in den Abwurf", "Erst den Schmuck sichern, dann entsorgen", "In die Instrumentenschale legen"], "Das Zurückstecken in die Schutzkappe ist eine häufige Ursache für Stichverletzungen.", "S. 27"],
+        ["Was tust du mit einer benutzten Kanüle?", ["Sofort in den Abwurfbehälter, nie zurück in die Schutzkappe", "Zurück in die Schutzkappe, dann in den Abwurf", "Erst den Schmuck sichern, dann entsorgen", "Ins Einmal-Instrumententray legen"], "Das Zurückstecken in die Schutzkappe ist eine häufige Ursache für Stichverletzungen.", "S. 27"],
         ["Was tust du nach einem Nadelstich, nachdem du die Arbeit unterbrochen hast?", ["Blutung fördern durch Druck auf das Gewebe um die Wunde", "Die Wunde sofort fest abbinden", "Direkt an der Einstichstelle kräftig quetschen", "Die Wunde aussaugen"], "Danach desinfizieren.", "Ergänzung"],
         ["Womit desinfizierst du eine Stichwunde?", ["Mit einem Hautantiseptikum auf Alkoholbasis", "Mit Flächendesinfektionsmittel", "Mit Kochsalzlösung", "Mit Wasserstoffperoxid"], "Dann sofort zum Arzt.", "Ergänzung"],
         ["Zu wem gehst du nach einer Stichverletzung bei der Arbeit?", ["Sofort zum Arzt, bei einem Arbeitsunfall zum Durchgangsarzt", "Am nächsten Werktag zu deinem Hausarzt", "Zum Gesundheitsamt, das die Meldung aufnimmt", "Nur zum Arzt, wenn später Beschwerden auftreten"], "Eine HIV-Vorbeugung wirkt am besten innerhalb weniger Stunden.", "Ergänzung"],
@@ -374,7 +374,7 @@ KURS.module.push({
         { typ: "video", id: "autoklav", text: "Tischautoklav im Studio, daneben verpacktes Sterilgut mit Indikatorstreifen.", schleife: true },
         { typ: "text", text: "Ein Autoklav ist ein gas- und luftdicht verschließbarer Druckbehälter, in dem Instrumente und Schmuck mit feuchter Hitze sterilisiert werden, also mit gesättigtem Wasserdampf unter Druck. Das Grundprinzip ähnelt einem Dampfkochtopf. Ein Durchlauf läuft automatisch ab: Luft entfernen, aufheizen, sterilisieren, trocknen." },
         { typ: "foto", id: "autoklav", text: "Autoklav im Studio." },
-        { typ: "merke", text: "Arbeitest du nicht mit Einweginstrumenten, brauchst du einen Autoklav mit Vorvakuum und automatischem Schreiber; für verpackte und hohle Instrumente ist Typ B der Standard. Was verbindlich ist, regeln die Hygieneverordnung deines Bundeslandes und das Gesundheitsamt." },
+        { typ: "merke", text: "Arbeitest du nicht mit Einweginstrumenten, brauchst du einen Autoklav mit Vorvakuum und automatischem Schreiber; für verpackte und hohle Instrumente ist Typ B der Standard. Oder du lässt die Instrumente über einen Sterilisations-Dienstleister sterilisieren, der dir die Sterilisation schriftlich nachweist. Was verbindlich ist, regeln die Hygieneverordnung deines Bundeslandes und das Gesundheitsamt." },
         { typ: "liste", titel: "Deine Pflichten als Betreiber", punkte: [
           "Sachkunde: Für den Betrieb wird immer häufiger ein Sachkundenachweis verlangt, also ein Nachweis, dass du Instrumente fachgerecht aufbereiten und sterilisieren kannst. Frag dein Gesundheitsamt, was es verlangt.",
           "Nur vollständig trockenes Sterilgut gilt nach der Entnahme als steril.",

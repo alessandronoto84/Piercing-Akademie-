@@ -43,7 +43,7 @@ KURS.module.push({
         ] },
         { typ: "grafik", id: "ohr" },
         { typ: "text", text: "Knorpel hat keine eigenen Blutgefäße. Deshalb heilt er langsam und reagiert empfindlich auf Reizung." },
-        { typ: "achtung", text: "Octenisept empfiehlst du nie bei Knorpelpiercings, es kann Knorpelzellen schädigen. Prontolind ist am Knorpel erlaubt." }
+        { typ: "achtung", text: "Octenisept empfiehlst du nie bei Knorpelpiercings, es kann Knorpelzellen schädigen. Prontolind ist am Knorpel erlaubt. Zum Abspülen nur sterile Kochsalzlösung, kein Leitungswasser, ab dem ersten Tag bis zur Abheilung." }
       ],
       fragen: [
         ["Warum heilen Knorpelpiercings langsamer als ein Lobe (Ohrläppchen)?", ["Knorpel hat keine eigenen Blutgefäße", "Knorpel hat besonders viele Nerven", "Knorpel ist dünner als das Ohrläppchen", "Knorpel wird beim Stich stärker gequetscht"], "Ohne eigene Blutgefäße heilt er langsam.", "Entwurf"],
