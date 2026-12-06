@@ -151,14 +151,14 @@ KURS.lektionsfragen = {
    "S. 84"
   ],
   [
-   "¿Qué instrumento indica la ficha técnica «Industrial»?",
+   "¿Cómo se perfora el industrial?",
    [
-    "Tubo receptor",
-    "Pinza para tragus",
-    "Snaptile",
-    "Pinza para lengua"
+    "A mano alzada",
+    "Con la pinza para tragus",
+    "Con el Snaptile",
+    "Con la pinza para lengua"
    ],
-   "Ficha técnica Industrial: joya inicial barbell 38 mm; cánula 16G; a mano alzada, tubo receptor.",
+   "Ficha técnica Industrial: joya inicial barbell 38 mm; cánula 16G; a mano alzada, tubo receptor. Se perfora a mano alzada, como en el módulo 7 y en la animación.",
    "S. 84"
   ],
   [
@@ -1054,7 +1054,7 @@ KURS.lektionsfragen = {
    "S. 112"
   ],
   [
-   "Procedimiento, paso 15: «Introducir la joya inicial en la vaina de plástico». ¿Qué viene después?",
+   "Procedimiento, paso 15: «Introducir la joya inicial solo 2–3 mm en la vaina de plástico». ¿Qué viene después?",
    [
     "Empujarla a través del canal de la perforación",
     "Tomar la bola",

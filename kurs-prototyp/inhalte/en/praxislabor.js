@@ -17,15 +17,16 @@ window.KURS.labor = {
       id: "arbeitsplatz",
       titel: "Setting up the workstation",
       modul: 5,
-      material: ["Disposable underpad", "Everything on the checklist “Workstation before every client” (whatever you have; otherwise use labeled placeholders)"],
+      material: ["Hand disinfectant", "Sterile gloves", "Disposable underpad", "Everything on the checklist “Workstation before every client” (whatever you have; otherwise use labeled placeholders)"],
       schritte: [
-        "Wash your hands and dry them completely; remove jewelry from hands and forearms.",
+        "Remove jewelry from hands and forearms. First disinfect your hands and put on sterile gloves (step 4a from module 9, practised in task 2); they stay on while you set up. Only then set up the workstation.",
         "Cover the work surface with the disposable underpad.",
         "Lay out everything on the checklist “Workstation before every client” without looking at the list.",
         "Practice checking each sterile goods package: packaging undamaged, indicator changed color, storage period not exceeded.",
         "Take a photo from above and compare it with the checklist. Repeat three times."
       ],
       kontrolle: [
+        "I had disinfected my hands and had sterile gloves on before I started setting up.",
         "On the third set-up, nothing from the checklist was missing.",
         "The sharps container is within reach.",
         "Nothing is lying on an unprotected surface.",
@@ -539,7 +540,7 @@ window.KURS.labor.stich = {
       clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out, clamp off, cut off the cannula hub, push the labret through, screw on the ball.",
       material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
-        "Wipe the earlobe with the alcohol swab (step 8), then mark the entry and exit points (step 9) and check the marking (step 10).",
+        "Wipe the earlobe with the alcohol swab (step 8), then mark the entry and exit points (step 9), dab over them again with an alcohol swab without wiping off the marking (step 9a) and check the marking (step 10).",
         "Apply the clamp, with the marking in the window (step 11).",
         "Pierce cleanly and in a controlled way into the visible side, i.e. from the front, where the ball will later sit (step 12).",
         "Pull out the steel needle, then remove the clamp; the plastic sheath stays in the piercing channel. Dispose of the needle immediately (steps 13 and 13a).",
@@ -561,9 +562,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-upper-lobe",
       clipText: "Mark three upper lobe points at equal distances, measure them and pierce them one after the other.",
-      material: ["Silicone ear", "Three 18G cannulas", "Clamp", "Skin marker", "Caliper or ruler", "Three labrets"],
+      material: ["Silicone ear", "Alcohol swabs", "Three 18G cannulas", "Clamp", "Skin marker", "Caliper or ruler", "Three labrets"],
       schritte: [
-        "Mark three points in the upper earlobe at equal distances and check them with the caliper.",
+        "Clean the area with the alcohol swab (step 8). Mark three points in the upper earlobe at equal distances and check them with the caliper. Then dab over them again with an alcohol swab without wiping off the marks (step 9a).",
         "Only once the distances are right: pierce each point following the procedure from the previous exercise and fit it with a labret.",
         "Take a photo from the front and assess the row."
       ],
@@ -579,9 +580,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-helix",
       clipText: "Pierce a helix on the silicone ear and insert a ball closure ring; the ball is held by the ring’s tension.",
-      material: ["Silicone ear", "18G cannula", "Clamp", "Skin marker", "Scissors", "Ball closure ring (BCR)", "Ring opening pliers", "Tweezers"],
+      material: ["Silicone ear", "Alcohol swabs", "18G cannula", "Clamp", "Skin marker", "Scissors", "Ball closure ring (BCR)", "Ring opening pliers", "Tweezers"],
       schritte: [
-        "Mark the spot on the rim of the ear (helix data sheet, module 8) and fix it with the clamp.",
+        "Clean the entry and exit points with an alcohol swab, then mark the spot on the rim of the ear (helix data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and fix it with the clamp (steps 8, 9, 9a and 11).",
         "Pierce, pull out the steel needle, then remove the clamp; dispose of the needle immediately, cut off the cannula hub.",
         "Carefully open the ring with the ring opening pliers, insert one end into the sheath and push it through the piercing channel.",
         "Pull off the tube, open the ring slightly again with the ring opening pliers and insert the ball with tweezers. The ring holds it with its tension; you do not need ring closing pliers for this."
@@ -598,9 +599,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial on the silicone ear: mark both points so that a 38 mm barbell fits straight through, then pierce with 16G.",
-      material: ["Silicone ear", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 38 mm", "Ball grabber", "Holding pliers"],
+      material: ["Silicone ear", "Alcohol swabs", "Two 16G cannulas", "Sharps container", "Skin marker", "Scissors", "Barbell 38 mm", "Ball grabber", "Holding pliers"],
       schritte: [
-        "Mark both points on the upper rim of the ear (industrial data sheet): close to the head and opposite on the outer rim.",
+        "Clean both spots with the alcohol swab (step 8). Then mark both points on the upper rim of the ear (industrial data sheet): close to the head and opposite on the outer rim. Dab over them again with an alcohol swab without wiping off the marks (step 9a).",
         "Hold the barbell over the markings as a test: it must connect both points in a straight line without bending the ear.",
         "Pierce both spots with the 16G cannula (freehand, as in the data sheet). Dispose of each needle immediately.",
         "After each piercing, cut off the gray hub of the cannula with the scissors so that only the transparent tube stays in the channel.",
@@ -657,7 +658,7 @@ window.KURS.labor.stich = {
       clipText: "Nostril on the silicone nose: mark, Snaptile or gauze clamp, pierce with 18G from the outside, needle out, clamp off, cut off the cannula hub, push the labret through from the inside, screw on the ball on the outside.",
       material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab, then mark the spot on the side of the nostril (nostril data sheet, module 8) and check the marking (steps 8 to 10).",
+        "Clean the entry and exit points with an alcohol swab, then mark the spot on the side of the nostril (nostril data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile or gauze clamp with the window over the marking; use it to bend the side of the nostril slightly upwards (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window; the tip comes out inside the nostril (step 12).",
         "Pull the steel needle out towards the outside, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
@@ -680,7 +681,7 @@ window.KURS.labor.stich = {
       clipText: "Labret on the silicone mouth: mark centred below the lower lip, Snaptile or gauze clamp, pierce with 18G from the outside into the mouth, needle out, clamp off, push the labret with about 4 mm of extra length through from the inside, screw on the ball on the outside.",
       material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone mouth", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret with about 4 mm of extra length", "Ball grabber", "Holding pliers"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab, then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), and check the marking (steps 8 to 10).",
+        "Clean the entry and exit points with an alcohol swab, then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile or gauze clamp with the window over the marking (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window into the mouth. The gums are behind it (step 12).",
         "Pull the steel needle out towards the outside, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
@@ -726,7 +727,7 @@ window.KURS.labor.stich = {
       clipText: "Navel on the silicone model: mark two dots, gauze clamp or Snaptile, pierce with 16G from the top down, needle out, clamp off, push the curved barbell through from below, screw on the upper ball, cover with a plaster.",
       material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp or Snaptile", "Skin marker", "Ruler", "Scissors", "Curved barbell", "Ball grabber", "Holding pliers", "Sterile plaster"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), and check the marking (steps 8 to 10). With a client, you mark while they are standing and pierce while they are lying down.",
+        "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10). With a client, you mark while they are standing and pierce while they are lying down.",
         "Apply the gauze clamp or Snaptile over both dots (step 11).",
         "Pierce cleanly and in a controlled way with the 16G cannula from the top down through both dots until the tip comes out inside the navel (step 12).",
         "Pull the steel needle out at the top, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",

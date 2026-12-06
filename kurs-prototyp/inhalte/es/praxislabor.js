@@ -17,15 +17,16 @@ window.KURS.labor = {
       id: "arbeitsplatz",
       titel: "Montar el puesto de trabajo",
       modul: 5,
-      material: ["Empapador desechable", "Todo lo de la lista de control «Puesto de trabajo antes de cada cliente» (en la medida en que lo tengas; si no, sustitutos con etiqueta)"],
+      material: ["Desinfectante de manos", "Guantes estériles", "Empapador desechable", "Todo lo de la lista de control «Puesto de trabajo antes de cada cliente» (en la medida en que lo tengas; si no, sustitutos con etiqueta)"],
       schritte: [
-        "Lavarse las manos y secarlas por completo; quitarse las joyas de manos y antebrazos.",
+        "Quitarse las joyas de manos y antebrazos. Primero desinfectarse las manos y ponerse guantes estériles (paso 4a del módulo 9, practicado en la tarea 2); se quedan puestos durante el montaje. Solo entonces montar el puesto de trabajo.",
         "Cubrir la superficie de trabajo con el empapador desechable.",
         "Preparar todo lo de la lista de control «Puesto de trabajo antes de cada cliente» sin mirar la lista.",
         "En cada envase de material estéril, practicar la revisión: envase intacto, indicador virado, plazo de almacenamiento respetado.",
         "Hacer una foto desde arriba y compararla con la lista de control. Repetir tres veces."
       ],
       kontrolle: [
+        "Me había desinfectado las manos y llevaba guantes estériles antes de empezar el montaje.",
         "En el tercer montaje no faltaba nada de la lista de control.",
         "El contenedor para objetos punzantes está al alcance.",
         "No hay nada sobre una superficie sin proteger.",
@@ -539,7 +540,7 @@ window.KURS.labor.stich = {
       clipText: "Lobe en la oreja de silicona: marcar, pinza, perforar con 18G, retirar la aguja, quitar la pinza, cortar el cono de la cánula, empujar el labret, enroscar la bola.",
       material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Pinza", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Limpiar el lóbulo con la toallita con alcohol (paso 8); después, marcar los puntos de entrada y de salida (paso 9) y comprobar la marca (paso 10).",
+        "Limpiar el lóbulo con la toallita con alcohol (paso 8); después, marcar los puntos de entrada y de salida (paso 9), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca (paso 9a) y comprobar la marca (paso 10).",
         "Colocar la pinza; la marca queda en la ventana (paso 11).",
         "Perforar de forma limpia y controlada hacia el lado visible, es decir, desde delante, donde después irá la bola (paso 12).",
         "Retirar la aguja de acero y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación. Desechar la aguja de inmediato (pasos 13 y 13a).",
@@ -561,9 +562,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-upper-lobe",
       clipText: "Marcar tres puntos de upper lobe a la misma distancia, medirlos y perforarlos uno tras otro.",
-      material: ["Oreja de silicona", "Tres cánulas 18G", "Pinza", "Marcador cutáneo", "Calibre o regla", "Tres labrets"],
+      material: ["Oreja de silicona", "Toallitas con alcohol", "Tres cánulas 18G", "Pinza", "Marcador cutáneo", "Calibre o regla", "Tres labrets"],
       schritte: [
-        "Marcar tres puntos en la parte superior del lóbulo a la misma distancia y comprobarlos con el calibre.",
+        "Limpiar la zona con la toallita con alcohol (paso 8). Marcar tres puntos en la parte superior del lóbulo a la misma distancia y comprobarlos con el calibre. Después, volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas (paso 9a).",
         "Solo cuando las distancias sean correctas: perforar cada punto siguiendo el procedimiento del ejercicio anterior y colocarle un labret.",
         "Hacer una foto de frente y evaluar la fila."
       ],
@@ -579,9 +580,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-helix",
       clipText: "Perforar un helix en la oreja de silicona y colocar un aro de bola cautiva; la bola queda sujeta por la tensión del aro.",
-      material: ["Oreja de silicona", "Cánula 18G", "Pinza", "Marcador cutáneo", "Tijeras", "BCR (aro de bola cautiva)", "Pinza para abrir aros", "Pinzas de precisión"],
+      material: ["Oreja de silicona", "Toallitas con alcohol", "Cánula 18G", "Pinza", "Marcador cutáneo", "Tijeras", "BCR (aro de bola cautiva)", "Pinza para abrir aros", "Pinzas de precisión"],
       schritte: [
-        "Marcar el punto en el borde de la oreja (ficha técnica Helix, módulo 8) y fijarlo con la pinza.",
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el borde de la oreja (ficha técnica Helix, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y fijarlo con la pinza (pasos 8, 9, 9a y 11).",
         "Perforar, retirar la aguja de acero y después quitar la pinza; desechar la aguja de inmediato, cortar el cono de la cánula.",
         "Abrir el aro con cuidado con la pinza para abrir aros, introducir un extremo en la vaina y empujarlo a través del canal de la perforación.",
         "Retirar el tubito, volver a abrir un poco el aro con la pinza para abrir aros y colocar la bola con las pinzas de precisión. El aro la sujeta con su tensión; para esto no necesitas la pinza para cerrar aros."
@@ -598,9 +599,9 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-industrial",
       clipText: "Industrial en la oreja de silicona: marcar los dos puntos de modo que un barbell de 38 mm pase en línea recta y después perforar con 16G.",
-      material: ["Oreja de silicona", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell de 38 mm", "Pinza para bolas", "Pinza de sujeción"],
+      material: ["Oreja de silicona", "Toallitas con alcohol", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell de 38 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Marcar los dos puntos en el borde superior de la oreja (ficha técnica Industrial): cerca de la cabeza y enfrente, en el borde exterior.",
+        "Limpiar las dos zonas con la toallita con alcohol (paso 8). Después, marcar los dos puntos en el borde superior de la oreja (ficha técnica Industrial): cerca de la cabeza y enfrente, en el borde exterior. Volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas (paso 9a).",
         "Sostener el barbell de prueba sobre las marcas: debe unir ambos puntos en línea recta sin doblar la oreja.",
         "Perforar ambos puntos con la cánula 16G (a mano alzada, como en la ficha técnica). Desechar cada aguja de inmediato.",
         "Después de cada perforación, cortar con las tijeras el cono gris de la cánula, de modo que en el canal solo quede el tubito transparente.",
@@ -657,7 +658,7 @@ window.KURS.labor.stich = {
       clipText: "Nostril en la nariz de silicona: marcar, Snaptile o pinza de gasa, perforar con 18G desde fuera, retirar la aguja, quitar la pinza, cortar el cono de la cánula, empujar el labret desde dentro, enroscar la bola por fuera.",
       material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Nariz de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el ala de la nariz (ficha técnica Nostril, módulo 8) y comprobar la marca (pasos 8 a 10).",
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el ala de la nariz (ficha técnica Nostril, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
         "Colocar el Snaptile o la pinza de gasa con la ventana sobre la marca; con ella, doblar el ala un poco hacia arriba (paso 11).",
         "Perforar de forma limpia y controlada con la cánula 18G desde fuera a través de la ventana; la punta sale dentro del orificio nasal (paso 12).",
         "Retirar la aguja de acero hacia fuera y después quitar la pinza; el tubito se queda en el canal de la perforación. La aguja, de inmediato al contenedor (pasos 13 y 13a).",
@@ -680,7 +681,7 @@ window.KURS.labor.stich = {
       clipText: "Labret en la boca de silicona: marcar centrado bajo el labio inferior, Snaptile o pinza de gasa, perforar con 18G desde fuera hacia la boca, retirar la aguja, quitar la pinza, empujar desde dentro el labret con unos 4 mm de longitud extra, enroscar la bola por fuera.",
       material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Boca de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret con unos 4 mm de longitud extra", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto centrado bajo el labio inferior, a más de 3 mm del rojo del labio (ficha técnica Labret, módulo 8), y comprobar la marca (pasos 8 a 10).",
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto centrado bajo el labio inferior, a más de 3 mm del rojo del labio (ficha técnica Labret, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
         "Colocar el Snaptile o la pinza de gasa con la ventana sobre la marca (paso 11).",
         "Perforar de forma limpia y controlada con la cánula 18G desde fuera a través de la ventana hacia la boca. Detrás está la encía (paso 12).",
         "Retirar la aguja de acero hacia fuera y después quitar la pinza; el tubito se queda en el canal de la perforación. La aguja, de inmediato al contenedor (pasos 13 y 13a).",
@@ -726,7 +727,7 @@ window.KURS.labor.stich = {
       clipText: "Ombligo en el modelo de silicona: marcar dos puntos, pinza de gasa o Snaptile, perforar con 16G de arriba abajo, retirar la aguja, quitar la pinza, empujar la banana desde abajo, enroscar la bola de arriba, cubrir con un apósito.",
       material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa o Snaptile", "Marcador cutáneo", "Regla", "Tijeras", "Banana", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
       schritte: [
-        "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Marcar un punto arriba dentro del ombligo y otro 1 cm por encima, recto sobre la línea media del cuerpo (ficha técnica Ombligo, módulo 8), y comprobar la marca (pasos 8 a 10). Con un cliente, marcas con él de pie y perforas con él tumbado.",
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Marcar un punto arriba dentro del ombligo y otro 1 cm por encima, recto sobre la línea media del cuerpo (ficha técnica Ombligo, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10). Con un cliente, marcas con él de pie y perforas con él tumbado.",
         "Colocar la pinza de gasa o el Snaptile sobre los dos puntos (paso 11).",
         "Perforar de forma limpia y controlada con la cánula 16G de arriba abajo por ambos puntos hasta que la punta salga dentro del ombligo (paso 12).",
         "Retirar la aguja de acero por arriba y después quitar la pinza; el tubito se queda en el canal de la perforación. La aguja, de inmediato al contenedor (pasos 13 y 13a).",

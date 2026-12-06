@@ -191,7 +191,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Surface",
         seite: "S. 96",
         inhalt: [
-          db("Surface", "Oberflächenpiercing an Stellen, die weder konvex noch konkav sind; Ein- und Austritt liegen auf einer Ebene. Wird häufiger abgestoßen und wächst heraus, die Heilung dauert deutlich länger. Passender Schmuck und präzise Platzierung senken das Risiko.", "Surface Bar, Banane, Dermal Anchor", "16G, 18G, Punch", "Freihand, Snaptile, Gazeklemme", "", "S. 96")
+          db("Surface", "Oberflächenpiercing an Stellen, die weder konvex noch konkav sind; Ein- und Austritt liegen auf einer Ebene. Wird häufiger abgestoßen und wächst heraus, die Heilung dauert deutlich länger. Passender Schmuck und präzise Platzierung senken das Risiko.", "Surface Bar, Banane, Dermal Anchor", "16G, 18G, Punch", "Freihand, Snaptile, Gazeklemme", "Dermal Anchor: nicht für Anfänger.", "S. 96")
         ],
         fragen: [
           ["Was ist typisch für Surface-Piercings?", ["Sie werden häufiger abgestoßen und heilen deutlich länger", "Sie heilen schneller als Lobe", "Sie liegen immer an gewölbten Stellen", "Sie werden nur mit Nadelauffangrohr gestochen"], "Ein- und Austritt auf einer Ebene.", "S. 96"],

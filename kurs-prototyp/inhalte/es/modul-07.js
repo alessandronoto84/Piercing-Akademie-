@@ -74,7 +74,7 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Para qué están diseñados los punches de biopsia?", ["Para perforar la piel una sola vez", "Para varios usos tras el autoclave", "Para dilatar canales ya cicatrizados", "Para acortar la vaina de plástico"], "Disponibles en distintos diámetros.", "S. 65"],
-        ["¿Para qué se usan principalmente los punches de biopsia?", ["Dermal anchor, túnel y Conch", "Lobe, Helix y Tragus", "Lengua y frenillo labial", "Ombligo y pezón"], "Perforan la piel una sola vez.", "S. 65"],
+        ["¿Para qué se usan principalmente los punches de biopsia?", ["Dermal anchor, túnel y Conch", "Lengua, labio y ceja", "Lengua y frenillo labial", "Ombligo y pezón"], "Perforan la piel una sola vez.", "S. 65"],
         ["¿Cuánto se traumatiza el tejido con el punch?", ["Solo levemente", "Más que con una cánula", "Nada, porque no se extrae tejido", "Tanto que siempre hay que suturar"], "Así es posible una cicatrización rápida.", "S. 65"]
       ]
     },

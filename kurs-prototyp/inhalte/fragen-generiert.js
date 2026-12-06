@@ -151,14 +151,14 @@ KURS.lektionsfragen = {
    "S. 84"
   ],
   [
-   "Welches Instrument nennt das Datenblatt für das Industrial-Piercing?",
+   "Wie stichst du das Industrial-Piercing?",
    [
-    "Nadelauffangrohr",
-    "Traguszange",
-    "Snaptile",
-    "Zungenklemme"
+    "Freihand",
+    "Mit der Traguszange",
+    "Mit dem Snaptile",
+    "Mit der Zungenklemme"
    ],
-   "Datenblatt Industrial: Ersteinsatz Barbell 38 mm; Kanüle 16G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Industrial: Ersteinsatz Barbell 38 mm; Kanüle 16G; Freihand, Nadelauffangrohr. Gestochen wird freihand, wie in Modul 7 und in der Animation.",
    "S. 84"
   ],
   [
@@ -1054,7 +1054,7 @@ KURS.lektionsfragen = {
    "S. 112"
   ],
   [
-   "Ablauf, Schritt 15: „Ersteinsatz in den Kunststoffüberzug stecken“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 15: „Ersteinsatz nur 2–3 mm in den Kunststoffüberzug stecken“. Was kommt als Nächstes?",
    [
     "Durch den Stichkanal drücken",
     "Kugel greifen",

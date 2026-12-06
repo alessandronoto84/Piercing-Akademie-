@@ -191,7 +191,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Surface",
         seite: "S. 96",
         inhalt: [
-          db("Surface", "Surface piercing in areas that are neither convex nor concave; entry and exit points lie on one plane. It is rejected and grows out more often, and healing takes considerably longer. Suitable jewelry and precise placement reduce the risk.", "surface bar, curved barbell (banana), Dermal Anchor", "16G, 18G, biopsy punch", "freehand, Snaptile, gauze clamp", "", "S. 96")
+          db("Surface", "Surface piercing in areas that are neither convex nor concave; entry and exit points lie on one plane. It is rejected and grows out more often, and healing takes considerably longer. Suitable jewelry and precise placement reduce the risk.", "surface bar, curved barbell (banana), Dermal Anchor", "16G, 18G, biopsy punch", "freehand, Snaptile, gauze clamp", "Dermal anchor: not for beginners.", "S. 96")
         ],
         fragen: [
           ["What is typical of surface piercings?", ["They are rejected more often and take much longer to heal", "They heal faster than a Lobe", "They are always on curved areas", "They are only pierced with a receiving tube"], "Entry and exit on one plane.", "S. 96"],

@@ -31,7 +31,7 @@ KURS.module.push({
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
           { nr: "4a", text: "Antes de preparar el puesto de trabajo: desinfectarse las manos y ponerse guantes estériles nuevos. Los guantes se quedan puestos durante todo el procedimiento." },
-          "Mientras tanto, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable con pinza de bolas, rotulador, aguja, pinza y tijeras (de izquierda a derecha). La toallita con alcohol va en el compartimento grande y las bolas en los pequeños. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano.",
+          "Mientras tanto, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable con pinza de bolas, rotulador, aguja, pinza de sujeción y tijeras (de izquierda a derecha). La toallita con alcohol va en el compartimento grande y las bolas en los pequeños. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano, y el contenedor de agujas al alcance de la mano de trabajo.",
           "El cliente entra a la sala de piercing: crear un ambiente agradable y quitarle el miedo.",
           "Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!).",
           "Desinfectar la zona (toallita con alcohol).",
@@ -41,16 +41,16 @@ KURS.module.push({
           "Dejar que el cliente compruebe si le parece bien."
         ] },
         { typ: "merke", text: "El paso 10 es tu red de seguridad: el cliente ve la marca antes de que se perfore. Lo que ahora no encaje todavía se puede cambiar." },
-        { typ: "achtung", text: "La desinfección de manos y los guantes estériles nuevos (4a), el rasurado si hace falta (8a), la antisepsia de la piel después de marcar (9a) y la eliminación inmediata de la aguja (13a) son obligatorios. No te saltes ninguno de estos pasos." }
+        { typ: "achtung", text: "La desinfección de manos y los guantes estériles nuevos (4a), el rasurado si hace falta (8a), la segunda desinfección con toallita con alcohol después de marcar (9a) y la eliminación inmediata de la aguja (13a) son obligatorios. No te saltes ninguno de estos pasos." }
       ],
       fragen: [
         ["¿Cuándo preparas el puesto de trabajo y los instrumentos?", ["Mientras el cliente rellena el formulario de consentimiento", "Antes de que el cliente entre al estudio, para todo el día", "Después de marcar", "Cuando el cliente ya está tumbado en la camilla"], "Paso 5.", "S. 111"],
         ["¿En qué te fijas al elegir la joya inicial?", ["En la longitud extra", "En una bola lo más grande posible", "En un modelo lo más corto posible", "En una rosca externa"], "Paso 7.", "S. 111"],
-        ["¿Con qué desinfectas la zona en el paso 8?", ["Con una toallita con alcohol", "Con solución salina", "Con Kodan, solo después de perforar", "Con Chlorhexamed"], "Procedimiento, paso 8.", "S. 111"],
+        ["¿Con qué desinfectas la zona en el paso 8?", ["Con una toallita con alcohol", "Con solución salina", "Con Kodan", "Con Chlorhexamed"], "Procedimiento, paso 8.", "S. 111"],
         ["¿Con qué marcas los puntos de entrada y de salida?", ["Con el marcador desechable", "Con un bolígrafo desinfectado", "Con la punta de la cánula", "Con un lápiz kohl"], "Paso 9.", "S. 111"],
         ["¿Por qué dejas que el cliente mire después de marcar?", ["Para que compruebe si le parece bien", "Para que se acostumbre a la aguja", "Para que el desinfectante haga efecto", "Para que vea las instrucciones de cuidado"], "Paso 10.", "S. 111"],
         ["¿Qué haces antes de preparar el puesto de trabajo?", ["Desinfectarme las manos y ponerme guantes estériles nuevos", "Hacer que el cliente firme las instrucciones de cuidado", "Sacar ya la cánula de su envase", "Lavar la zona con solución salina"], "Paso 4a.", "Ergänzung"],
-        ["¿Qué haces después de marcar y antes de perforar?", ["Desinfectar con antiséptico cutáneo sin borrar la marca", "Repasar la marca con alcohol para que dure", "Perforar enseguida, mientras la marca está fresca", "Tapar la zona con una tirita"], "Paso 9a: esperar el tiempo de actuación.", "Ergänzung"]
+        ["¿Qué haces después de marcar y antes de perforar?", ["Desinfectar de nuevo con una toallita con alcohol sin borrar la marca", "Repasar la marca con alcohol para que dure", "Perforar enseguida, mientras la marca está fresca", "Tapar la zona con una tirita"], "Paso 9a: esperar el tiempo de actuación.", "Ergänzung"]
       ]
     },
     {
@@ -102,7 +102,7 @@ KURS.module.push({
       seite: "S. 113",
       inhalt: [
         { typ: "schritte", start: 22, punkte: [
-          "Si procede, cubrir con un apósito (pezón, ombligo).",
+          "En pezón y ombligo, cubrir con un apósito estéril.",
           "En los piercings de lengua, dar un cubito de hielo.",
           "Entregar el producto de cuidado y explicar las instrucciones de cuidado de palabra.",
           "Lo ideal es entregar las instrucciones de cuidado también por escrito.",
@@ -110,7 +110,7 @@ KURS.module.push({
         ] }
       ],
       fragen: [
-        ["¿En qué piercings se cubre eventualmente con un apósito?", ["Por ejemplo, pezón y ombligo", "Por ejemplo, lobe y helix", "Por ejemplo, lengua y labio", "En todos los piercings de cartílago"], "Paso 22.", "S. 113"],
+        ["¿En qué piercings cubres la zona con un apósito estéril?", ["En pezón y ombligo", "En lobe y helix", "En lengua y labio", "En todos los piercings de cartílago"], "Paso 22.", "S. 113"],
         ["¿Qué recibe el cliente después de un piercing de lengua?", ["Un cubito de hielo", "Un apósito estéril", "Una pastilla de lidocaína para chupar", "Un vaso de té caliente"], "Paso 23.", "S. 113"],
         ["¿Cómo transmites las instrucciones de cuidado?", ["De palabra y, idealmente, también por escrito", "Solo de palabra", "Solo con un enlace a la web", "Solo si el cliente lo pide"], "Pasos 24 y 25.", "S. 113"],
         ["¿Qué debe hacer el cliente si hay trastornos de la cicatrización?", ["Volver para recibir asesoramiento", "Quitarse la joya él mismo", "Tratarlo con aceite de árbol de té puro", "Cambiar la joya por una de acero"], "Paso 26.", "S. 113"]

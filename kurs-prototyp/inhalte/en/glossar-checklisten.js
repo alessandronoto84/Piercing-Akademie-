@@ -3,7 +3,7 @@ window.KURS = window.KURS || { module: [] };
 
 KURS.glossar = [
   ["Anodizing", "Electrochemical process that creates stable, colored oxide layers on metals such as titanium.", 6],
-  ["Antisepsis", "Greek for “against putrefaction”: all measures to reduce infectious germs on surfaces, materials and wounds.", 5],
+  ["Antisepsis", "Greek for “against putrefaction”: all measures to reduce infectious germs on skin, mucous membranes and wounds. For surfaces and instruments, the term disinfection is used.", 5],
   ["ASTM F136", "Standard for implant titanium Ti6Al4V ELI (G23); corresponds to ISO 5832-3.", 6],
   ["Autoclave", "Gas- and airtight sealable pressure vessel that sterilizes using steam and overpressure.", 5],
   ["Ball closure ring (BCR)", "Captive bead ring; the ball snaps into the ring opening.", 6],

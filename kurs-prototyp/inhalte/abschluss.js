@@ -21,7 +21,7 @@ KURS.abschluss = {
     ] },
     { gruppe: "Ersteinsätze, steril (Titan oder PTFE)", punkte: [
       ["Labret 1,2 × 7 mm", "5"], ["Labret 1,2 × 8 mm", "10"], ["Labret 1,2 × 9 mm", "5"], ["Labret 1,2 × 10 mm", "5"], ["Labret 1,2 × 12 mm", "3"],
-      ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell 1,6 × 20 mm", "4"], ["Barbell 1,6 × 38 mm", "4"],
+      ["Barbell 1,2 × 8 mm", "5"], ["Barbell 1,2 × 10 mm", "5"], ["Barbell 1,6 × 14 mm", "6"], ["Barbell 1,6 × 16 mm", "6"], ["Barbell Titan 1,6 × 20 mm (Zunge: kein PTFE)", "4"], ["Barbell 1,6 × 38 mm", "4"],
       ["Banane 1,2 × 8 mm", "3"], ["Banane 1,2 × 10 mm", "3"], ["Banane 1,2 × 12 mm", "3"], ["Banane PTFE 1,6 × 14 mm", "3"], ["Bauchnabel-Banane mit Glitzer 1,6 × 14 mm", "3"],
       ["Hufeisen 1,2 mm, Innendurchmesser 6 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 8 mm", "4"], ["Hufeisen 1,2 mm, Innendurchmesser 9 mm", "4"]
     ] },
@@ -188,7 +188,7 @@ KURS.abschluss = {
   "Barbell 1,2 × 10 mm": "Barbell 1.2 × 10 mm",
   "Barbell 1,6 × 14 mm": "Barbell 1.6 × 14 mm",
   "Barbell 1,6 × 16 mm": "Barbell 1.6 × 16 mm",
-  "Barbell 1,6 × 20 mm": "Barbell 1.6 × 20 mm",
+  "Barbell Titan 1,6 × 20 mm (Zunge: kein PTFE)": "Titanium barbell 1.6 × 20 mm (tongue: no PTFE)",
   "Barbell 1,6 × 38 mm": "Barbell 1.6 × 38 mm",
   "Banane 1,2 × 8 mm": "Curved barbell 1.2 × 8 mm",
   "Banane 1,2 × 10 mm": "Curved barbell 1.2 × 10 mm",
@@ -318,7 +318,7 @@ KURS.abschluss = {
   "Barbell 1,2 × 10 mm": "Barbell 1,2 × 10 mm",
   "Barbell 1,6 × 14 mm": "Barbell 1,6 × 14 mm",
   "Barbell 1,6 × 16 mm": "Barbell 1,6 × 16 mm",
-  "Barbell 1,6 × 20 mm": "Barbell 1,6 × 20 mm",
+  "Barbell Titan 1,6 × 20 mm (Zunge: kein PTFE)": "Barbell de titanio 1,6 × 20 mm (lengua: sin PTFE)",
   "Barbell 1,6 × 38 mm": "Barbell 1,6 × 38 mm",
   "Banane 1,2 × 8 mm": "Banana 1,2 × 8 mm",
   "Banane 1,2 × 10 mm": "Banana 1,2 × 10 mm",

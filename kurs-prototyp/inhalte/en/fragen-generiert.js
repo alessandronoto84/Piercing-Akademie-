@@ -151,14 +151,14 @@ KURS.lektionsfragen = {
    "S. 84"
   ],
   [
-   "Which instrument does the “Industrial” data sheet list?",
+   "How do you pierce the industrial?",
    [
-    "Receiving tube",
-    "Tragus forceps",
-    "Snaptile",
-    "Tongue forceps"
+    "Freehand",
+    "With the tragus forceps",
+    "With the Snaptile",
+    "With the tongue forceps"
    ],
-   "Industrial data sheet: initial jewelry barbell 38 mm; cannula 16G; freehand, receiving tube.",
+   "Industrial data sheet: initial jewelry barbell 38 mm; cannula 16G; freehand, receiving tube. You pierce freehand, as in module 7 and in the animation.",
    "S. 84"
   ],
   [
@@ -1054,7 +1054,7 @@ KURS.lektionsfragen = {
    "S. 112"
   ],
   [
-   "Procedure, step 15: “Insert the initial jewelry into the plastic sheath”. What comes next?",
+   "Procedure, step 15: “Insert the initial jewelry only 2–3 mm into the plastic sheath”. What comes next?",
    [
     "Push it through the piercing channel",
     "Pick up the ball",
