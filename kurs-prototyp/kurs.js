@@ -801,14 +801,17 @@
     var ausgestellt = KONTO && KONTO.bescheinigung;
     var name = (ausgestellt && ausgestellt.name) || stand.name || (KONTO && KONTO.name) || "";
     if (ausgestellt) datum = ausgestellt.datum;
-    app.innerHTML = '<section class="k-kopf k-nicht-drucken"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Bescheinigung über den Online-Teil") + '</h1><p class="lead">' + tr("Trag deinen Namen so ein, wie er auf der Bescheinigung und dem Zertifikat stehen soll. Über „Drucken“ kannst du beide ausdrucken oder als PDF speichern.") + "</p>" +
+    var geburt = (ausgestellt && ausgestellt.geburt) || stand.geburt || "";
+    function gebText(g) { return g ? tr("geboren am {datum}", { datum: datumText(new Date(g + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) }) : tr("geboren am …"); }
+    app.innerHTML = '<section class="k-kopf k-nicht-drucken"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Bescheinigung über den Online-Teil") + '</h1><p class="lead">' + tr("Trag deinen Namen und dein Geburtsdatum so ein, wie sie auf der Bescheinigung und dem Zertifikat stehen sollen. Über „Drucken“ kannst du beide ausdrucken oder als PDF speichern.") + "</p>" +
       '<div class="field k-suche"><label for="b-name">' + tr("Vor- und Nachname") + '</label><input id="b-name" type="text" autocomplete="name" maxlength="60" value="' + esc(name) + '"' + (ausgestellt ? " readonly" : "") + "></div>" +
+      '<div class="field k-suche"><label for="b-geburt">' + tr("Geburtsdatum") + '</label><input id="b-geburt" type="date" autocomplete="bday" max="' + new Date().toISOString().slice(0, 10) + '" value="' + esc(geburt) + '"' + (ausgestellt && ausgestellt.geburt ? " readonly" : "") + "></div>" +
       (KONTO && !ausgestellt ? '<p class="fine">' + tr("Beim ersten Drucken wird die Bescheinigung mit diesem Namen ausgestellt und eine prüfbare Nummer vergeben. Danach lässt sich der Name nicht mehr ändern.") + "</p>" : "") +
       '<p><button type="button" class="btn" id="b-drucken">' + tr("Drucken oder als PDF speichern") + "</button></p></section>" +
       '<article class="k-urkunde" aria-label="' + tr("Bescheinigung") + '">' +
         '<div class="k-urkunde-kopf"><img src="' + (document.querySelector(".brand img") || {}).src + '" alt="" width="44" height="44"><span>Die Piercing Akademie</span></div>' +
         '<p class="label">' + tr("Bescheinigung") + "</p><h2>" + tr("Online-Kurs erfolgreich abgeschlossen") + "</h2>" +
-        '<p class="k-urkunde-name" id="b-ausgabe">' + (esc(name) || tr("Dein Name")) + "</p>" +
+        '<p class="k-urkunde-name" id="b-ausgabe">' + (esc(name) || tr("Dein Name")) + '</p><p class="k-urkunde-geb" id="b-geb">' + gebText(geburt) + "</p>" +
         "<p>" + tr("hat alle {n} Module des Online-Kurses der Piercing Akademie bearbeitet, jede Modulprüfung bestanden (Hygiene sowie Ablauf und Notfälle mit mindestens 85 %) und die Prüfungssimulation mit <strong>{r} von {g}</strong> richtigen Antworten abgeschlossen.", { n: MODULE.length, r: sim.richtig, g: sim.gesamt }) + "</p>" +
         '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + "</ul>" +
         '<div class="k-urkunde-fuss"><div class="k-mit-stempel">' + stempel("st-b") + '<span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + '</div><div><span id="b-nr">' + (ausgestellt ? esc(ausgestellt.nr) : KONTO ? tr("wird vergeben") : pruefnummer(name, datum, sim.richtig)) + "</span>" + tr("Nummer") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
@@ -819,7 +822,7 @@
       '<article class="k-urkunde k-zertifikat" aria-label="' + tr("Zertifikat") + '">' +
         '<div class="k-urkunde-kopf"><img src="' + (document.querySelector(".brand img") || {}).src + '" alt="" width="44" height="44"><span>Die Piercing Akademie</span></div>' +
         '<p class="label">' + tr("Zertifikat") + "</p><h2>" + tr("Online-Fahrschule") + "</h2>" +
-        '<p class="k-urkunde-name" id="z-ausgabe">' + (esc(name) || tr("Dein Name")) + "</p>" +
+        '<p class="k-urkunde-name" id="z-ausgabe">' + (esc(name) || tr("Dein Name")) + '</p><p class="k-urkunde-geb" id="z-geb">' + gebText(geburt) + "</p>" +
         "<p>" + tr("hat die Online-Fahrschule der Piercing Akademie erfolgreich abgeschlossen und dabei diese Inhalte gelernt:") + "</p>" +
         '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + "</ul>" +
         '<div class="k-urkunde-fuss k-zertifikat-fuss"><div class="k-mit-stempel">' + stempel("st-z") + '<span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
@@ -831,14 +834,22 @@
       document.getElementById("b-ausgabe").textContent = stand.name || tr("Dein Name"); document.getElementById("z-ausgabe").textContent = stand.name || tr("Dein Name");
       if (!KONTO) document.getElementById("b-nr").textContent = pruefnummer(stand.name, datum, sim.richtig);
     });
+    var gebFeld = document.getElementById("b-geburt");
+    gebFeld.addEventListener("input", function () {
+      if (ausgestellt && ausgestellt.geburt) return;
+      stand.geburt = gebFeld.value; speichern();
+      document.getElementById("b-geb").textContent = gebText(stand.geburt); document.getElementById("z-geb").textContent = gebText(stand.geburt);
+    });
     document.getElementById("b-drucken").addEventListener("click", function () {
       if (!feld.value.trim()) { feld.focus(); feld.setAttribute("aria-invalid", "true"); return; }
       feld.removeAttribute("aria-invalid");
+      if (!gebFeld.value) { gebFeld.focus(); gebFeld.setAttribute("aria-invalid", "true"); return; }
+      gebFeld.removeAttribute("aria-invalid");
       if (!KONTO || ausgestellt) { window.print(); return; }
       // Auf dem Server: Bescheinigung einmalig ausstellen lassen (Nummer ist dann unter /pruefen nachprüfbar)
       serverSpeichern(true);
       setTimeout(function () {
-        fetch("/api/bescheinigung", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: feld.value.trim() }), credentials: "same-origin" })
+        fetch("/api/bescheinigung", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name: feld.value.trim(), geburt: gebFeld.value }), credentials: "same-origin" })
           .then(function (r) { return r.json(); })
           .then(function (b) {
             if (!b.nr) { alert(tr("Die Bescheinigung konnte nicht ausgestellt werden. Bitte versuche es später noch einmal.")); return; }
