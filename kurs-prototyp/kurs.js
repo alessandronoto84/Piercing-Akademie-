@@ -814,7 +814,7 @@
         '<p class="k-urkunde-name" id="b-ausgabe">' + (esc(name) || tr("Dein Name")) + '</p><p class="k-urkunde-geb" id="b-geb">' + gebText(geburt) + "</p>" +
         "<p>" + tr("hat alle {n} Module des Online-Kurses der Piercing Akademie bearbeitet, jede Modulprüfung bestanden (Hygiene sowie Ablauf und Notfälle mit mindestens 85 %) und die Prüfungssimulation mit <strong>{r} von {g}</strong> richtigen Antworten abgeschlossen.", { n: MODULE.length, r: sim.richtig, g: sim.gesamt }) + "</p>" +
         (LABOR ? "<p>" + tr("Im Praxislabor wurden {n} von {m} Übungen abgeschlossen.", { n: laborAnzahl(), m: laborAlle().length }) + "</p>" : "") +
-        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + (LABOR ? "<li>+ " + tr("Praxislabor: Übungen am Silikonmodell") + "</li>" : "") + "</ul>" +
+        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + (LABOR ? "<li>+ " + tr("Praxislabor: praktische Übungen") + "</li>" : "") + "</ul>" +
         '<div class="k-urkunde-fuss"><div class="k-mit-stempel">' + stempel("st-b") + '<span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + '</div><div><span id="b-nr">' + (ausgestellt ? esc(ausgestellt.nr) : KONTO ? tr("wird vergeben") : pruefnummer(name, datum, sim.richtig)) + "</span>" + tr("Nummer") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
         (KONTO ? '<p class="fine" id="b-pruefen">' + (ausgestellt ? tr("Prüfbar unter {adresse}", { adresse: "piercingakademie.de/pruefen?nr=" + esc(ausgestellt.nr) }) : "") + "</p>" : "") +
         '<p class="fine">' + tr("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Nach einem Praxistag im Studio erhältst du zusätzlich das Praxis-Zertifikat der Piercing Akademie.") + "</p>" +
@@ -825,7 +825,7 @@
         '<p class="label">' + tr("Zertifikat") + "</p><h2>" + tr("Online-Fahrschule") + "</h2>" +
         '<p class="k-urkunde-name" id="z-ausgabe">' + (esc(name) || tr("Dein Name")) + '</p><p class="k-urkunde-geb" id="z-geb">' + gebText(geburt) + "</p>" +
         "<p>" + tr("hat die Online-Fahrschule der Piercing Akademie erfolgreich abgeschlossen und dabei diese Inhalte gelernt:") + "</p>" +
-        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + (LABOR ? "<li>+ " + tr("Praxislabor: Übungen am Silikonmodell") + "</li>" : "") + "</ul>" +
+        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + (LABOR ? "<li>+ " + tr("Praxislabor: praktische Übungen") + "</li>" : "") + "</ul>" +
         '<div class="k-urkunde-fuss k-zertifikat-fuss"><div class="k-mit-stempel">' + stempel("st-z") + '<span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
       "</article>";
     var feld = document.getElementById("b-name");
