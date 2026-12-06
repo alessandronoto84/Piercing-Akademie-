@@ -247,7 +247,8 @@ window.KURS = window.KURS || { module: [] };
     ersteinsatzAbheilung: { de: "Wechsel erst nach Abheilung", en: "change only after healing", es: "cambio solo tras cicatrizar" },
     einverstaendnis: { de: "Einverständnis", en: "Consent", es: "Consentimiento" },
     pflegehinweise: { de: "Pflegehinweise", en: "Aftercare", es: "Cuidados" },
-    welchesPiercing: { de: "Welches Piercing?", en: "Which piercing?", es: "¿Qué piercing?" },
+    welchesPiercing: { de: "Welches Piercing, welcher Schmuck?", en: "Which piercing, which jewelry?", es: "¿Qué piercing, qué joya?" },
+    sterilVerpackt: { de: "in Sterilverpackung", en: "in sterile packaging", es: "en envase estéril" },
     allesGut: { de: "Alles gut?", en: "All good?", es: "¿Todo bien?" },
     passtEs: { de: "Passt es so?", en: "Is it right?", es: "¿Está bien así?" },
     knorpelTragus: { de: "Knorpel (Tragus)", en: "cartilage (tragus)", es: "cartílago (trago)" },
@@ -713,7 +714,9 @@ window.KURS = window.KURS || { module: [] };
       '<g transform="translate(398 0)"><path d="M-2 110 L-5 232 M2 110 L5 232" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="252" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="11" cy="252" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="0" cy="214" r="3" fill="#3E4650"/></g></g>';
     var kl = function (x, y, w) { return T(x, y, w).replace('font-size="11" style="font-size:11px"', 'font-size="10" style="font-size:10px"'); };
     g += kl(232, 312, "kugelgreifer") + kl(272, 326, "stift") + kl(312, 312, "nadel") + kl(354, 326, "klemmzange") + kl(398, 312, "schere");
-    g += hinweis(100, 334, 150, 278, "kugelKodan", 160);
+    // jedes Instrument liegt noch in seiner Sterilverpackung (durchsichtiger Beutel)
+    [232, 272, 312, 354, 398].forEach(function (x) { g += '<rect x="' + (x - 17) + '" y="100" width="34" height="192" rx="5" fill="#EEF5FB" fill-opacity=".38" stroke="#7FA9CC" stroke-width="1.3" stroke-dasharray="5 3"/>'; });
+    g += hinweis(100, 334, 150, 278, "kugelKodan", 160) + hinweis(520, 140, 416, 120, "sterilVerpackt", 170);
     // Ersteinsatz steril verpackt, links neben dem Tray
     g += '<g filter="url(#aSchatten)"><rect x="44" y="110" width="62" height="150" rx="4" fill="#FFFFFF" stroke="#7FA9CC" stroke-width="1.5"/><rect x="50" y="116" width="50" height="138" fill="#EEF5FB" stroke="#C9DCEB" stroke-dasharray="3 2"/></g>' +
       '<rect x="71" y="140" width="8" height="84" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/><rect x="57" y="222" width="36" height="8" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/>' +
@@ -802,10 +805,10 @@ window.KURS = window.KURS || { module: [] };
   ];
 
   var ablaufSchritte = [
-    { text: { de: "Schritte 1–4: Begrüßen, klären, welches Piercing gewünscht ist, Angst nehmen. Der Kunde füllt die Einverständniserklärung aus.",
-        en: "Steps 1–4: greet, clarify which piercing is wanted, ease any fear. The client fills in the consent form.",
-        es: "Pasos 1–4: saludar, aclarar qué piercing se quiere, quitar el miedo. El cliente rellena el consentimiento." },
-      svg: szene(blatt(330, 80, "einverstaendnis", true) + blase(190, 120, "welchesPiercing", 220)) },
+    { text: { de: "Schritte 1–4: Begrüßen, klären, welches Piercing gewünscht ist, die Schmuckart besprechen, Angst nehmen. Der Kunde füllt die Einverständniserklärung aus.",
+        en: "Steps 1–4: greet, clarify which piercing is wanted, agree on the type of jewelry, ease any fear. The client fills in the consent form.",
+        es: "Pasos 1–4: saludar, aclarar qué piercing se quiere, acordar el tipo de joya, quitar el miedo. El cliente rellena el consentimiento." },
+      svg: szene(blatt(330, 80, "einverstaendnis", true) + blase(176, 120, "welchesPiercing", 300)) },
     { text: { de: "Schritt 4a: Hände desinfizieren und sterile Handschuhe anziehen. Sie bleiben den ganzen Vorgang über an. Schritt 5: Während der Kunde die Erklärung ausfüllt, den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray. In die Fächer von links: Kugelgreifer, Stift, Nadel, Klemmzange, Schere. Bei Bedarf kommt der sterile Messschieber dazu. Das Snaptile kommt oben über das Tray, der Ersteinsatz in der mit dem Kunden besprochenen Schmuckart links daneben, noch verpackt. Die Instrumente bleiben dabei in ihrer Sterilverpackung; jede Verpackung öffnest du erst unmittelbar vor der Benutzung. Die Kugeln legst du ausgepackt in die kleinen Fächer und desinfizierst sie mit Kodan. Den Nadelabwurfbehälter in Reichweite der Arbeitshand stellen.",
         en: "Step 4a: disinfect your hands and put on sterile gloves. They stay on for the whole procedure. Step 5: while the client fills in the form, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it. In the compartments from the left: ball grabber, marker, needle, holding pliers, scissors. Add the sterile caliper if needed. The Snaptile goes above the tray, the initial jewelry in the style agreed with the client to its left, still packed. The instruments stay in their sterile packaging; you open each pack only right before you use it. Put the balls unpacked into the small compartments and disinfect them with Kodan. Place the sharps container within reach of your working hand.",
         es: "Paso 4a: desinfecta tus manos y ponte guantes estériles. Se quedan puestos durante todo el procedimiento. Paso 5: mientras el cliente rellena la declaración, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable. En los compartimentos, de izquierda a derecha: pinza de bolas, rotulador, aguja, pinza de sujeción y tijeras. Si hace falta, añade el calibre estéril. El Snaptile va encima de la bandeja y la joya inicial del tipo acordado con el cliente a su izquierda, todavía envasada. Los instrumentos siguen en su envase estéril; cada envase lo abres justo antes de usarlo. Las bolas las pones sin envase en los compartimentos pequeños y las desinfectas con Kodan. Coloca el contenedor de agujas al alcance de la mano de trabajo." },
