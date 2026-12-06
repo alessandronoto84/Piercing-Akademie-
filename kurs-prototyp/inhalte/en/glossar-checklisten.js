@@ -156,7 +156,7 @@ KURS.checklisten = [
     "Come back if there are problems; see a doctor if there is fever or spreading redness"
   ] },
   { titel: "The piercing (procedure from Module 9, to print and keep next to the couch)", modul: 9, punkte: [
-    "Disinfect your hands, put on fresh, sterile gloves for every client",
+    "Already before setting up the workstation: hands disinfected, fresh, sterile gloves on. Keep them on for the whole procedure.",
     "Disinfect the area with an alcohol swab",
     "Shave if necessary (disposable razor), then disinfect again",
     "Mark the entry and exit points with the single-use marker",

@@ -1010,13 +1010,13 @@ KURS.lektionsfragen = {
   [
    "Procedimiento, paso 7: «Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!)». ¿Qué viene después?",
    [
+    "Desinfectar la zona (toallita con alcohol)",
     "Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente",
     "Mientras tanto, preparar el puesto de trabajo y dejar todos los instrumentos a mano",
-    "Colocar la pinza o el tubo receptor",
-    "Perforar, idealmente siempre hacia el lado visible; en el labret"
+    "Colocar la pinza o el tubo receptor"
    ],
-   "Paso 7a: Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente.",
-   "Ergänzung"
+   "Paso 8: Desinfectar la zona (toallita con alcohol).",
+   "S. 111"
   ],
   [
    "Procedimiento, paso 9: «Marcar los puntos de entrada y de salida de la cánula con el marcador desechable». ¿Qué viene después?",

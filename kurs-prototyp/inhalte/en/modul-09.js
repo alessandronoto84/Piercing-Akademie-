@@ -30,10 +30,10 @@ KURS.module.push({
       seite: "S. 111",
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
+          { nr: "4a", text: "Before you prepare the workstation: disinfect your hands and put on fresh, sterile gloves. Keep the gloves on for the whole procedure." },
           "Meanwhile, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it with ball grabber, marker, needle, clamp and scissors (from the left). The alcohol swab goes in the large compartment, the balls in the small ones. The Snaptile goes above the tray, the initial jewelry to its left. Kodan, wipes and a pedal bin are within reach.",
           "The client enters the piercing room: create a pleasant atmosphere and ease the client’s anxiety.",
           "Examine the area and choose suitable initial jewelry (extra length!).",
-          { nr: "7a", text: "Disinfect your hands and put on fresh, sterile gloves for every client." },
           "Disinfect the area (alcohol swab).",
           { nr: "8a", text: "Shave if necessary (disposable razor) and disinfect again afterwards." },
           "Mark the entry and exit points of the cannula with the single-use marker.",
@@ -41,7 +41,7 @@ KURS.module.push({
           "Let the client check whether it looks right."
         ] },
         { typ: "merke", text: "Step 10 is your safety net: the client sees the marking before the piercing is done. Anything that isn’t right can still be changed now." },
-        { typ: "achtung", text: "Hand disinfection and fresh, sterile gloves (7a), shaving if necessary (8a), skin antisepsis after marking (9a) and disposing of the needle immediately (13a) are mandatory. Never skip any of these steps." }
+        { typ: "achtung", text: "Hand disinfection and fresh, sterile gloves (4a), shaving if necessary (8a), skin antisepsis after marking (9a) and disposing of the needle immediately (13a) are mandatory. Never skip any of these steps." }
       ],
       fragen: [
         ["When do you prepare the workstation and instruments?", ["While the client fills in the consent form", "Before the client enters the studio, for the whole day", "After marking", "When the client is already lying on the couch"], "Step 5.", "S. 111"],
@@ -49,7 +49,7 @@ KURS.module.push({
         ["What do you use to disinfect the area in step 8?", ["An alcohol swab", "Saline solution", "Kodan, only after piercing", "Chlorhexamed"], "Procedure, step 8.", "S. 111"],
         ["What do you use to mark the entry and exit points?", ["The single-use marker", "A disinfected ballpoint pen", "The tip of the cannula", "A kohl pencil"], "Step 9.", "S. 111"],
         ["Why do you let the client look after marking?", ["So the client can check whether it looks right", "So the client gets used to the needle", "So the disinfectant can take effect", "So the client sees the aftercare instructions"], "Step 10.", "S. 111"],
-        ["What do you do before disinfecting and marking the area?", ["Disinfect your hands and put on fresh, sterile gloves for every client", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 7a.", "Ergänzung"],
+        ["What do you do before preparing the workstation?", ["Disinfect your hands and put on fresh, sterile gloves", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 4a.", "Ergänzung"],
         ["What do you do after marking, before piercing?", ["Disinfect with skin antiseptic without wiping off the marking", "Trace the marking again with alcohol so it lasts", "Pierce right away while the marking is fresh", "Cover the area with a plaster"], "Step 9a: wait for the contact time.", "Ergänzung"]
       ]
     },

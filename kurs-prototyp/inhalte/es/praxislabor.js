@@ -112,13 +112,13 @@ window.KURS.labor = {
       modul: 9,
       material: ["Plantilla de práctica (página 2) o una hoja en blanco"],
       schritte: [
-        "Escribe de memoria los 26 pasos y los cuatro añadidos 7a, 8a, 9a, 13a del módulo 9.",
+        "Escribe de memoria los 26 pasos y los cuatro añadidos 4a, 8a, 9a, 13a del módulo 9.",
         "Compararlos con el módulo 9 y completar en rojo lo que falte.",
         "Repetirlo al día siguiente hasta que todo esté bien sin rojo.",
         "Explicar en voz alta las instrucciones de cuidado (pasos 24 y 25) a otra persona como si fuera tu cliente."
       ],
       kontrolle: [
-        "Los 26 pasos y los cuatro añadidos 7a, 8a, 9a, 13a son correctos y están en el orden correcto.",
+        "Los 26 pasos y los cuatro añadidos 4a, 8a, 9a, 13a son correctos y están en el orden correcto.",
         "Puedo explicar por qué la joya se empuja a través del canal de la perforación y no se tira de ella (paso 16).",
         "He explicado las instrucciones de cuidado sin chuleta."
       ]
@@ -639,7 +639,7 @@ window.KURS.labor.stich = {
       clipText: "El procedimiento completo en la oreja de silicona, desde el puesto de trabajo hasta las instrucciones de cuidado, a velocidad normal.",
       material: ["Kit de práctica completo", "Una segunda persona como «cliente»", "Formulario de consentimiento e instrucciones de cuidado (plantillas)"],
       schritte: [
-        "Recorre el procedimiento del módulo 9 del paso 4 al 26, con los añadidos 7a, 8a, 9a, 13a: la segunda persona rellena el formulario de consentimiento y tú preparas el puesto de trabajo.",
+        "Recorre el procedimiento del módulo 9 del paso 4 al 26, con los añadidos 4a, 8a, 9a, 13a: la segunda persona rellena el formulario de consentimiento y tú preparas el puesto de trabajo.",
         "Se perfora en la oreja de silicona colocada junto a la persona; todo lo demás (conversación, mostrar la marca, instrucciones de cuidado) lo haces con ella.",
         "Pide a la persona que controle el reloj y que al final diga qué le ha llamado la atención."
       ],

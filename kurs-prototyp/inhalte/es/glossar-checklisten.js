@@ -156,7 +156,7 @@ KURS.checklisten = [
     "Volver si hay problemas; ir al médico si hay fiebre o enrojecimiento que se extiende"
   ] },
   { titel: "La perforación (procedimiento del módulo 9, para imprimir y tener junto a la camilla)", modul: 9, punkte: [
-    "Desinfectarse las manos, ponerse guantes estériles nuevos para cada cliente",
+    "Ya antes de preparar el puesto de trabajo: manos desinfectadas y guantes estériles nuevos puestos. Se quedan puestos durante todo el procedimiento.",
     "Desinfectar la zona con una toallita con alcohol",
     "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar",
     "Marcar los puntos de entrada y de salida con el marcador desechable",

@@ -30,10 +30,10 @@ KURS.module.push({
       seite: "S. 111",
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
+          { nr: "4a", text: "Antes de preparar el puesto de trabajo: desinfectarse las manos y ponerse guantes estériles nuevos. Los guantes se quedan puestos durante todo el procedimiento." },
           "Mientras tanto, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable con pinza de bolas, rotulador, aguja, pinza y tijeras (de izquierda a derecha). La toallita con alcohol va en el compartimento grande y las bolas en los pequeños. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano.",
           "El cliente entra a la sala de piercing: crear un ambiente agradable y quitarle el miedo.",
           "Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!).",
-          { nr: "7a", text: "Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente." },
           "Desinfectar la zona (toallita con alcohol).",
           { nr: "8a", text: "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar después." },
           "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable.",
@@ -41,7 +41,7 @@ KURS.module.push({
           "Dejar que el cliente compruebe si le parece bien."
         ] },
         { typ: "merke", text: "El paso 10 es tu red de seguridad: el cliente ve la marca antes de que se perfore. Lo que ahora no encaje todavía se puede cambiar." },
-        { typ: "achtung", text: "La desinfección de manos y los guantes estériles nuevos (7a), el rasurado si hace falta (8a), la antisepsia de la piel después de marcar (9a) y la eliminación inmediata de la aguja (13a) son obligatorios. No te saltes ninguno de estos pasos." }
+        { typ: "achtung", text: "La desinfección de manos y los guantes estériles nuevos (4a), el rasurado si hace falta (8a), la antisepsia de la piel después de marcar (9a) y la eliminación inmediata de la aguja (13a) son obligatorios. No te saltes ninguno de estos pasos." }
       ],
       fragen: [
         ["¿Cuándo preparas el puesto de trabajo y los instrumentos?", ["Mientras el cliente rellena el formulario de consentimiento", "Antes de que el cliente entre al estudio, para todo el día", "Después de marcar", "Cuando el cliente ya está tumbado en la camilla"], "Paso 5.", "S. 111"],
@@ -49,7 +49,7 @@ KURS.module.push({
         ["¿Con qué desinfectas la zona en el paso 8?", ["Con una toallita con alcohol", "Con solución salina", "Con Kodan, solo después de perforar", "Con Chlorhexamed"], "Procedimiento, paso 8.", "S. 111"],
         ["¿Con qué marcas los puntos de entrada y de salida?", ["Con el marcador desechable", "Con un bolígrafo desinfectado", "Con la punta de la cánula", "Con un lápiz kohl"], "Paso 9.", "S. 111"],
         ["¿Por qué dejas que el cliente mire después de marcar?", ["Para que compruebe si le parece bien", "Para que se acostumbre a la aguja", "Para que el desinfectante haga efecto", "Para que vea las instrucciones de cuidado"], "Paso 10.", "S. 111"],
-        ["¿Qué haces antes de desinfectar y marcar la zona?", ["Desinfectarme las manos y ponerme guantes estériles nuevos para cada cliente", "Hacer que el cliente firme las instrucciones de cuidado", "Sacar ya la cánula de su envase", "Lavar la zona con solución salina"], "Paso 7a.", "Ergänzung"],
+        ["¿Qué haces antes de preparar el puesto de trabajo?", ["Desinfectarme las manos y ponerme guantes estériles nuevos", "Hacer que el cliente firme las instrucciones de cuidado", "Sacar ya la cánula de su envase", "Lavar la zona con solución salina"], "Paso 4a.", "Ergänzung"],
         ["¿Qué haces después de marcar y antes de perforar?", ["Desinfectar con antiséptico cutáneo sin borrar la marca", "Repasar la marca con alcohol para que dure", "Perforar enseguida, mientras la marca está fresca", "Tapar la zona con una tirita"], "Paso 9a: esperar el tiempo de actuación.", "Ergänzung"]
       ]
     },

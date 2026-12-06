@@ -156,7 +156,7 @@ KURS.checklisten = [
     "Bei Problemen wiederkommen; bei Fieber oder sich ausbreitender Rötung zum Arzt"
   ] },
   { titel: "Der Stich (Ablauf aus Modul 9, zum Ausdrucken neben der Liege)", modul: 9, punkte: [
-    "Hände desinfizieren, vor jedem Kunden frische, sterile Handschuhe anziehen",
+    "Schon vor dem Aufbau des Arbeitsplatzes: Hände desinfiziert, frische, sterile Handschuhe an. Sie bleiben den ganzen Vorgang über an.",
     "Stelle mit dem Alkoholtupfer desinfizieren",
     "Bei Bedarf rasieren (Einmalrasierer), danach erneut desinfizieren",
     "Ein- und Austrittsstelle mit dem Einmalstift markieren",

@@ -1010,13 +1010,13 @@ KURS.lektionsfragen = {
   [
    "Procedure, step 7: “Examine the area and choose suitable initial jewelry (extra length!)”. What comes next?",
    [
+    "Disinfect the area (alcohol swab)",
     "Disinfect your hands and put on fresh, sterile gloves for every client",
     "Meanwhile, prepare the workstation and lay out all instruments ready to hand",
-    "Apply the clamp or receiving tube",
-    "Pierce, ideally always into the visible side – with a labret"
+    "Apply the clamp or receiving tube"
    ],
-   "Step 7a: Disinfect your hands and put on fresh, sterile gloves for every client.",
-   "Ergänzung"
+   "Step 8: Disinfect the area (alcohol swab).",
+   "S. 111"
   ],
   [
    "Procedure, step 9: “Mark the entry and exit points of the cannula with the single-use marker”. What comes next?",

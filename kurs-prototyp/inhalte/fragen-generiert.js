@@ -1010,13 +1010,13 @@ KURS.lektionsfragen = {
   [
    "Ablauf, Schritt 7: „Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)“. Was kommt als Nächstes?",
    [
+    "Die Stelle desinfizieren (Alkoholtupfer)",
     "Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen",
     "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
-    "Klemme bzw. Nadelauffangrohr anlegen",
-    "Stechen, im Idealfall immer in die sichtbare Seite"
+    "Klemme bzw. Nadelauffangrohr anlegen"
    ],
-   "Schritt 7a: Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen.",
-   "Ergänzung"
+   "Schritt 8: Die Stelle desinfizieren (Alkoholtupfer).",
+   "S. 111"
   ],
   [
    "Ablauf, Schritt 9: „Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren“. Was kommt als Nächstes?",

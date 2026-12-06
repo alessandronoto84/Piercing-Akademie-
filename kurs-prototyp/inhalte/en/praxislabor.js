@@ -112,13 +112,13 @@ window.KURS.labor = {
       modul: 9,
       material: ["Practice template (page 2) or a blank sheet"],
       schritte: [
-        "Write down all 26 steps and the four additions 7a, 8a, 9a, 13a from module 9 from memory.",
+        "Write down all 26 steps and the four additions 4a, 8a, 9a, 13a from module 9 from memory.",
         "Compare with module 9 and add anything missing in red.",
         "Repeat the next day until everything is correct without red.",
         "Explain the aftercare instructions (steps 24 and 25) out loud to another person as if they were your client."
       ],
       kontrolle: [
-        "All 26 steps and the four additions 7a, 8a, 9a, 13a are correct and in the right order.",
+        "All 26 steps and the four additions 4a, 8a, 9a, 13a are correct and in the right order.",
         "I can explain why the jewelry is pushed, not pulled, through the piercing channel (step 16).",
         "I explained the aftercare instructions without a cheat sheet."
       ]
@@ -639,7 +639,7 @@ window.KURS.labor.stich = {
       clipText: "The complete procedure on the silicone ear, from the workstation to the aftercare instructions, at normal speed.",
       material: ["Complete practice set", "A second person as the “client”", "Consent form and aftercare instructions (templates)"],
       schritte: [
-        "Go through the procedure from module 9 from step 4 to 26, including the additions 7a, 8a, 9a, 13a: the second person fills in the consent form while you prepare the workstation.",
+        "Go through the procedure from module 9 from step 4 to 26, including the additions 4a, 8a, 9a, 13a: the second person fills in the consent form while you prepare the workstation.",
         "The piercing is done into the silicone ear lying next to the person; you do everything else with them (conversation, showing the marking, aftercare instructions).",
         "Have the person keep an eye on the clock and say at the end what they noticed."
       ],

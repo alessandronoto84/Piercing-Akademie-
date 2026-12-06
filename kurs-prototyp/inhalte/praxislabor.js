@@ -112,13 +112,13 @@ window.KURS.labor = {
       modul: 9,
       material: ["Übungsvorlage (Seite 2) oder ein leeres Blatt"],
       schritte: [
-        "Alle 26 Schritte und die vier Ergänzungen 7a, 8a, 9a, 13a aus Modul 9 aus dem Gedächtnis aufschreiben.",
+        "Alle 26 Schritte und die vier Ergänzungen 4a, 8a, 9a, 13a aus Modul 9 aus dem Gedächtnis aufschreiben.",
         "Mit Modul 9 vergleichen und Fehlendes rot ergänzen.",
         "Am nächsten Tag wiederholen, bis alles ohne Rot stimmt.",
         "Die Pflegehinweise (Schritte 24 und 25) einer anderen Person laut erklären, als wäre sie dein Kunde."
       ],
       kontrolle: [
-        "Alle 26 Schritte und die vier Ergänzungen 7a, 8a, 9a, 13a stimmen, in der richtigen Reihenfolge.",
+        "Alle 26 Schritte und die vier Ergänzungen 4a, 8a, 9a, 13a stimmen, in der richtigen Reihenfolge.",
         "Ich kann erklären, warum der Schmuck durch den Stichkanal gedrückt und nicht gezogen wird (Schritt 16).",
         "Ich habe die Pflegehinweise ohne Spickzettel erklärt."
       ]
@@ -639,7 +639,7 @@ window.KURS.labor.stich = {
       clipText: "Der komplette Ablauf am Silikonohr, vom Arbeitsplatz bis zu den Pflegehinweisen, in normaler Geschwindigkeit.",
       material: ["Übungsset komplett", "eine zweite Person als „Kunde“", "Einverständniserklärung und Pflegehinweise (Vorlagen)"],
       schritte: [
-        "Spiele den Ablauf aus Modul 9 von Schritt 4 bis 26 durch, mit den Ergänzungen 7a, 8a, 9a, 13a: Die zweite Person füllt die Einverständniserklärung aus, du bereitest den Arbeitsplatz vor.",
+        "Spiele den Ablauf aus Modul 9 von Schritt 4 bis 26 durch, mit den Ergänzungen 4a, 8a, 9a, 13a: Die zweite Person füllt die Einverständniserklärung aus, du bereitest den Arbeitsplatz vor.",
         "Gestochen wird ins Silikonohr, das neben der Person liegt; alles andere (Gespräch, Markierung zeigen, Pflegehinweise) machst du mit ihr.",
         "Lass die Person auf die Uhr schauen und am Ende sagen, was ihr aufgefallen ist."
       ],
