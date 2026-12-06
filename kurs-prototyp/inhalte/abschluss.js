@@ -74,6 +74,14 @@ KURS.abschluss = {
     ] },
     { gruppe: "Zum Üben", punkte: [
       "Übungsvorlage zum Ausdrucken (kostenlos im Praxislabor)"
+    ] },
+    { gruppe: "Tipps zum Einkauf (für das ganze Starterpaket)", punkte: [
+      "Vergleiche die Packungsgrößen: Kanülen, Snaptiles und Handschuhe sind in größeren Packungen oft deutlich günstiger.",
+      "Viele Fachhändler zeigen Preise für Verbrauchsmaterial erst, wenn du dich als Studio bzw. Gewerbe anmeldest. Melde dich an, bevor du vergleichst.",
+      "Sterile Ersteinsätze werden oft ohne Kugeln geliefert. Bestell die passenden sterilen Kugeln gleich mit.",
+      "Frag beim Händler nach, ob das Titan der Norm ASTM F136 (Implantat-Titan) entspricht.",
+      "Einmal-Instrumententrays und sterile Kochsalzlösung bekommst du im Praxisbedarf; vergleiche dort die Preise.",
+      "Silikon-Übungsmodelle gibt es günstig als Komplettset (Ohren, Auge, Nase, Mund, Zunge, Bauchnabel) bei Temu, AliExpress oder Alibaba, einzelne Teile auch bei eBay. Such nach „Silikon Piercing Übungsmodell“ und achte darauf, welche Teile im Set sind."
     ] }
   ],
   angebotTitel: "Jetzt aufsteigen: dein bisheriger Preis wird voll angerechnet",
@@ -83,6 +91,13 @@ KURS.abschluss = {
   // Übersetzungen (DeepL, von Hand korrigiert); fehlt ein Eintrag, bleibt der deutsche Text
   uebersetzung: {
  "en": {
+  "Tipps zum Einkauf (für das ganze Starterpaket)": "Buying tips (for the whole starter kit)",
+  "Vergleiche die Packungsgrößen: Kanülen, Snaptiles und Handschuhe sind in größeren Packungen oft deutlich günstiger.": "Compare pack sizes: cannulas, Snaptiles and gloves are often much cheaper in larger packs.",
+  "Viele Fachhändler zeigen Preise für Verbrauchsmaterial erst, wenn du dich als Studio bzw. Gewerbe anmeldest. Melde dich an, bevor du vergleichst.": "Many specialist suppliers only show prices for consumables once you register as a studio or business. Register before you compare.",
+  "Sterile Ersteinsätze werden oft ohne Kugeln geliefert. Bestell die passenden sterilen Kugeln gleich mit.": "Sterile initial jewelry is often supplied without balls. Order the matching sterile balls at the same time.",
+  "Frag beim Händler nach, ob das Titan der Norm ASTM F136 (Implantat-Titan) entspricht.": "Ask the supplier whether the titanium meets the ASTM F136 standard (implant-grade titanium).",
+  "Einmal-Instrumententrays und sterile Kochsalzlösung bekommst du im Praxisbedarf; vergleiche dort die Preise.": "You can get disposable instrument trays and sterile saline from medical supply stores; compare prices there.",
+  "Silikon-Übungsmodelle gibt es günstig als Komplettset (Ohren, Auge, Nase, Mund, Zunge, Bauchnabel) bei Temu, AliExpress oder Alibaba, einzelne Teile auch bei eBay. Such nach „Silikon Piercing Übungsmodell“ und achte darauf, welche Teile im Set sind.": "Silicone practice models are available cheaply as a complete set (ears, eye, nose, mouth, tongue, navel) on Temu, AliExpress or Alibaba, and single parts on eBay. Search for “silicone piercing practice model” and check which parts are in the set.",
   "Paket Basis": "Basic package",
   "Paket Praxis": "Practice package",
   "Paket Komplett": "Complete package",
@@ -227,6 +242,13 @@ KURS.abschluss = {
   "Menge: pro Kunde ein Satz, je nach Piercing": "Quantity: one set per client, depending on the piercing"
  },
  "es": {
+  "Tipps zum Einkauf (für das ganze Starterpaket)": "Consejos de compra (para todo el kit de inicio)",
+  "Vergleiche die Packungsgrößen: Kanülen, Snaptiles und Handschuhe sind in größeren Packungen oft deutlich günstiger.": "Compara los tamaños de envase: las cánulas, los Snaptiles y los guantes suelen ser mucho más baratos en envases grandes.",
+  "Viele Fachhändler zeigen Preise für Verbrauchsmaterial erst, wenn du dich als Studio bzw. Gewerbe anmeldest. Melde dich an, bevor du vergleichst.": "Muchos proveedores especializados solo muestran los precios de los consumibles cuando te registras como estudio o empresa. Regístrate antes de comparar.",
+  "Sterile Ersteinsätze werden oft ohne Kugeln geliefert. Bestell die passenden sterilen Kugeln gleich mit.": "Las joyas iniciales estériles suelen venir sin bolas. Pide a la vez las bolas estériles que correspondan.",
+  "Frag beim Händler nach, ob das Titan der Norm ASTM F136 (Implantat-Titan) entspricht.": "Pregunta al proveedor si el titanio cumple la norma ASTM F136 (titanio de implante).",
+  "Einmal-Instrumententrays und sterile Kochsalzlösung bekommst du im Praxisbedarf; vergleiche dort die Preise.": "Las bandejas de instrumentos desechables y la solución salina estéril las encuentras en tiendas de material médico; compara allí los precios.",
+  "Silikon-Übungsmodelle gibt es günstig als Komplettset (Ohren, Auge, Nase, Mund, Zunge, Bauchnabel) bei Temu, AliExpress oder Alibaba, einzelne Teile auch bei eBay. Such nach „Silikon Piercing Übungsmodell“ und achte darauf, welche Teile im Set sind.": "Los modelos de práctica de silicona se venden baratos como set completo (orejas, ojo, nariz, boca, lengua, ombligo) en Temu, AliExpress o Alibaba, y las piezas sueltas en eBay. Busca «modelo de práctica de piercing de silicona» y fíjate en qué piezas trae el set.",
   "Paket Basis": "Paquete Básico",
   "Paket Praxis": "Paquete Práctica",
   "Paket Komplett": "Paquete Completo",
