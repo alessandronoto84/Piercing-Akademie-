@@ -142,6 +142,45 @@
 </div>
 </div>
 
+<section id="ohr" class="nacht ohr-band" aria-labelledby="ohr-titel">
+  <div class="wrap ohr-raster">
+    <div class="ohr-buehne">
+      <div class="ohr-rahmen">
+        <svg viewBox="236 16 232 344" role="img" aria-label="Drawn ear that gains the piercings from the course as you scroll">
+          <defs>
+            <linearGradient id="ohrTitan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#C9D0D8"/><stop offset="1" stop-color="#7D8792"/></linearGradient>
+            <radialGradient id="ohrKugel" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#D8DEE5"/><stop offset="1" stop-color="#7C8692"/></radialGradient>
+            <radialGradient id="ohrGlanz"><stop offset="0" stop-color="#F0DDB0" stop-opacity=".9"/><stop offset="1" stop-color="#F0DDB0" stop-opacity="0"/></radialGradient>
+          </defs>
+          <path class="ohr-form" d="M262 118 C258 70 292 34 342 32 C398 30 436 70 438 128 C440 172 424 204 408 232 C396 254 392 270 392 292 C392 322 372 344 344 344 C316 344 300 326 298 304 C296 286 286 276 274 262 C262 248 258 232 262 214 C266 196 280 190 280 174 C280 156 264 146 262 118 Z"/>
+          <path class="ohr-linie" d="M286 120 C286 86 312 60 346 60 C388 60 412 92 412 132 C412 168 398 194 386 216"/>
+          <path class="ohr-linie" d="M318 112 C340 104 372 110 384 132 C394 152 388 182 374 206 C362 228 352 244 350 262"/>
+          <path class="ohr-muschel" d="M306 172 C318 156 346 156 360 174 C372 192 366 222 348 236 C332 248 312 244 302 228 C294 214 296 186 306 172 Z"/>
+          <path class="ohr-linie" d="M276 214 C268 226 270 244 282 252 C290 246 292 226 286 214 Z"/>
+          <g class="stueck" data-stueck="lobe"><circle class="glanz" cx="336" cy="318" r="22"/><circle cx="336" cy="318" r="7" fill="url(#ohrKugel)"/></g>
+          <g class="stueck" data-stueck="upper-lobe"><circle class="glanz" cx="366" cy="290" r="30"/><circle cx="354" cy="304" r="5" fill="url(#ohrKugel)"/><circle cx="366" cy="290" r="5" fill="url(#ohrKugel)"/><circle cx="375" cy="273" r="5" fill="url(#ohrKugel)"/></g>
+          <g class="stueck" data-stueck="helix"><circle class="glanz" cx="438" cy="168" r="26"/><path d="M432 157 A13 13 0 1 0 446 166" fill="none" stroke="url(#ohrTitan)" stroke-width="3.4" stroke-linecap="round"/><circle cx="440" cy="157" r="4.2" fill="url(#ohrKugel)"/></g>
+          <g class="stueck" data-stueck="tragus"><circle class="glanz" cx="281" cy="232" r="20"/><circle cx="281" cy="232" r="5" fill="url(#ohrKugel)"/></g>
+          <g class="stueck" data-stueck="rook"><circle class="glanz" cx="326" cy="112" r="22"/><path d="M324 101 C330 108 330 118 327 124" fill="none" stroke="url(#ohrTitan)" stroke-width="3" stroke-linecap="round"/><circle cx="324" cy="100" r="3.6" fill="url(#ohrKugel)"/><circle cx="327" cy="125" r="4.4" fill="url(#ohrKugel)"/></g>
+          <g class="stueck" data-stueck="industrial"><circle class="glanz" cx="362" cy="100" r="40"/><path d="M296 80 L430 120" stroke="url(#ohrTitan)" stroke-width="3.4" stroke-linecap="round"/><circle cx="294" cy="79" r="5" fill="url(#ohrKugel)"/><circle cx="432" cy="121" r="5" fill="url(#ohrKugel)"/></g>
+        </svg>
+      </div>
+    </div>
+    <div class="ohr-text">
+      <p class="label">What you learn</p>
+      <h2 class="sec-title" id="ohr-titel">Piercing by piercing to the finished ear.</h2>
+      <ol class="ohr-liste">
+        <li data-stueck="lobe"><h3>Lobe</h3><p>The classic in the earlobe. Every move is mastered here before you go further.</p></li>
+        <li data-stueck="upper-lobe"><h3>Upper Lobe</h3><p>Three points in a curve, equal gaps, carefully measured.</p></li>
+        <li data-stueck="tragus"><h3>Tragus</h3><p>Slowly and under control, so the needle does not go into the ear.</p></li>
+        <li data-stueck="rook"><h3>Rook</h3><p>From the top through the cartilage fold, with a receiving tube.</p></li>
+        <li data-stueck="helix"><h3>Helix</h3><p>The ring on the ear rim, inserted open, the ball placed with tweezers.</p></li>
+        <li data-stueck="industrial"><h3>Industrial</h3><p>Two piercings, one long bar, all on one line.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section id="ablauf" aria-labelledby="ablauf-titel">
   <div class="wrap">
     <p class="label">How the course works</p>
@@ -597,6 +636,7 @@
 <script src="../assets/zahlung.js" defer></script>
 <script src="../assets/main.js" defer></script>
 <script src="../assets/animation.js" defer></script>
+<script src="../assets/ohr.js" defer></script>
 <script src="../assets/menue.js" defer></script>
 <script src="../assets/chatbot.js?v=2" defer></script>
 </body>
