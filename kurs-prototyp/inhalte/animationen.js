@@ -805,9 +805,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Steps 1–4: greet, clarify which piercing is wanted, ease any fear. The client fills in the consent form.",
         es: "Pasos 1–4: saludar, aclarar qué piercing se quiere, quitar el miedo. El cliente rellena el consentimiento." },
       svg: szene(blatt(330, 80, "einverstaendnis", true) + blase(190, 120, "welchesPiercing", 220)) },
-    { text: { de: "Schritt 4a: Hände desinfizieren und sterile Handschuhe anziehen. Sie bleiben den ganzen Vorgang über an. Schritt 5: Während der Kunde die Erklärung ausfüllt, den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray. In die Fächer von links: Kugelgreifer, Stift, Nadel, Klemmzange, Schere. Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben. Alles bleibt noch in seiner Sterilverpackung, das Tray abgedeckt. Den Nadelabwurfbehälter in Reichweite der Arbeitshand stellen.",
-        en: "Step 4a: disinfect your hands and put on sterile gloves. They stay on for the whole procedure. Step 5: while the client fills in the form, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it. In the compartments from the left: ball grabber, marker, needle, holding pliers, scissors. The Snaptile goes above the tray, the initial jewelry to its left. Everything stays in its sterile packaging for now, the tray covered. Place the sharps container within reach of your working hand.",
-        es: "Paso 4a: desinfecta tus manos y ponte guantes estériles. Se quedan puestos durante todo el procedimiento. Paso 5: mientras el cliente rellena la declaración, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable. En los compartimentos, de izquierda a derecha: pinza de bolas, rotulador, aguja, pinza de sujeción y tijeras. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Todo sigue de momento en su envase estéril y la bandeja tapada. Coloca el contenedor de agujas al alcance de la mano de trabajo." },
+    { text: { de: "Schritt 4a: Hände desinfizieren und sterile Handschuhe anziehen. Sie bleiben den ganzen Vorgang über an. Schritt 5: Während der Kunde die Erklärung ausfüllt, den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray. In die Fächer von links: Kugelgreifer, Stift, Nadel, Klemmzange, Schere. Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben. Die Instrumente bleiben dabei in ihrer Sterilverpackung; jede Verpackung öffnest du erst unmittelbar vor der Benutzung. Die Kugeln legst du ausgepackt in die kleinen Fächer und desinfizierst sie mit Kodan. Den Nadelabwurfbehälter in Reichweite der Arbeitshand stellen.",
+        en: "Step 4a: disinfect your hands and put on sterile gloves. They stay on for the whole procedure. Step 5: while the client fills in the form, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it. In the compartments from the left: ball grabber, marker, needle, holding pliers, scissors. The Snaptile goes above the tray, the initial jewelry to its left. The instruments stay in their sterile packaging; you open each pack only right before you use it. Put the balls unpacked into the small compartments and disinfect them with Kodan. Place the sharps container within reach of your working hand.",
+        es: "Paso 4a: desinfecta tus manos y ponte guantes estériles. Se quedan puestos durante todo el procedimiento. Paso 5: mientras el cliente rellena la declaración, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable. En los compartimentos, de izquierda a derecha: pinza de bolas, rotulador, aguja, pinza de sujeción y tijeras. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Los instrumentos siguen en su envase estéril; cada envase lo abres justo antes de usarlo. Las bolas las pones sin envase en los compartimentos pequeños y las desinfectas con Kodan. Coloca el contenedor de agujas al alcance de la mano de trabajo." },
       svg: szene(arbeitsplatz()) },
     { text: { de: "Schritte 6–7: Für eine ruhige Atmosphäre sorgen, die Stelle begutachten und die Schmuckart wählen. Die genaue Länge mit Überlänge legst du erst nach dem Messen fest.",
         en: "Steps 6–7: create a calm atmosphere, examine the spot and choose the type of jewelry. You only fix the exact length, with extra length, after measuring.",
@@ -1034,7 +1034,12 @@ window.KURS = window.KURS || { module: [] };
   }
   function schmuckGerade(o, x, kugelVorn, kugelHinten) {
     // Labret (Platte auf der Austrittsseite) oder Barbell; x = vorderes Stabende, Länge mit Überlänge
-    var L = o.laenge, g = '<g filter="url(#aSchatten)"><rect x="' + x + '" y="' + (Y - 4) + '" width="' + L + '" height="8" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/>';
+    var L = o.laenge, g = '<g filter="url(#aSchatten)">';
+    if (o.schmuckWort === "banane") {
+      // Banane: leicht gebogener Stab, die Enden liegen auf der Stichlinie
+      var bg = "M" + x + " " + Y + " Q" + (x + L / 2) + " " + (Y - 22) + " " + (x + L) + " " + Y;
+      g += '<path d="' + bg + '" fill="none" stroke="#7D8792" stroke-width="9" stroke-linecap="round"/><path d="' + bg + '" fill="none" stroke="url(#aTitan)" stroke-width="6.4" stroke-linecap="round"/>';
+    } else g += '<rect x="' + x + '" y="' + (Y - 4) + '" width="' + L + '" height="8" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/>';
     if (o.schmuck === "labret") g += '<rect x="' + (x + L - 2) + '" y="' + (Y - 22) + '" width="8" height="44" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/>';
     else if (kugelHinten) g += '<circle cx="' + (x + L + 9) + '" cy="' + Y + '" r="11" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/>';
     if (kugelVorn) g += '<circle cx="' + (x - 9) + '" cy="' + Y + '" r="11" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/>';
@@ -1048,7 +1053,7 @@ window.KURS = window.KURS || { module: [] };
     inhalt = inhalt.replace(/<g data-hw="([^"]*)">[\s\S]*?<\/text><\/g>/g, function (m, d) {
       var a = d.split(","), z = drehPunkt(o, +a[2], +a[3]), p = drehPunkt(o, +a[0], +a[1]), b = +a[5];
       var px = Math.max(b / 2 + 10, Math.min(630 - b / 2, p[0] < 320 ? Math.min(p[0], z[0] - 60 - b / 2) : Math.max(p[0], z[0] + 60 + b / 2)));
-      var py = Math.max(76, Math.min(320, p[1]));
+      var py = Math.max(76, Math.min(px - b / 2 < 240 ? 282 : 320, p[1])); // links unten nicht über das untere Etikett
       hw.push(hinweis(px, py, z[0], z[1], a[4], b)); return "";
     });
     inhalt = inhalt.replace(/<text[^>]*>[^<]*<\/text>/g, "");
@@ -1931,7 +1936,7 @@ window.KURS = window.KURS || { module: [] };
     },
     "labor-rook": {
       ton: "inhalte/ton/rook/",
-      titel: { de: "Animation: Rook mit Banane", en: "Animation: rook with a curved barbell", es: "Animación: rook con banana" },
+      titel: { de: "Animation: Rook mit Banane (Gruppe B)", en: "Animation: rook with a curved barbell (group B)", es: "Animación: rook con banana (grupo B)" },
       hinweis: { de: "Schematische Darstellung, nicht maßstabsgetreu. Den echten Clip aus dem Studio gibt es bald.",
         en: "Schematic illustration, not to scale. The real clip from the studio is coming soon.",
         es: "Ilustración esquemática, no a escala. Pronto estará el vídeo real del estudio." },
@@ -1994,7 +1999,7 @@ window.KURS = window.KURS || { module: [] };
     },
     "labor-christina": {
       ton: "inhalte/ton/christina/",
-      titel: { de: "Animation: Christina mit Banane", en: "Animation: Christina with a curved barbell", es: "Animación: Christina con banana" },
+      titel: { de: "Animation: Christina mit Banane (Gruppe B)", en: "Animation: Christina with a curved barbell (group B)", es: "Animación: Christina con banana (grupo B)" },
       hinweis: { de: "Schematische Darstellung ohne Körperabbildung, nicht maßstabsgetreu.",
         en: "Schematic illustration without depicting the body, not to scale.",
         es: "Ilustración esquemática sin representar el cuerpo, no a escala." },
