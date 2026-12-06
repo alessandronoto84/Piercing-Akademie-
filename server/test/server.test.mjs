@@ -100,14 +100,18 @@ test("Fortschritt und prüfbare Bescheinigung", async () => {
   const put = await fetch(BASIS + "/api/fortschritt", { method: "PUT", headers: { Cookie: cookie, "Content-Type": "application/json" }, body: JSON.stringify(stand) });
   assert.equal(put.status, 200);
   assert.match(await (await get("/kurs/konto.js", cookie)).text(), /"richtig":40/);
-  const b = await (await post("/api/bescheinigung", { name: "Test Person" }, cookie)).json();
+  assert.equal((await post("/api/bescheinigung", { name: "Test Person" }, cookie)).status, 400); // ohne Geburtsdatum
+  assert.equal((await post("/api/bescheinigung", { name: "Test Person", geburt: "2999-01-01" }, cookie)).status, 400); // in der Zukunft
+  const b = await (await post("/api/bescheinigung", { name: "Test Person", geburt: "1990-05-01" }, cookie)).json();
+  assert.equal(b.geburt, "1990-05-01");
   assert.match(b.nr, /^PA-2026-[A-F0-9]{6}$/);
-  const zweit = await (await post("/api/bescheinigung", { name: "Anderer Name" }, cookie)).json();
+  const zweit = await (await post("/api/bescheinigung", { name: "Anderer Name", geburt: "1980-01-01" }, cookie)).json();
+  assert.equal(zweit.geburt, "1990-05-01");
   assert.equal(zweit.nr, b.nr);
   assert.equal(zweit.name, "Test Person");
   const p = await get("/pruefen?nr=" + b.nr);
   assert.equal(p.status, 200);
-  assert.match(await p.text(), /Gültig[\s\S]*Test Person/);
+  assert.match(await p.text(), /Gültig[\s\S]*Test Person[\s\S]*geboren am 01.05.1990/);
   assert.equal((await get("/pruefen?nr=PA-2026-000000")).status, 404);
 });
 

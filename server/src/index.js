@@ -133,7 +133,7 @@ async function kurs(req, env, url, p) {
   // Kontodaten und gespeicherter Fortschritt für die Fahrschule
   if (p === "/kurs/konto.js") {
     const f = await env.DB.prepare("SELECT daten FROM fortschritt WHERE email = ?").bind(s.email).first();
-    const b = await env.DB.prepare("SELECT nr, datum FROM bescheinigungen WHERE email = ?").bind(s.email).first();
+    const b = await env.DB.prepare("SELECT nr, datum, geburt FROM bescheinigungen WHERE email = ?").bind(s.email).first();
     const konto = { email: s.email, name: s.kunde.name || "", paket: s.kunde.paket, sprache: s.kunde.sprache || "de", admin: s.admin, gueltigBis: s.kunde.gueltig_bis, fortschritt: f ? JSON.parse(f.daten) : null, bescheinigung: b || null };
     return new Response("window.PA_KONTO = " + JSON.stringify(konto).replace(/</g, "\\u003c") + ";", {
       headers: { "Content-Type": "text/javascript; charset=utf-8", "Cache-Control": "private, no-store" }
@@ -468,21 +468,25 @@ async function bescheinigung(req, env, s) {
   const stand = f ? JSON.parse(f.daten) : null;
   const sim = stand && stand.simulation;
   if (!sim || !sim.bestanden) return json({ fehler: "nicht_bestanden" }, 400);
-  const { name } = await req.json().catch(() => ({}));
+  const { name, geburt } = await req.json().catch(() => ({}));
   const n = String(name || s.kunde.name || "").trim().slice(0, 80);
   if (!n) return json({ fehler: "name" }, 400);
+  // Geburtsdatum für die eindeutige Zuordnung (Pflicht): JJJJ-MM-TT, gültiges Datum, nicht in der Zukunft, nicht vor 1900
+  const g = String(geburt || "").trim();
+  const gd = /^\d{4}-\d{2}-\d{2}$/.test(g) ? new Date(g + "T00:00:00Z") : null;
+  if (!gd || isNaN(gd) || gd.toISOString().slice(0, 10) !== g || g > new Date().toISOString().slice(0, 10) || g < "1900-01-01") return json({ fehler: "geburt" }, 400);
   const datum = (sim.datum || new Date().toISOString().slice(0, 10));
   const nr = "PA-" + datum.slice(0, 4) + "-" + zufall(4).toUpperCase().slice(0, 6);
-  await env.DB.prepare("INSERT INTO bescheinigungen (nr, email, name, datum, richtig, gesamt) VALUES (?, ?, ?, ?, ?, ?)").bind(nr, s.email, n, datum, sim.richtig, sim.gesamt).run();
-  return json({ nr, email: s.email, name: n, datum, richtig: sim.richtig, gesamt: sim.gesamt });
+  await env.DB.prepare("INSERT INTO bescheinigungen (nr, email, name, geburt, datum, richtig, gesamt) VALUES (?, ?, ?, ?, ?, ?, ?)").bind(nr, s.email, n, g, datum, sim.richtig, sim.gesamt).run();
+  return json({ nr, email: s.email, name: n, geburt: g, datum, richtig: sim.richtig, gesamt: sim.gesamt });
 }
 
 async function pruefSeite(env, url) {
   const nr = String(url.searchParams.get("nr") || "").trim().toUpperCase();
-  const b = /^PA-\d{4}-[A-F0-9]{6}$/.test(nr) ? await env.DB.prepare("SELECT nr, name, datum, richtig, gesamt FROM bescheinigungen WHERE nr = ?").bind(nr).first() : null;
+  const b = /^PA-\d{4}-[A-F0-9]{6}$/.test(nr) ? await env.DB.prepare("SELECT nr, name, geburt, datum, richtig, gesamt FROM bescheinigungen WHERE nr = ?").bind(nr).first() : null;
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const inhalt = !nr ? "<p>Bitte die Nummer der Bescheinigung angeben, zum Beispiel <code>/pruefen?nr=PA-2026-1A2B3C</code>.</p>"
-    : b ? "<p><strong>Gültig.</strong> Die Bescheinigung " + esc(b.nr) + " wurde am " + esc(b.datum) + " für <strong>" + esc(b.name) + "</strong> ausgestellt (Prüfungssimulation: " + b.richtig + " von " + b.gesamt + ").</p>"
+    : b ? "<p><strong>Gültig.</strong> Die Bescheinigung " + esc(b.nr) + " wurde am " + esc(b.datum) + " für <strong>" + esc(b.name) + "</strong>" + (b.geburt ? ", geboren am " + esc(b.geburt.split("-").reverse().join(".")) : "") + " ausgestellt (Prüfungssimulation: " + b.richtig + " von " + b.gesamt + ").</p>"
       : "<p><strong>Nicht gefunden.</strong> Zu dieser Nummer gibt es keine Bescheinigung der Piercing Akademie.</p>";
   return new Response('<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bescheinigung prüfen – Piercing Akademie</title><link rel="stylesheet" href="/assets/styles.css"></head><body><main class="wrap" style="padding-block:60px"><article class="legal"><p class="label">Piercing Akademie</p><h1 class="sec-title">Bescheinigung prüfen</h1>' + inhalt + '<p><a href="/">Zur Startseite</a></p></article></main></body></html>',
     { status: b || !nr ? 200 : 404, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });

@@ -59,6 +59,7 @@ CREATE TABLE IF NOT EXISTS bescheinigungen (
   nr TEXT PRIMARY KEY,
   email TEXT UNIQUE,
   name TEXT,
+  geburt TEXT,          -- Geburtsdatum JJJJ-MM-TT (eindeutige Zuordnung; ältere Datenbanken: ALTER TABLE bescheinigungen ADD COLUMN geburt TEXT)
   datum TEXT,
   richtig INTEGER,
   gesamt INTEGER
