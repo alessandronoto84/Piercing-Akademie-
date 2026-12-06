@@ -780,14 +780,23 @@
     });
   }
   // Unterschrift von Alessandro (Bild mit durchsichtigem Hintergrund); fehlt die Datei, bleibt nur der Name
+  // Bescheinigung und Zertifikat werden immer in Deutsch, Englisch und Spanisch gedruckt (z. B. für Bewerbungen im Ausland)
+  var URKUNDE_SPRACHEN = ["de", "en", "es"];
+  var MODULTITEL = {"de": ["Berufsbild und Geschichte", "Recht, Haftung, Einverständnis", "Anatomie, Haut und Wundheilung", "Schmerz und Betäubung", "Hygiene und steriles Arbeiten", "Material und Schmuck", "Werkzeuge und Instrumente", "Piercing-Arten", "Ablauf, Kundengespräch, Notfälle", "Pflege und Wundheilstörungen", "Studio starten"], "en": ["The profession and its history", "Law, liability, consent", "Anatomy, skin and wound healing", "Pain and anesthesia", "Hygiene and sterile working", "Materials and jewelry", "Tools and instruments", "Types of piercing", "Procedure, client consultation, emergencies", "Aftercare and wound healing problems", "Starting a studio"], "es": ["La profesión y su historia", "Derecho, responsabilidad, consentimiento", "Anatomía, piel y cicatrización de heridas", "Dolor y anestesia", "Higiene y trabajo estéril", "Materiales y joyería", "Herramientas e instrumental", "Tipos de piercing", "Procedimiento, conversación con el cliente, emergencias", "Cuidados y trastornos de la cicatrización", "Abrir un estudio"]};
+  function trIn(L, s, p) {
+    var t = L !== "de" && KURS.ui && KURS.ui[L] && typeof KURS.ui[L][s] === "string" ? KURS.ui[L][s] : s;
+    return p ? t.replace(/\{(\w+)\}/g, function (m, k) { return p[k] != null ? String(p[k]) : m; }) : t;
+  }
+  function datumIn(L, d) { return new Date(d + "T12:00:00").toLocaleDateString(L === "en" ? "en-GB" : L === "es" ? "es-ES" : "de-DE", { day: "numeric", month: "long", year: "numeric" }); }
   // Runder Stempel der Akademie (links unten auf Bescheinigung und Zertifikat), leicht schräg wie von Hand gestempelt
-  function stempel(id) {
+  function stempel(id, L) {
+    L = L || SPRACHE;
     var f = "#2F4596";
     return '<svg class="k-stempel" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="' + id + '" d="M100 100 m-72 0 a72 72 0 1 1 144 0 a72 72 0 1 1 -144 0"/></defs>' +
       '<g fill="none" stroke="' + f + '"><circle cx="100" cy="100" r="94" stroke-width="4"/><circle cx="100" cy="100" r="86" stroke-width="1.5"/><circle cx="100" cy="100" r="56" stroke-width="1.5"/></g>' +
       '<text fill="' + f + '" font-size="15" font-weight="700" letter-spacing="3.6" textLength="445" font-family="Arial,Helvetica,sans-serif"><textPath href="#' + id + '" startOffset="0">DIE PIERCING AKADEMIE \u2022 LINGEN (EMS) \u2022</textPath></text>' +
-      '<text x="100" y="92" text-anchor="middle" fill="' + f + '" font-size="15" font-weight="700" font-family="Arial,Helvetica,sans-serif">' + tr("ONLINE") + '</text>' +
-      '<text x="100" y="112" text-anchor="middle" fill="' + f + '" font-size="13" font-weight="700" font-family="Arial,Helvetica,sans-serif">' + tr("FAHRSCHULE") + '</text>' +
+      '<text x="100" y="92" text-anchor="middle" fill="' + f + '" font-size="15" font-weight="700" font-family="Arial,Helvetica,sans-serif">' + trIn(L, "ONLINE") + '</text>' +
+      '<text x="100" y="112" text-anchor="middle" fill="' + f + '" font-size="13" font-weight="700" font-family="Arial,Helvetica,sans-serif">' + trIn(L, "FAHRSCHULE") + '</text>' +
       '<text x="100" y="132" text-anchor="middle" fill="' + f + '" font-size="12" font-family="Arial,Helvetica,sans-serif">\u2605 \u2605 \u2605</text></svg>';
   }
   var UNTERSCHRIFT = '<img class="k-unterschrift" src="inhalte/bilder/unterschrift.png" alt="" onerror="this.remove()">';
@@ -802,43 +811,50 @@
     var name = (ausgestellt && ausgestellt.name) || stand.name || (KONTO && KONTO.name) || "";
     if (ausgestellt) datum = ausgestellt.datum;
     var geburt = (ausgestellt && ausgestellt.geburt) || stand.geburt || "";
-    function gebText(g) { return g ? tr("geboren am {datum}", { datum: datumText(new Date(g + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) }) : tr("geboren am …"); }
+    function gebIn(L, g) { return g ? trIn(L, "geboren am {datum}", { datum: datumIn(L, g) }) : trIn(L, "geboren am …"); }
+    var LOGO = (document.querySelector(".brand img") || {}).src;
+    var nrText = ausgestellt ? esc(ausgestellt.nr) : KONTO ? "" : pruefnummer(name, datum, sim.richtig);
+    function urkunden(L) {
+      var t = function (x, p) { return trIn(L, x, p); };
+      var kopf = '<div class="k-urkunde-kopf"><img src="' + LOGO + '" alt="" width="44" height="44"><span>Die Piercing Akademie</span></div>';
+      var person = '<p class="k-urkunde-name js-name" data-l="' + L + '">' + (esc(name) || t("Dein Name")) + '</p><p class="k-urkunde-geb js-geb" data-l="' + L + '">' + gebIn(L, geburt) + "</p>";
+      var liste = '<ul class="k-urkunde-module">' + MODULTITEL[L].map(function (x, i) { return "<li>" + zwei(i + 1) + " " + esc(x) + "</li>"; }).join("") + (LABOR ? "<li>+ " + t("Praxislabor: praktische Übungen") + "</li>" : "") + "</ul>";
+      var datumZelle = function (id) { return '<div class="k-mit-stempel">' + stempel(id, L) + "<span>" + datumIn(L, datum) + "</span>" + t("Datum") + "</div>"; };
+      var unterschrift = "<div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + t("Piercing Akademie, Lingen (Ems)") + "</div>";
+      return '<article class="k-urkunde" lang="' + L + '" aria-label="' + t("Bescheinigung") + '">' + kopf +
+          '<p class="label">' + t("Bescheinigung") + "</p><h2>" + t("Online-Kurs erfolgreich abgeschlossen") + "</h2>" + person +
+          "<p>" + t("hat alle {n} Module des Online-Kurses der Piercing Akademie bearbeitet und jede Modulprüfung sowie die abschließende Prüfungssimulation erfolgreich bestanden.", { n: MODULTITEL[L].length }) + "</p>" + liste +
+          '<div class="k-urkunde-fuss">' + datumZelle("st-b-" + L) + '<div><span class="js-nr">' + (nrText || t("wird vergeben")) + "</span>" + t("Nummer") + "</div>" + unterschrift + "</div>" +
+          (KONTO && ausgestellt ? '<p class="fine">' + t("Prüfbar unter {adresse}", { adresse: "piercingakademie.de/pruefen?nr=" + esc(ausgestellt.nr) }) + "</p>" : "") +
+          '<p class="fine">' + t("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Nach einem Praxistag im Studio erhältst du zusätzlich das Praxis-Zertifikat der Piercing Akademie.") + "</p>" +
+        "</article>" +
+        // Zertifikat Online-Fahrschule: ohne Ergebnis und ohne Nummer, zum Aufhängen
+        '<article class="k-urkunde k-zertifikat" lang="' + L + '" aria-label="' + t("Zertifikat") + '">' + kopf +
+          '<p class="label">' + t("Zertifikat") + "</p><h2>" + t("Online-Fahrschule") + "</h2>" + person +
+          "<p>" + t("hat die Online-Fahrschule der Piercing Akademie erfolgreich abgeschlossen und dabei diese Inhalte gelernt:") + "</p>" + liste +
+          '<div class="k-urkunde-fuss k-zertifikat-fuss">' + datumZelle("st-z-" + L) + unterschrift + "</div>" +
+        "</article>";
+    }
+    var andere = URKUNDE_SPRACHEN.filter(function (x) { return x !== SPRACHE; });
     app.innerHTML = '<section class="k-kopf k-nicht-drucken"><p class="label">' + tr("Abschluss") + "</p><h1>" + tr("Bescheinigung über den Online-Teil") + '</h1><p class="lead">' + tr("Trag deinen Namen und dein Geburtsdatum so ein, wie sie auf der Bescheinigung und dem Zertifikat stehen sollen. Über „Drucken“ kannst du beide ausdrucken oder als PDF speichern.") + "</p>" +
       '<div class="field k-suche"><label for="b-name">' + tr("Vor- und Nachname") + '</label><input id="b-name" type="text" autocomplete="name" maxlength="60" value="' + esc(name) + '"' + (ausgestellt ? " readonly" : "") + "></div>" +
       '<div class="field k-suche"><label for="b-geburt">' + tr("Geburtsdatum") + '</label><input id="b-geburt" type="date" autocomplete="bday" max="' + new Date().toISOString().slice(0, 10) + '" value="' + esc(geburt) + '"' + (ausgestellt && ausgestellt.geburt ? " readonly" : "") + "></div>" +
       (KONTO && !ausgestellt ? '<p class="fine">' + tr("Beim ersten Drucken wird die Bescheinigung mit diesem Namen ausgestellt und eine prüfbare Nummer vergeben. Danach lässt sich der Name nicht mehr ändern.") + "</p>" : "") +
+      '<p class="fine">' + tr("Du bekommst Bescheinigung und Zertifikat in drei Sprachen: Deutsch, Englisch und Spanisch, zum Beispiel für eine Bewerbung im Ausland. Beim Drucken entstehen 6 Seiten.") + "</p>" +
       '<p><button type="button" class="btn" id="b-drucken">' + tr("Drucken oder als PDF speichern") + "</button></p></section>" +
-      '<article class="k-urkunde" aria-label="' + tr("Bescheinigung") + '">' +
-        '<div class="k-urkunde-kopf"><img src="' + (document.querySelector(".brand img") || {}).src + '" alt="" width="44" height="44"><span>Die Piercing Akademie</span></div>' +
-        '<p class="label">' + tr("Bescheinigung") + "</p><h2>" + tr("Online-Kurs erfolgreich abgeschlossen") + "</h2>" +
-        '<p class="k-urkunde-name" id="b-ausgabe">' + (esc(name) || tr("Dein Name")) + '</p><p class="k-urkunde-geb" id="b-geb">' + gebText(geburt) + "</p>" +
-        "<p>" + tr("hat alle {n} Module des Online-Kurses der Piercing Akademie bearbeitet, jede Modulprüfung bestanden (Hygiene sowie Ablauf und Notfälle mit mindestens 85 %) und die Prüfungssimulation mit <strong>{r} von {g}</strong> richtigen Antworten abgeschlossen.", { n: MODULE.length, r: sim.richtig, g: sim.gesamt }) + "</p>" +
-        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + (LABOR ? "<li>+ " + tr("Praxislabor: praktische Übungen") + "</li>" : "") + "</ul>" +
-        '<div class="k-urkunde-fuss"><div class="k-mit-stempel">' + stempel("st-b") + '<span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + '</div><div><span id="b-nr">' + (ausgestellt ? esc(ausgestellt.nr) : KONTO ? tr("wird vergeben") : pruefnummer(name, datum, sim.richtig)) + "</span>" + tr("Nummer") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
-        (KONTO ? '<p class="fine" id="b-pruefen">' + (ausgestellt ? tr("Prüfbar unter {adresse}", { adresse: "piercingakademie.de/pruefen?nr=" + esc(ausgestellt.nr) }) : "") + "</p>" : "") +
-        '<p class="fine">' + tr("Die Bescheinigung bestätigt den theoretischen Online-Teil. Sie ist kein staatlich anerkannter Abschluss und keine behördliche Erlaubnis. Nach einem Praxistag im Studio erhältst du zusätzlich das Praxis-Zertifikat der Piercing Akademie.") + "</p>" +
-      "</article>" +
-      // Zertifikat Online-Fahrschule: ohne Ergebnis und ohne Nummer, zum Aufhängen
-      '<article class="k-urkunde k-zertifikat" aria-label="' + tr("Zertifikat") + '">' +
-        '<div class="k-urkunde-kopf"><img src="' + (document.querySelector(".brand img") || {}).src + '" alt="" width="44" height="44"><span>Die Piercing Akademie</span></div>' +
-        '<p class="label">' + tr("Zertifikat") + "</p><h2>" + tr("Online-Fahrschule") + "</h2>" +
-        '<p class="k-urkunde-name" id="z-ausgabe">' + (esc(name) || tr("Dein Name")) + '</p><p class="k-urkunde-geb" id="z-geb">' + gebText(geburt) + "</p>" +
-        "<p>" + tr("hat die Online-Fahrschule der Piercing Akademie erfolgreich abgeschlossen und dabei diese Inhalte gelernt:") + "</p>" +
-        '<ul class="k-urkunde-module">' + MODULE.map(function (m) { return "<li>" + zwei(m.nr) + " " + esc(m.titel) + "</li>"; }).join("") + (LABOR ? "<li>+ " + tr("Praxislabor: praktische Übungen") + "</li>" : "") + "</ul>" +
-        '<div class="k-urkunde-fuss k-zertifikat-fuss"><div class="k-mit-stempel">' + stempel("st-z") + '<span>' + datumText(new Date(datum + "T12:00:00"), { day: "numeric", month: "long", year: "numeric" }) + "</span>" + tr("Datum") + "</div><div>" + UNTERSCHRIFT + "<span>Alessandro Noto</span>" + tr("Piercing Akademie, Lingen (Ems)") + "</div></div>" +
-      "</article>";
+      '<div class="k-urkunden">' + urkunden(SPRACHE) + '<div class="k-nur-druck">' + andere.map(urkunden).join("") + "</div></div>";
     var feld = document.getElementById("b-name");
     feld.addEventListener("input", function () {
       if (ausgestellt) return;
       stand.name = feld.value.trim(); speichern();
-      document.getElementById("b-ausgabe").textContent = stand.name || tr("Dein Name"); document.getElementById("z-ausgabe").textContent = stand.name || tr("Dein Name");
-      if (!KONTO) document.getElementById("b-nr").textContent = pruefnummer(stand.name, datum, sim.richtig);
+      Array.prototype.forEach.call(app.querySelectorAll(".js-name"), function (e) { e.textContent = stand.name || trIn(e.getAttribute("data-l"), "Dein Name"); });
+      if (!KONTO) Array.prototype.forEach.call(app.querySelectorAll(".js-nr"), function (e) { e.textContent = pruefnummer(stand.name, datum, sim.richtig); });
     });
     var gebFeld = document.getElementById("b-geburt");
     gebFeld.addEventListener("input", function () {
       if (ausgestellt && ausgestellt.geburt) return;
       stand.geburt = gebFeld.value; speichern();
-      document.getElementById("b-geb").textContent = gebText(stand.geburt); document.getElementById("z-geb").textContent = gebText(stand.geburt);
+      Array.prototype.forEach.call(app.querySelectorAll(".js-geb"), function (e) { e.textContent = gebIn(e.getAttribute("data-l"), stand.geburt); });
     });
     document.getElementById("b-drucken").addEventListener("click", function () {
       if (!feld.value.trim()) { feld.focus(); feld.setAttribute("aria-invalid", "true"); return; }
