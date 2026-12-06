@@ -65,7 +65,8 @@ KURS.module.push({
           "Product",
           "Effect",
           "Note"
-        ], zeilen: [["Ice spray", "The intense, brief cold numbs the nerve endings for a short time", "Takes effect immediately"], ["Lidocaine ointment (Xylocaine)", "Available over the counter at the pharmacy, for example as EMLA cream; well absorbed through mucous membranes (mouth, intimate area), also available as a spray", "Permitted (over the counter, external use), but not recommended by the Academy"]] },
+        ], zeilen: [["Ice spray", "The intense, brief cold numbs the nerve endings for a short time", "Takes effect immediately. The Academy does not use ice spray."], ["Lidocaine ointment (Xylocaine)", "Available over the counter at the pharmacy, for example as EMLA cream; well absorbed through mucous membranes (mouth, intimate area), also available as a spray", "Permitted (over the counter, external use), but not recommended by the Academy"]] },
+        { typ: "merke", text: "The Academy does not use ice spray and does not anesthetize: the client breathes out during the piercing, and that is enough. In some regions, freezing spray is explicitly banned in piercing studios, and anesthesia by injection is reserved for doctors." },
         { typ: "achtung", text: "When using lidocaine, always allow time for it to take effect, point out side effects and rule out interactions with other medicines (for example beta blockers, i.e. medicines for heart rhythm and heart rate), especially in the mouth. You must ask the client about tolerance beforehand: in writing and once again verbally." },
         { typ: "praxis", text: "You don’t have to memorize a list of medicines. What matters is this: if a client reports taking medication and you cannot reliably clarify tolerance, you do without lidocaine." }
       ],

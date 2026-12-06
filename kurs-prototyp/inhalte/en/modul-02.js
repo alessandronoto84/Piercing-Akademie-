@@ -48,6 +48,7 @@ KURS.module.push({
         { typ: "liste", titel: "Minimum age: the Academy’s recommendation", punkte: ["Ear lobes (lobe): from age 10", "Other piercings: from age 14", "Cartilage piercings: from age 18", "Nipple and intimate piercings: from age 18", "Under 18 always only with the written consent of the parents or legal guardians"] },
         { typ: "merke", text: "You decide for your own studio from what age you pierce. The age limits above are the Academy’s recommendation." },
         { typ: "text", text: "The consent form therefore asks for the date of birth and ID number. For minors and for adults under legal guardianship, the parent or guardian, or the court-appointed legal representative, also signs." },
+        { typ: "text", text: "For clients under 18, a parent or legal guardian always comes along in person. They show their ID, and you also check the young person’s ID. They sign the consent on site and may be present during the piercing. You keep the consent for at least 10 years." },
         { typ: "ergaenzung", text: "At the Piercing Akademie, the rule is: participants are at least 18 years old, and all models on the practice day are adults." }
       ],
       fragen: [

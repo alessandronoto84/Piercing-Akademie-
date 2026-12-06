@@ -41,7 +41,7 @@ KURS.module.push({
           ["Lobe, only if a tunnel is wanted", "14G (orange)", "2.2 mm"]
         ] },
         { typ: "grafik", id: "gauge" },
-        { typ: "merke", text: "Academy standard: 18G cannula for 1.2 mm jewelry, 16G cannula for 1.6 mm jewelry. The Academy uses the 14G cannula only for the Prince Albert (data sheet p. 98) and for the Lobe when a tunnel is wanted; otherwise the Lobe is pierced with 18G. So the cannula is labeled one gauge step thinner than the jewelry, but is slightly thicker in diameter." },
+        { typ: "merke", text: "Academy standard: 18G cannula for 1.2 mm jewelry, 16G cannula for 1.6 mm jewelry. The Academy uses the 14G cannula only for the Prince Albert (data sheet p. 98) and for the Lobe when a tunnel is wanted; otherwise the Lobe is pierced with 18G. So the cannula is labeled one gauge step thinner than the jewelry, but is slightly thicker in diameter. You do not need 14G (Prince Albert, tunnel) at the start: both belong to Group C (module 8)." },
         { typ: "liste", punkte: [
           "The higher the gauge number, the thinner: this applies equally to cannulas and jewelry.",
           "The jewelry is inserted into the plastic sheath of the cannula. That is why the cannula is slightly thicker than the jewelry that passes through it.",
@@ -68,14 +68,14 @@ KURS.module.push({
       titel: "Biopsy punches",
       seite: "S. 65",
       inhalt: [
-        { typ: "text", text: "Skin biopsy punches are designed for single use and are available in various sizes and diameters. Punching causes only minor trauma to the skin tissue, so the wound can heal quickly." },
-        { typ: "text", text: "They are mainly used for dermal anchors, tunnels and Conch piercings. The data sheets also list the punch for Tragus and Surface; as a beginner, you pierce those with the cannula." },
+        { typ: "text", text: "Skin biopsy punches are designed for single use and are available in various sizes and diameters. The punching itself causes only minor trauma to the skin tissue. Unlike the cannula, however, the punch removes a piece of tissue, in the conch a piece of cartilage: it bleeds more and takes longer to heal." },
+        { typ: "text", text: "They are mainly used for dermal anchors and tunnels, sometimes also for Tragus, Conch and Surface; as a beginner, you pierce those with the cannula. Every punch technique belongs to Group C (module 8)." },
         { typ: "foto", id: "biopsiestanze", text: "Biopsy punch." }
       ],
       fragen: [
         ["What are biopsy punches designed for?", ["For punching the skin once (single use)", "For repeated use after autoclaving", "For stretching healed piercing channels", "For shortening the plastic sheath"], "Available in various diameters.", "S. 65"],
-        ["What are biopsy punches mainly used for?", ["Dermal anchor, tunnel and Conch", "Tongue, lip and eyebrow", "Tongue and lip frenulum", "Navel and nipple"], "They punch the skin once.", "S. 65"],
-        ["How much is the tissue traumatized by punching?", ["Only slightly", "More than with a cannula", "Not at all, because no tissue is removed", "So much that stitches are always needed"], "This allows quick healing.", "S. 65"]
+        ["What are biopsy punches mainly used for?", ["Dermal anchor and tunnel", "Tongue, lip and eyebrow", "Tongue and lip frenulum", "Navel and nipple"], "They punch the skin once.", "S. 65"],
+        ["Why do you not use the punch as a beginner?", ["The punch removes tissue: it bleeds more and takes longer to heal", "Because a punch may only be used once", "Because the punch bends the jewelry", "Because a punch is only allowed on the earlobe"], "Every punch technique belongs to Group C (module 8); as a beginner you pierce with the cannula.", "Akademie"]
       ]
     },
     {
@@ -83,11 +83,11 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Piercing clamp, IV cannula (“Braunüle”), receiving tube and ball grabber on a sterile drape.", schleife: true },
-        { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8). You only remove the clamp once the steel needle has been pulled out (module 9, step 13)." },
-        { typ: "merke", text: "Single-use or reusable: the Snaptile is a single-use tool and is thrown away after the client. The gauze clamp is reusable: it is sterilised after every client and used again. Both hold the spot equally well, so you can use either." },
+        { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8). You only remove the clamp once the steel needle has been pulled out and is in the sharps container (module 9, steps 13 and 13a)." },
+        { typ: "merke", text: "Single-use or reusable: the Snaptile is a sterile single-use tool and is thrown away after the client. The gauze clamp is sterile too, either as a single-use gauze clamp or as a reusable tool that is autoclaved after every client. The Academy standard is the Snaptile; you use the gauze clamp where the Snaptile is too small, for example for tongue, navel and nipple. The data sheet tells you which applies." },
         { typ: "text", text: "Some piercings cannot be done with a clamp. For piercings in the inner part of the ear, for example Rook and Daith, you use the receiving tube. It prevents the cannula from injuring the surrounding tissue." },
         { typ: "galerie", titel: "Clamps and receiving tube", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]] },
-        { typ: "praxis", text: "Some piercings, such as Helix or navel, can also be done freehand. For others, such as the Industrial, the data sheet lists no clamp: you pierce them freehand, even as a beginner. That requires a steady hand, so you practice freehand piercing on the practice model (silicone ear) before you do it on a client." }
+        { typ: "praxis", text: "For some piercings the data sheet gives “freehand” as the standard, for example for the Industrial (Group B). That requires a steady hand, so you practice freehand piercing on the practice model (silicone ear) before you do it on a client." }
       ],
       fragen: [
         ["What is a piercing clamp for?", ["It holds the area so the skin stays in position while piercing", "It holds the jewelry while the ball is screwed on", "It catches the cannula for Rook and Daith", "It spreads ball closure rings"], "There are many clamps for different piercings.", "S. 65"],
@@ -148,7 +148,7 @@ KURS.module.push({
       seite: "S. 35",
       inhalt: [
         { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, tweezers, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave." },
-        { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight or a caliper used outside the sterile field, are cleaned and disinfected. Used cannula needles go straight into the sharps container." },
+        { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight or a caliper used outside the sterile field, are cleaned and disinfected. A caliper that touches the client’s skin is sterile and lies in the sterile tray. Used cannula needles go straight into the sharps container." },
         { typ: "text", text: "Why the scissors, ball grabber and holding pliers must be sterile too: the scissors cut off the cannula hub right at the sheath that sits in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
       ],
       fragen: [

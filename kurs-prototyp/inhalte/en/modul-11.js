@@ -56,7 +56,7 @@ KURS.module.push({
           "Framework hygiene plan with cleaning and disinfection plan (agree it with the local public health office)",
           "Sterile goods: every batch with sterilization date and batch number",
           "Autoclave test records (tests and inspections as set out in the device manual and by the health authority)",
-          "Every client’s consent form, stored securely",
+          "Every client’s consent form, stored securely (for minors at least 10 years)",
           "Photo consents, before you publish any client pictures"
         ] }
       ],
@@ -94,7 +94,16 @@ KURS.module.push({
           "Cannulas, clamps and consumables from specialist suppliers of medical or studio supplies."
         ] },
         { typ: "merke", text: "Only buy from suppliers who provide the proof listed above: material certificates for initial jewelry, VAH listing for disinfectants, sterile individual packaging for cannulas." },
-        { typ: "praxis", text: "You will find a ready-made materials list with quantities (the Academy starter pack and silicone practice models) on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. You buy instrument trays and saline solution elsewhere. With the silicone practice models, you practice until you feel confident." }
+        { typ: "liste", titel: "Preview: the Academy starter kit", punkte: [
+          "Cannulas: 50 × 18G and 50 × 16G, plus 30 Snaptiles and 1 receiving tube. You do not need 14G at the start.",
+          "Tools: 2 holding pliers, scissors, ball grabbers (2, 3, 4 and 5 mm), caliper, ring-opening and ring-closing pliers, insertion tapers 1.2 and 1.6 mm.",
+          "Disposables: 100 pairs of sterile disposable gloves, 50 single-use skin markers (one per client), 50 disposable instrument trays, alcohol swabs, disposable pads, couch covers, sterile plasters.",
+          "Disinfection and care: Kodan, surface and instrument disinfectant, 20 × saline solution, sharps container.",
+          "Initial jewelry, sterile, titanium or PTFE: labrets 1.2 mm (7 to 12 mm), barbells 1.2 and 1.6 mm (tongue: titanium 1.6 × 20 mm), curved barbells 1.2 and 1.6 mm, horseshoes 1.2 mm (6, 8 and 9 mm), plus titanium balls.",
+          "Silicone practice models: ear, nose, mouth, tongue, navel.",
+          "Also: hand mirror, hair ties and hair clips, flashlight (ideally with green light)."
+        ] },
+        { typ: "praxis", text: "You can already see a preview of the starter kit above. The complete materials list with quantities and the offer to switch packages are on the final page “Final stage: material list and offer”; it opens once you have passed the practice exam. It also lists the shops we buy from: Youlindo (the Academy’s partner shop, www.youlindo.de) for almost everything and Murostar (www.murostar.com) for needles/cannulas, jewelry and jewelry displays. Instrument trays and saline solution are available cheaply from various suppliers; compare prices yourself. With the silicone practice models, you practice until you feel confident." }
       ],
       fragen: [
         ["Which initial jewelry do you buy?", ["G23 titanium or PTFE with material certificate", "316L, because it is cheaper", "Zircon gold titanium", "303 steel"], "See module 6.", "S. 56"],
@@ -110,7 +119,7 @@ KURS.module.push({
           "A written consent form before every piercing (module 2).",
           "Check age (module 2): the Academy recommends ear lobes (lobe) from 10, other piercings from 14, cartilage, nipple and intimate piercings from 18; under 18 only with the written consent of the parents or legal guardians. You decide for your own studio from what age you pierce.",
           "No health claims, and no advertising based on them.",
-          "You turn down piercings you have not safely mastered; you never perform piercings marked “Do not perform” (module 8).",
+          "You turn down piercings you have not safely mastered: as a beginner you only pierce Group A and turn down Group C; you never perform piercings marked “Do not perform” (Group D, module 8).",
           "If complications occur, you refer the client to a doctor."
         ] }
       ],
@@ -120,6 +129,59 @@ KURS.module.push({
         ["Does the Academy’s certificate replace an official permit?", ["No, it is proof of participation and training", "Yes, in Niedersachsen", "Yes, together with the business registration", "Yes, it is state-recognized"], "The trade office and the local public health office decide.", "Akademie"],
         ["When do you publish photos of clients’ piercings?", ["Only after written consent", "Immediately, if the face can’t be seen", "After verbal agreement", "After the withdrawal period has expired"], "See module 2.", "S. 1"],
         ["Case: A 16-year-old comes in alone and wants a piercing. What do you do?", ["Without the written consent of the parents or legal guardians you don’t pierce", "You pierce if he shows his ID", "You pierce a lobe, that is always allowed", "You pierce if he signs the consent form himself"], "Under 18 only with the written consent of the parents or legal guardians; the Academy recommends cartilage, nipple and intimate piercings only from 18 (module 2).", "Modul 2 und 8"]
+      ]
+    },
+    {
+      titel: "What happens after the course?",
+      seite: "Ergänzung",
+      entwurf: true,
+      inhalt: [
+        { typ: "text", text: "Here you see the next steps after the course. The costs are rough guide values; what applies in your federal state you clarify with the local authorities." },
+        { typ: "liste", titel: "Where to start", punkte: [
+          "Only Group A from module 8: first lobe and upper lobe, then helix, tragus and nostril.",
+          "In the Basic package, practise on the silicone model first until you feel confident.",
+          "With the Practice or Complete package, you pierce under supervision on the practice day.",
+          "Document every piercing: photo, date, healing."
+        ] },
+        { typ: "liste", titel: "Registering your business", punkte: [
+          "As a rule there is no special permit requirement: registering your business with the trade office is enough. Depending on the city it costs about €20–60."
+        ] },
+        { typ: "liste", titel: "Public health office", punkte: [
+          "Contact them before opening: hygiene plan, hygiene training, inspection of the premises.",
+          "The studio is monitored under § 36 of the German Infection Protection Act, including unannounced visits.",
+          "The rules are state law: read the hygiene regulation of your federal state.",
+          "Ask the public health office: Which hygiene training or certificate of competence is recognized? Are purely single-use instruments without an autoclave enough? What requirements apply to the room and the washbasin? What should the hygiene plan look like?"
+        ] },
+        { typ: "liste", titel: "Certificate of competence and hygiene training", punkte: [
+          "Depending on the state or public health office, hygiene training is required or strongly recommended.",
+          "Anyone who reprocesses reusable instruments themselves (autoclave) usually needs a certificate of competence for reprocessing; the courses take about 30–40 hours.",
+          "With purely single-use instruments, reprocessing is largely unnecessary.",
+          "Ask the provider about the costs."
+        ] },
+        { typ: "liste", titel: "First aid", punkte: [
+          "A first-aid course of 9 teaching units (1 day), refreshed every 2 years; costs about €45–70."
+        ] },
+        { typ: "liste", titel: "Liability insurance", punkte: [
+          "Business liability insurance that explicitly covers piercing is not required by law, but it is urgently needed.",
+          "Not every insurer covers piercing.",
+          "Costs: about a few hundred euros a year; all of a studio’s insurance policies together about €1,000–2,000 a year. The premiums depend heavily on the individual case."
+        ] },
+        { typ: "liste", titel: "Rough costs", punkte: [
+          "The starter kit (preview in the lesson “Purchasing”).",
+          "Material per piercing: cannula, Snaptile, tray, gloves, skin marker, swabs, sterile initial jewelry and aftercare product. Use your own purchase prices for this.",
+          "Later, if needed, an autoclave (class B steam steriliser) and an ultrasonic bath, but only if you use reusable instruments."
+        ] },
+        { typ: "liste", titel: "Legal matters", punkte: [
+          "Written information and consent; without information the procedure is bodily harm (module 2).",
+          "For minors: consent of the parents or legal guardians.",
+          "No anesthesia and no ice spray (module 4).",
+          "No health claims, for example for the daith or the allergy piercing."
+        ] }
+      ],
+      fragen: [
+        ["Which piercings do you start with after the course?", ["Only Group A, starting with lobe and upper lobe", "All piercings from module 8", "Group B first, because you learn most from it", "Surface and dermal anchor"], "Then helix, tragus and nostril. Group B only once you pierce the Group A piercings confidently and without complications.", "Akademie"],
+        ["What do you clarify with the public health office before opening?", ["Hygiene plan, hygiene training and the inspection of the premises", "Only the prices of your piercings", "Your business registration", "Nothing, the office will get in touch by itself"], "The rules are state law. The studio is monitored under the Infection Protection Act, including unannounced visits.", "Ergänzung"],
+        ["Is business liability insurance for piercing required by law?", ["No, but it is urgently needed; not every insurer covers piercing", "Yes, without it you cannot register your business", "No, and it is not needed either", "Only in Niedersachsen"], "Get advice before your first client (lesson “Insurance and prices”).", "Ergänzung"]
       ]
     }
   ],

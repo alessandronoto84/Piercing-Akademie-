@@ -65,7 +65,8 @@ KURS.module.push({
           "Mittel",
           "Wirkung",
           "Hinweis"
-        ], zeilen: [["Eisspray", "Die starke, kurzfristige Kälte betäubt die Nervenenden für kurze Zeit", "Wirkt direkt"], ["Lidocainsalbe (Xylocain)", "Rezeptfrei aus der Apotheke, zum Beispiel als EMLA-Creme; über Schleimhaut (Mund, Intim) gut aufgenommen, auch als Spray erhältlich", "Erlaubt (rezeptfrei, äußerlich), laut Akademie aber nicht empfohlen"]] },
+        ], zeilen: [["Eisspray", "Die starke, kurzfristige Kälte betäubt die Nervenenden für kurze Zeit", "Wirkt direkt. Die Akademie verwendet kein Eisspray."], ["Lidocainsalbe (Xylocain)", "Rezeptfrei aus der Apotheke, zum Beispiel als EMLA-Creme; über Schleimhaut (Mund, Intim) gut aufgenommen, auch als Spray erhältlich", "Erlaubt (rezeptfrei, äußerlich), laut Akademie aber nicht empfohlen"]] },
+        { typ: "merke", text: "Die Akademie verwendet kein Eisspray und betäubt nicht: Der Kunde atmet beim Stich aus, das reicht. Vereisungsspray ist in manchen Regionen für Piercingstudios ausdrücklich verboten, und eine Betäubung per Spritze ist Ärzten vorbehalten." },
         { typ: "achtung", text: "Beim Einsatz von Lidocain immer die Einwirkzeit beachten, auf Nebenwirkungen hinweisen und Wechselwirkungen mit anderen Mitteln (zum Beispiel Betablockern, das sind Mittel für Herzrhythmus und Herzfrequenz) ausschließen, besonders im Mund. Frag den Kunden zwingend vorher nach der Verträglichkeit: schriftlich und nochmals mündlich." },
         { typ: "praxis", text: "Du musst keine Medikamentenliste auswendig können. Wichtig ist: Gibt ein Kunde Medikamente an und kannst du die Verträglichkeit nicht sicher klären, verzichtest du auf Lidocain." }
       ],

@@ -4,25 +4,25 @@ window.KURS = window.KURS || { module: [] };
 KURS.lektionsfragen = {
  "8-1": [
   [
-   "¿Qué joya indica la ficha técnica «Lobe» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Lobe» como joya inicial estándar?",
    [
     "Labret",
     "Herradura (circular barbell)",
     "Aro segmento",
     "BCR (aro de bola cautiva)"
    ],
-   "Ficha técnica Lobe: joya inicial labret; cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Lobe: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 8 mm.",
    "S. 74"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Upper Lobe» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Upper Lobe» como joya inicial estándar?",
    [
     "Labret",
     "Barbell curvo (banana)",
     "Barbell",
     "Aro segmento"
    ],
-   "Ficha técnica Upper Lobe: joya inicial labret; cánula 18G, 16G; Snaptile, pinza de gasa.",
+   "Ficha técnica Upper Lobe: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 8 mm.",
    "S. 75"
   ],
   [
@@ -33,20 +33,20 @@ KURS.lektionsfragen = {
     "Cánula 20G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Upper Lobe: joya inicial labret; cánula 18G, 16G; Snaptile, pinza de gasa.",
+   "Ficha técnica Upper Lobe: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 8 mm.",
    "S. 75"
   ]
  ],
  "8-2": [
   [
-   "¿Qué joya indica la ficha técnica «Tragus» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Tragus» como joya inicial estándar?",
    [
-    "Barbell",
+    "Labret",
     "Barbell curvo (banana)",
     "Aro segmento",
     "Aro clicker"
    ],
-   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus o Snaptile, tubo receptor.",
+   "Ficha técnica Tragus: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 8 mm.",
    "S. 76"
   ],
   [
@@ -57,29 +57,29 @@ KURS.lektionsfragen = {
     "Cánula 12G",
     "Cánula 14G"
    ],
-   "Ficha técnica Tragus: cánula punch de biopsia, 18G, 16G. El estándar de la Academia es la cánula 18G (módulo 7); el punch de biopsia está pensado sobre todo para dermal anchor, túnel y conch.",
+   "Ficha técnica Tragus: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 8 mm.",
    "S. 76"
   ],
   [
-   "¿Qué instrumento indica la ficha técnica «Tragus»?",
+   "Según la ficha técnica «Tragus», ¿con qué sujetas la zona?",
    [
-    "Pinza para tragus",
+    "Snaptile",
     "Pinza para septum",
     "Pinza para bolas",
     "Pinza para lengua"
    ],
-   "Ficha técnica Tragus: joya inicial labret, BCR, barbell; cánula punch de biopsia, 18G, 16G; pinza para tragus o Snaptile, tubo receptor.",
+   "Ficha técnica Tragus: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 8 mm.",
    "S. 76"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Anti-Tragus» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Anti-Tragus» como joya inicial estándar?",
    [
-    "BCR (aro de bola cautiva)",
+    "Barbell curvo (banana)",
     "Labret",
     "Aro segmento",
     "Aro clicker"
    ],
-   "Ficha técnica Anti-Tragus: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; tubo receptor.",
+   "Ficha técnica Anti-Tragus: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 77"
   ],
   [
@@ -90,7 +90,7 @@ KURS.lektionsfragen = {
     "Punch de biopsia",
     "Cánula 12G"
    ],
-   "Ficha técnica Anti-Tragus: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; tubo receptor.",
+   "Ficha técnica Anti-Tragus: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 77"
   ],
   [
@@ -101,20 +101,20 @@ KURS.lektionsfragen = {
     "Pinza para tragus",
     "Snaptile"
    ],
-   "Ficha técnica Anti-Tragus: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; tubo receptor.",
+   "Ficha técnica Anti-Tragus: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 77"
   ]
  ],
  "8-3": [
   [
-   "¿Qué joya indica la ficha técnica «Helix» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Helix» como joya inicial estándar?",
    [
-    "Labret",
+    "BCR (aro de bola cautiva)",
     "Aro segmento",
     "Barbell",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Helix: joya inicial labret, BCR, herradura (circular barbell); cánula 18G; Snaptile, pinza de gasa, a mano alzada.",
+   "Ficha técnica Helix: Estándar de la Academia: cánula 18G, Snaptile, aro de bola cautiva (BCR) 1,2 mm, diámetro interior 10 mm.",
    "S. 78"
   ],
   [
@@ -125,18 +125,18 @@ KURS.lektionsfragen = {
     "Cánula 12G",
     "Cánula 16G"
    ],
-   "Ficha técnica Helix: joya inicial labret, BCR, herradura (circular barbell); cánula 18G; Snaptile, pinza de gasa, a mano alzada.",
+   "Ficha técnica Helix: Estándar de la Academia: cánula 18G, Snaptile, aro de bola cautiva (BCR) 1,2 mm, diámetro interior 10 mm.",
    "S. 78"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Industrial» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Industrial» como joya inicial estándar?",
    [
     "Barbell",
     "Aro segmento",
     "Herradura (circular barbell)",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Industrial: joya inicial barbell 38 mm; cánula 16G; a mano alzada, tubo receptor.",
+   "Ficha técnica Industrial: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 38 mm.",
    "S. 84"
   ],
   [
@@ -147,7 +147,7 @@ KURS.lektionsfragen = {
     "Punch de biopsia",
     "Cánula 12G"
    ],
-   "Ficha técnica Industrial: joya inicial barbell 38 mm; cánula 16G; a mano alzada, tubo receptor.",
+   "Ficha técnica Industrial: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 38 mm.",
    "S. 84"
   ],
   [
@@ -158,18 +158,18 @@ KURS.lektionsfragen = {
     "Con el Snaptile",
     "Con la pinza para lengua"
    ],
-   "Ficha técnica Industrial: joya inicial barbell 38 mm; cánula 16G; a mano alzada, tubo receptor. Se perfora a mano alzada, como en el módulo 7 y en la animación.",
+   "Ficha técnica Industrial: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 38 mm.",
    "S. 84"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Piercing antialergia» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Piercing antialergia» como joya inicial estándar?",
    [
     "Barbell curvo (banana)",
     "Labret",
     "Aro segmento",
     "Barbell"
    ],
-   "Ficha técnica Piercing antialergia: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; a mano alzada, tubo receptor.",
+   "Ficha técnica Piercing antialergia: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 8 mm.",
    "S. 83"
   ],
   [
@@ -180,7 +180,7 @@ KURS.lektionsfragen = {
     "Punch de biopsia",
     "Cánula 20G"
    ],
-   "Ficha técnica Piercing antialergia: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; a mano alzada, tubo receptor.",
+   "Ficha técnica Piercing antialergia: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 8 mm.",
    "S. 83"
   ],
   [
@@ -191,20 +191,20 @@ KURS.lektionsfragen = {
     "Snaptile",
     "Pinza para lengua"
    ],
-   "Ficha técnica Piercing antialergia: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; a mano alzada, tubo receptor.",
+   "Ficha técnica Piercing antialergia: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 8 mm.",
    "S. 83"
   ]
  ],
  "8-4": [
   [
-   "¿Qué joya indica la ficha técnica «Conch» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Conch» como joya inicial estándar?",
    [
     "Labret",
     "Herradura (circular barbell)",
     "Aro segmento",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Conch: joya inicial labret, barbell, BCR; cánula 18G, 16G, punch de biopsia; Snaptile, pinza de gasa.",
+   "Ficha técnica Conch: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 9 mm.",
    "S. 79"
   ],
   [
@@ -215,18 +215,18 @@ KURS.lektionsfragen = {
     "Cánula 14G",
     "Cánula 20G"
    ],
-   "Ficha técnica Conch: joya inicial labret, barbell, BCR; cánula 18G, 16G, punch de biopsia; Snaptile, pinza de gasa.",
+   "Ficha técnica Conch: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 9 mm.",
    "S. 79"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Snug» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Snug» como joya inicial estándar?",
    [
     "Barbell curvo (banana)",
     "Aro segmento",
     "Labret",
     "Aro clicker"
    ],
-   "Ficha técnica Snug: joya inicial barbell curvo (banana), barbell, BCR, herradura (circular barbell); cánula 18G; a mano alzada, tubo receptor.",
+   "Ficha técnica Snug: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 82"
   ],
   [
@@ -237,7 +237,7 @@ KURS.lektionsfragen = {
     "Cánula 16G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Snug: joya inicial barbell curvo (banana), barbell, BCR, herradura (circular barbell); cánula 18G; a mano alzada, tubo receptor.",
+   "Ficha técnica Snug: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 82"
   ],
   [
@@ -248,20 +248,20 @@ KURS.lektionsfragen = {
     "Pinza para tragus",
     "Pinza para lengua"
    ],
-   "Ficha técnica Snug: joya inicial barbell curvo (banana), barbell, BCR, herradura (circular barbell); cánula 18G; a mano alzada, tubo receptor.",
+   "Ficha técnica Snug: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 82"
   ]
  ],
  "8-5": [
   [
-   "¿Qué joya indica la ficha técnica «Rook» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Rook» como joya inicial estándar?",
    [
-    "Herradura (circular barbell)",
+    "Barbell curvo (banana)",
     "Barbell",
     "Aro segmento",
     "Aro clicker"
    ],
-   "Ficha técnica Rook: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; tubo receptor.",
+   "Ficha técnica Rook: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 80"
   ],
   [
@@ -272,7 +272,7 @@ KURS.lektionsfragen = {
     "Cánula 12G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Rook: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; tubo receptor.",
+   "Ficha técnica Rook: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 80"
   ],
   [
@@ -283,18 +283,18 @@ KURS.lektionsfragen = {
     "Pinza para lengua",
     "Pinza para septum"
    ],
-   "Ficha técnica Rook: joya inicial herradura (circular barbell), barbell curvo (banana), BCR; cánula 18G; tubo receptor.",
+   "Ficha técnica Rook: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 80"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Daith» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Daith» como joya inicial estándar?",
    [
     "Barbell curvo (banana)",
     "Aro segmento",
     "Barbell",
     "Aro clicker"
    ],
-   "Ficha técnica Daith: joya inicial barbell curvo (banana), BCR; cánula 18G (doblar si es necesario); tubo receptor.",
+   "Ficha técnica Daith: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 8 mm.",
    "S. 81"
   ],
   [
@@ -305,7 +305,7 @@ KURS.lektionsfragen = {
     "Cánula 16G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Daith: joya inicial barbell curvo (banana), BCR; cánula 18G (doblar si es necesario); tubo receptor.",
+   "Ficha técnica Daith: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 8 mm.",
    "S. 81"
   ],
   [
@@ -316,20 +316,20 @@ KURS.lektionsfragen = {
     "Pinza para lengua",
     "Pinza para tragus"
    ],
-   "Ficha técnica Daith: joya inicial barbell curvo (banana), BCR; cánula 18G (doblar si es necesario); tubo receptor.",
+   "Ficha técnica Daith: Estándar de la Academia: cánula 18G, tubo receptor, barbell curvo (banana) 1,2 × 8 mm.",
    "S. 81"
   ]
  ],
  "8-6": [
   [
-   "¿Qué joya indica la ficha técnica «Nariz (Nostril)» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Nariz (Nostril)» como joya inicial estándar?",
    [
     "Labret",
     "Barbell curvo (banana)",
     "Aro segmento",
     "Aro clicker"
    ],
-   "Ficha técnica Nariz (Nostril): joya inicial labret; cánula 18G; pinza de gasa, Snaptile.",
+   "Ficha técnica Nariz (Nostril): Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 7 mm, disco por dentro.",
    "S. 85"
   ],
   [
@@ -340,29 +340,29 @@ KURS.lektionsfragen = {
     "Cánula 16G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Nariz (Nostril): joya inicial labret; cánula 18G; pinza de gasa, Snaptile.",
+   "Ficha técnica Nariz (Nostril): Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 7 mm, disco por dentro.",
    "S. 85"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Septum» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Septum» como joya inicial estándar?",
    [
     "Herradura (circular barbell)",
     "Aro segmento",
     "Barbell",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Septum: joya inicial herradura (circular barbell); cánula 18G, 16G; pinza para septum.",
+   "Ficha técnica Septum: Estándar de la Academia: cánula 18G, pinza para septum, herradura (circular barbell) 1,2 mm, diámetro interior 8 mm (nariz grande: 9 mm).",
    "S. 88"
   ],
   [
    "Según la ficha técnica «Septum», ¿con qué se perfora?",
    [
-    "Cánula 16G",
+    "Cánula 18G",
     "Cánula 12G",
     "Punch de biopsia",
     "Cánula 20G"
    ],
-   "Ficha técnica Septum: joya inicial herradura (circular barbell); cánula 18G, 16G; pinza para septum.",
+   "Ficha técnica Septum: Estándar de la Academia: cánula 18G, pinza para septum, herradura (circular barbell) 1,2 mm, diámetro interior 8 mm (nariz grande: 9 mm).",
    "S. 88"
   ],
   [
@@ -373,20 +373,20 @@ KURS.lektionsfragen = {
     "Pinza para lengua",
     "Pinza de gasa"
    ],
-   "Ficha técnica Septum: joya inicial herradura (circular barbell); cánula 18G, 16G; pinza para septum.",
+   "Ficha técnica Septum: Estándar de la Academia: cánula 18G, pinza para septum, herradura (circular barbell) 1,2 mm, diámetro interior 8 mm (nariz grande: 9 mm).",
    "S. 88"
   ]
  ],
  "8-7": [
   [
-   "¿Qué joya indica la ficha técnica «Ceja» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Ceja» como joya inicial estándar?",
    [
-    "Herradura (circular barbell)",
+    "Barbell curvo (banana)",
     "Aro segmento",
     "Labret",
     "Aro clicker"
    ],
-   "Ficha técnica Ceja: joya inicial barbell curvo (banana), herradura (circular barbell); cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Ceja: Estándar de la Academia: cánula 18G, Snaptile, barbell curvo (banana) 1,2 × 12 mm.",
    "S. 89"
   ],
   [
@@ -397,18 +397,18 @@ KURS.lektionsfragen = {
     "Cánula 16G",
     "Cánula 12G"
    ],
-   "Ficha técnica Ceja: joya inicial barbell curvo (banana), herradura (circular barbell); cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Ceja: Estándar de la Academia: cánula 18G, Snaptile, barbell curvo (banana) 1,2 × 12 mm.",
    "S. 89"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Bridge» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Bridge» como joya inicial estándar?",
    [
-    "Barbell curvo (banana)",
+    "Barbell",
     "BCR (aro de bola cautiva)",
     "Labret",
     "Herradura (circular barbell)"
    ],
-   "Ficha técnica Bridge: joya inicial barbell, barbell curvo (banana); cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Bridge: Estándar de la Academia (solo para piercers con experiencia): cánula 18G, Snaptile, barbell 1,2 × 12 mm (no incluido en el paquete inicial).",
    "S. 91"
   ],
   [
@@ -419,20 +419,20 @@ KURS.lektionsfragen = {
     "Cánula 14G",
     "Cánula 12G"
    ],
-   "Ficha técnica Bridge: joya inicial barbell, barbell curvo (banana); cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Bridge: Estándar de la Academia (solo para piercers con experiencia): cánula 18G, Snaptile, barbell 1,2 × 12 mm (no incluido en el paquete inicial).",
    "S. 91"
   ]
  ],
  "8-8": [
   [
-   "¿Qué joya indica la ficha técnica «Labret» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Labret» como joya inicial estándar?",
    [
+    "Labret 1,2 × 10 mm",
+    "Labret 1,2 × 6 mm",
     "Herradura (circular barbell)",
-    "Aro segmento",
-    "Aro clicker",
-    "Barbell curvo (banana)"
+    "Barbell 1,6 × 20 mm"
    ],
-   "Ficha técnica Labret: joya inicial labret, herradura (circular barbell); cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Labret: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 10 mm.",
    "S. 86"
   ],
   [
@@ -443,18 +443,18 @@ KURS.lektionsfragen = {
     "Cánula 12G",
     "Cánula 16G"
    ],
-   "Ficha técnica Labret: joya inicial labret, herradura (circular barbell); cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Labret: Estándar de la Academia: cánula 18G, Snaptile, labret 1,2 × 10 mm.",
    "S. 86"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Labret vertical» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Labret vertical» como joya inicial estándar?",
    [
-    "Barbell",
+    "Barbell curvo (banana)",
     "Herradura (circular barbell)",
     "BCR (aro de bola cautiva)",
     "Aro segmento"
    ],
-   "Ficha técnica labret vertical: joya inicial barbell, barbell curvo (banana); cánula 18G; Snaptile, pinza de gasa, a mano alzada.",
+   "Ficha técnica Labret vertical: Estándar de la Academia (solo para piercers con experiencia): cánula 18G, a mano alzada, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 93"
   ],
   [
@@ -465,20 +465,20 @@ KURS.lektionsfragen = {
     "Punch de biopsia",
     "Cánula 20G"
    ],
-   "Ficha técnica labret vertical: joya inicial barbell, barbell curvo (banana); cánula 18G; Snaptile, pinza de gasa, a mano alzada.",
+   "Ficha técnica Labret vertical: Estándar de la Academia (solo para piercers con experiencia): cánula 18G, a mano alzada, barbell curvo (banana) 1,2 × 10 mm.",
    "S. 93"
   ]
  ],
  "8-9": [
   [
-   "¿Qué joya indica la ficha técnica «Frenillo labial (Smiley)» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Frenillo labial (Smiley)» como joya inicial estándar?",
    [
     "Herradura (circular barbell)",
     "Aro segmento",
     "Barbell",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Frenillo labial (Smiley): joya inicial herradura (circular barbell), BCR; cánula 18G; pinza para septum, a mano alzada.",
+   "Ficha técnica Frenillo labial (Smiley): Estándar de la Academia: cánula 18G, pinza para septum, herradura (circular barbell) 1,2 mm, diámetro interior 6 mm (frenillo alto: 8 mm).",
    "S. 87"
   ],
   [
@@ -489,7 +489,7 @@ KURS.lektionsfragen = {
     "Cánula 16G",
     "Cánula 20G"
    ],
-   "Ficha técnica Frenillo labial (Smiley): joya inicial herradura (circular barbell), BCR; cánula 18G; pinza para septum, a mano alzada.",
+   "Ficha técnica Frenillo labial (Smiley): Estándar de la Academia: cánula 18G, pinza para septum, herradura (circular barbell) 1,2 mm, diámetro interior 6 mm (frenillo alto: 8 mm).",
    "S. 87"
   ],
   [
@@ -500,18 +500,18 @@ KURS.lektionsfragen = {
     "Pinza para lengua",
     "Pinza para tragus"
    ],
-   "Ficha técnica Frenillo labial (Smiley): joya inicial herradura (circular barbell), BCR; cánula 18G; pinza para septum, a mano alzada.",
+   "Ficha técnica Frenillo labial (Smiley): Estándar de la Academia: cánula 18G, pinza para septum, herradura (circular barbell) 1,2 mm, diámetro interior 6 mm (frenillo alto: 8 mm).",
    "S. 87"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Lengua» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Lengua» como joya inicial estándar?",
    [
     "Barbell",
     "Herradura (circular barbell)",
     "BCR (aro de bola cautiva)",
     "Barbell curvo (banana)"
    ],
-   "Ficha técnica Lengua: joya inicial Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
+   "Ficha técnica Lengua: Estándar de la Academia: cánula 16G, pinza de gasa, barbell de titanio 1,6 × 20 mm, nunca PTFE (al menos 19 mm; más corto tras 10 a 14 días si hace falta).",
    "S. 90"
   ],
   [
@@ -522,31 +522,31 @@ KURS.lektionsfragen = {
     "Cánula 12G",
     "Cánula 14G"
    ],
-   "Ficha técnica Lengua: joya inicial Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
+   "Ficha técnica Lengua: Estándar de la Academia: cánula 16G, pinza de gasa, barbell de titanio 1,6 × 20 mm, nunca PTFE (al menos 19 mm; más corto tras 10 a 14 días si hace falta).",
    "S. 90"
   ],
   [
-   "¿Qué instrumento indica la ficha técnica «Lengua»?",
+   "Según la ficha técnica «Lengua», ¿con qué sujetas la lengua?",
    [
-    "Pinza para lengua",
+    "Pinza de gasa",
     "Tubo receptor",
     "Pinza para tragus",
     "Pinza para septum"
    ],
-   "Ficha técnica Lengua: joya inicial Barbell de al menos 19 mm, nosotros usamos 20 mm (más corto tras 10 días si es necesario); cánula 16G; Snaptile, pinza de gasa, pinza para lengua.",
+   "Ficha técnica Lengua: Estándar de la Academia: cánula 16G, pinza de gasa, barbell de titanio 1,6 × 20 mm, nunca PTFE (al menos 19 mm; más corto tras 10 a 14 días si hace falta).",
    "S. 90"
   ]
  ],
  "8-10": [
   [
-   "¿Qué joya indica la ficha técnica «Cheek» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Cheek» como joya inicial estándar?",
    [
     "Labret",
     "Herradura (circular barbell)",
     "Barbell curvo (banana)",
     "Aro segmento"
    ],
-   "Ficha técnica Cheek: joya inicial barbell, labret; cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Cheek: Estándar de la Academia (solo para piercers con experiencia): cánula 18G, Snaptile, labret 1,2 × 12 mm.",
    "S. 92"
   ],
   [
@@ -557,20 +557,20 @@ KURS.lektionsfragen = {
     "Cánula 16G",
     "Cánula 20G"
    ],
-   "Ficha técnica Cheek: joya inicial barbell, labret; cánula 18G; Snaptile, pinza de gasa.",
+   "Ficha técnica Cheek: Estándar de la Academia (solo para piercers con experiencia): cánula 18G, Snaptile, labret 1,2 × 12 mm.",
    "S. 92"
   ]
  ],
  "8-11": [
   [
-   "¿Qué joya indica la ficha técnica «Ombligo» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Ombligo» como joya inicial estándar?",
    [
-    "BCR (aro de bola cautiva)",
+    "Barbell curvo (banana)",
     "Herradura (circular barbell)",
     "Aro segmento",
     "Barbell"
    ],
-   "Ficha técnica Ombligo: joya inicial barbell curvo (banana), BCR; cánula 16G; pinza de gasa o Snaptile, a mano alzada.",
+   "Ficha técnica Ombligo: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) de PTFE 1,6 × 14 mm.",
    "S. 94"
   ],
   [
@@ -581,20 +581,20 @@ KURS.lektionsfragen = {
     "Cánula 20G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Ombligo: joya inicial barbell curvo (banana), BCR; cánula 16G; pinza de gasa o Snaptile, a mano alzada.",
+   "Ficha técnica Ombligo: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) de PTFE 1,6 × 14 mm.",
    "S. 94"
   ]
  ],
  "8-12": [
   [
-   "¿Qué joya indica la ficha técnica «Pezón» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Pezón» como joya inicial estándar?",
    [
-    "BCR (aro de bola cautiva)",
+    "Barbell",
     "Aro segmento",
     "Herradura (circular barbell)",
     "Aro clicker"
    ],
-   "Ficha técnica Pezón: joya inicial barbell, BCR; cánula 16G; Snaptile, pinza de gasa.",
+   "Ficha técnica Pezón: Estándar de la Academia: cánula 16G, pinza de gasa, barbell 1,6 × 16 mm (pezón pequeño: 14 mm).",
    "S. 95"
   ],
   [
@@ -605,20 +605,20 @@ KURS.lektionsfragen = {
     "Cánula 18G",
     "Cánula 12G"
    ],
-   "Ficha técnica Pezón: joya inicial barbell, BCR; cánula 16G; Snaptile, pinza de gasa.",
+   "Ficha técnica Pezón: Estándar de la Academia: cánula 16G, pinza de gasa, barbell 1,6 × 16 mm (pezón pequeño: 14 mm).",
    "S. 95"
   ]
  ],
  "8-13": [
   [
-   "¿Qué joya indica la ficha técnica «Surface» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Surface» como joya inicial estándar?",
    [
-    "Barbell curvo (banana)",
+    "Barra de superficie",
     "Labret",
     "BCR (aro de bola cautiva)",
-    "Barbell"
+    "Herradura (circular barbell)"
    ],
-   "Ficha técnica Surface: joya inicial barra de superficie, barbell curvo (banana), Dermal Anchor; cánula 16G, 18G, punch de biopsia; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Surface: Estándar de la Academia (solo para piercers con experiencia): cánula 16G, a mano alzada, barra de superficie 1,6 mm, longitud según la medición (no incluido en el paquete inicial).",
    "S. 96"
   ],
   [
@@ -629,53 +629,53 @@ KURS.lektionsfragen = {
     "Cánula 14G",
     "Cánula 12G"
    ],
-   "Ficha técnica Surface: cánula 16G, 18G, punch de biopsia. Como principiante, el surface lo perforas con la cánula (módulo 7); el punch de biopsia está pensado sobre todo para dermal anchor, túnel y conch.",
+   "Ficha técnica Surface: Estándar de la Academia (solo para piercers con experiencia): cánula 16G, a mano alzada, barra de superficie 1,6 mm, longitud según la medición (no incluido en el paquete inicial).",
    "S. 96"
   ]
  ],
  "8-14": [
   [
-   "¿Qué joya indica la ficha técnica «Frenulum» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Frenulum» como joya inicial estándar?",
    [
     "Barbell",
     "Herradura (circular barbell)",
     "Labret",
     "Aro segmento"
    ],
-   "Ficha técnica Frenulum: joya inicial barbell curvo (banana), barbell; cánula 16G, 18G; tubo receptor, a mano alzada, pinza de gasa.",
+   "Ficha técnica Frenulum: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 14 mm.",
    "S. 97"
   ],
   [
    "Según la ficha técnica «Frenulum», ¿con qué se perfora?",
    [
-    "Cánula 18G",
+    "Cánula 16G",
     "Cánula 20G",
     "Punch de biopsia",
     "Cánula 14G"
    ],
-   "Ficha técnica Frenulum: joya inicial barbell curvo (banana), barbell; cánula 16G, 18G; tubo receptor, a mano alzada, pinza de gasa.",
+   "Ficha técnica Frenulum: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 14 mm.",
    "S. 97"
   ],
   [
-   "¿Qué instrumento indica la ficha técnica «Frenulum»?",
+   "¿Cómo se perfora el frenulum?",
    [
-    "Tubo receptor",
-    "Pinza para tragus",
-    "Pinza para septum",
-    "Pinza para lengua"
+    "A mano alzada",
+    "Con la pinza para tragus",
+    "Con la pinza para septum",
+    "Con la pinza para lengua"
    ],
-   "Ficha técnica Frenulum: joya inicial barbell curvo (banana), barbell; cánula 16G, 18G; tubo receptor, a mano alzada, pinza de gasa.",
+   "Ficha técnica Frenulum: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 14 mm.",
    "S. 97"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Príncipe Alberto» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Príncipe Alberto» como joya inicial estándar?",
    [
     "BCR (aro de bola cautiva)",
     "Aro segmento",
     "Labret",
     "Barbell"
    ],
-   "Ficha técnica Príncipe Alberto: joya inicial BCR; cánula 14G; a mano alzada.",
+   "Ficha técnica Príncipe Alberto: Estándar de la Academia (solo para piercers con experiencia): cánula 14G, a mano alzada, aro de bola cautiva (BCR) 2,0 mm, diámetro interior de unos 12–14 mm (no incluido en el paquete inicial).",
    "S. 98"
   ],
   [
@@ -686,18 +686,18 @@ KURS.lektionsfragen = {
     "Cánula 18G",
     "Cánula 12G"
    ],
-   "Ficha técnica Príncipe Alberto: joya inicial BCR; cánula 14G; a mano alzada.",
+   "Ficha técnica Príncipe Alberto: Estándar de la Academia (solo para piercers con experiencia): cánula 14G, a mano alzada, aro de bola cautiva (BCR) 2,0 mm, diámetro interior de unos 12–14 mm (no incluido en el paquete inicial).",
    "S. 98"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Dydoe» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Dydoe» como joya inicial estándar?",
    [
-    "Barbell",
+    "Barbell curvo (banana)",
     "Herradura (circular barbell)",
     "BCR (aro de bola cautiva)",
     "Aro segmento"
    ],
-   "Ficha técnica Dydoe: joya inicial barbell curvo (banana), barbell; cánula 16G, 18G; a mano alzada.",
+   "Ficha técnica Dydoe: Estándar de la Academia (solo para piercers con experiencia): cánula 16G, a mano alzada, barbell curvo (banana) 1,6 × 12 mm (no incluido en el paquete inicial).",
    "S. 99"
   ],
   [
@@ -708,40 +708,40 @@ KURS.lektionsfragen = {
     "Cánula 14G",
     "Cánula 12G"
    ],
-   "Ficha técnica Dydoe: joya inicial barbell curvo (banana), barbell; cánula 16G, 18G; a mano alzada.",
+   "Ficha técnica Dydoe: Estándar de la Academia (solo para piercers con experiencia): cánula 16G, a mano alzada, barbell curvo (banana) 1,6 × 12 mm (no incluido en el paquete inicial).",
    "S. 99"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Pubic» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Pubic» como joya inicial estándar?",
    [
-    "BCR (aro de bola cautiva)",
+    "Barra de superficie",
     "Aro segmento",
     "Labret",
     "Herradura (circular barbell)"
    ],
-   "Ficha técnica Pubic: joya inicial BCR, barbell, barra de superficie, barbell curvo (banana); cánula 16G, 18G; a mano alzada, pinza de gasa.",
+   "Ficha técnica Pubic: Estándar de la Academia (solo para piercers con experiencia): cánula 16G, a mano alzada, barra de superficie 1,6 × 16 mm (no incluido en el paquete inicial).",
    "S. 100"
   ],
   [
    "Según la ficha técnica «Pubic», ¿con qué se perfora?",
    [
-    "Cánula 18G",
+    "Cánula 16G",
     "Cánula 14G",
     "Cánula 20G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Pubic: joya inicial BCR, barbell, barra de superficie, barbell curvo (banana); cánula 16G, 18G; a mano alzada, pinza de gasa.",
+   "Ficha técnica Pubic: Estándar de la Academia (solo para piercers con experiencia): cánula 16G, a mano alzada, barra de superficie 1,6 × 16 mm (no incluido en el paquete inicial).",
    "S. 100"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Hafada» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Hafada» como joya inicial estándar?",
    [
     "Barbell curvo (banana)",
     "Aro segmento",
     "Aro clicker",
     "Labret"
    ],
-   "Ficha técnica Hafada: joya inicial BCR, barbell curvo (banana); cánula 16G, 18G; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Hafada: Estándar de la Academia: cánula 16G, Snaptile, barbell curvo (banana) de PTFE 1,6 × 14 mm.",
    "S. 101"
   ],
   [
@@ -752,18 +752,18 @@ KURS.lektionsfragen = {
     "Cánula 20G",
     "Cánula 12G"
    ],
-   "Ficha técnica Hafada: joya inicial BCR, barbell curvo (banana); cánula 16G, 18G; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Hafada: Estándar de la Academia: cánula 16G, Snaptile, barbell curvo (banana) de PTFE 1,6 × 14 mm.",
    "S. 101"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Guiche» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Guiche» como joya inicial estándar?",
    [
     "Barbell",
     "Herradura (circular barbell)",
     "Barbell curvo (banana)",
     "Aro segmento"
    ],
-   "Ficha técnica Guiche: joya inicial BCR, barbell; cánula 16G, 18G; a mano alzada.",
+   "Ficha técnica Guiche: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 16 mm.",
    "S. 102"
   ],
   [
@@ -774,75 +774,75 @@ KURS.lektionsfragen = {
     "Punch de biopsia",
     "Cánula 14G"
    ],
-   "Ficha técnica Guiche: joya inicial BCR, barbell; cánula 16G, 18G; a mano alzada.",
+   "Ficha técnica Guiche: Estándar de la Academia: cánula 16G, a mano alzada, barbell 1,6 × 16 mm.",
    "S. 102"
   ]
  ],
  "8-15": [
   [
-   "¿Qué joya indica la ficha técnica «Christina» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Christina» como joya inicial estándar?",
    [
-    "BCR (aro de bola cautiva)",
+    "Barbell curvo (banana)",
     "Herradura (circular barbell)",
     "Aro segmento",
     "Labret"
    ],
-   "Ficha técnica Christina: joya inicial barbell curvo (banana), barbell, BCR; cánula 16G, 18G; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Christina: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) de PTFE 1,6 × 14 mm (canal largo: 16 mm).",
    "S. 105"
   ],
   [
    "Según la ficha técnica «Christina», ¿con qué se perfora?",
    [
-    "Cánula 18G",
+    "Cánula 16G",
     "Cánula 14G",
     "Punch de biopsia",
     "Cánula 20G"
    ],
-   "Ficha técnica Christina: joya inicial barbell curvo (banana), barbell, BCR; cánula 16G, 18G; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Christina: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) de PTFE 1,6 × 14 mm (canal largo: 16 mm).",
    "S. 105"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Capuchón del clítoris» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Capuchón del clítoris» como joya inicial estándar?",
    [
     "Barbell curvo (banana)",
     "Aro segmento",
     "Herradura (circular barbell)",
     "Aro clicker"
    ],
-   "Ficha técnica Capuchón del clítoris: joya inicial BCR, barbell curvo (banana), barbell; cánula 16G, 18G; a mano alzada.",
+   "Ficha técnica Capuchón del clítoris: Estándar de la Academia: cánula 16G, a mano alzada, barbell curvo (banana) 1,6 × 10 mm (no incluido en el paquete inicial).",
    "S. 106"
   ],
   [
    "Según la ficha técnica «Capuchón del clítoris», ¿con qué se perfora?",
    [
-    "Cánula 18G",
+    "Cánula 16G",
     "Cánula 12G",
     "Cánula 14G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Capuchón del clítoris: joya inicial BCR, barbell curvo (banana), barbell; cánula 16G, 18G; a mano alzada.",
+   "Ficha técnica Capuchón del clítoris: Estándar de la Academia: cánula 16G, a mano alzada, barbell curvo (banana) 1,6 × 10 mm (no incluido en el paquete inicial).",
    "S. 106"
   ],
   [
-   "¿Qué joya indica la ficha técnica «Labios vulvares» como joya inicial adecuada?",
+   "¿Qué joya indica la ficha técnica «Labios vulvares» como joya inicial estándar?",
    [
     "BCR (aro de bola cautiva)",
     "Labret",
     "Barbell",
     "Aro segmento"
    ],
-   "Ficha técnica Labios vulvares: joya inicial BCR; cánula 16G, 18G; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Labios vulvares: Estándar de la Academia: cánula 16G, Snaptile, aro de bola cautiva (BCR) 1,6 mm, diámetro interior 10 mm (no incluido en el paquete inicial).",
    "S. 107"
   ],
   [
    "Según la ficha técnica «Labios vulvares», ¿con qué se perfora?",
    [
-    "Cánula 18G",
+    "Cánula 16G",
     "Cánula 12G",
     "Cánula 14G",
     "Punch de biopsia"
    ],
-   "Ficha técnica Labios vulvares: joya inicial BCR; cánula 16G, 18G; a mano alzada, Snaptile, pinza de gasa.",
+   "Ficha técnica Labios vulvares: Estándar de la Academia: cánula 16G, Snaptile, aro de bola cautiva (BCR) 1,6 mm, diámetro interior 10 mm (no incluido en el paquete inicial).",
    "S. 107"
   ]
  ],
@@ -1032,22 +1032,22 @@ KURS.lektionsfragen = {
  ],
  "9-2": [
   [
-   "Procedimiento, paso 13: «Retirar la aguja de acero por el mango y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación». ¿Qué viene después?",
+   "Procedimiento, paso 13: «Retirar la aguja de acero por el mango; la vaina de plástico se queda en el canal de la perforación». ¿Qué viene después?",
    [
-    "Tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
+    "En el mismo movimiento, tirar la aguja de acero de inmediato al contenedor para objetos punzantes",
     "Empujarla a través del canal de la perforación",
     "Perforar, idealmente siempre hacia el lado visible; en el labret",
     "Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación"
    ],
-   "Paso 13a: Tirar la aguja de acero de inmediato al contenedor para objetos punzantes.",
+   "Paso 13a: En el mismo movimiento, tirar la aguja de acero de inmediato al contenedor para objetos punzantes. Solo entonces quitar la pinza (Snaptile, pinza de gasa, pinza para septum) o el tubo receptor.",
    "Ergänzung"
   ],
   [
-   "Procedimiento, paso 13a: «Tirar la aguja de acero de inmediato al contenedor para objetos punzantes». ¿Qué viene después?",
+   "Procedimiento, paso 13a: «En el mismo movimiento, tirar la aguja de acero de inmediato al contenedor para objetos punzantes; solo entonces quitar la pinza o el tubo receptor». ¿Qué viene después?",
    [
     "Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), de modo que solo el tubito transparente (la vaina de plástico) quede en el canal de la perforación",
     "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable",
-    "Retirar la aguja de acero por el mango y después quitar la pinza; la vaina de plástico se queda en el canal de la perforación",
+    "Retirar la aguja de acero por el mango; la vaina de plástico se queda en el canal de la perforación",
     "Perforar, idealmente siempre hacia el lado visible; en el labret"
    ],
    "Paso 14: Cortar con tijeras el cono de la cánula (verde en 18G, gris en 16G), porque pesa; en el canal solo queda el tubito transparente (la vaina de plástico). Si la joya entra con dificultad, acorta un poco el tubito con las tijeras si hace falta.",

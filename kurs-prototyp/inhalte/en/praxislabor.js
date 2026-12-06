@@ -98,7 +98,7 @@ window.KURS.labor = {
         "Apply the clamp at the marking (procedure step 11) so that the entry and exit points lie in the opening.",
         "Position the cannula with its protective cap at the entry point, pointing toward the exit point, from the visible side (step 12). Do not pierce.",
         "Say out loud what would come next: steps 13 to 19 from module 9.",
-        "Put down the capped cannula, then release the clamp (as in step 13: first the needle, then the clamp). Repeat five times, also at other locations."
+        "Put down the capped cannula, then release the clamp (as in steps 13 and 13a: first the needle into the sharps container, then the clamp). Repeat five times, also at other locations."
       ],
       kontrolle: [
         "Each time, the markings lay in the opening of the clamp.",
@@ -326,9 +326,9 @@ window.KURS.labor.einkauf = {
     "name": "Youlindo",
     "url": "https://www.youlindo.de"
   },
-  "komplett": "With the Complete package, we mail you the practice set. Items marked “in the practice set” are included; you get the rest yourself. The Academy’s full materials list with quantities (starter pack, silicone practice models) is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy almost everything from Youlindo (the Academy’s partner shop) and needles/cannulas, jewelry and jewelry displays from Murostar (www.murostar.com); you buy instrument trays and saline solution elsewhere; see also module 11, lesson “Purchasing”.",
-  "selbst": "With the Basic and Practice packages, you get the materials yourself. You use them to pierce the silicone or rubber ear (practice model) in the piercing exercises, never people. The Academy’s full materials list with quantities (starter pack, silicone practice models) is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy almost everything from Youlindo (the Academy’s partner shop) and needles/cannulas, jewelry and jewelry displays from Murostar (www.murostar.com); you buy instrument trays and saline solution elsewhere; see also module 11, lesson “Purchasing”.",
-  "prototyp": "With the Complete package, we mail you the practice set. With the Basic and Practice packages, you get the materials yourself (you only use them to pierce the silicone or rubber ear, never people). The Academy’s full materials list with quantities (starter pack, silicone practice models) is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy almost everything from Youlindo (the Academy’s partner shop) and needles/cannulas, jewelry and jewelry displays from Murostar (www.murostar.com); you buy instrument trays and saline solution elsewhere; see also module 11, lesson “Purchasing”.",
+  "komplett": "With the Complete package, we mail you the practice set. Items marked “in the practice set” are included; you get the rest yourself. You can already see a preview of the starter kit with quantities in module 11, lesson “Purchasing”. The full materials list with the offer to switch packages is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy almost everything from Youlindo (the Academy’s partner shop) and needles/cannulas, jewelry and jewelry displays from Murostar (www.murostar.com); instrument trays and saline solution are available cheaply from various suppliers, compare prices yourself; see also module 11, lesson “Purchasing”.",
+  "selbst": "With the Basic and Practice packages, you get the materials yourself. You use them to pierce the silicone or rubber ear (practice model) in the piercing exercises, never people. You can already see a preview of the starter kit with quantities in module 11, lesson “Purchasing”. The full materials list with the offer to switch packages is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy almost everything from Youlindo (the Academy’s partner shop) and needles/cannulas, jewelry and jewelry displays from Murostar (www.murostar.com); instrument trays and saline solution are available cheaply from various suppliers, compare prices yourself; see also module 11, lesson “Purchasing”.",
+  "prototyp": "With the Complete package, we mail you the practice set. With the Basic and Practice packages, you get the materials yourself (you only use them to pierce the silicone or rubber ear, never people). You can already see a preview of the starter kit with quantities in module 11, lesson “Purchasing”. The full materials list with the offer to switch packages is on the final page “Final stage: material list and offer”, which opens once you have passed the practice exam. We buy almost everything from Youlindo (the Academy’s partner shop) and needles/cannulas, jewelry and jewelry displays from Murostar (www.murostar.com); instrument trays and saline solution are available cheaply from various suppliers, compare prices yourself; see also module 11, lesson “Purchasing”.",
   "knopf": "Go to the Youlindo shop",
   "liste": [
     {
@@ -466,7 +466,7 @@ window.KURS.labor.einkauf = {
       "imSet": false
     },
     {
-      "name": "Flashlight",
+      "name": "Flashlight (ideally with green light)",
       "wofuer": "Spotting blood vessels in the ear",
       "module": [
         3
@@ -537,13 +537,13 @@ window.KURS.labor.stich = {
       titel: "Piercing a lobe and inserting a labret",
       modul: 9,
       clip: "labor-lobe",
-      clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out, clamp off, cut off the cannula hub, push the labret through, screw on the ball.",
+      clipText: "Lobe on the silicone ear: mark, clamp, pierce with 18G, needle out and into the sharps container, clamp off, cut off the cannula hub, push the labret through, screw on the ball.",
       material: ["Silicone ear", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
         "Wipe the earlobe with the alcohol swab (step 8), then mark the entry and exit points (step 9), dab over them again with an alcohol swab without wiping off the marking (step 9a) and check the marking (step 10).",
         "Apply the clamp, with the marking in the window (step 11).",
         "Pierce cleanly and in a controlled way into the visible side, i.e. from the front, where the ball will later sit (step 12).",
-        "Pull out the steel needle, then remove the clamp; the plastic sheath stays in the piercing channel. Dispose of the needle immediately (steps 13 and 13a).",
+        "Pull out the steel needle and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The plastic sheath stays in the piercing channel (steps 13 and 13a).",
         "Cut off the green hub of the cannula with the scissors so that only the transparent tube stays in the channel, and insert the labret only 2–3 mm into it (steps 14 and 15).",
         "Push the labret through the piercing channel, don’t pull (step 16). Carefully pull off the tube (step 17).",
         "Pick up the ball, hold the jewelry with the holding pliers and screw the ball on firmly (steps 18 and 19).",
@@ -583,7 +583,7 @@ window.KURS.labor.stich = {
       material: ["Silicone ear", "Alcohol swabs", "18G cannula", "Clamp", "Skin marker", "Scissors", "Ball closure ring (BCR)", "Ring opening pliers", "Tweezers"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab, then mark the spot on the rim of the ear (helix data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and fix it with the clamp (steps 8, 9, 9a and 11).",
-        "Pierce, pull out the steel needle, then remove the clamp; dispose of the needle immediately, cut off the cannula hub.",
+        "Pierce, pull out the steel needle and drop it straight into the sharps container, only then remove the clamp; cut off the cannula hub.",
         "Carefully open the ring with the ring opening pliers, insert one end into the sheath and push it through the piercing channel.",
         "Pull off the tube, open the ring slightly again with the ring opening pliers and insert the ball with tweezers. The ring holds it with its tension; you do not need ring closing pliers for this."
       ],
@@ -655,20 +655,20 @@ window.KURS.labor.stich = {
       titel: "Nostril on the silicone nose (optional)",
       modul: 8,
       clip: "labor-nostril",
-      clipText: "Nostril on the silicone nose: mark, Snaptile or gauze clamp, pierce with 18G from the outside, needle out, clamp off, cut off the cannula hub, push the labret through from the inside, screw on the ball on the outside.",
+      clipText: "Nostril on the silicone nose: mark, Snaptile or gauze clamp, pierce with 18G from the outside, needle out and into the sharps container, clamp off, cut off the cannula hub, push the labret through from the inside, screw on the ball on the outside.",
       material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone nose", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret", "Ball grabber", "Holding pliers"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab, then mark the spot on the side of the nostril (nostril data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile or gauze clamp with the window over the marking; use it to bend the side of the nostril slightly upwards (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window; the tip comes out inside the nostril (step 12).",
-        "Pull the steel needle out towards the outside, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
+        "Pull the steel needle out towards the outside and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the outside, cut off the green hub with the scissors. Insert the labret only 2–3 mm into the tube from the inside, from the nostril; the disc stays inside (steps 14 and 15).",
         "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
         "Repeat until you feel confident."
       ],
       kontrolle: [
         "The ball sits outside, the disc inside the nostril.",
-        "I pulled out the steel needle first and only then removed the clamp.",
+        "I pulled out the steel needle, dropped it straight into the sharps container and only then removed the clamp.",
         "I pushed the labret through, I didn’t pull it.",
         "The bar has extra length for swelling."
       ]
@@ -678,13 +678,13 @@ window.KURS.labor.stich = {
       titel: "Labret on the silicone mouth (optional)",
       modul: 8,
       clip: "labor-labret",
-      clipText: "Labret on the silicone mouth: mark centred below the lower lip, Snaptile or gauze clamp, pierce with 18G from the outside into the mouth, needle out, clamp off, push the labret with about 4 mm of extra length through from the inside, screw on the ball on the outside.",
+      clipText: "Labret on the silicone mouth: mark centred below the lower lip, Snaptile or gauze clamp, pierce with 18G from the outside into the mouth, needle out and into the sharps container, clamp off, push the labret with about 4 mm of extra length through from the inside, screw on the ball on the outside.",
       material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone mouth", "Gloves", "Alcohol swabs", "18G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Labret with about 4 mm of extra length", "Ball grabber", "Holding pliers"],
       schritte: [
-        "Clean the entry and exit points with an alcohol swab, then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
+        "With a client, they first rinse with Chlorhexamed for 1 minute and you dab the inside dry with a sterile swab. Clean the skin outside with an alcohol swab, not inside the mouth. Then mark the spot centred below the lower lip, more than 3 mm from the red of the lip (labret data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10).",
         "Apply the Snaptile or gauze clamp with the window over the marking (step 11).",
         "Pierce cleanly and in a controlled way with the 18G cannula from the outside through the window into the mouth. The gums are behind it (step 12).",
-        "Pull the steel needle out towards the outside, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
+        "Pull the steel needle out towards the outside and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "On the outside, cut off the green hub with the scissors. Insert the labret with about 4 mm of extra length only 2–3 mm into the tube from inside the mouth; the disc stays inside (steps 14 and 15).",
         "Push the labret through, don’t pull. Pull off the tube, screw the ball on outside with the ball grabber while holding the bar with the holding pliers (steps 16 to 19).",
         "Repeat until you feel confident."
@@ -693,7 +693,7 @@ window.KURS.labor.stich = {
         "The marking is centred and more than 3 mm from the red of the lip.",
         "The ball sits outside, the disc inside the mouth.",
         "I chose a labret with about 4 mm of extra length because the lip can swell a lot.",
-        "I pulled out the steel needle first and only then removed the clamp."
+        "I pulled out the steel needle, dropped it straight into the sharps container and only then removed the clamp."
       ]
     },
     {
@@ -701,13 +701,13 @@ window.KURS.labor.stich = {
       titel: "Tongue on the silicone tongue (optional)",
       modul: 8,
       clip: "labor-zunge",
-      clipText: "Tongue on the silicone model: mark a dot in the middle, Snaptile or gauze clamp, pierce with 16G from below next to the frenulum, needle out, clamp off, push the barbell (at least 19 mm, we use 20 mm) through from below, screw on the ball on top.",
-      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone tongue", "Gloves", "Paper towel", "16G cannula", "Sharps container", "Snaptile or gauze clamp", "Skin marker", "Scissors", "Barbell, at least 19 mm, we use 20 mm", "Ball grabber", "Holding pliers"],
+      clipText: "Tongue on the silicone model: mark a dot in the middle, gauze clamp, pierce with 16G from below in front of the frenulum, needle out and into the sharps container, clamp off, push the barbell (at least 19 mm, we use 20 mm) through from below, screw on the ball on top.",
+      material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone tongue", "Gloves", "Sterile swab", "16G cannula", "Sharps container", "Gauze clamp", "Skin marker", "Scissors", "Barbell, at least 19 mm, we use 20 mm", "Ball grabber", "Holding pliers"],
       schritte: [
-        "With a client, they first rinse with Chlorhexamed; on the model you just pat the tongue dry with the paper towel. Then draw a dot in the middle of the tongue (tongue data sheet, module 8) and check the marking (steps 9 and 10).",
-        "Apply the Snaptile or gauze clamp over the dot, centred on top and underneath (step 11).",
-        "Pierce with the 16G cannula from below, cleanly and in a controlled way, angled slightly upwards: the entry point is just beside the frenulum, the tip comes out exactly on the dot on top (step 12).",
-        "Pull the steel needle out downwards, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
+        "With a client, they first rinse with Chlorhexamed for 1 minute, then you dab the tongue dry with a sterile swab; no alcohol swab and no Kodan on the tongue. On the model you just dab it dry. Then draw a dot in the middle of the tongue, about 1.5–2 cm behind the tip (tongue data sheet, module 8) and check the marking (steps 9 and 10).",
+        "Apply the gauze clamp over the dot, centred on top and underneath (step 11).",
+        "Pierce with the 16G cannula from below, cleanly and in a controlled way, angled slightly upwards: the entry point is underneath in the center, in front of the frenulum, between the two veins, the tip comes out exactly on the dot on top (step 12).",
+        "Pull the steel needle out downwards and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "Underneath, cut off the grey hub with the scissors. Insert the barbell (at least 19 mm, we use 20 mm; the lower ball is already on) only 2–3 mm into the tube from below (steps 14 and 15).",
         "Push the barbell through from below, don’t pull; it pushes the tube out at the top. Remove the tube, hold the barbell with the holding pliers and screw on the ball at the top (steps 16 to 19).",
         "Repeat until you feel confident."
@@ -716,7 +716,7 @@ window.KURS.labor.stich = {
         "I pierced from below upwards, and the frenulum is uninjured.",
         "The tip came out exactly on the dot on top.",
         "The barbell is at least 19 mm long.",
-        "I pulled out the steel needle first and only then removed the clamp."
+        "I pulled out the steel needle, dropped it straight into the sharps container and only then removed the clamp."
       ]
     },
     {
@@ -724,13 +724,13 @@ window.KURS.labor.stich = {
       titel: "Navel on the silicone navel (optional)",
       modul: 8,
       clip: "labor-bauchnabel",
-      clipText: "Navel on the silicone model: mark two dots, gauze clamp or Snaptile, pierce with 16G from the top down, needle out, clamp off, push the curved barbell through from below, screw on the upper ball, cover with a plaster.",
+      clipText: "Navel on the silicone model: mark two dots, gauze clamp or Snaptile, pierce with 16G from the top down, needle out and into the sharps container, clamp off, push the curved barbell through from below, screw on the upper ball, cover with a plaster.",
       material: ["In the practice set with the Complete package, otherwise optional to buy yourself. You can watch the procedure in the animation in any case.", "Silicone navel", "Gloves", "Alcohol swabs", "16G cannula", "Sharps container", "Gauze clamp or Snaptile", "Skin marker", "Ruler", "Scissors", "Curved barbell", "Ball grabber", "Holding pliers", "Sterile plaster"],
       schritte: [
         "Clean the entry and exit points with an alcohol swab. Mark one dot at the top inside the navel and a second one 1 cm above it, straight on the body’s midline (navel data sheet, module 8), dab over it again with an alcohol swab without wiping off the marking, and check the marking (steps 8, 9, 9a and 10). With a client, you mark while they are standing and pierce while they are lying down.",
         "Apply the gauze clamp or Snaptile over both dots (step 11).",
         "Pierce cleanly and in a controlled way with the 16G cannula from the top down through both dots until the tip comes out inside the navel (step 12).",
-        "Pull the steel needle out at the top, then remove the clamp; the tube stays in the piercing channel. Needle straight into the sharps container (steps 13 and 13a).",
+        "Pull the steel needle out at the top and, in the same movement, drop it straight into the sharps container; only then remove the clamp. The tube stays in the piercing channel (steps 13 and 13a).",
         "At the top, cut off the grey hub with the scissors. Insert the curved barbell only 2–3 mm into the tube from below, from the navel; the lower ball is already on (steps 14 and 15).",
         "Push the curved barbell through, don’t pull. Pull off the tube, screw on the upper ball with the ball grabber while holding the bar with the holding pliers (steps 16 to 19). Finally cover it with a sterile plaster (step 22).",
         "Repeat until you feel confident."
@@ -738,7 +738,7 @@ window.KURS.labor.stich = {
       kontrolle: [
         "Both dots are straight on the midline, 1 cm apart.",
         "I pierced from the top down; the tip came out inside the navel.",
-        "I pulled out the steel needle first and only then removed the clamp.",
+        "I pulled out the steel needle, dropped it straight into the sharps container and only then removed the clamp.",
         "The curved barbell has extra length for swelling."
       ]
     }

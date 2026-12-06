@@ -16,12 +16,12 @@ KURS.module.push({
           "Hand washing before starting work and when hands are dirty, with skin-friendly liquid soap; drying with disposable towels",
           "Hand disinfection with a special product (at least 30 seconds) from a suitable dispenser",
           "Sterile or single-use tools that come into contact with the skin (forceps, needles, initial jewelry)",
-          "Cleaning and disinfecting items without contact with the sterile field (for example a flashlight or caliper)",
+          "Cleaning and disinfecting items without contact with the sterile field (for example a flashlight or a caliper that only measures jewelry)",
           "Rinsing medical instruments separately from the piercing room",
           "Washing work clothes regularly on a very hot wash with detergent",
           "Cleaning the floor and work surfaces with suitable products"
         ] },
-        { typ: "merke", text: "Sterile (individually packed and sterilized, or sterile single-use material) means everything that touches skin, mucosa, the piercing channel, the cannula or plastic sheath, or the initial jewelry. This also includes clamps, receiving tube, scissors, ball grabber, the pliers and the insertion taper; you will get to know these tools in Module 7. Only items with no contact with the sterile field, for example a flashlight or a caliper used outside the sterile field, are cleaned and disinfected." }
+        { typ: "merke", text: "Sterile (individually packed and sterilized, or sterile single-use material) means everything that touches skin, mucosa, the piercing channel, the cannula or plastic sheath, or the initial jewelry. This also includes clamps, receiving tube, scissors, ball grabber, the pliers and the insertion taper; you will get to know these tools in Module 7. Only items with no contact with the sterile field, for example a flashlight or a caliper used outside the sterile field, are cleaned and disinfected. A caliper that touches the client’s skin is sterile: a sterile single-use plastic caliper or a stainless steel caliper autoclaved in a sterilisation pouch. It lies in the sterile tray." }
       ],
       fragen: [
         ["What is the minimum time for disinfecting your hands?", ["30 seconds", "10 seconds", "90 seconds", "3 minutes"], "At least 30 seconds or as specified by the manufacturer.", "S. 16"],
@@ -83,14 +83,15 @@ KURS.module.push({
           ["haende-6", "Step 6"],
           ["haende-7", "Step 7"],
           ["haende-8", "Step 8"]
-        ], text: "Each step is repeated several times until the contact time has been reached." }
+        ], text: "Each step is repeated several times until the contact time has been reached." },
+        { typ: "merke", text: "This is how you do it before piercing: a VAH-listed alcohol-based product, about 3 ml (a cupped handful), rubbed in for 30 seconds using the EN 1500 rubbing method until your hands are dry. Then you put on sterile gloves. Gloved hands are not disinfected: if a glove touches something non-sterile, take it off, disinfect your hands and put on new sterile gloves." }
       ],
       fragen: [
         ["What is hygienic hand disinfection mainly meant to eliminate?", ["The transient skin flora", "The resident skin flora", "Bacterial spores", "Visible dirt"], "It prevents transmission between clients.", "S. 19"],
         ["When do you carry out hygienic hand disinfection?", ["Before and after contact with the client", "Only before contact with the client", "Only after taking off the gloves", "Once in the morning before starting work"], "Also before sterile tasks and after contact with infectious material.", "S. 19"],
         ["Which areas of the hand need particular attention?", ["Wrists, thumbs, fingertips and the spaces between the fingers", "Palms and backs of the hands; the rest follows by itself", "Only the fingertips and the nails", "Only the nail folds and the palms"], "They must stay wet the whole time.", "S. 19"],
         ["How long do you rub?", ["For the contact time recommended by the manufacturer", "Until the hands are dry, however long that takes", "Exactly 10 seconds", "Up to the elbow, then gloves on immediately"], "At least 30 seconds.", "S. 19"],
-        ["Case: You’ve touched the trash can and want to prepare the cannula. What do you do?", ["Disinfect your hands again", "Changing gloves without disinfecting is enough", "Briefly rinse your hands with water", "Keep working, because the lid is disinfected"], "Disinfect after contact with the surroundings and before sterile tasks.", "S. 19"]
+        ["Case: You are wearing sterile gloves, have touched the trash can and want to prepare the cannula. What do you do?", ["Take off the gloves, disinfect your hands, put on new sterile gloves", "Changing gloves without disinfecting is enough", "Disinfect your gloved hands and keep working", "Keep working, because the lid is disinfected"], "Gloved hands are not disinfected. After taking off the gloves comes hygienic hand disinfection, then you put on new sterile gloves (module 9).", "S. 19"]
       ]
     },
     {
@@ -98,6 +99,7 @@ KURS.module.push({
       seite: "S. 21",
       inhalt: [
         { typ: "text", text: "The purpose of surgical hand disinfection is to destroy the transient skin flora and reduce the resident skin flora. It is carried out before surgical procedures. Although the surgeon wears sterile gloves, disinfection prevents germs from being transmitted via the glove cuff." },
+        { typ: "merke", text: "Good to know: you do not need surgical hand disinfection for piercing; it is background knowledge. Before piercing, the hygienic hand disinfection from the previous lesson applies, and then you put on sterile gloves." },
         { typ: "text", text: "Prerequisite: fingernails cut short and round, no injuries to the nail bed. If needed, there are disinfected plastic brushes for the fingernails." },
         { typ: "schritte", punkte: [
           "Put disinfectant into the dry, clean hand; operate the dispenser with your elbow.",
@@ -203,7 +205,7 @@ KURS.module.push({
           "The workstation is clearly separated from the rest of the studio, ideally a separate room.",
           "You keep treatment and reprocessing in separate areas so that used instruments and sterile goods never cross paths (unclean and clean side).",
           "The work area contains only the furniture and objects that are absolutely necessary for piercing.",
-          "During piercing, only the piercer and the client are there: no pets or onlookers.",
+          "During piercing, only the piercer and the client are there: no pets or onlookers. Exception: for minors, the parent or legal guardian may be present.",
           "The couch and furniture that may come into contact with blood or secretions have a smooth, washable surface (possibly disposable couch covers).",
           "Nearby, a basin with running water, wall dispensers and disposable towels, operable without hand contact and without water splashing onto the work area."
         ] },
@@ -212,7 +214,7 @@ KURS.module.push({
         { typ: "merke", text: "All reusable instruments, devices, tools and work surfaces that were or may have been contaminated with blood or other body fluids during treatment are carefully disinfected afterwards." }
       ],
       fragen: [
-        ["Who may be in the work area during piercing?", ["Only the piercer and the client", "A companion, if they keep their distance", "Trainees without gloves", "A companion, if the client is anxious"], "No onlookers.", "S. 26"],
+        ["Who may be in the work area during piercing?", ["Only the piercer and the client", "A companion, if they keep their distance", "Trainees without gloves", "A companion, if the client is anxious"], "No onlookers. The only exception: for minors, the parent or legal guardian may be present.", "S. 26"],
         ["What must be kept in the studio where it is clearly visible and quickly accessible?", ["An up-to-date first aid kit", "The framework hygiene plan", "The price list", "The trade license"], "Plus the emergency numbers.", "S. 26"],
         ["What surface do the couch and furniture need?", ["Smooth and washable", "Faux leather with decorative stitching", "Fabric with a protective cover", "Varnished wood with joints"], "Possibly disposable couch covers.", "S. 26"],
         ["Why are treatment and reprocessing kept spatially separate?", ["So that used instruments and sterile goods don’t cross paths", "So that clients don’t see the reprocessing", "So that you don’t have to walk as far", "Because the autoclave gives off heat"], "The dirty and clean sides stay separate.", "Ergänzung"],
@@ -308,7 +310,7 @@ KURS.module.push({
           "Dispensers need a viewing window through which the label can be seen."
         ] },
         { typ: "achtung", text: "Cannulas and needles are always sterile single-use material and go into the sharps container right after piercing; they are never reprocessed. Reusable instruments that touch skin, the piercing channel, the sheath or the initial jewelry (clamps, scissors, ball grabber, holding pliers) are reprocessed after every treatment, sterilized in the autoclave and stored in sterile packaging, unless you use sterile single-use material. Only the autoclave also kills bacterial spores." },
-        { typ: "text", text: "Ideally, the devices to be sterilized are packed and stored individually in sterilization pouches. If they are stored unwrapped in containers, the container must also be sterilized. Before sterilization, the instruments are cleaned in an ultrasonic bath and disinfected; do not mix different metals in the process. Only items without contact with the sterile field, such as a flashlight or caliper, are merely cleaned and disinfected." }
+        { typ: "text", text: "Ideally, the devices to be sterilized are packed and stored individually in sterilization pouches. If they are stored unwrapped in containers, the container must also be sterilized. Before sterilization, the instruments are cleaned in an ultrasonic bath and disinfected; do not mix different metals in the process. Only items without contact with the sterile field, such as a flashlight or a caliper that only measures jewelry, are merely cleaned and disinfected. A caliper that touches the client’s skin is autoclaved in a sterilisation pouch like the instruments." }
       ],
       fragen: [
         ["What does “virucidal” mean?", ["Effective against viruses", "Effective against fungi", "Effective against bacterial spores", "Effective against bacteria"], "Products for surfaces and instruments should be virucidal.", "S. 35"],

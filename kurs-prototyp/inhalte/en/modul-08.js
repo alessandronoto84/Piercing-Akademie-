@@ -16,10 +16,12 @@ window.KURS = window.KURS || { module: [] };
         titel: "How to read a data sheet",
         seite: "S. 74",
         inhalt: [
-          { typ: "text", text: "Every piercing has a data sheet with four details: where it is placed, which initial jewelry fits, which cannula size (or punch) you use and what you hold the area with (clamp, receiving tube or freehand)." },
+          { typ: "text", text: "Every piercing has a data sheet with four details: where it is placed, which initial jewelry fits, which cannula size you use and what you hold the area with (clamp, receiving tube or freehand). The note gives the group (A to D, see the list below) and exactly one Academy standard: one cannula, one clamp (or freehand) and one initial jewelry item with gauge and length or inner diameter. Other options appear at most as an “Alternative”." },
           { typ: "achtung", text: "Initial jewelry always needs an extra length of about 4 mm, because the fresh piercing channel can swell. During healing it must never be constricted by balls or discs. This applies to bars; for rings (for example helix, septum, Prince Albert), what matters is a sufficiently large inner diameter." },
           { typ: "text", text: "Minimum age (the Academy’s recommendation, module 2): ear lobes (lobe) from age 10, other piercings from 14, cartilage piercings as well as nipple and intimate piercings from 18. Under 18 only with the written consent of the parents or legal guardians. You decide for your own studio from what age you pierce." },
-          { typ: "merke", text: "In the following lessons you learn each piercing individually. After each lesson, the course tests you on the data sheets: initial jewelry, cannula and clamp." }
+          { typ: "liste", titel: "Which piercings you do as a beginner", punkte: ["Group A – as a beginner: yes. Lobe, Upper Lobe, Helix, Tragus, Conch (cannula only), Nostril, Septum, eyebrow (vertical), Labret (lower lip), Medusa, Monroe, Madonna, tongue, navel, nipple (horizontal).", "Group B – only once you pierce the Group A piercings confidently and without complications. Rook, Daith, Anti-Tragus, Snug, Industrial, allergy piercing, lip frenulum (Smiley), Christina, clitoral hood (vertical), labia, Frenulum, Hafada, Guiche. You also practise Group B on the silicone model, ideally with a practice day or coaching.", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Bridge, Cheek, vertical labret, Surface, dermal anchor, every biopsy-punch technique (including conch and tragus with a punch), Prince Albert, Dydoe, Pubic.", "Group D – never. Ampallang, Apadravya, clitoris (direct), Princess Albertina, Fourchette."] },
+          { typ: "merke", text: "How to read the standard: for bars, length = measured piercing channel + about 4 mm; the data sheet gives the starting size that usually fits. Cannula and jewelry gauge belong together: 18G → 1.2 mm, 16G → 1.6 mm. Snaptile always means: single-use, sterile. Gauze clamp means: sterile, either a single-use gauze clamp or autoclaved; it is only used where the Snaptile is too small. Initial jewelry is always titanium or PTFE. You do not need 14G (Prince Albert, tunnel) at the start." },
+          { typ: "merke", text: "In the following lessons you learn each piercing individually. After each lesson, the course tests you on the standard from the data sheets: initial jewelry, cannula and clamp." }
         ],
         fragen: [
           ["What information does every data sheet contain?", ["Placement, initial jewelry, cannula and clamp", "Placement, price and healing time", "Initial jewelry, aftercare product and price", "Only cannula and clamp"], "All data sheets are structured this way.", "S. 74"],
@@ -32,8 +34,8 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 74–75",
         inhalt: [
           { typ: "grafik", id: "ohr" },
-          db("Lobe", "Earlobe. Can be punched into a tunnel or stretched: using lubricating gel and a taper or spiral stretcher, stretch the healed piercing channel by 1 to 2 mm per month.", "labret", "18G", "Snaptile, gauze clamp", "Academy standard: 18G. Only if a tunnel is wanted: 14G or biopsy punch.", "S. 74"),
-          db("Upper Lobe", "Through the upper earlobe. Alongside the conventional ear piercing, several Upper Lobes are often worn in a row.", "labret", "18G, 16G", "Snaptile, gauze clamp", "", "S. 75")
+          db("Lobe", "Earlobe. Can be punched into a tunnel or stretched: using lubricating gel and a taper or spiral stretcher, stretch the healed piercing channel by 1 to 2 mm per month.", "labret 1.2 × 8 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm. A tunnel (14G or biopsy punch) belongs to Group C and is not a beginner topic.", "S. 74"),
+          db("Upper Lobe", "Through the upper earlobe. Alongside the conventional ear piercing, several Upper Lobes are often worn in a row.", "labret 1.2 × 8 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.", "S. 75")
         ],
         fragen: [
           ["How do you stretch a healed Lobe?", ["With lubricating gel and a taper, by 1 to 2 mm per month", "With a taper, by 1 to 2 mm per week", "With 14G straight after piercing", "By 5 mm per month"], "Or punch it into a tunnel.", "S. 74"],
@@ -44,9 +46,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Tragus and Anti-Tragus",
         seite: "S. 76–77",
         inhalt: [
-          db("Tragus", "Cartilage projection at the entrance to the ear canal.", "labret, BCR, barbell", "biopsy punch, 18G, 16G", "tragus forceps or Snaptile, receiving tube", "", "S. 76"),
+          db("Tragus", "Cartilage projection at the entrance to the ear canal.", "labret 1.2 × 8 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm. Pierce as shown in the animation. Alternative: tragus forceps. No biopsy punch (Group C).", "S. 76"),
           { typ: "animation", id: "labor-tragus" },
-          db("Anti-Tragus", "The cartilage projection opposite the Tragus.", "horseshoe (circular barbell), curved barbell (banana), BCR", "18G", "receiving tube", "", "S. 77")
+          db("Anti-Tragus", "The cartilage projection opposite the Tragus.", "curved barbell (banana) 1.2 × 10 mm", "18G", "receiving tube", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.", "S. 77")
         ],
         fragen: [
           ["What is the Tragus?", ["The cartilage projection at the ear canal entrance", "The cartilage projection opposite the ear canal entrance", "The inner concha", "The root of the helix"], "Tragus data sheet.", "S. 76"],
@@ -57,9 +59,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Helix, Industrial and allergy piercing",
         seite: "S. 78, 83–84",
         inhalt: [
-          db("Helix", "Possible anywhere along the rim of the ear, from just above the earlobe up and around the curve of the outer ear.", "labret, BCR, horseshoe (circular barbell)", "18G", "Snaptile, gauze clamp, freehand", "", "S. 78"),
-          db("Industrial", "Also called Scaffold. The upper rim of the outer ear is pierced close to the head and opposite on the outer rim, so that a long barbell runs through both piercing channels. Anatomically, these are two Helix piercings.", "barbell 38 mm", "16G", "freehand, receiving tube", "", "S. 84"),
-          db("Allergy piercing", "At the top center through the curve of the Helix, at the “antihistamine” acupuncture point. The permanent stimulation is said to relieve allergies.", "horseshoe (circular barbell), curved barbell (banana), BCR", "18G", "freehand, receiving tube", "Do not make health claims or use them in advertising.", "S. 83")
+          db("Helix", "Possible anywhere along the rim of the ear, from just above the earlobe up and around the curve of the outer ear.", "ball closure ring (BCR) 1.2 mm, inner diameter 10 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, ball closure ring (BCR) 1.2 mm, inner diameter 10 mm. Only open the ring slightly with the ring-opening pliers, as in the animation. Alternative: labret 1.2 × 8 mm.", "S. 78"),
+          db("Industrial", "Also called Scaffold. The upper rim of the outer ear is pierced close to the head and opposite on the outer rim, so that a long barbell runs through both piercing channels. Anatomically, these are two Helix piercings.", "barbell 1.6 × 38 mm", "16G", "freehand", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, freehand, barbell 1.6 × 38 mm. Pierce as shown in the animation.", "S. 84"),
+          db("Allergy piercing", "At the top center through the curve of the Helix, at the “antihistamine” acupuncture point. The permanent stimulation is said to relieve allergies.", "curved barbell (banana) 1.2 × 8 mm", "18G", "receiving tube", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm. Do not make health claims or use them in advertising.", "S. 83")
         ],
         fragen: [
           ["Where can a Helix be pierced?", ["Anywhere along the rim of the ear", "Only on the upper rim of the ear", "Only in the antihelix", "Only at the root of the helix"], "From above the earlobe around the curve.", "S. 78"],
@@ -70,8 +72,8 @@ window.KURS = window.KURS || { module: [] };
         titel: "Conch and Snug",
         seite: "S. 79, 82",
         inhalt: [
-          db("Conch", "Through the inner or outer concha.", "labret, barbell, BCR", "18G, 16G, biopsy punch", "Snaptile, gauze clamp", "", "S. 79"),
-          db("Snug", "Through the ear cartilage in the inner cartilage ridge, parallel to the rim of the ear. Only possible if this area of the ear is sufficiently pronounced.", "curved barbell (banana), barbell, BCR, horseshoe (circular barbell)", "18G", "freehand, receiving tube", "", "S. 82")
+          db("Conch", "Through the inner or outer concha.", "labret 1.2 × 9 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 9 mm. Only with the cannula: a conch done with a biopsy punch belongs to Group C.", "S. 79"),
+          db("Snug", "Through the ear cartilage in the inner cartilage ridge, parallel to the rim of the ear. Only possible if this area of the ear is sufficiently pronounced.", "curved barbell (banana) 1.2 × 10 mm", "18G", "receiving tube", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.", "S. 82")
         ],
         fragen: [
           ["Where is the Conch placed?", ["In the inner or outer concha", "In the root of the helix", "In the cartilage ridge of the antihelix", "At the ear canal entrance"], "Conch data sheet.", "S. 79"],
@@ -82,9 +84,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Rook and Daith",
         seite: "S. 80–81",
         inhalt: [
-          db("Rook", "Vertically in the antihelix, the cartilage ridge that borders the bowl of the ear at the back.", "horseshoe (circular barbell), curved barbell (banana), BCR", "18G", "receiving tube", "", "S. 80"),
+          db("Rook", "Vertically in the antihelix, the cartilage ridge that borders the bowl of the ear at the back.", "curved barbell (banana) 1.2 × 10 mm", "18G", "receiving tube", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm. Pierce as shown in the animation. A ring (inner diameter 8–10 mm) only after healing.", "S. 80"),
           { typ: "animation", id: "labor-rook" },
-          db("Daith", "Through the root of the helix, the cartilage fold directly above the ear canal. There is no scientific evidence that it helps against migraine.", "curved barbell (banana), BCR", "18G (bend if necessary)", "receiving tube", "Do not make health claims or use them in advertising.", "S. 81")
+          db("Daith", "Through the root of the helix, the cartilage fold directly above the ear canal. There is no scientific evidence that it helps against migraine.", "curved barbell (banana) 1.2 × 8 mm", "18G, straight", "receiving tube", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm. Pierce straight: never bend the sterile cannula by hand, otherwise the plastic sheath can kink and sterility is at risk. A ring (inner diameter 8–10 mm) only after healing. Do not make health claims or use them in advertising.", "S. 81")
         ],
         fragen: [
           ["Where is the Rook placed?", ["Vertically in the antihelix", "Horizontally in the root of the helix", "In the Tragus", "In the inner Conch"], "The cartilage ridge around the bowl of the ear.", "S. 80"],
@@ -96,9 +98,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Nose: Nostril and Septum",
         seite: "S. 85, 88",
         inhalt: [
-          db("Nose (Nostril)", "Through the side of the nose (nasal ala).", "labret", "18G", "gauze clamp, Snaptile", "", "S. 85"),
+          db("Nose (Nostril)", "Through the side of the nose (nasal ala).", "labret 1.2 × 7 mm, disc inside", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 7 mm, disc inside.", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "Through the connective tissue below the cartilage of the nasal septum, the “sweet spot” you feel for before piercing. Can be stretched for larger jewelry.", "horseshoe (circular barbell)", "18G, 16G", "septum forceps", "", "S. 88"),
+          db("Septum", "Through the connective tissue below the cartilage of the nasal septum, the “sweet spot” you feel for before piercing. Can be stretched for larger jewelry.", "horseshoe (circular barbell) 1.2 mm, inner diameter 8 mm (large nose: 9 mm)", "18G", "septum forceps", "Group A – as a beginner: yes. Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 8 mm (large nose: 9 mm). Pierce as shown in the animation.", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -111,8 +113,8 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 89, 91",
         inhalt: [
           { typ: "grafik", id: "augenbraue" },
-          db("Eyebrow", "Usually vertically through the eyebrow, piercing channel about 8 mm.", "curved barbell (banana), horseshoe (circular barbell)", "18G", "Snaptile, gauze clamp", "Only pierce in the outer third of the eyebrow: nerves and vessels emerge on the inner side (see module 3).", "S. 89"),
-          db("Bridge", "Also called Erl. At the top of the bridge of the nose, horizontally on the nasal bone between the eyes. If it is too deep, it can press on nerve pathways; if it is too shallow, it grows out.", "barbell, curved barbell (banana)", "18G", "Snaptile, gauze clamp", "Turn it down if you are a beginner.", "S. 91")
+          db("Eyebrow", "Vertical only, i.e. straight up and down or slightly slanted following the direction of hair growth. The two points are about 8 mm apart (piercing channel about 8 mm).", "curved barbell (banana) 1.2 × 12 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, curved barbell (banana) 1.2 × 12 mm. Only pierce in the outer third of the eyebrow: nerves and vessels emerge on the inner side (see module 3). Done horizontally, it is a surface piercing (Group C).", "S. 89"),
+          db("Bridge", "Also called Erl. At the top of the bridge of the nose, horizontally on the nasal bone between the eyes. If it is too deep, it can press on nerve pathways; if it is too shallow, it grows out.", "barbell 1.2 × 12 mm", "18G", "Snaptile", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 18G cannula, Snaptile, barbell 1.2 × 12 mm (not in the starter kit).", "S. 91")
         ],
         fragen: [
           ["About how long is the piercing channel in an eyebrow piercing?", ["8 mm", "4 mm", "12 mm", "2 cm"], "Eyebrow data sheet.", "S. 89"],
@@ -124,9 +126,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Lip: Labret, Vertical Labret and Medusa",
         seite: "S. 86, 93",
         inhalt: [
-          db("Labret", "Strictly speaking, a piercing of the lower lip; on the upper lip it is called Medusa (centered in the philtrum, the groove below the nose) or Madonna or Monroe (offset to the side). More than 3 mm away from the vermilion border.", "labret, horseshoe (circular barbell)", "18G", "Snaptile, gauze clamp", "", "S. 86"),
+          db("Labret", "Strictly speaking, a piercing of the lower lip; on the upper lip it is called Medusa (centered in the philtrum, the groove below the nose) or Madonna or Monroe (offset to the side). More than 3 mm away from the vermilion border.", "labret 1.2 × 10 mm", "18G", "Snaptile", "Group A – as a beginner: yes. Academy standard: 18G cannula, Snaptile, labret 1.2 × 10 mm. You pierce Medusa, Monroe and Madonna like the labret: 18G, Snaptile, labret 1.2 × 10 mm, pierced from the outside, disc inside, ball outside. The Medusa sits in the center of the philtrum, the Monroe above the upper lip on the left side of the client’s face, the Madonna on the right. More than 3 mm from the vermilion border; the disc must not press on the gum. Mouth: first the client rinses with Chlorhexamed for 1 minute and you dab the inside dry. Outside you disinfect the skin with alcohol swabs (including 9a), inside you do not. You spray Kodan only on the skin outside, holding a swab in front of the mouth; the client keeps their mouth closed.", "S. 86"),
           { typ: "animation", id: "labor-labret" },
-          db("Vertical labret", "Straight down through the center of the lower lip: one end sits on top of the lip, the other below the lip. If pierced incorrectly, the lip can tear or sink in permanently.", "barbell, curved barbell (banana)", "18G", "Snaptile, gauze clamp, freehand", "For experienced piercers only. As a trainee, you do not pierce the vertical labret and you do not pierce into the vermilion.", "S. 93")
+          db("Vertical labret", "Straight down through the center of the lower lip: one end sits on top of the lip, the other below the lip. If pierced incorrectly, the lip can tear or sink in permanently.", "curved barbell (banana) 1.2 × 10 mm", "18G", "freehand", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 18G cannula, freehand, curved barbell (banana) 1.2 × 10 mm. As a trainee you do not pierce into the vermilion.", "S. 93")
         ],
         fragen: [
           ["How far from the vermilion border is a Labret piercing placed?", ["More than 3 mm", "Exactly 1 mm", "No distance, right on the vermilion", "More than 1 cm"], "Labret data sheet.", "S. 86"],
@@ -138,15 +140,24 @@ window.KURS = window.KURS || { module: [] };
         titel: "Lip frenulum and tongue",
         seite: "S. 87, 90",
         inhalt: [
-          db("Lip frenulum (Smiley)", "Through the frenulum that connects the middle of the upper lip to the gum; only visible when smiling.", "horseshoe (circular barbell), BCR", "18G", "septum forceps, freehand", "", "S. 87"),
-          db("Tongue", "Vertically in the middle of the tongue. Have the client rinse with Chlorhexamed first and dab the tongue dry. Do not injure the tongue frenulum, pierce from below upwards, cool with ice cubes immediately (recommend ice cubes made from chamomile tea), do not use PTFE, point out possible dental damage.", "Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed)", "16G", "Snaptile, gauze clamp, tongue forceps", "Only the piercer shortens it, under sterile conditions and with initial-jewelry material (see module 10).", "S. 90"),
-          { typ: "animation", id: "labor-zunge" }
+          db("Lip frenulum (Smiley)", "Through the frenulum that connects the middle of the upper lip to the gum; only visible when smiling.", "horseshoe (circular barbell) 1.2 mm, inner diameter 6 mm (high frenulum: 8 mm)", "18G", "septum forceps", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 6 mm (high frenulum: 8 mm). No alcohol swab and no Kodan in the mouth: first the client rinses with Chlorhexamed for 1 minute, then you dab the area dry with a sterile swab.", "S. 87"),
+          db("Tongue", "Vertically through the middle of the tongue, pierced from below upwards. The entry point is underneath, in the center in front of the tongue frenulum, between the two visible veins; neither the frenulum nor the veins may be injured. The exit is on top in the center, about 1.5–2 cm behind the tip of the tongue. Look at the veins with the flashlight beforehand. No alcohol swab and no Kodan on the tongue: first the client rinses with Chlorhexamed for 1 minute, then you dab the tongue dry with a sterile swab. Cool with ice cubes immediately (recommend ice cubes made from chamomile tea), point out possible dental damage.", "titanium barbell 1.6 × 20 mm, never PTFE (at least 19 mm; shorter after 10 to 14 days if needed)", "16G", "gauze clamp", "Group A – as a beginner: yes. Academy standard: 16G cannula, gauze clamp, titanium barbell 1.6 × 20 mm, never PTFE (at least 19 mm; shorter after 10 to 14 days if needed). Only the piercer shortens it, under sterile conditions and with initial-jewelry material (see below and module 10).", "S. 90"),
+          { typ: "animation", id: "labor-zunge" },
+          { typ: "schritte", titel: "Shortening the tongue barbell after 10 to 14 days", punkte: [
+            "The client comes back after 10 to 14 days. You only shorten it once the swelling has gone down and the balls no longer press in.",
+            "Disinfect your hands and put on sterile gloves. The client rinses with Chlorhexamed.",
+            "Prepare a new sterile titanium barbell 1.6 × 16 mm. The length is the thickness of the tongue + about 2–3 mm.",
+            "Hold the tongue with a sterile swab and unscrew the upper ball.",
+            "Screw or push the 1.6 mm insertion taper into the old bar from below. Push the old bar out upwards so that the taper stays in the channel.",
+            "Put the new barbell onto the taper, push it through downwards and screw the upper ball on firmly.",
+            "Do not treat with Kodan; have the client rinse with Chlorhexamed."
+          ] }
         ],
         fragen: [
           ["Why is the lip frenulum piercing also called Smiley?", ["Because it is only visible when smiling", "Because it forms a smile", "Because it goes through the corners of the mouth", "Because it is a labret with a smiley ball"], "Through the frenulum.", "S. 87"],
           ["In which direction is the tongue pierced?", ["From below upwards", "From above downwards", "Sideways from the left", "Diagonally from the front"], "Tongue data sheet.", "S. 90"],
           ["What does the client use to cool the area after a tongue piercing?", ["Ice cubes, ideally made from chamomile tea", "Cold spray directly on the tongue", "Cold milk or yogurt", "Lidocaine spray from the pharmacy"], "Immediately after piercing.", "S. 90"],
-          ["When can the barbell in a tongue piercing be shortened?", ["After about 10 days", "After 2 days", "After 3 months", "Never, the length stays the same"], "Initial jewelry: barbell, at least 19 mm, we use 20 mm. Only the piercer shortens it, under sterile conditions.", "S. 90"],
+          ["When can the barbell in a tongue piercing be shortened?", ["After about 10 to 14 days, once the swelling has gone down", "After 2 days", "After 3 months", "Never, the length stays the same"], "Initial jewelry: titanium barbell 1.6 × 20 mm. Only the piercer shortens it, under sterile conditions, with a new titanium barbell, for example 1.6 × 16 mm.", "S. 90"],
           ["How long is the barbell for a tongue piercing?", ["At least 19 mm; the Academy uses 20 mm", "At least 12 mm; the Academy uses 14 mm", "Exactly 16 mm", "At least 38 mm"], "Tongue data sheet: the tongue swells, so the barbell needs extra length.", "S. 90"]
         ]
       },
@@ -155,7 +166,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 92",
         inhalt: [
           { typ: "grafik", id: "wange" },
-          db("Cheek", "Cheek piercing, often at the site of a dimple. Important arteries and nerves run here; there is a risk of disfigurement, and dimples created by the piercing can remain permanently.", "barbell, labret", "18G", "Snaptile, gauze clamp", "Only by professional piercers. Turn it down as a beginner.", "S. 92")
+          db("Cheek", "Cheek piercing, often at the site of a dimple. Important arteries and nerves run here; there is a risk of disfigurement, and dimples created by the piercing can remain permanently.", "labret 1.2 × 12 mm", "18G", "Snaptile", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 18G cannula, Snaptile, labret 1.2 × 12 mm. Only by professional piercers.", "S. 92")
         ],
         fragen: [
           ["According to the data sheet, what is the risk with a Cheek piercing?", ["Disfigurement of the face", "Loss of the sense of taste", "Paralysis of the tongue", "A tear in the red of the lip"], "Important arteries and nerves run there; beginners turn the Cheek down.", "S. 92"],
@@ -166,7 +177,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Navel",
         seite: "S. 94",
         inhalt: [
-          db("Navel", "Vertically above or below the navel, piercing channel about 1 cm long. Pierce with the client lying down: this makes the work easier and prevents circulatory problems. Check the marking beforehand while the client is standing, because the navel shifts when lying down. Cover with a sterile bandage and recommend bandages for the next 3 days.", "curved barbell (banana), BCR", "16G", "gauze clamp or Snaptile, freehand", "", "S. 94"),
+          db("Navel", "Vertically above or below the navel, piercing channel about 1 cm long. Pierce with the client lying down: this makes the work easier and prevents circulatory problems. Check the marking beforehand while the client is standing, because the navel shifts when lying down. Afterwards always cover with a sterile bandage. The client protects the area with a fresh bandage for the next 3 days, especially against friction from clothing; for swimming during healing they use a waterproof wound dressing.", "PTFE curved barbell (banana) 1.6 × 14 mm", "16G", "gauze clamp", "Group A – as a beginner: yes. Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm. Pierce as shown in the animation. A sparkling stone on the initial jewelry only if it is securely set (not glued) and sits on the outside (module 6).", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [
@@ -179,7 +190,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Nipple",
         seite: "S. 95",
         inhalt: [
-          db("Nipple", "Healing time 3 to 12 months. Through the nipple or areola, usually horizontally or vertically, in women and men. Several piercings one above the other are possible. For marking, the upper body must be completely uncovered; cover with a sterile bandage and recommend bandages for 3 days.", "barbell, BCR", "16G", "Snaptile, gauze clamp", "", "S. 95"),
+          db("Nipple", "Healing time 3 to 12 months. As a beginner you only pierce horizontally, through the base of the nipple, where it meets the areola. The two points are at the same height; the distance between them is the width of the nipple at its base. Possible in women and men. For marking, the upper body must be completely uncovered. Afterwards always cover with a sterile bandage and recommend bandages for 3 days.", "barbell 1.6 × 16 mm (small nipple: 14 mm)", "16G", "gauze clamp", "Group A – as a beginner: yes. Academy standard: 16G cannula, gauze clamp, barbell 1.6 × 16 mm (small nipple: 14 mm). Pierce as shown in the animation. Vertically only with experience and only if the nipple is tall enough.", "S. 95"),
           { typ: "animation", id: "labor-brustwarze" }
         ],
         fragen: [
@@ -191,7 +202,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Surface",
         seite: "S. 96",
         inhalt: [
-          db("Surface", "Surface piercing in areas that are neither convex nor concave; entry and exit points lie on one plane. It is rejected and grows out more often, and healing takes considerably longer. Suitable jewelry and precise placement reduce the risk.", "surface bar, curved barbell (banana), Dermal Anchor", "16G, 18G, biopsy punch", "freehand, Snaptile, gauze clamp", "Dermal anchor: not for beginners.", "S. 96")
+          db("Surface", "Surface piercing in areas that are neither convex nor concave; entry and exit points lie on one plane. It is rejected and grows out more often, and healing takes considerably longer. Suitable jewelry and precise placement reduce the risk.", "surface bar 1.6 mm, length as measured", "16G", "freehand", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 16G cannula, freehand, surface bar 1.6 mm, length as measured (not in the starter kit). Dermal anchor: not for beginners (Group C), like every biopsy-punch technique.", "S. 96")
         ],
         fragen: [
           ["What is typical of surface piercings?", ["They are rejected more often and take much longer to heal", "They heal faster than a Lobe", "They are always on curved areas", "They are only pierced with a receiving tube"], "Entry and exit on one plane.", "S. 96"],
@@ -203,12 +214,12 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 97–102",
         inhalt: [
           { typ: "text", text: "This lesson covers male intimate piercings, without images." },
-          db("Frenulum", "Slightly below the frenulum of the foreskin, so the frenulum does not tear. Usually heals in four to eight weeks; in circumcised men only possible if there is enough frenulum left.", "curved barbell (banana), barbell", "16G, 18G", "receiving tube, freehand, gauze clamp", "", "S. 97"),
-          db("Prince Albert", "From the urethra to the underside of the penis. First pull the needle back slightly into the cannula, position correctly, then pierce by pushing the needle forward. The plastic sheath must not kink.", "BCR", "14G", "freehand", "Academy standard: 14G cannula.", "S. 98"),
-          db("Dydoe", "Through the rim of the glans, mostly in circumcised men.", "curved barbell (banana), barbell", "16G, 18G", "freehand", "", "S. 99"),
-          db("Pubic", "At the base of the penis, usually horizontally, exactly at the transition. Surface piercing, tends to grow out; remove pubic hair beforehand.", "BCR, barbell, surface bar, curved barbell (banana)", "16G, 18G", "freehand, gauze clamp", "", "S. 100"),
-          db("Hafada", "Also called scrotal. In the skin of the scrotum, not very deep; low risk of growing out.", "BCR, curved barbell (banana)", "16G, 18G", "freehand, Snaptile, gauze clamp", "", "S. 101"),
-          db("Guiche", "Through the raphe (perineum), across the seam; also possible in women.", "BCR, barbell", "16G, 18G", "freehand", "", "S. 102")
+          db("Frenulum", "Slightly below the frenulum of the foreskin, so the frenulum does not tear. Usually heals in four to eight weeks; in circumcised men only possible if there is enough frenulum left.", "barbell 1.6 × 14 mm", "16G", "freehand", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, freehand, barbell 1.6 × 14 mm.", "S. 97"),
+          db("Prince Albert", "From the urethra to the underside of the penis. With the needle pulled back, the plastic cannula is carefully inserted into the urethral opening until its tip lies under the skin on the underside of the penis just behind the glans. Then the needle is pushed forward and exits there at the marked spot; after that the ring is drawn through the tube. The plastic sheath must not kink.", "ball closure ring (BCR) 2.0 mm, inner diameter about 12–14 mm", "14G", "freehand", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 14G cannula, freehand, ball closure ring (BCR) 2.0 mm, inner diameter about 12–14 mm (not in the starter kit). Otherwise a receiving tube in the urethra is common.", "S. 98"),
+          db("Dydoe", "Through the rim of the glans, mostly in circumcised men.", "curved barbell (banana) 1.6 × 12 mm", "16G", "freehand", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 16G cannula, freehand, curved barbell (banana) 1.6 × 12 mm (not in the starter kit).", "S. 99"),
+          db("Pubic", "At the base of the penis, usually horizontally, exactly at the transition. Surface piercing, tends to grow out; remove pubic hair beforehand.", "surface bar 1.6 × 16 mm", "16G", "freehand", "Group C – turn it down as a beginner and refer the client to an experienced piercer. Academy standard (only for experienced piercers): 16G cannula, freehand, surface bar 1.6 × 16 mm (not in the starter kit). Alternative: curved barbell (banana) 1.6 × 16 mm.", "S. 100"),
+          db("Hafada", "Also called scrotal. In the skin of the scrotum, not very deep; low risk of growing out.", "PTFE curved barbell (banana) 1.6 × 14 mm", "16G", "Snaptile", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, Snaptile, PTFE curved barbell (banana) 1.6 × 14 mm.", "S. 101"),
+          db("Guiche", "Through the raphe (perineum), across the seam; also possible in women.", "barbell 1.6 × 16 mm", "16G", "freehand", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, freehand, barbell 1.6 × 16 mm.", "S. 102")
         ],
         fragen: [
           ["What do you need to pay particular attention to with a Prince Albert?", ["The plastic cannula must not kink when pushed forward", "It is pierced with 18G and a clamp", "It is pierced with a barbell", "It is pierced through the erectile tissue"], "Otherwise the needle can pierce through the cannula.", "S. 98"],
@@ -221,10 +232,10 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 105–107",
         inhalt: [
           { typ: "text", text: "This lesson covers female intimate piercings, without images." },
-          db("Christina", "Vertically into the fold where the outer labia meet at the top, exiting at the mons pubis. Not anatomically possible in every woman.", "curved barbell (banana), barbell, BCR", "16G, 18G", "freehand, Snaptile, gauze clamp", "", "S. 105"),
+          db("Christina", "Vertically into the fold where the outer labia meet at the top, exiting at the mons pubis. Not anatomically possible in every woman. How to check: where the outer labia meet at the top, you must be able to grasp a distinct, soft fold with two fingers (grip test), deep enough to give about 14 mm of piercing channel between the two points. There must be a distinct hollow above the clitoral hood. If the area is flat, you can hardly grasp any tissue, or visible veins are in the way, you turn it down.", "PTFE curved barbell (banana) 1.6 × 14 mm (long piercing channel: 16 mm)", "16G", "gauze clamp", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm (long piercing channel: 16 mm). No navel curved barbell: its large lower ball or large stone is made for the navel.", "S. 105"),
           { typ: "animation", id: "labor-christina" },
-          db("Clitoral hood", "Through the clitoral hood, vertically or horizontally; the clitoris itself is not pierced.", "BCR, curved barbell (banana), barbell", "16G, 18G", "freehand", "", "S. 106"),
-          db("Labia", "In the inner or outer labia.", "BCR", "16G, 18G", "freehand, Snaptile, gauze clamp", "", "S. 107")
+          db("Clitoral hood", "Through the clitoral hood, vertically or horizontally; the clitoris itself is not pierced.", "curved barbell (banana) 1.6 × 10 mm", "16G", "freehand", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, freehand, curved barbell (banana) 1.6 × 10 mm (not in the starter kit). It is pierced vertically. Assess the anatomy carefully beforehand.", "S. 106"),
+          db("Labia", "In the inner or outer labia.", "ball closure ring (BCR) 1.6 mm, inner diameter 10 mm", "16G", "Snaptile", "Group B – only once you pierce the Group A piercings confidently and without complications. Academy standard: 16G cannula, Snaptile, ball closure ring (BCR) 1.6 mm, inner diameter 10 mm (not in the starter kit).", "S. 107")
         ],
         fragen: [
           ["What is true of the Christina piercing?", ["It is not anatomically possible in every woman", "It is pierced through the clitoral hood", "It is marked “Do not perform”", "It heals in 2 weeks"], "Christina data sheet.", "S. 105"],
@@ -235,7 +246,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Piercings you do not perform",
         seite: "S. 103–110",
         inhalt: [
-          { typ: "text", text: "Some intimate piercings are explicitly marked “Do not perform”. You never pierce them, not even at the client’s explicit request." },
+          { typ: "text", text: "Some intimate piercings are explicitly marked “Do not perform”. They form Group D: you never pierce them, not even at the client’s explicit request." },
           db("Ampallang", "Horizontally through the glans.", "–", "–", "–", NICHT, "S. 103"),
           db("Apadravya", "Vertically through the glans.", "–", "–", "–", NICHT + " Never pierce through the erectile tissue: there is a risk of serious damage, even bleeding to death.", "S. 104"),
           db("Clitoris (direct)", "Through the clitoris itself.", "–", "–", "–", "DO NOT PERFORM. Risk of damage to the libido.", "S. 108"),
