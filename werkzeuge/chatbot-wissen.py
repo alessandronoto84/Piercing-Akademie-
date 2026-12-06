@@ -64,7 +64,7 @@ TX = {
         anm_form='Über das Formular unter „Anmeldung“ wählst du dein Paket und schickst uns deine Anfrage. Du erreichst uns auch per Telefon ({tel}) oder E-Mail ({mail}).',
         widerruf='Die Regeln zu Vertrag und Widerruf stehen in den AGB mit Widerrufsbelehrung. Auf der Seite heißt es dazu: „{zitat}“\nEine rechtliche Beratung kann ich nicht geben. Bei Fragen wende dich bitte direkt an uns.',
         agb='AGB und Widerruf', widerrufen='Vertrag widerrufen', recht='Alle Pflichtangaben stehen im Impressum, alles zum Umgang mit deinen Daten in der Datenschutzerklärung.', impressum='Impressum', datenschutz='Datenschutz',
-        kontakt_name='Die Piercing Akademie', tel='Telefon', faq='Häufige Fragen', softcover='Softcover bei Amazon', buch_anfragen='Kursbuch digital anfragen',
+        kontakt_name='Die Piercing Akademie', tel='Telefon', faq='Häufige Fragen', softcover='Softcover beim Verlag 740 Publishing', buch_anfragen='Kursbuch digital kaufen',
         bot='Ich bin ein automatischer Assistent. Ich laufe nur in deinem Browser, nutze keine Cookies und speichere oder versende deine Eingaben nicht. Ich antworte mit den Informationen dieser Webseite und allgemeinem Wissen, ersetze aber keine persönliche oder ärztliche Beratung und keine Rechtsberatung.',
         danke='Gern! Wenn du noch etwas wissen möchtest, frag einfach.',
         fallback='Dazu habe ich leider keine Antwort. Schreib uns gern direkt: {mail} oder ruf an: {tel}.',
@@ -96,7 +96,7 @@ TX = {
         anm_form='Use the form under “Sign up” to choose your package and send us your enquiry. You can also reach us by phone ({tel}) or email ({mail}).',
         widerruf='The rules on the contract and withdrawal are in the terms and conditions with the withdrawal policy. The site says: “{zitat}”\nI cannot give legal advice. If you have questions, please contact us directly.',
         agb='Terms and withdrawal', widerrufen='Withdraw from contract', recht='All legal details are in the legal notice, and everything about your data is in the privacy policy.', impressum='Legal notice', datenschutz='Privacy',
-        kontakt_name='The Piercing Academy', tel='Phone', faq='FAQ', softcover='Softcover on Amazon', buch_anfragen='Enquire about the digital course book',
+        kontakt_name='The Piercing Academy', tel='Phone', faq='FAQ', softcover='Softcover from 740 Publishing', buch_anfragen='Buy the digital course book',
         bot='I am an automated assistant. I run only in your browser, use no cookies and do not store or send what you type. I answer with information from this website and general knowledge, but I do not replace personal, medical or legal advice.',
         danke='You are welcome! Feel free to ask more.',
         fallback='Sorry, I have no answer to that. Feel free to write to us: {mail} or call: {tel}.',
@@ -127,7 +127,7 @@ TX = {
         anm_form='En el formulario de “Inscripción” eliges tu paquete y nos envías tu solicitud. También puedes llamarnos ({tel}) o escribirnos ({mail}).',
         widerruf='Las reglas sobre el contrato y el desistimiento están en las condiciones generales. En la página se dice: «{zitat}»\nNo puedo dar asesoramiento jurídico. Si tienes dudas, contáctanos directamente.',
         agb='Condiciones y desistimiento', widerrufen='Desistir del contrato', recht='Todos los datos legales están en el aviso legal y todo sobre tus datos en la política de privacidad.', impressum='Aviso legal', datenschutz='Privacidad',
-        kontakt_name='La Academia de Piercing', tel='Teléfono', faq='Preguntas frecuentes', softcover='Tapa blanda en Amazon', buch_anfragen='Solicitar libro digital',
+        kontakt_name='La Academia de Piercing', tel='Teléfono', faq='Preguntas frecuentes', softcover='Tapa blanda en 740 Publishing', buch_anfragen='Comprar el libro digital',
         bot='Soy un asistente automático. Funciono solo en tu navegador, no uso cookies y no guardo ni envío lo que escribes. Respondo con la información de esta web y conocimientos generales, pero no sustituyo el asesoramiento personal, médico ni jurídico.',
         danke='¡De nada! Si quieres saber algo más, pregunta.',
         fallback='Lo siento, no tengo respuesta para eso. Escríbenos: {mail} o llama: {tel}.',
@@ -260,7 +260,7 @@ def bau(L):
     pakete, produkte = [], []
     for art in re.findall(r'<article class="card[^"]*"[^>]*>(.*?)</article>', pk, re.S):
         hid = re.search(r'<h3 id="([\w-]+)"', art).group(1)
-        amazon = re.search(r'href="(https://www\.amazon\.[^"]+)"', art)
+        amazon = re.search(r'href="(https://(?:www\.amazon\.|shop\.740publishing\.)[^"]+)"', art)
         e = {'id': hid.split('-', 1)[1], 'art': eins(r'<p class="label">(.*?)</p>', art), 'name': eins(r'<h3[^>]*>(.*?)</h3>', art),
              'preis': eins(r'<p class="price">(.*?)<small>', art), 'mwst': eins(r'<small>(.*?)</small>', art).rstrip('.'),
              'fuer': eins(r'<p class="for">(.*?)</p>', art), 'punkte': [txt(x) for x in re.findall(r'<li>(.*?)</li>', art, re.S)],
@@ -335,7 +335,7 @@ def bau(L):
           [X['q_pakete'], X['q_praxistag'], X['q_anmelden']])
     F('kursbuch', X['q_buch'],
       X['einzeln'] + '\n' + liste(f"{p['name']}: {p['preis']} {p['mwst']}. {p['fuer']} " + ', '.join(p['punkte']) + '.' for p in produkte) + ('\n' + zert_p[1] if len(zert_p) > 1 else ''),
-      K['buch'], [{'t': X['buch_anfragen'], 'h': 'index.html?paket=buch#kontakt'}] + [{'t': X['softcover'], 'h': p['amazon']} for p in produkte if p['amazon']][:1],
+      K['buch'], [{'t': X['buch_anfragen'], 'h': 'bestellen.html?paket=buch'}] + [{'t': X['softcover'], 'h': p['amazon']} for p in produkte if p['amazon']][:1],
       [X['q_pakete'], X['q_kontakt']])
     F('praxistag', X['q_praxistag'],
       f"{X['pt_intro']} {pt_text}\n{X['termine']}: {pt_termin}.\n" + '\n'.join(pt_notes) + f"\n{X['ablauf']}:\n" + liste(pt_schritte) + '\n' + X['pt_pakete'],

@@ -654,3 +654,10 @@ header .sprachwahl{order:2}
   .ohr-rahmen svg{max-height:34vh}
 }
 @media (prefers-reduced-motion:reduce){.stueck,.ohr-liste li{transition:none}.stueck.an .glanz{animation:none}.ohr-band .zeichnen .ohr-form,.ohr-band .zeichnen .ohr-linie{transition:none;stroke-dashoffset:0}}
+
+/* Schwebender WhatsApp-Knopf (unten links, der Chat-Assistent sitzt unten rechts) */
+.wa-knopf{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:50;display:inline-flex;align-items:center;gap:8px;padding:11px 16px 11px 13px;border-radius:999px;background:#1F9D55;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 12px 28px -12px rgba(0,0,0,.55)}
+.wa-knopf svg{width:22px;height:22px}
+.wa-knopf:hover{background:#178246}
+.wa-knopf:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:520px){.wa-knopf span{display:none}.wa-knopf{padding:12px}}
