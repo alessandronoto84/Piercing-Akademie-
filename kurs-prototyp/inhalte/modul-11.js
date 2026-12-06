@@ -38,7 +38,7 @@ KURS.module.push({
           "Erste-Hilfe-Kasten und Notfallnummern gut sichtbar."
         ] },
         { typ: "grafik", id: "studio3d" },
-        { typ: "praxis", text: "Plane Wege: Vom Aufbereitungsplatz (unrein) zum Sterilgutlager (rein) sollen sich saubere und benutzte Instrumente nicht kreuzen." }
+        { typ: "praxis", text: "Plane Wege (nur bei Mehrweg-Instrumenten): Vom Aufbereitungsplatz (unrein) zum Sterilgutlager (rein) sollen sich saubere und benutzte Instrumente nicht kreuzen." }
       ],
       fragen: [
         ["Wie wird der Arbeitsplatz vom Wartebereich getrennt?", ["Baulich oder mindestens durch eine Trennwand", "Durch einen Vorhang", "Durch eine Markierung am Boden", "Durch einen Paravent mit Stoffbespannung"], "Laut den Merkblättern der Gesundheitsämter.", "S. 26"],
@@ -55,14 +55,14 @@ KURS.module.push({
         { typ: "liste", titel: "Das führst du schriftlich", punkte: [
           "Rahmenhygieneplan mit Reinigungs- und Desinfektionsplan (mit dem Gesundheitsamt abstimmen)",
           "Sterilgut: jede Charge mit Sterilisierdatum und Chargennummer",
-          "Prüfprotokolle des Autoklaven (Tests und Prüfungen nach Anleitung des Geräts und Vorgabe des Gesundheitsamts)",
+          "Prüfprotokolle des Autoklaven (nur wenn du selbst autoklavierst; Tests und Prüfungen nach Anleitung des Geräts und Vorgabe des Gesundheitsamts)",
           "Einverständniserklärungen jedes Kunden, sicher aufbewahrt (bei Minderjährigen mindestens 10 Jahre)",
           "Foto-Einwilligungen, bevor du Kundenbilder veröffentlichst"
         ] }
       ],
       fragen: [
         ["Was dokumentierst du für jede Sterilgut-Charge?", ["Sterilisierdatum und Chargennummer", "Nur das Sterilisierdatum", "Den Namen des Kunden", "Die Temperatur des Ultraschallbads"], "So lässt sich jede Charge nachverfolgen.", "S. 46"],
-        ["Was gehört in die Dokumentation deines Studios?", ["Hygieneplan, Sterilgut-Chargen, Autoklav-Prüfungen, Einverständniserklärungen", "Nur die Einverständniserklärungen der Kunden", "Nur Rechnungen, Kassenbuch und Steuerunterlagen", "Nur die Prüfprotokolle des Autoklaven"], "Gesundheitsamt und Versicherung wollen im Zweifel alles lückenlos sehen.", "Entwurf"],
+        ["Was gehört in die Dokumentation deines Studios?", ["Hygieneplan, Sterilgut-Chargen, Autoklav-Prüfungen (nur wenn du selbst autoklavierst), Einverständniserklärungen", "Nur die Einverständniserklärungen der Kunden", "Nur Rechnungen, Kassenbuch und Steuerunterlagen", "Nur die Prüfprotokolle des Autoklaven"], "Gesundheitsamt und Versicherung wollen im Zweifel alles lückenlos sehen.", "Entwurf"],
         ["Wem legst du die Prüfungen des Autoklavs auf Verlangen vor?", ["Den örtlichen Behörden", "Den Kunden", "Dem Hersteller", "Der Krankenkasse"], "Siehe Modul 5.", "S. 47"]
       ]
     },
@@ -74,7 +74,7 @@ KURS.module.push({
         { typ: "text", text: "Lass dich zu einer Betriebs- bzw. Berufshaftpflicht für Piercing beraten, bevor du den ersten Kunden stichst." },
         { typ: "liste", titel: "In die Preiskalkulation gehören", punkte: [
           "Material: Schmuck, Kanüle, Einmalmaterial, Pflegemittel",
-          "Deine Arbeitszeit, inklusive Beratung, Einverständniserklärung und Aufbereitung",
+          "Deine Arbeitszeit, inklusive Beratung, Einverständniserklärung und Aufbereitung (nur bei Mehrweg-Instrumenten)",
           "Laufende Kosten: Raum, Geräte, Prüfungen, Versicherung"
         ] }
       ],
@@ -95,15 +95,15 @@ KURS.module.push({
         ] },
         { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." },
         { typ: "liste", titel: "Vorschau: Starterpaket der Akademie", punkte: [
-          "Kanülen: 50 × 18G und 50 × 16G, dazu 30 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
-          "Werkzeug: 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm.",
-          "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
-          "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × Kochsalzlösung, Nadelabwurfbehälter.",
-          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm, Hufeisen 1,2 mm (6, 8 und 9 mm), dazu Kugeln aus Titan.",
-          "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel.",
+          "Kanülen: 50 × 18G und 50 × 16G, dazu 50 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
+          "Werkzeug: 5 sterile Einweg-Gazeklemmen (Zunge, Bauchnabel, Brustwarze, Christina), 2 Septumzangen, 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber aus Edelstahl, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm. Septumzangen, Klemmzangen, Schere, Kugelgreifer, Nadelauffangrohr, Ringzangen, Messschieber und Einführhilfen sind wiederverwendbar: nur mit Autoklav oder Sterilisations-Dienstleister ab dem ersten Kunden; sonst sterile Einwegware nutzen. Das gilt auch für die Pinzette für Klemmkugelringe, die du dazukaufst. Gazeklemmen bei Bedarf nachkaufen.",
+          "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 sterile Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
+          "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × sterile Kochsalzlösung, Nadelabwurfbehälter.",
+          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm (1,6 mm in 14 und 18 mm), Hufeisen 1,2 mm (6, 8 und 9 mm), 4 Klemmkugelringe 1,2 mm mit 10 mm Innendurchmesser (Helix), dazu Kugeln aus Titan.",
+          "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel, dazu ein Silikon-Übungspad (Übungshaut) für Augenbraue und Brustwarze.",
           "Außerdem: Handspiegel, Haargummis und Haarklammern, Taschenlampe (idealerweise mit Grünlicht)."
         ] },
-        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Mit den Silikon-Übungsmodellen übst du so lange, bis du dich sicher fühlst." }
+        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Mit den Silikon-Übungsmodellen und dem Übungspad übst du so lange, bis du dich sicher fühlst. Die Silikonmodelle sind im Starterpaket und im Übungsset (Paket Komplett) enthalten. Ohne beides besorgst du sie selbst." }
       ],
       fragen: [
         ["Welche Ersteinsätze kaufst du ein?", ["G23-Titan oder PTFE mit Materialnachweis", "316L, weil er günstiger ist", "Zirkon-Gold-Titan", "303er Stahl"], "Siehe Modul 6.", "S. 56"],
@@ -117,7 +117,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Vor jedem Piercing eine schriftliche Einverständniserklärung (Modul 2).",
-          "Alter prüfen (Modul 2): Die Akademie empfiehlt Ohrlöcher (Lobe) ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18 Jahren; unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst.",
+          "Alter prüfen (Modul 2): Die Akademie empfiehlt Ohrlöcher (Lobe) ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18 Jahren; unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten, und ein Erziehungsberechtigter ist persönlich dabei und unterschreibt vor Ort. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst.",
           "Keine Heilversprechen und keine Werbung damit.",
           "Piercings, die du nicht sicher beherrschst, lehnst du ab: Als Anfänger stichst du nur Gruppe A, Gruppe C lehnst du ab; Piercings mit „Nicht durchführen“ (Gruppe D) stichst du nie (Modul 8).",
           "Bei Komplikationen verweist du den Kunden an einen Arzt."
@@ -128,7 +128,7 @@ KURS.module.push({
         ["Was machst du mit Piercings, die mit „Nicht durchführen“ markiert sind?", ["Ich steche sie nie", "Ich steche sie nur bei Stammkunden", "Ich steche sie mit Betäubung", "Ich steche sie nach schriftlicher Einwilligung"], "Gefahr einer ernsthaften Schädigung.", "S. 103–110"],
         ["Ersetzt das Zertifikat der Akademie eine behördliche Erlaubnis?", ["Nein, es ist ein Teilnahme- und Trainingsnachweis", "Ja, in Niedersachsen", "Ja, zusammen mit der Gewerbeanmeldung", "Ja, es ist staatlich anerkannt"], "Gewerbeamt und Gesundheitsamt entscheiden.", "Akademie"],
         ["Wann veröffentlichst du Fotos von Kundenpiercings?", ["Erst nach schriftlicher Einwilligung", "Sofort, wenn das Gesicht nicht zu sehen ist", "Nach mündlicher Zustimmung", "Nach Ablauf der Widerrufsfrist"], "Siehe Modul 2.", "S. 1"],
-        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Ohne schriftliche Einwilligung der Erziehungsberechtigten stichst du nicht", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten; Knorpel, Brust und Intim empfiehlt die Akademie erst ab 18 (Modul 2).", "Modul 2 und 8"]
+        ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Du stichst nicht; er kommt mit einem Erziehungsberechtigten wieder, der vor Ort unterschreibt", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten, und ein Erziehungsberechtigter ist persönlich dabei; ein mitgebrachter Zettel genügt nicht. Knorpel, Brust und Intim empfiehlt die Akademie erst ab 18 (Modul 2).", "Modul 2 und 8"]
       ]
     },
     {
@@ -138,9 +138,10 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
         { typ: "liste", titel: "Womit du anfängst", punkte: [
-          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril.",
-          "Im Paket Basis übst du vorher am Silikonmodell, bis du dich sicher fühlst.",
-          "Mit Paket Praxis oder Komplett stichst du am Praxistag unter Aufsicht.",
+          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast). Danach empfehlen wir diese Reihenfolge: Conch, Labret, Medusa/Monroe/Madonna, Septum, Augenbraue, Bauchnabel, Zunge und zuletzt Brustwarze.",
+          "Im Paket Basis stichst du an Menschen erst, wenn du den Kurs abgeschlossen und an den Silikonmodellen so lange geübt hast, bis du dich sicher fühlst. Die erste Brustwarze stichst du erst, wenn du die Augenbraue am Übungspad sicher stichst. Einen Praxistag kannst du nach dem Kurs dazubuchen: Auf der Abschluss-Seite bekommst du ein Upgrade-Angebot, dein bezahlter Kurspreis wird angerechnet.",
+          "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast: Ohr-Piercings am Silikonohr, Nase, Mund, Zunge und Bauchnabel am jeweiligen Modell, Augenbraue und Brustwarze am Übungspad (Ausnahme: am Praxistag unter Aufsicht des Ausbilders). Ohne das passende Modell bleiben diese Piercings für dich tabu, bis du sie geübt hast.",
+          "Mit Paket Praxis oder Komplett stichst du zuerst am Praxistag unter Aufsicht; dort gilt die Übungsregel nicht, weil der Ausbilder neben dir steht. Nach dem Praxistag gilt allein wieder die Übungsregel: Was du allein stichst, musst du vorher am passenden Modell geübt haben, auch wenn du es am Praxistag schon gestochen hast.",
           "Jedes Piercing dokumentieren: Foto, Datum, Abheilung."
         ] },
         { typ: "liste", titel: "Gewerbe anmelden", punkte: [
@@ -168,8 +169,17 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Grobe Kosten", punkte: [
           "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
-          "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Setz dafür deine eigenen Einkaufspreise ein.",
-          "Später gegebenenfalls ein Autoklav (Dampfsterilisator Klasse B) und ein Ultraschallbad, aber nur, wenn du wiederverwendbare Instrumente nutzt."
+          "Material pro Piercing: Kanüle, Klemme laut Datenblatt (Snaptile, Gazeklemme oder Septumzange), Tray, Handschuhe, steriler Einmal-Hautmarker, Tupfer, steriler Ersteinsatz, Pflegemittel und, solange du ohne Autoklav oder Dienstleister arbeitest, die übrigen sterilen Einweg-Instrumente (Liste unten). Setz dafür deine eigenen Einkaufspreise ein.",
+          "Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür hast du zwei Wege: Entweder du nimmst sterile Einweg-Instrumente (zum Beispiel Einwegschere und Einweg-Klemmen), oder du nimmst wiederverwendbare Instrumente. Dann brauchst du ab dem ersten Kunden einen Autoklav (Dampfsterilisator Klasse B) mit Ultraschallbad, oder du lässt die Instrumente über einen Dienstleister sterilisieren. Plane so viele Instrumenten-Sets, wie du Kunden zwischen zwei Autoklav-Durchläufen hast. Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast."
+        ] },
+        { typ: "liste", titel: "Einweg-Ausstattung pro Kunde (ohne Autoklav oder Dienstleister)", punkte: [
+          "Sterile Einweg-Klemme: Snaptile oder Gazeklemme",
+          "Einwegschere",
+          "Für Stäbe: Einweg-Kugelgreifer und Einweg-Klemmzange",
+          "Für Ringe (Klemmkugelring, Helix): Einweg-Pinzette und Einweg-Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange)",
+          "Einweg-Messschieber aus Kunststoff, steril verpackt",
+          "Bei Septum: Einweg-Septumzange; für das Hufeisen den Einweg-Kugelgreifer",
+          "Einführhilfe, steril und einzeln verpackt (nur wenn du sie brauchst, zum Beispiel beim Schmuckwechsel)"
         ] },
         { typ: "liste", titel: "Rechtliches", punkte: [
           "Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung (Modul 2).",
@@ -181,7 +191,8 @@ KURS.module.push({
       fragen: [
         ["Mit welchen Piercings fängst du nach dem Kurs an?", ["Nur mit Gruppe A, zuerst Lobe und Upper Lobe", "Mit allen Piercings aus Modul 8", "Zuerst mit Gruppe B, weil man daran am meisten lernt", "Mit Surface und Dermal Anchor"], "Danach Helix, Tragus und Nostril. Gruppe B erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst.", "Akademie"],
         ["Was klärst du vor der Eröffnung mit dem Gesundheitsamt?", ["Hygieneplan, Hygieneschulung und die Abnahme der Räume", "Nur die Preise für deine Piercings", "Die Gewerbeanmeldung", "Nichts, das Amt meldet sich von selbst"], "Die Regeln sind Landesrecht. Das Studio wird nach dem Infektionsschutzgesetz überwacht, auch unangemeldet.", "Ergänzung"],
-        ["Ist eine Betriebshaftpflicht für Piercing gesetzlich vorgeschrieben?", ["Nein, aber sie ist dringend nötig; nicht jeder Versicherer deckt Piercing ab", "Ja, ohne sie gibt es keine Gewerbeanmeldung", "Nein, und sie ist auch nicht nötig", "Nur in Niedersachsen"], "Lass dich vor dem ersten Kunden beraten (Lektion „Versicherung und Preise“).", "Ergänzung"]
+        ["Ist eine Betriebshaftpflicht für Piercing gesetzlich vorgeschrieben?", ["Nein, aber sie ist dringend nötig; nicht jeder Versicherer deckt Piercing ab", "Ja, ohne sie gibt es keine Gewerbeanmeldung", "Nein, und sie ist auch nicht nötig", "Nur in Niedersachsen"], "Lass dich vor dem ersten Kunden beraten (Lektion „Versicherung und Preise“).", "Ergänzung"],
+        ["Du hast im Paket Basis keine Silikonzunge gekauft. Darfst du nach dem Kurs ein Zungenpiercing stechen?", ["Nein, erst wenn du es an einer Silikonzunge geübt hast", "Ja, die Animation zeigt dir den Ablauf", "Ja, wenn du Lobe und Helix schon sicher stichst", "Ja, wenn der Kunde schriftlich einwilligt"], "Am Menschen stichst du nur Piercings, die du vorher genau so am passenden Silikonmodell geübt hast.", "Akademie"]
       ]
     }
   ],

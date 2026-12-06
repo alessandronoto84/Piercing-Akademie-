@@ -68,7 +68,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Beim Piercen und in der Nachsorge muss auf ausreichende Hygiene geachtet werden, sonst kann sich das Piercing entzünden. Der Piercingraum muss so sauber sein wie ein OP-Raum im Krankenhaus: gründlich gereinigt und desinfiziert. Alles, was den Stichkanal berührt, ist steril, auch die Instrumente." },
         { typ: "text", text: "Auf die richtige Pflege und die Abheilzeiten musst du den Kunden zwingend hinweisen. Das frische Piercing sollte etwa zwei Wochen lang zwei- bis dreimal am Tag vom Kunden selbst mit einem geeigneten Mittel gereinigt werden, zum Beispiel mit Kochsalzlösung, Prontolind oder Octenisept." },
-        { typ: "achtung", text: "Octenisept niemals bei Knorpelpiercings empfehlen, es kann Knorpelzellen schädigen. Prontolind darfst du dagegen auch bei Knorpelpiercings empfehlen." },
+        { typ: "achtung", text: "Octenisept niemals bei Knorpelpiercings empfehlen, es kann Knorpelzellen schädigen. Prontolind darfst du dagegen auch bei Knorpelpiercings empfehlen. Bei Knorpelpiercings kommt bis zur Abheilung kein Leitungswasser an die Wunde: zum Abspülen nur sterile Kochsalzlösung, ab dem ersten Tag (mehr in Modul 10)." },
         { typ: "text", text: "Der Schmuck darf bis zu mehreren Monaten nach dem Piercen nicht gewechselt werden. Ein zu früher Wechsel kann die Heilung stören und Infektionen auslösen." }
       ],
       fragen: [

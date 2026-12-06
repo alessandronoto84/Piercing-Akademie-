@@ -92,13 +92,13 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "PTFE is a plastic that many people know by the trade name Teflon." },
         { typ: "liste", titel: "Special features", punkte: ["chemically very resistant", "very smooth, with very low friction", "practically nothing sticks to PTFE, which makes it the ideal initial jewelry", "in practice, piercings with PTFE as initial jewelry often heal faster than with titanium; this has not been proven by studies", "thanks to its high heat resistance, it can be autoclaved without any problem"] },
-        { typ: "merke", text: "For initial jewelry, the Academy always uses titanium or PTFE." },
-        { typ: "achtung", text: "Exception: do not use PTFE for tongue piercings (p. 90)." }
+        { typ: "merke", text: "For initial jewelry, the Academy always uses titanium or PTFE. Both are allowed; unless the data sheet says otherwise, you can choose." },
+        { typ: "achtung", text: "Exception: for the tongue you always use titanium, not PTFE. PTFE is too soft and can be bitten through (p. 90)." }
       ],
       fragen: [
         ["Why is PTFE ideal initial jewelry?", ["Practically nothing sticks to PTFE", "It is particularly rigid and keeps its shape", "It releases silver ions that kill germs", "It is heavier than titanium and sits more securely"], "In practice, the channel often heals faster with it.", "S. 60"],
         ["Can PTFE be autoclaved?", ["Yes, without any problem", "No, it melts at 134 °C", "Only at 121 °C", "Only in a hot-air sterilizer"], "High heat resistance.", "S. 60"],
-        ["For which piercing do you not use PTFE?", ["Tongue piercing", "Lobe", "Helix", "Navel"], "Note in the tongue data sheet.", "S. 90"]
+        ["For which piercing do you not use PTFE?", ["Tongue piercing", "Lobe", "Helix", "Navel"], "Always titanium for the tongue: PTFE is too soft and can be bitten through (tongue data sheet).", "S. 90"]
       ]
     },
     {
@@ -178,13 +178,13 @@ KURS.module.push({
         { typ: "achtung", text: "Initial jewelry must always have an extra length of about 4 mm. The fresh piercing channel can swell and must never be closed off or constricted by balls or discs during the healing phase. This applies to bars; for rings (for example helix, septum, Prince Albert), what matters is a sufficiently large inner diameter." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Measure the area with the caliper (a measuring tool that measures jewelry and distances to the millimeter; more on this in module 7) and plan the extra length before you take the initial jewelry out of its sterile packaging. If the caliper touches the client’s skin, it must be sterile (module 9). After healing, shorter second jewelry can follow." },
+        { typ: "praxis", text: "Measure the area with the caliper (a measuring tool that measures jewelry and distances to the millimeter; more on this in module 7) and plan the extra length before you take the initial jewelry out of its sterile packaging. In the procedure (module 9) you agree on the type of jewelry with the client in the initial conversation; in step 7 you check whether it suits the area; you fix the exact length after measuring (between 9 and 9a), and only then do you open the packaging. On the client the caliper is always sterile: single-use plastic, sterile-packed, or stainless steel, autoclaved (module 9). After healing, shorter second jewelry can follow." },
         { typ: "merke", text: "Rule of thumb for rings: inner diameter = twice the distance from the piercing channel to the edge + about 2 mm, rounded up to the next available size. The Academy’s starting values: septum horseshoe 1.2 mm with 8 mm (large nose: 9 mm), Smiley horseshoe 1.2 mm with 6 mm (high frenulum: 8 mm), helix ball closure ring 1.2 mm with 10 mm. Rook and daith first get a curved barbell, a ring (about 8–10 mm) only after healing. The rule of thumb is deliberately above the values for healed piercings." }
       ],
       fragen: [
         ["How much extra length does initial jewelry need?", ["About 4 mm", "About 1 mm", "About 8 mm", "About 1 cm"], "The fresh piercing channel can swell.", "S. 74"],
         ["Why must initial jewelry not be too short?", ["Because otherwise balls or discs would constrict the swollen channel", "Because otherwise it would fall out more easily", "Because short bars release more nickel", "Because otherwise it would be harder to clean"], "If the channel swells, nothing may constrict it.", "S. 74"],
-        ["What do you use to measure the area for the jewelry?", ["The caliper", "A ruler on the skin", "The receiving tube", "Your eye and the skin marker"], "See tools in module 7.", "S. 68"]
+        ["What do you use to measure the area for the jewelry?", ["The caliper", "A non-sterile tape measure on the skin", "The receiving tube", "The tip of the cannula"], "See tools in module 7. On the client the caliper is always sterile; without a sterile caliper you judge by eye (module 9).", "S. 68"]
       ]
     }
   ],

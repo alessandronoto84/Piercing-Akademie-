@@ -38,7 +38,7 @@ KURS.module.push({
           "Botiquín de primeros auxilios y números de emergencia bien visibles."
         ] },
         { typ: "grafik", id: "studio3d" },
-        { typ: "praxis", text: "Planifica los recorridos: desde la zona de reprocesamiento (sucia) hasta el almacén de material estéril (limpio), los instrumentos limpios y los usados no deben cruzarse." }
+        { typ: "praxis", text: "Planifica los recorridos (solo con instrumentos reutilizables): desde la zona de reprocesamiento (sucia) hasta el almacén de material estéril (limpio), los instrumentos limpios y los usados no deben cruzarse." }
       ],
       fragen: [
         ["¿Cómo se separa el puesto de trabajo de la sala de espera?", ["Mediante obra o, como mínimo, con un tabique", "Con una cortina", "Con una marca en el suelo", "Con un biombo forrado de tela"], "Según las hojas informativas de las oficinas locales de salud pública.", "S. 26"],
@@ -55,14 +55,14 @@ KURS.module.push({
         { typ: "liste", titel: "Lo que llevas por escrito", punkte: [
           "Plan marco de higiene con plan de limpieza y desinfección (acordarlo con la oficina local de salud pública)",
           "Material estéril: cada lote con fecha de esterilización y número de lote",
-          "Registros de control del autoclave (pruebas y revisiones según el manual del equipo y las indicaciones de la autoridad sanitaria)",
+          "Registros de control del autoclave (solo si esterilizas tú mismo en autoclave; pruebas y revisiones según el manual del equipo y las indicaciones de la autoridad sanitaria)",
           "Formularios de consentimiento de cada cliente, guardados de forma segura (en el caso de menores, al menos 10 años)",
           "Consentimientos para fotos, antes de publicar imágenes de clientes"
         ] }
       ],
       fragen: [
         ["¿Qué documentas en cada lote de material estéril?", ["Fecha de esterilización y número de lote", "Solo la fecha de esterilización", "El nombre del cliente", "La temperatura del baño de ultrasonidos"], "Así se puede rastrear cada lote.", "S. 46"],
-        ["¿Qué forma parte de la documentación de tu estudio?", ["Plan de higiene, lotes de material estéril, controles del autoclave, consentimientos", "Solo los formularios de consentimiento de los clientes", "Solo facturas, libro de caja y documentos fiscales", "Solo los informes de control del autoclave"], "En caso de duda, la oficina local de salud pública y la aseguradora querrán verlo todo sin lagunas.", "Entwurf"],
+        ["¿Qué forma parte de la documentación de tu estudio?", ["Plan de higiene, lotes de material estéril, controles del autoclave (solo si esterilizas tú mismo en autoclave), consentimientos", "Solo los formularios de consentimiento de los clientes", "Solo facturas, libro de caja y documentos fiscales", "Solo los informes de control del autoclave"], "En caso de duda, la oficina local de salud pública y la aseguradora querrán verlo todo sin lagunas.", "Entwurf"],
         ["¿A quién presentas los controles del autoclave si te lo piden?", ["A las autoridades locales", "A los clientes", "Al fabricante", "Al seguro médico"], "Ver módulo 5.", "S. 47"]
       ]
     },
@@ -74,7 +74,7 @@ KURS.module.push({
         { typ: "text", text: "Infórmate sobre un seguro de responsabilidad civil empresarial o profesional para piercing antes de perforar a tu primer cliente." },
         { typ: "liste", titel: "Qué incluir en el cálculo del precio", punkte: [
           "Material: joya, cánula, material desechable, productos de cuidado",
-          "Tu tiempo de trabajo, incluidos asesoramiento, formulario de consentimiento y reprocesamiento",
+          "Tu tiempo de trabajo, incluidos asesoramiento, formulario de consentimiento y reprocesamiento (solo con instrumentos reutilizables)",
           "Costes fijos: local, equipos, controles, seguro"
         ] }
       ],
@@ -95,15 +95,15 @@ KURS.module.push({
         ] },
         { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." },
         { typ: "liste", titel: "Vista previa: paquete inicial de la Academia", punkte: [
-          "Cánulas: 50 × 18G y 50 × 16G, además de 30 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
-          "Herramientas: 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm.",
-          "Material desechable: 100 pares de guantes desechables estériles, 50 marcadores cutáneos desechables (uno por cliente), 50 bandejas de instrumental desechables, toallitas con alcohol, empapadores desechables, fundas para la camilla, apósitos estériles.",
-          "Desinfección y cuidado: Kodan, desinfectante de superficies y de instrumental, 20 × solución salina, contenedor para objetos punzantes.",
-          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm, herraduras de 1,2 mm (6, 8 y 9 mm), además de bolas de titanio.",
-          "Modelos de práctica de silicona: oreja, nariz, boca, lengua, ombligo.",
+          "Cánulas: 50 × 18G y 50 × 16G, además de 50 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
+          "Herramientas: 5 pinzas de gasa estériles de un solo uso (lengua, ombligo, pezón, Christina), 2 pinzas de septum, 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre de acero inoxidable, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm. Las pinzas de septum, las pinzas de sujeción, las tijeras, las pinzas para bolas, el tubo receptor, los alicates para aros, el calibre y los cónicos de inserción son reutilizables: solo con autoclave o empresa de servicios de esterilización desde el primer cliente; si no, usa material estéril de un solo uso. Lo mismo vale para las pinzas para aros de bola cautiva, que compras aparte. Compra más pinzas de gasa cuando las necesites.",
+          "Material desechable: 100 pares de guantes desechables estériles, 50 marcadores cutáneos desechables estériles (uno por cliente), 50 bandejas de instrumental desechables, toallitas con alcohol, empapadores desechables, fundas para la camilla, apósitos estériles.",
+          "Desinfección y cuidado: Kodan, desinfectante de superficies y de instrumental, 20 × solución salina estéril, contenedor para objetos punzantes.",
+          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm (los de 1,6 mm en 14 y 18 mm), herraduras de 1,2 mm (6, 8 y 9 mm), 4 aros de bola cautiva de 1,2 mm con 10 mm de diámetro interior (hélix), además de bolas de titanio.",
+          "Modelos de práctica de silicona: oreja, nariz, boca, lengua, ombligo, y además una almohadilla de práctica de silicona (piel de práctica) para ceja y pezón.",
           "Además: espejo de mano, gomas y pinzas para el pelo, linterna (idealmente de luz verde)."
         ] },
-        { typ: "praxis", text: "Arriba ya ves una vista previa del paquete inicial. La lista completa de materiales con cantidades y la oferta para cambiar de paquete están en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) para casi todo y Murostar (www.murostar.com) para agujas o cánulas, joyas y expositores de joyas. Las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores; compara tú mismo los precios. Con los modelos de práctica de silicona practicas hasta que te sientas seguro." }
+        { typ: "praxis", text: "Arriba ya ves una vista previa del paquete inicial. La lista completa de materiales con cantidades y la oferta para cambiar de paquete están en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) para casi todo y Murostar (www.murostar.com) para agujas o cánulas, joyas y expositores de joyas. Las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores; compara tú mismo los precios. Con los modelos de práctica de silicona y la almohadilla de práctica practicas hasta que te sientas seguro. Los modelos de silicona vienen en el paquete inicial y en el kit de práctica (Paquete Completo). Sin ninguno de los dos, te los consigues tú mismo." }
       ],
       fragen: [
         ["¿Qué joyas iniciales compras?", ["Titanio G23 o PTFE con certificado de material", "316L, porque es más barato", "Titanio oro circonio", "Acero 303"], "Ver módulo 6.", "S. 56"],
@@ -117,7 +117,7 @@ KURS.module.push({
       inhalt: [
         { typ: "liste", punkte: [
           "Antes de cada piercing, un formulario de consentimiento por escrito (módulo 2).",
-          "Comprobar la edad (módulo 2): la Academia recomienda los agujeros en el lóbulo (lobe) a partir de los 10 años, los demás piercings a partir de los 14 y los de cartílago, pezón e íntimos a partir de los 18; a los menores de 18, solo con el consentimiento por escrito de los padres o tutores legales. A partir de qué edad perforas lo decides tú para tu estudio.",
+          "Comprobar la edad (módulo 2): la Academia recomienda los agujeros en el lóbulo (lobe) a partir de los 10 años, los demás piercings a partir de los 14 y los de cartílago, pezón e íntimos a partir de los 18; a los menores de 18, solo con el consentimiento por escrito de los padres o tutores legales, y uno de ellos está presente en persona y firma en el estudio. A partir de qué edad perforas lo decides tú para tu estudio.",
           "Ninguna promesa de curación, tampoco en la publicidad.",
           "Rechazas los piercings que no dominas con seguridad: como principiante solo perforas el grupo A y rechazas el grupo C; los piercings marcados con «No realizar» (grupo D) no los realizas nunca (módulo 8).",
           "Si hay complicaciones, remites al cliente a un médico."
@@ -128,7 +128,7 @@ KURS.module.push({
         ["¿Qué haces con los piercings marcados con «No realizar»?", ["No los realizo nunca", "Solo los realizo a clientes habituales", "Los realizo con anestesia", "Los realizo tras un consentimiento por escrito"], "Riesgo de daño grave.", "S. 103–110"],
         ["¿El certificado de la Academia sustituye a una autorización oficial?", ["No, es un justificante de participación y formación práctica", "Sí, en Niedersachsen", "Sí, junto con el registro comercial", "Sí, está reconocido por el Estado"], "Deciden la oficina de comercio y la oficina local de salud pública.", "Akademie"],
         ["¿Cuándo publicas fotos de piercings de clientes?", ["Solo tras un consentimiento por escrito", "Enseguida, si no se ve la cara", "Tras un consentimiento verbal", "Al terminar el plazo de desistimiento"], "Ver módulo 2.", "S. 1"],
-        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["Sin el consentimiento por escrito de los padres o tutores legales no perforas", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales; la Academia recomienda los piercings de cartílago, pezón e íntimos solo a partir de los 18 (módulo 2).", "Modul 2 und 8"]
+        ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["No perforas; vuelve con uno de sus padres o tutores legales, que firma en el estudio", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales, y uno de ellos está presente en persona; no basta con una nota traída de casa. La Academia recomienda los piercings de cartílago, pezón e íntimos solo a partir de los 18 (módulo 2).", "Modul 2 und 8"]
       ]
     },
     {
@@ -138,9 +138,10 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Aquí ves los siguientes pasos después del curso. Los costes son valores orientativos aproximados; lo que rige en tu estado federado lo aclaras con las autoridades locales." },
         { typ: "liste", titel: "Por dónde empezar", punkte: [
-          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril.",
-          "En el Paquete Básico practicas antes en el modelo de silicona hasta que te sientas seguro.",
-          "Con el Paquete Práctica o Completo perforas bajo supervisión en el día de práctica.",
+          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril (el nostril, cuando lo hayas practicado en la nariz de silicona). Después te recomendamos este orden: conch, labret, Medusa/Monroe/Madonna, septum, ceja, ombligo, lengua y, por último, pezón.",
+          "Con el Paquete Básico solo perforas a personas cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro. Tu primer pezón solo lo perforas cuando hagas la ceja con seguridad en la almohadilla de práctica. Puedes añadir un día de práctica después del curso: en la página final recibes una oferta para subir de paquete y se te descuenta el precio del curso que ya pagaste.",
+          "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente: los piercings de oreja en la oreja de silicona; nariz, boca, lengua y ombligo en su modelo; ceja y pezón en la almohadilla de práctica (excepción: el día de práctica bajo la supervisión del instructor). Sin el modelo correspondiente, estos piercings quedan prohibidos para ti hasta que los hayas practicado.",
+          "Con el Paquete Práctica o Completo perforas primero bajo supervisión en el día de práctica; allí no se aplica la regla de práctica, porque el instructor está a tu lado. Después del día de práctica vuelve a valer solo la regla de práctica: lo que perforas tú solo, antes tienes que haberlo practicado en el modelo correspondiente, aunque ya lo hayas perforado el día de práctica.",
           "Documenta cada piercing: foto, fecha, cicatrización."
         ] },
         { typ: "liste", titel: "Dar de alta la actividad", punkte: [
@@ -168,8 +169,17 @@ KURS.module.push({
         ] },
         { typ: "liste", titel: "Costes aproximados", punkte: [
           "El paquete inicial (vista previa en la lección «Compras»).",
-          "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril y producto de cuidado. Usa para ello tus propios precios de compra.",
-          "Más adelante, si hace falta, un autoclave (esterilizador de vapor clase B) y un baño de ultrasonidos, pero solo si usas instrumental reutilizable."
+          "Material por piercing: cánula, pinza según la ficha técnica (Snaptile, pinza de gasa o pinza de septum), bandeja, guantes, marcador cutáneo desechable estéril, gasas, joya inicial estéril, producto de cuidado y, mientras trabajes sin autoclave ni empresa de servicios, los demás instrumentos estériles de un solo uso (lista más abajo). Usa para ello tus propios precios de compra.",
+          "Desde el primer cliente, todo instrumento que toque la piel, el canal o la joya debe estar estéril. Para ello tienes dos caminos: o usas instrumentos estériles de un solo uso (por ejemplo, tijeras y pinzas desechables), o usas instrumentos reutilizables. En ese caso necesitas desde el primer cliente un autoclave (esterilizador de vapor clase B) con baño de ultrasonidos, o haces esterilizar los instrumentos por una empresa de servicios. Planifica tantos juegos de instrumentos como clientes tengas entre dos ciclos de autoclave. Para empezar te recomendamos instrumentos estériles de un solo uso. Los instrumentos reutilizables del paquete inicial los usas en cuanto tengas un autoclave (con certificado de competencia) o una empresa de servicios."
+        ] },
+        { typ: "liste", titel: "Material de un solo uso por cliente (sin autoclave ni empresa de servicios)", punkte: [
+          "Pinza de piercing estéril de un solo uso: Snaptile o pinza de gasa",
+          "Tijeras de un solo uso",
+          "Para barras: pinza para bolas y pinza de sujeción, de un solo uso",
+          "Para aros (aro de bola cautiva, hélix): pinzas (para piezas pequeñas) y alicates para abrir aros, de un solo uso (además de la pinza para bolas y la pinza de sujeción)",
+          "Calibre de plástico de un solo uso, en envase estéril",
+          "Para el septum: pinza de septum de un solo uso; para la herradura, la pinza para bolas de un solo uso",
+          "Cónico de inserción, estéril y envasado individualmente (solo si lo necesitas, por ejemplo al cambiar la joya)"
         ] },
         { typ: "liste", titel: "Aspectos legales", punkte: [
           "Información y consentimiento por escrito; sin información, la intervención es una lesión corporal (módulo 2).",
@@ -181,7 +191,8 @@ KURS.module.push({
       fragen: [
         ["¿Con qué piercings empiezas después del curso?", ["Solo con el grupo A, primero lobe y upper lobe", "Con todos los piercings del módulo 8", "Primero con el grupo B, porque es con el que más se aprende", "Con surface y dermal anchor"], "Después helix, tragus y nostril. El grupo B, solo cuando perfores los piercings del grupo A con seguridad y sin complicaciones.", "Akademie"],
         ["¿Qué aclaras con la oficina de salud pública antes de abrir?", ["Plan de higiene, formación en higiene y la inspección de los locales", "Solo los precios de tus piercings", "El alta de la actividad", "Nada, la oficina se pondrá en contacto sola"], "Las normas son derecho del estado federado. El estudio está sometido a vigilancia según la Ley de Protección contra Infecciones, también sin previo aviso.", "Ergänzung"],
-        ["¿Es obligatorio por ley un seguro de responsabilidad civil para piercing?", ["No, pero es muy necesario; no todas las aseguradoras cubren el piercing", "Sí, sin él no puedes dar de alta la actividad", "No, y tampoco hace falta", "Solo en Niedersachsen"], "Pide asesoramiento antes del primer cliente (lección «Seguro y precios»).", "Ergänzung"]
+        ["¿Es obligatorio por ley un seguro de responsabilidad civil para piercing?", ["No, pero es muy necesario; no todas las aseguradoras cubren el piercing", "Sí, sin él no puedes dar de alta la actividad", "No, y tampoco hace falta", "Solo en Niedersachsen"], "Pide asesoramiento antes del primer cliente (lección «Seguro y precios»).", "Ergänzung"],
+        ["Con el paquete Básico no compraste una lengua de silicona. ¿Puedes hacer un piercing de lengua después del curso?", ["No, solo cuando lo hayas practicado en una lengua de silicona", "Sí, la animación te muestra el procedimiento", "Sí, si ya haces lobe y helix con seguridad", "Sí, si el cliente da su consentimiento por escrito"], "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente.", "Akademie"]
       ]
     }
   ],

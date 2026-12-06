@@ -1,17 +1,17 @@
 /* Laboratorio de práctica: ejercicios en el modelo de práctica de silicona con autocontrol.
    Base: procedimiento del módulo 9 (pasos 1–26, libro del curso págs. 111–112), listas de control del módulo 5 y el ejercicio del módulo 8
    («Practica en la oreja de silicona: marcar la zona, colocar la pinza, posicionar la cánula (sin perforar)»).
-   En los ejercicios en seco no se perfora; en los ejercicios de perforación (labor.stich), en todos los paquetes, también el Básico, solo se perfora el modelo de práctica (oreja de silicona o de goma); nunca a personas.
+   En los ejercicios en seco no se perfora; en los ejercicios de perforación (labor.stich), en todos los paquetes, también el Básico, solo se perfora el modelo de práctica (modelo de silicona). A personas solo se perfora después del curso (paquete Básico: tras terminar el curso y practicar en silicona hasta sentirse seguro; paquete Práctica/Completo: el día de práctica bajo supervisión).
    Formato: { id, titel, modul (referencia), material: [...], schritte: [...], kontrolle: [...] } */
 window.KURS = window.KURS || { module: [] };
 window.KURS.labor = {
-  einleitung: "Aquí practicas los movimientos que necesitarás el día de práctica. La parte 1 son ejercicios en seco sin perforar: en el modelo de práctica de silicona, en papel y en el puesto de trabajo. En la parte 2, unos clips te muestran cómo se perfora y perforas tú mismo, pero solo en el modelo de práctica (oreja de silicona o de goma), nunca a personas. Esto también vale para el paquete Básico. Cada ejercicio tiene un autocontrol. Marca solo lo que de verdad hayas conseguido. Si has reservado un día de práctica, lleva la plantilla de práctica rellenada.",
+  einleitung: "Aquí practicas los movimientos antes de perforar a una persona. La parte 1 son ejercicios en seco sin perforar: en el modelo de práctica de silicona, en papel y en el puesto de trabajo. En la parte 2, unas animaciones (el clip real llegará pronto) te muestran cómo se perfora y perforas tú mismo. En el laboratorio de práctica solo perforas el modelo de silicona (modelo de práctica de silicona o de goma), en todos los paquetes, también en el Básico. Cada ejercicio tiene un autocontrol. Marca solo lo que de verdad hayas conseguido. Si has reservado un día de práctica, lleva la plantilla de práctica rellenada.",
   sicherheit: [
-    "En los ejercicios en seco no se perfora. En los ejercicios de perforación (parte 2) solo perforas el modelo de práctica, es decir, la oreja de silicona o de goma; esto vale para todos los paquetes, también el Básico. Nunca perforas a personas ni a animales; eso lo aprendes el día de práctica bajo supervisión.",
+    "En los ejercicios en seco no se perfora. En los ejercicios de perforación (parte 2) solo perforas el modelo de práctica, es decir, el modelo de silicona (de silicona o de goma); esto vale para todos los paquetes, también el Básico. A personas solo perforas después del curso: con el paquete Básico, cuando hayas terminado el curso y practicado en los modelos de silicona hasta sentirte seguro, y solo piercings del grupo A (módulo 11, «¿Cómo sigue después del curso?»). Con el paquete Práctica o Completo perforas primero el día de práctica bajo supervisión. A animales no perforas nunca.",
     "En los ejercicios en seco (parte 1), usa las cánulas solo con el capuchón protector puesto. Las cánulas usadas o destapadas van de inmediato al contenedor para objetos punzantes.",
-    "El curso online y el laboratorio de práctica no sustituyen la formación práctica supervisada."
+    "Un día de práctica con supervisión es el camino más seguro hacia tu primera perforación en una persona; con el paquete Básico practicas por eso con especial cuidado en silicona."
   ],
-  material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona o de goma, o piel de práctica de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica, con modelos de silicona de oreja, nariz, boca, lengua y ombligo), marcador cutáneo desechable, regla con escala milimétrica, pinza, cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
+  material: "Modelo de práctica de silicona (por ejemplo, una oreja de silicona de práctica y una almohadilla de práctica (piel de práctica) de un proveedor especializado en material de piercing y tatuaje; el paquete Completo incluye un kit de práctica, con modelos de silicona de oreja, nariz, boca, lengua y ombligo y una almohadilla de práctica de silicona (piel de práctica)), marcador cutáneo desechable, regla con escala milimétrica, pinza (Snaptile, pinza de gasa o pinza de septum), cánula con capuchón protector, empapador desechable, guantes y la plantilla de práctica para imprimir.",
   aufgaben: [
     {
       id: "arbeitsplatz",
@@ -21,16 +21,17 @@ window.KURS.labor = {
       schritte: [
         "Quitarse las joyas de manos y antebrazos. Primero desinfectarse las manos y ponerse guantes estériles (paso 4a del módulo 9, practicado en la tarea 2); se quedan puestos durante el montaje. Solo entonces montar el puesto de trabajo.",
         "Cubrir la superficie de trabajo con el empapador desechable.",
-        "Preparar todo lo de la lista de control «Puesto de trabajo antes de cada cliente» sin mirar la lista.",
+        "Preparar todo lo de la lista de control «Puesto de trabajo antes de cada cliente» sin mirar la lista. Los instrumentos van en la bandeja dentro de su envase estéril, la joya inicial del tipo acordado con el cliente, aún envasada, a la izquierda, y las bolas adecuadas desenvasadas en los compartimentos pequeños, desinfectadas allí con Kodan (módulo 9, paso 5). Para el ejercicio, decide antes un tipo de joya, por ejemplo un labret para el lobe.",
         "En cada envase de material estéril, practicar la revisión: envase intacto, indicador virado, plazo de almacenamiento respetado.",
-        "Hacer una foto desde arriba y compararla con la lista de control. Repetir tres veces."
+        "Quitarse los guantes, porque el móvil no forma parte del procedimiento. Después hacer una foto desde arriba y compararla con la lista de control. Repetir tres veces, cada vez con desinfección de manos y guantes estériles nuevos."
       ],
       kontrolle: [
         "Me había desinfectado las manos y llevaba guantes estériles antes de empezar el montaje.",
         "En el tercer montaje no faltaba nada de la lista de control.",
         "El contenedor para objetos punzantes está al alcance.",
         "No hay nada sobre una superficie sin proteger.",
-        "De cada envase de material estéril puedo decir en qué me he fijado."
+        "De cada envase de material estéril puedo decir en qué me he fijado.",
+        "Los instrumentos estaban preparados en su envase estéril, y para la foto me quité los guantes."
       ]
     },
     {
@@ -200,6 +201,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "schritte": [
       "Imprime el modelo de consentimiento de la sección de plantillas.",
       "Representa la conversación informativa: explica con tus palabras las complicaciones de la lección «Información sobre complicaciones» antes de que tu «cliente» firme nada.",
+      "Comenta también con tu «cliente» el tipo de joya, por ejemplo para el helix un aro de bola cautiva o un labret, y justifica tu elección con la ficha técnica del módulo 8. En el estudio lo haces antes del montaje (módulo 9, paso 3).",
       "Haz que rellene el formulario. Para el ejercicio, usa datos de documento inventados, no reales.",
       "Al final, revisa campo por campo: ¿está todo rellenado, se ha comprobado la edad, está firmado?"
     ],
@@ -207,7 +209,8 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
       "He explicado las complicaciones antes de la firma.",
       "He comprobado la edad y sé qué más haría falta con menores.",
       "Todos los campos están rellenados y firmados.",
-      "En el formulario de práctica no hay datos de documento reales."
+      "En el formulario de práctica no hay datos de documento reales.",
+      "He hablado del tipo de joya y lo he justificado con la ficha técnica."
     ]
   },
   {
@@ -292,7 +295,8 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "kontrolle": [
       "He nombrado un producto de cuidado apto para cartílago, y no Octenisept.",
       "He dicho el tiempo de cicatrización de los piercings de cartílago según la tabla.",
-      "He nombrado las señales de alarma por las que el cliente debe ir al médico enseguida."
+      "He nombrado las señales de alarma por las que el cliente debe ir al médico enseguida.",
+      "He dicho: hasta la cicatrización, nada de agua del grifo en la herida; para enjuagar, solo solución salina estéril; en la ducha, no dirigir el chorro directamente al piercing."
     ]
   },
   {
@@ -307,7 +311,7 @@ window.KURS.labor.aufgaben = window.KURS.labor.aufgaben.concat([
     "schritte": [
       "Anota todo lo que gastas en un piercing de helix: joya, cánula, material desechable, producto de cuidado.",
       "Busca los precios actuales y calcula el coste de material de un piercing.",
-      "Calcula tu tiempo de trabajo con asesoramiento, consentimiento y reprocesamiento, y fija una tarifa por hora.",
+      "Calcula tu tiempo de trabajo con asesoramiento, consentimiento y reprocesamiento (solo con instrumentos reutilizables), y fija una tarifa por hora.",
       "Suma una parte de los gastos fijos (local, aparatos, revisiones, seguro) y compara el resultado con el precio que tenías pensado."
     ],
     "kontrolle": [
@@ -327,12 +331,12 @@ window.KURS.labor.einkauf = {
     "url": "https://www.youlindo.de"
   },
   "komplett": "Con el paquete Completo te enviamos el set de práctica por correo. Lo marcado con «en el set de práctica» viene incluido; el resto lo consigues tú. Una vista previa del paquete inicial con cantidades la ves ya en el módulo 11, lección «Compras». La lista completa de materiales con la oferta para cambiar de paquete está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos casi todo en Youlindo (tienda asociada de la Academia) y las agujas o cánulas, las joyas y los expositores de joyas en Murostar (www.murostar.com); las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios; ver también el módulo 11, lección «Compras».",
-  "selbst": "Con los paquetes Básico y Práctica, el material lo consigues tú. Con él perforas la oreja de silicona o de goma (modelo de práctica) en los ejercicios de perforación, nunca a personas. Una vista previa del paquete inicial con cantidades la ves ya en el módulo 11, lección «Compras». La lista completa de materiales con la oferta para cambiar de paquete está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos casi todo en Youlindo (tienda asociada de la Academia) y las agujas o cánulas, las joyas y los expositores de joyas en Murostar (www.murostar.com); las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios; ver también el módulo 11, lección «Compras».",
-  "prototyp": "Con el paquete Completo te enviamos el set de práctica por correo. Con los paquetes Básico y Práctica, el material lo consigues tú (con él solo perforas la oreja de silicona o de goma, nunca a personas). Una vista previa del paquete inicial con cantidades la ves ya en el módulo 11, lección «Compras». La lista completa de materiales con la oferta para cambiar de paquete está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos casi todo en Youlindo (tienda asociada de la Academia) y las agujas o cánulas, las joyas y los expositores de joyas en Murostar (www.murostar.com); las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios; ver también el módulo 11, lección «Compras».",
+  "selbst": "Con los paquetes Básico y Práctica, el material lo consigues tú. Con él, en los ejercicios de perforación del laboratorio de práctica, solo perforas el modelo de silicona (modelo de práctica). Una vista previa del paquete inicial con cantidades la ves ya en el módulo 11, lección «Compras». La lista completa de materiales con la oferta para cambiar de paquete está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos casi todo en Youlindo (tienda asociada de la Academia) y las agujas o cánulas, las joyas y los expositores de joyas en Murostar (www.murostar.com); las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios; ver también el módulo 11, lección «Compras».",
+  "prototyp": "Con el paquete Completo te enviamos el set de práctica por correo. Con los paquetes Básico y Práctica, el material lo consigues tú (con él, en el laboratorio de práctica, solo perforas el modelo de silicona). Una vista previa del paquete inicial con cantidades la ves ya en el módulo 11, lección «Compras». La lista completa de materiales con la oferta para cambiar de paquete está en la página final «Cierre: lista de materiales y oferta», que se abre cuando apruebas el simulacro de examen. Compramos casi todo en Youlindo (tienda asociada de la Academia) y las agujas o cánulas, las joyas y los expositores de joyas en Murostar (www.murostar.com); las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores, compara tú mismo los precios; ver también el módulo 11, lección «Compras».",
   "knopf": "Ir a la tienda de Youlindo",
   "liste": [
     {
-      "name": "Oreja de silicona de práctica o piel de práctica",
+      "name": "Oreja de silicona de práctica y almohadilla de práctica (piel de práctica)",
       "wofuer": "Marcar, colocar la pinza y perforarla en los ejercicios de perforación",
       "module": [
         3,
@@ -341,8 +345,8 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Cánulas intravenosas 18G y 16G, estériles (para todos los ejercicios de perforación en el modelo de silicona, al menos 20 × 18G y 10 × 16G)",
-      "wofuer": "Manejar la cánula (ejercicio en seco con el capuchón puesto) y perforar la oreja de silicona en los ejercicios de perforación, nunca a personas",
+      "name": "Cánulas intravenosas 18G y 16G, estériles (para todos los ejercicios de perforación en el modelo de silicona, al menos 30 × 18G y 10 × 16G)",
+      "wofuer": "Manejar la cánula (ejercicio en seco con el capuchón puesto) y perforar el modelo de silicona en los ejercicios de perforación (en el laboratorio de práctica solo silicona)",
       "module": [
         1,
         7,
@@ -360,8 +364,26 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Pinza (Snaptile o pinza de gasa)",
-      "wofuer": "Sujetar el tejido en la oreja de práctica",
+      "name": "Snaptiles (de un solo uso)",
+      "wofuer": "Sujetar el tejido en lóbulo, upper lobe, hélix, trago, conch, ceja, nostril, labret, Medusa, Monroe y Madonna",
+      "module": [
+        7,
+        8
+      ],
+      "imSet": true
+    },
+    {
+      "name": "Pinzas de gasa",
+      "wofuer": "Sujetar el tejido en lengua, ombligo y pezón",
+      "module": [
+        7,
+        8
+      ],
+      "imSet": true
+    },
+    {
+      "name": "Pinza de septum",
+      "wofuer": "Sujetar el tabique nasal en el septum",
       "module": [
         7,
         8
@@ -414,7 +436,7 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Marcador cutáneo desechable",
-      "wofuer": "Marcar los puntos",
+      "wofuer": "Marcar los puntos; en el cliente usas un marcador cutáneo desechable estéril; en el modelo de silicona basta un bolígrafo normal",
       "module": [
         3,
         8,
@@ -431,7 +453,7 @@ window.KURS.labor.einkauf = {
       "imSet": true
     },
     {
-      "name": "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm",
+      "name": "Joyas de práctica: 5 labrets 1,2 × 8 mm (3 para el upper lobe, 1 para el lóbulo y 1 para el trago), 1 labret 1,2 × 7 mm (nostril), 2 labrets 1,2 × 9 mm (concha interna y externa), 4 labrets 1,2 × 10 mm (labret, Medusa, Monroe, Madonna), 1 BCR (aro de bola cautiva) 1,2 mm, diámetro interior 10 mm (hélix), 1 herradura 1,2 mm, diámetro interior 8 mm (septum), 1 banana 1,2 × 12 mm (ceja), 1 barbell de titanio 1,6 × 20 mm (lengua), 1 banana 1,6 × 14 mm (ombligo), 1 barbell 1,6 × 16 mm (pezón), 1 barbell 1,6 × 38 mm (industrial)",
       "wofuer": "Identificar, medir y colocar joyas",
       "module": [
         1,
@@ -449,7 +471,7 @@ window.KURS.labor.einkauf = {
       "imSet": false
     },
     {
-      "name": "Regla con milímetros",
+      "name": "Regla con milímetros (solo en el modelo)",
       "wofuer": "Marcar distancias y simetría",
       "module": [
         8,
@@ -486,7 +508,15 @@ window.KURS.labor.einkauf = {
     },
     {
       "name": "Nariz, boca, lengua y ombligo de silicona",
-      "wofuer": "Ejercicios de perforación nostril, labret, lengua y ombligo: con el paquete Completo, en el kit de práctica; si no, opcional comprarlos tú mismo; la animación te muestra el procedimiento en cualquier caso",
+      "wofuer": "Ejercicios de perforación nostril, septum, labret, Medusa/Monroe/Madonna, lengua y ombligo: con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues los modelos tú mismo si quieres hacer estos piercings. La animación te muestra el procedimiento. Pero en personas solo haces estos piercings cuando los hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).",
+      "module": [
+        8
+      ],
+      "imSet": true
+    },
+    {
+      "name": "Almohadilla de práctica de silicona (piel de práctica)",
+      "wofuer": "Ejercicios de perforación ceja y pezón",
       "module": [
         8
       ],
@@ -495,22 +525,23 @@ window.KURS.labor.einkauf = {
   ]
 };
 
-/* Ejercicios de perforación en la oreja de silicona: se perfora en todos los paquetes, también el Básico (decisión del instructor), pero solo en la oreja de silicona o de goma.
+/* Ejercicios de perforación en el modelo de silicona: se perfora en todos los paquetes, también el Básico (decisión del instructor), pero solo en el modelo de silicona.
    Completo con el kit de práctica de la Academia, Básico y Práctica con material comprado por uno mismo. Quien no figure en pakete ve los ejercicios en modo «solo mirar».
    Se perfora exclusivamente en silicona. Procedimiento según el libro del curso págs. 111–112 (pasos 9–19), valores de las fichas técnicas (módulo 8).
    clip: id de un clip en inhalte/clips.js. Si el clip todavía falta, los participantes no ven nada; en el modo de revisión aparece un aviso.
    Lista de rodaje de los clips: CLIPS-PRAXISLABOR.md en la carpeta principal. */
 window.KURS.labor.stich = {
   pakete: ["basis", "praxis", "komplett"],
-  einleitung: "Ahora perforas tú mismo: solo en la oreja de silicona o de goma (modelo de práctica), nunca a personas, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Con el paquete Completo usas tu kit de práctica; con los paquetes Básico y Práctica, el material de la lista de materiales. Mira primero el clip y después practica. En el modelo de silicona practicas hasta que te sientas seguro. Al final encontrarás ejercicios para nariz, boca, lengua y ombligo en el modelo de silicona correspondiente: con el paquete Completo, estos modelos están en tu kit de práctica; si no, los ejercicios son opcionales y compras los modelos tú mismo. El procedimiento puedes verlo en cualquier caso en la animación. Si has reservado un día de práctica, lleva tu oreja de silicona perforada y el registro de práctica: allí revisaremos juntos tus canales de perforación.",
-  zuschauen: "En estos clips ves cómo se perfora: en la oreja de silicona, paso a paso, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Fíjate bien y repite los pasos en voz alta. Tú mismo solo perforas la oreja de silicona o de goma, nunca a personas; a perforar personas aprendes el día de práctica bajo supervisión.",
+  einleitung: "Ahora perforas tú mismo, en el laboratorio de práctica solo en el modelo de silicona (modelo de práctica), siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Con el paquete Completo usas tu kit de práctica; con los paquetes Básico y Práctica, el material de la lista de materiales. Mira primero la animación (el clip real llegará pronto) y después practica. En el modelo de silicona practicas hasta que te sientas seguro. Para la ceja y el pezón practicas en la almohadilla de práctica de silicona (piel de práctica). Al final encontrarás ejercicios para nariz (nostril, septum), boca (labret, Medusa, Monroe, Madonna), lengua y ombligo en el modelo de silicona correspondiente: con el paquete Completo, estos modelos están en tu kit de práctica; con los paquetes Básico y Práctica te consigues los modelos tú mismo si quieres hacer estos piercings. En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente: los piercings de oreja en la oreja de silicona; nariz, boca, lengua y ombligo en su modelo; ceja y pezón en la almohadilla de práctica (excepción: el día de práctica bajo la supervisión del instructor). Sin el modelo correspondiente, estos piercings quedan prohibidos para ti hasta que los hayas practicado. La animación te muestra el procedimiento, pero no sustituye la práctica. Al final está el industrial: pertenece al grupo B, a personas solo lo perforas con experiencia. Si has reservado un día de práctica, lleva tus modelos de silicona perforados y el registro de práctica: allí revisaremos juntos tus canales de perforación.",
+  zuschauen: "En estas animaciones (el clip real llegará pronto) ves cómo se perfora: en el modelo de silicona, paso a paso, siguiendo el procedimiento del módulo 9 y las fichas técnicas del módulo 8. Fíjate bien y repite los pasos en voz alta. En el laboratorio de práctica tú mismo solo perforas el modelo de silicona. Con el paquete Básico perforas a personas solo cuando hayas terminado el curso y practicado en silicona hasta sentirte seguro; con el paquete Práctica o Completo, primero el día de práctica bajo supervisión.",
   sicherheit: [
-    "Solo se perfora en la oreja de silicona o de goma (modelo de práctica), en todos los paquetes. Nunca en ti, en otras personas ni en animales, ni siquiera «solo para probar».",
+    "En el laboratorio de práctica solo se perfora en el modelo de silicona (modelo de práctica), en todos los paquetes: ni en ti, ni en otros, ni en animales, ni siquiera «solo para probar».",
     "Nunca vuelvas a meter las cánulas en el capuchón protector. La aguja de acero va directamente al contenedor para objetos punzantes después de retirarla; el contenedor lleno se cierra bien y se desecha con los residuos generales.",
     "Trabaja con guantes sobre un empapador desechable, sin distracciones y fuera del alcance de los niños. Guarda las cánulas y el contenedor bajo llave.",
-    "Si a pesar de todo te pinchas, se aplica la lista de control «Tras un pinchazo con aguja» del módulo 5."
+    "Si a pesar de todo te pinchas, se aplica la lista de control «Tras un pinchazo con aguja» del módulo 5.",
+    "En personas solo perforas los piercings que antes hayas practicado exactamente así en el modelo de silicona correspondiente: los piercings de oreja en la oreja de silicona; nariz, boca, lengua y ombligo en su modelo; ceja y pezón en la almohadilla de práctica (excepción: el día de práctica bajo la supervisión del instructor). Sin el modelo correspondiente, estos piercings quedan prohibidos para ti hasta que los hayas practicado."
   ],
-  set: ["Oreja de silicona", "Modelos de silicona de nariz, boca, lengua y ombligo", "Cánulas intravenosas: al menos 20 × 18G y 10 × 16G", "Contenedor pequeño para objetos punzantes", "Pinza (Snaptile o pinza de gasa)", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: tres labrets, BCR (aro de bola cautiva), barbell de 38 mm", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros", "Pinzas de precisión"],
+  set: ["Oreja de silicona", "Modelos de silicona de nariz, boca, lengua y ombligo", "Almohadilla de práctica de silicona (piel de práctica) para ceja y pezón", "Cánulas intravenosas: al menos 30 × 18G y 10 × 16G", "Contenedor pequeño para objetos punzantes", "Snaptiles", "Pinzas de gasa", "Pinza de septum", "Marcador cutáneo desechable", "Guantes desechables y empapador desechable", "Joyas de práctica: 5 labrets 1,2 × 8 mm (3 para el upper lobe, 1 para el lóbulo y 1 para el trago), 1 labret 1,2 × 7 mm (nostril), 2 labrets 1,2 × 9 mm (concha interna y externa), 4 labrets 1,2 × 10 mm (labret, Medusa, Monroe, Madonna), 1 BCR (aro de bola cautiva) 1,2 mm, diámetro interior 10 mm (hélix), 1 herradura 1,2 mm, diámetro interior 8 mm (septum), 1 banana 1,2 × 12 mm (ceja), 1 barbell de titanio 1,6 × 20 mm (lengua), 1 banana 1,6 × 14 mm (ombligo), 1 barbell 1,6 × 16 mm (pezón), 1 barbell 1,6 × 38 mm (industrial)", "Tijeras para el cono de la cánula", "Pinza de sujeción", "Pinza para bolas", "Pinzas para abrir y cerrar aros", "Pinzas de precisión"],
   aufgaben: [
     {
       id: "stich-kanuele",
@@ -538,7 +569,7 @@ window.KURS.labor.stich = {
       modul: 9,
       clip: "labor-lobe",
       clipText: "Lobe en la oreja de silicona: marcar, pinza, perforar con 18G, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el labret, enroscar la bola.",
-      material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Pinza", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
+      material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Tijeras", "Labret 1,2 × 8 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Limpiar el lóbulo con la toallita con alcohol (paso 8); después, marcar los puntos de entrada y de salida (paso 9), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca (paso 9a) y comprobar la marca (paso 10).",
         "Colocar la pinza; la marca queda en la ventana (paso 11).",
@@ -562,7 +593,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-upper-lobe",
       clipText: "Marcar tres puntos de upper lobe a la misma distancia, medirlos y perforarlos uno tras otro.",
-      material: ["Oreja de silicona", "Toallitas con alcohol", "Tres cánulas 18G", "Pinza", "Marcador cutáneo", "Calibre o regla", "Tres labrets"],
+      material: ["Oreja de silicona", "Toallitas con alcohol", "Tres cánulas 18G", "Snaptile", "Marcador cutáneo", "Calibre o regla", "Tres labrets 1,2 × 8 mm"],
       schritte: [
         "Limpiar la zona con la toallita con alcohol (paso 8). Marcar tres puntos en la parte superior del lóbulo a la misma distancia y comprobarlos con el calibre. Después, volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas (paso 9a).",
         "Solo cuando las distancias sean correctas: perforar cada punto siguiendo el procedimiento del ejercicio anterior y colocarle un labret.",
@@ -580,7 +611,7 @@ window.KURS.labor.stich = {
       modul: 8,
       clip: "labor-helix",
       clipText: "Perforar un helix en la oreja de silicona y colocar un aro de bola cautiva; la bola queda sujeta por la tensión del aro.",
-      material: ["Oreja de silicona", "Toallitas con alcohol", "Cánula 18G", "Pinza", "Marcador cutáneo", "Tijeras", "BCR (aro de bola cautiva)", "Pinza para abrir aros", "Pinzas de precisión"],
+      material: ["Oreja de silicona", "Toallitas con alcohol", "Cánula 18G", "Snaptile", "Marcador cutáneo", "Tijeras", "BCR (aro de bola cautiva) 1,2 mm, diámetro interior 10 mm", "Pinza para abrir aros", "Pinzas de precisión"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el borde de la oreja (ficha técnica Helix, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y fijarlo con la pinza (pasos 8, 9, 9a y 11).",
         "Perforar, retirar la aguja de acero y tirarla de inmediato al contenedor, solo entonces quitar la pinza; cortar el cono de la cánula.",
@@ -594,23 +625,96 @@ window.KURS.labor.stich = {
       ]
     },
     {
-      id: "stich-industrial",
-      titel: "Industrial: dos canales de perforación en una línea",
+      id: "stich-tragus",
+      titel: "Trago con labret",
       modul: 8,
-      clip: "labor-industrial",
-      clipText: "Industrial en la oreja de silicona: marcar los dos puntos de modo que un barbell de 38 mm pase en línea recta y después perforar con 16G.",
-      material: ["Oreja de silicona", "Toallitas con alcohol", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell de 38 mm", "Pinza para bolas", "Pinza de sujeción"],
+      clip: "labor-tragus",
+      clipText: "Trago en la oreja de silicona: marcar, Snaptile, apartar el trago del conducto auditivo, perforar con 18G desde delante, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, sacar un poco el tubito por detrás, empujar el labret desde detrás, enroscar la bola por delante.",
+      material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Tijeras", "Labret 1,2 × 8 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Limpiar las dos zonas con la toallita con alcohol (paso 8). Después, marcar los dos puntos en el borde superior de la oreja (ficha técnica Industrial): cerca de la cabeza y enfrente, en el borde exterior. Volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas (paso 9a).",
-        "Sostener el barbell de prueba sobre las marcas: debe unir ambos puntos en línea recta sin doblar la oreja.",
-        "Perforar ambos puntos con la cánula 16G (a mano alzada, como en la ficha técnica). Desechar cada aguja de inmediato.",
-        "Después de cada perforación, cortar con las tijeras el cono gris de la cánula, de modo que en el canal solo quede el tubito transparente.",
-        "Empujar el barbell a través de los dos tubitos; los va empujando por delante. Retirar cada tubito en cuanto salga. Después, tomar las bolas con la pinza para bolas y enroscarlas, sujetando la barra con la pinza de sujeción."
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el centro del trago (ficha técnica Trago, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
+        "Colocar el Snaptile con la ventana sobre la marca; con él, apartar un poco el trago del conducto auditivo (paso 11).",
+        "Perforar de forma limpia y controlada con la cánula 18G desde delante a través de la ventana, solo hasta que la punta asome por detrás. Así la aguja no entra en el oído (paso 12).",
+        "Retirar la aguja de acero hacia delante y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
+        "Por delante, cortar el cono verde con las tijeras. Sacar un poco el tubito por detrás con la pinza de sujeción para tener más espacio. Introducir el labret solo 2–3 mm en el tubito desde detrás; el disco se queda detrás, junto al conducto auditivo (pasos 14 y 15). Del tubito puedes tirar; la joya siempre se empuja.",
+        "Empujar el labret, no tirar. Retirar el tubito, enroscar la bola por delante con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19).",
+        "Repetir hasta que te sientas seguro."
       ],
       kontrolle: [
-        "El barbell queda recto y no comprime el pabellón auricular.",
-        "Los dos canales de perforación apuntan en la misma dirección; la barra se desliza sin forzar.",
-        "He comprobado antes si las marcas encajan con la longitud de la joya."
+        "La punta solo asomó por detrás; no he perforado hacia el conducto auditivo.",
+        "La bola queda delante y el disco detrás, junto al conducto auditivo.",
+        "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza.",
+        "He tirado del tubito, pero el labret lo he empujado."
+      ]
+    },
+    {
+      id: "stich-conch",
+      titel: "Conch con labret",
+      modul: 8,
+      clip: "labor-conch",
+      clipText: "Conch en la oreja de silicona: marcar la concha interna y, detrás, el punto de salida, Snaptile, perforar con 18G recto de delante hacia atrás, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el labret desde detrás, enroscar la bola por delante.",
+      material: ["Oreja de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Tijeras", "Labret 1,2 × 9 mm", "Pinza para bolas", "Pinza de sujeción"],
+      schritte: [
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Después marcar el punto en el centro de la concha interna, en la hendidura delante del conducto auditivo, y detrás de la oreja el punto de salida opuesto (ficha técnica Conch, módulo 8). Volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas y comprobar la marca (pasos 8, 9, 9a y 10).",
+        "Colocar el Snaptile con la ventana justo sobre la marca (paso 11).",
+        "Perforar de forma limpia y controlada con la cánula 18G recto de delante hacia atrás a través del cartílago. En un cliente, detrás de la oreja está la cabeza: solo hasta que la punta salga con seguridad por detrás (paso 12).",
+        "Retirar la aguja de acero hacia delante y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
+        "Por delante, cortar el cono verde con las tijeras. Doblar la oreja un poco hacia delante e introducir el labret solo 2–3 mm en el tubito desde detrás; el disco se queda detrás de la oreja (pasos 14 y 15).",
+        "Empujar el labret, no tirar. Retirar el tubito, enroscar la bola por delante con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19).",
+        "Cuando te sientas seguro con la concha interna, practica también la concha externa: la perforas igual, también solo con la cánula.",
+        "Repetir hasta que te sientas seguro."
+      ],
+      kontrolle: [
+        "La entrada y la salida quedan como máximo a 1 mm de mis marcas.",
+        "He perforado recto de delante hacia atrás y solo hasta que la punta salió con seguridad por detrás.",
+        "La bola queda delante en la concha y el disco detrás de la oreja.",
+        "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza."
+      ]
+    },
+    {
+      id: "stich-augenbraue",
+      titel: "Ceja en la almohadilla de práctica de silicona",
+      modul: 8,
+      clip: "labor-augenbraue",
+      clipText: "Ceja: dos puntos uno encima del otro, a unos 8 mm, levantar un pequeño pliegue con el Snaptile, perforar con 18G de abajo arriba, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar la banana desde arriba, enroscar la bola de abajo.",
+      material: ["Almohadilla de práctica de silicona (piel de práctica)", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Regla o pie de rey (regla solo en el modelo; en el cliente, el pie de rey estéril)", "Tijeras", "Banana 1,2 × 12 mm", "Pinza para bolas", "Pinza de sujeción"],
+      schritte: [
+        "En un cliente, solo perforas en el tercio externo de la ceja, hacia la sien. No afeites los pelos de la ceja, solo alísalos. En la almohadilla: limpiar los puntos de entrada y de salida con una toallita con alcohol y marcar dos puntos uno encima del otro, a unos 8 mm: abajo la entrada, arriba la salida (ficha técnica Ceja, módulo 8). Medir, volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas y comprobar la marca (pasos 8, 9, 9a y 10).",
+        "Colocar el Snaptile y levantar con él la almohadilla formando un pequeño pliegue; las dos marcas quedan una encima de la otra en la ventana (paso 11).",
+        "Perforar de forma limpia y controlada con la cánula 18G de abajo arriba por las dos marcas hasta que la punta salga por arriba (paso 12).",
+        "Retirar la aguja de acero hacia abajo y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
+        "Abajo, cortar el cono verde con las tijeras. Introducir la banana (la bola de arriba ya está enroscada) solo 2–3 mm en el tubito desde arriba (pasos 14 y 15).",
+        "Empujar la banana, no tirar; ella empuja el tubito hacia fuera por abajo. Retirar el tubito, enroscar la bola de abajo con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19). En un cliente, al rociar el Kodan cubres el ojo con una gasa.",
+        "Repetir hasta que te sientas seguro."
+      ],
+      kontrolle: [
+        "Los dos puntos están uno encima del otro, a unos 8 mm.",
+        "He perforado de abajo arriba; la punta ha salido justo sobre la marca de arriba.",
+        "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza.",
+        "Lo sé: en un cliente solo se perfora en el tercio externo, los pelos de la ceja no se afeitan y al aplicar el Kodan se cubre el ojo."
+      ]
+    },
+    {
+      id: "stich-brustwarze",
+      titel: "Pezón en la almohadilla de práctica de silicona",
+      modul: 8,
+      clip: "labor-brustwarze",
+      clipText: "Pezón: marcar dos puntos a la misma altura, pinza de gasa, perforar en horizontal con 16G por los dos puntos, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el barbell desde el lado de salida, enroscar la segunda bola, cubrir con un apósito.",
+      material: ["Almohadilla de práctica de silicona (piel de práctica)", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Regla (solo en el modelo; en el cliente, el calibre estéril)", "Tijeras", "Barbell 1,6 × 16 mm", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
+      schritte: [
+        "En un cliente, este se descubre el torso y tú marcas en la base del pezón, donde se une a la areola. En la almohadilla: limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar un punto a la izquierda y otro a la derecha a la misma altura (ficha técnica Pezón, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas y comprobar la marca (pasos 8, 9, 9a y 10).",
+        "Colocar la pinza de gasa sobre los dos puntos; en la almohadilla, levantar con ella un pliegue, como luego el pezón (paso 11).",
+        "Perforar de forma limpia y controlada con la cánula 16G en horizontal por los dos puntos (paso 12). La dirección de la perforación (desde fuera o desde dentro) no es lo decisivo. Lo importante es que la aguja pase en horizontal exactamente por los dos puntos. Perfora desde el lado que veas mejor.",
+        "Retirar la aguja de acero hacia el lado de entrada y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
+        "En el lado de entrada, cortar el cono gris con las tijeras. Introducir el barbell (en este extremo la bola ya está puesta) solo 2–3 mm en el tubito desde el lado de salida (pasos 14 y 15).",
+        "Empujar el barbell detrás, no tirar; él empuja el tubito hacia fuera por el lado de entrada. Retirar el tubito, enroscar la segunda bola con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19). Por último, cubrir con un apósito estéril (paso 22).",
+        "Repetir hasta que te sientas seguro. Si puedes, perfora tu primer pezón en el día de práctica bajo supervisión. En el paquete Básico sin día de práctica: practica especialmente a fondo en la almohadilla y perfora tu primer pezón solo cuando hagas la ceja con seguridad en la almohadilla de práctica. Puedes añadir un día de práctica después del curso: en la página final recibes una oferta para subir de paquete y se te descuenta el precio del curso que ya pagaste."
+      ],
+      kontrolle: [
+        "Los dos puntos están a la misma altura y el canal va en horizontal.",
+        "La entrada y la salida quedan como máximo a 1 mm de mis marcas.",
+        "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza.",
+        "El barbell tiene longitud extra para la hinchazón."
       ]
     },
     {
@@ -652,14 +756,14 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-nostril",
-      titel: "Nostril en la nariz de silicona (opcional)",
+      titel: "Nostril en la nariz de silicona (obligatorio antes de hacer este piercing en personas)",
       modul: 8,
       clip: "labor-nostril",
-      clipText: "Nostril en la nariz de silicona: marcar, Snaptile o pinza de gasa, perforar con 18G desde fuera, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el labret desde dentro, enroscar la bola por fuera.",
-      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Nariz de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret", "Pinza para bolas", "Pinza de sujeción"],
+      clipText: "Nostril en la nariz de silicona: marcar, Snaptile, perforar con 18G desde fuera, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el labret desde dentro, enroscar la bola por fuera.",
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).", "Nariz de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Tijeras", "Labret 1,2 × 7 mm", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol, marcar después el punto en el ala de la nariz (ficha técnica Nostril, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
-        "Colocar el Snaptile o la pinza de gasa con la ventana sobre la marca; con ella, doblar el ala un poco hacia arriba (paso 11).",
+        "Colocar el Snaptile con la ventana sobre la marca; con él, doblar el ala un poco hacia arriba (paso 11).",
         "Perforar de forma limpia y controlada con la cánula 18G desde fuera a través de la ventana; la punta sale dentro del orificio nasal (paso 12).",
         "Retirar la aguja de acero hacia fuera y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
         "Por fuera, cortar el cono verde con las tijeras. Introducir el labret solo 2–3 mm en el tubito desde dentro, desde el orificio nasal; el disco se queda dentro (pasos 14 y 15).",
@@ -674,15 +778,38 @@ window.KURS.labor.stich = {
       ]
     },
     {
+      id: "stich-septum",
+      titel: "Septum en la nariz de silicona (obligatorio antes de hacer este piercing en personas)",
+      modul: 8,
+      clip: "labor-septum",
+      clipText: "Septum en la nariz de silicona: buscar el sweet spot al tacto y marcarlo, pinza de septum, perforar con 18G de derecha a izquierda, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar la herradura desde el lado de salida, enroscar la segunda bola.",
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).", "Nariz de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Pinza de septum", "Marcador cutáneo", "Tijeras", "Herradura 1,2 mm, diámetro interior 8 mm", "Pinza para bolas", "Pinza de sujeción"],
+      schritte: [
+        "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Buscar al tacto el sweet spot, la zona fina entre el cartílago del tabique nasal y la punta de la nariz, y marcarlo (ficha técnica Septum, módulo 8). Volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
+        "Colocar la pinza de septum recta en el sweet spot, con la ventana justo sobre la zona fina (paso 11).",
+        "Perforar de forma limpia y controlada con la cánula 18G de derecha a izquierda a través de la ventana (paso 12).",
+        "Retirar la aguja de acero hacia el lado de entrada y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza de septum. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
+        "En el lado de entrada, cortar el cono verde con las tijeras. La herradura ya tiene una bola en un extremo: introducir el extremo libre solo 2–3 mm en el tubito desde el lado de salida (pasos 14 y 15).",
+        "Empujar la herradura por el canal, no tirar; el tubito sale por el lado de entrada. Retirar el tubito y enroscar la segunda bola con la pinza para bolas (pasos 16 a 19). Las bolas miran hacia abajo.",
+        "Repetir hasta que te sientas seguro."
+      ],
+      kontrolle: [
+        "El canal está en el sweet spot, no en el cartílago.",
+        "He perforado recto de derecha a izquierda.",
+        "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza de septum.",
+        "La herradura está colocada y las bolas miran hacia abajo."
+      ]
+    },
+    {
       id: "stich-labret",
-      titel: "Labret en la boca de silicona (opcional)",
+      titel: "Labret en la boca de silicona (obligatorio antes de hacer este piercing en personas)",
       modul: 8,
       clip: "labor-labret",
-      clipText: "Labret en la boca de silicona: marcar centrado bajo el labio inferior, Snaptile o pinza de gasa, perforar con 18G desde fuera hacia la boca, retirar la aguja y tirarla al contenedor, quitar la pinza, empujar desde dentro el labret con unos 4 mm de longitud extra, enroscar la bola por fuera.",
-      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Boca de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile o pinza de gasa", "Marcador cutáneo", "Tijeras", "Labret con unos 4 mm de longitud extra", "Pinza para bolas", "Pinza de sujeción"],
+      clipText: "Labret en la boca de silicona: marcar centrado bajo el labio inferior, Snaptile, perforar con 18G desde fuera hacia la boca, retirar la aguja y tirarla al contenedor, quitar la pinza, empujar desde dentro el labret con unos 4 mm de longitud extra, enroscar la bola por fuera.",
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).", "Boca de silicona", "Guantes", "Toallitas con alcohol", "Cánula 18G", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Tijeras", "Labret 1,2 × 10 mm (unos 4 mm de longitud extra)", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
         "Con un cliente, antes se enjuaga 1 minuto con Chlorhexamed y secas el interior con una gasa estéril. Limpiar la piel de fuera con una toallita con alcohol, dentro de la boca no. Marcar después el punto centrado bajo el labio inferior, a más de 3 mm del rojo del labio (ficha técnica Labret, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
-        "Colocar el Snaptile o la pinza de gasa con la ventana sobre la marca (paso 11).",
+        "Colocar el Snaptile con la ventana sobre la marca (paso 11).",
         "Perforar de forma limpia y controlada con la cánula 18G desde fuera a través de la ventana hacia la boca. Detrás está la encía (paso 12).",
         "Retirar la aguja de acero hacia fuera y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
         "Por fuera, cortar el cono verde con las tijeras. Introducir el labret con unos 4 mm de longitud extra solo 2–3 mm en el tubito desde dentro de la boca; el disco se queda dentro (pasos 14 y 15).",
@@ -697,14 +824,38 @@ window.KURS.labor.stich = {
       ]
     },
     {
+      id: "stich-medusa",
+      titel: "Medusa, Monroe y Madonna en la boca de silicona (obligatorio antes de hacer estos piercings en personas)",
+      modul: 8,
+      clip: "labor-medusa",
+      clipText: "Medusa en la boca de silicona: marcar en el centro del filtrum, Snaptile, perforar con 18G desde fuera hacia la boca, retirar la aguja y tirarla al contenedor, quitar la pinza, cortar el cono de la cánula, empujar el labret con unos 4 mm de longitud extra desde dentro, enroscar la bola por fuera. Monroe y Madonna igual, solo desplazados hacia un lado.",
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer estos piercings. La animación te muestra el procedimiento. Pero en personas solo haces estos piercings cuando los hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).", "Boca de silicona", "Guantes", "Toallitas con alcohol", "Gasa estéril", "Cánulas 18G (una por piercing)", "Contenedor para objetos punzantes", "Snaptile", "Marcador cutáneo", "Tijeras", "Labrets 1,2 × 10 mm (uno por piercing)", "Pinza para bolas", "Pinza de sujeción"],
+      schritte: [
+        "En un cliente, este se enjuaga antes 1 minuto con Chlorhexamed y tú secas con toques el interior del labio con una gasa estéril; por dentro nada de toallita con alcohol. Comprueba por dentro el frenillo labial: si está en medio, lo rechazas. Limpiar la piel por fuera con una toallita con alcohol. Después marcar el punto en el centro del filtrum, el surco entre la nariz y el labio superior, a más de 3 mm del borde bermellón (ficha técnica Labret, módulo 8). Volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10).",
+        "Colocar el Snaptile con la ventana sobre la marca; con él, tirar un poco del labio superior hacia delante, lejos de los dientes (paso 11).",
+        "Perforar de forma limpia y controlada con la cánula 18G desde fuera a través de la ventana hacia la boca. Detrás están los dientes y la encía (paso 12).",
+        "Retirar la aguja de acero hacia fuera y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
+        "Por fuera, cortar el cono verde con las tijeras. Introducir el labret con unos 4 mm de longitud extra solo 2–3 mm en el tubito desde dentro de la boca; el disco se queda dentro (pasos 14 y 15).",
+        "Empujar el labret, no tirar. Retirar el tubito, enroscar la bola por fuera con la pinza para bolas sujetando la barra con la pinza de sujeción (pasos 16 a 19).",
+        "Después practicar la Monroe y la Madonna, cada una con una cánula nueva y un labret nuevo: las perforas igual, solo desplazadas hacia un lado, más o menos encima del colmillo, entre el filtrum y la comisura de la boca, con la misma distancia al borde bermellón. La Monroe va en el lado izquierdo de la cara y la Madonna en el derecho.",
+        "Repetir hasta que te sientas seguro."
+      ],
+      kontrolle: [
+        "La Medusa está en el centro del filtrum, a más de 3 mm del borde bermellón.",
+        "La Monroe y la Madonna están más o menos encima del colmillo, con la misma distancia al borde bermellón.",
+        "La bola queda fuera y el disco dentro; he elegido unos 4 mm de longitud extra.",
+        "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza."
+      ]
+    },
+    {
       id: "stich-zunge",
-      titel: "Lengua en la lengua de silicona (opcional)",
+      titel: "Lengua en la lengua de silicona (obligatorio antes de hacer este piercing en personas)",
       modul: 8,
       clip: "labor-zunge",
       clipText: "Lengua en el modelo de silicona: marcar un punto en el centro, pinza de gasa, perforar con 16G desde abajo delante del frenillo, retirar la aguja y tirarla al contenedor, quitar la pinza, empujar desde abajo el barbell (al menos 19 mm, nosotros usamos 20 mm), enroscar la bola de arriba.",
-      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Lengua de silicona", "Guantes", "Gasa estéril", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Tijeras", "Barbell de al menos 19 mm, nosotros usamos 20 mm", "Pinza para bolas", "Pinza de sujeción"],
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).", "Lengua de silicona", "Guantes", "Gasa estéril", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Tijeras", "Barbell de titanio 1,6 × 20 mm (al menos 19 mm)", "Pinza para bolas", "Pinza de sujeción"],
       schritte: [
-        "Con un cliente, primero se enjuaga 1 minuto con Chlorhexamed y después secas la lengua con una gasa estéril; en la lengua, ni toallita con alcohol ni Kodan. En el modelo solo la secas. Después dibujar un punto en el centro de la lengua, a unos 1,5–2 cm de la punta (ficha técnica Lengua, módulo 8) y comprobar la marca (pasos 9 y 10).",
+        "Con un cliente, primero se enjuaga 1 minuto con Chlorhexamed y después secas la lengua con una gasa estéril; en la lengua, ni toallita con alcohol ni Kodan. En el modelo solo la secas. Después dibujar un punto en el centro de la lengua, a unos 1,5–2 cm de la punta (ficha técnica Lengua, módulo 8). Solo se marca este punto de arriba; la entrada de abajo no se marca. Comprobar la marca (pasos 9 y 10).",
         "Colocar la pinza de gasa sobre el punto, centrada arriba y abajo (paso 11).",
         "Perforar con la cánula 16G desde abajo, de forma limpia y controlada, un poco inclinado hacia arriba: la entrada está abajo en el centro, delante del frenillo, entre las dos venas y la punta sale arriba justo en el punto (paso 12).",
         "Retirar la aguja de acero hacia abajo y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
@@ -721,14 +872,14 @@ window.KURS.labor.stich = {
     },
     {
       id: "stich-bauchnabel",
-      titel: "Ombligo en el ombligo de silicona (opcional)",
+      titel: "Ombligo en el ombligo de silicona (obligatorio antes de hacer este piercing en personas)",
       modul: 8,
       clip: "labor-bauchnabel",
-      clipText: "Ombligo en el modelo de silicona: marcar dos puntos, pinza de gasa o Snaptile, perforar con 16G de arriba abajo, retirar la aguja y tirarla al contenedor, quitar la pinza, empujar la banana desde abajo, enroscar la bola de arriba, cubrir con un apósito.",
-      material: ["Con el paquete Completo, en el kit de práctica; si no, opcional comprarlo tú mismo. El procedimiento puedes verlo en cualquier caso en la animación.", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa o Snaptile", "Marcador cutáneo", "Regla", "Tijeras", "Banana", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
+      clipText: "Ombligo en el modelo de silicona: marcar dos puntos, pinza de gasa, perforar con 16G de arriba abajo, retirar la aguja y tirarla al contenedor, quitar la pinza, empujar la banana desde abajo, enroscar la bola de arriba, cubrir con un apósito.",
+      material: ["Con el paquete Completo, en el kit de práctica; con los paquetes Básico y Práctica te consigues el modelo tú mismo si quieres hacer este piercing. La animación te muestra el procedimiento. Pero en personas solo haces este piercing cuando lo hayas practicado en el modelo adecuado (excepción: el día de práctica bajo la supervisión del instructor).", "Ombligo de silicona", "Guantes", "Toallitas con alcohol", "Cánula 16G", "Contenedor para objetos punzantes", "Pinza de gasa", "Marcador cutáneo", "Regla (solo en el modelo; en el cliente, el calibre estéril)", "Tijeras", "Banana 1,6 × 14 mm", "Pinza para bolas", "Pinza de sujeción", "Apósito estéril"],
       schritte: [
         "Limpiar los puntos de entrada y de salida con una toallita con alcohol. Marcar un punto arriba dentro del ombligo y otro 1 cm por encima, recto sobre la línea media del cuerpo (ficha técnica Ombligo, módulo 8), volver a dar toquecitos encima con una toallita con alcohol sin borrar la marca y comprobar la marca (pasos 8, 9, 9a y 10). Con un cliente, marcas con él de pie y perforas con él tumbado.",
-        "Colocar la pinza de gasa o el Snaptile sobre los dos puntos (paso 11).",
+        "Colocar la pinza de gasa sobre los dos puntos (paso 11).",
         "Perforar de forma limpia y controlada con la cánula 16G de arriba abajo por ambos puntos hasta que la punta salga dentro del ombligo (paso 12).",
         "Retirar la aguja de acero por arriba y, en el mismo movimiento, tirarla de inmediato al contenedor; solo entonces quitar la pinza. El tubito se queda en el canal de la perforación (pasos 13 y 13a).",
         "Arriba, cortar el cono gris con las tijeras. Introducir la banana solo 2–3 mm en el tubito desde abajo, desde el ombligo; la bola de abajo ya está puesta (pasos 14 y 15).",
@@ -740,6 +891,26 @@ window.KURS.labor.stich = {
         "He perforado de arriba abajo; la punta ha salido dentro del ombligo.",
         "He retirado la aguja de acero, la he tirado de inmediato al contenedor y solo después he quitado la pinza.",
         "La banana tiene longitud extra para la hinchazón."
+      ]
+    },
+    {
+      id: "stich-industrial",
+      titel: "Industrial (grupo B – solo con experiencia en personas): dos canales de perforación en una línea",
+      modul: 8,
+      clip: "labor-industrial",
+      clipText: "Industrial en la oreja de silicona: marcar los dos puntos de modo que un barbell de 38 mm pase en línea recta y después perforar con 16G.",
+      material: ["Oreja de silicona", "Toallitas con alcohol", "Dos cánulas 16G", "Contenedor para objetos punzantes", "Marcador cutáneo", "Tijeras", "Barbell 1,6 × 38 mm", "Pinza para bolas", "Pinza de sujeción"],
+      schritte: [
+        "Limpiar las dos zonas con la toallita con alcohol (paso 8). Después, marcar los dos puntos en el borde superior de la oreja (ficha técnica Industrial): cerca de la cabeza y enfrente, en el borde exterior. Volver a dar toquecitos encima con una toallita con alcohol sin borrar las marcas (paso 9a).",
+        "Sostener el barbell de prueba sobre las marcas: debe unir ambos puntos en línea recta sin doblar la oreja.",
+        "Perforar ambos puntos con la cánula 16G (a mano alzada, como en la ficha técnica). Desechar cada aguja de inmediato.",
+        "Después de cada perforación, cortar con las tijeras el cono gris de la cánula, de modo que en el canal solo quede el tubito transparente.",
+        "Empujar el barbell a través de los dos tubitos; los va empujando por delante. Retirar cada tubito en cuanto salga. Después, tomar las bolas con la pinza para bolas y enroscarlas, sujetando la barra con la pinza de sujeción."
+      ],
+      kontrolle: [
+        "El barbell queda recto y no comprime el pabellón auricular.",
+        "Los dos canales de perforación apuntan en la misma dirección; la barra se desliza sin forzar.",
+        "He comprobado antes si las marcas encajan con la longitud de la joya."
       ]
     }
   ]

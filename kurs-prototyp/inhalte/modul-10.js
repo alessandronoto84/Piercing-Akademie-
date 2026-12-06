@@ -16,11 +16,12 @@ KURS.module.push({
           "Vor jedem Berühren die Hände gründlich waschen.",
           "Den Schmuck nicht unnötig drehen oder bewegen.",
           "Etwa 2 Wochen lang 2- bis 3-mal täglich mit dem mitgegebenen Pflegemittel reinigen (welches, steht in der nächsten Lektion).",
+          "Bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook, Nasenflügel) bis zur Abheilung kein Leitungswasser an die Wunde: zum Abspülen nur sterile Kochsalzlösung; Prontolind bleibt erlaubt. Ab dem ersten Tag. Beim Duschen das Piercing nicht direkt abbrausen; danach mit steriler Kochsalzlösung nachspülen und trocken tupfen.",
           "Nicht auf dem frischen Piercing schlafen; Druck und Reibung vermeiden (Kleidung, Haare, Kopfhörer, Telefon).",
-          "In der Heilungszeit Schwimmbad, Badesee, Sauna und Solarium möglichst meiden.",
+          "In der Heilungszeit möglichst nicht baden, schwimmen, in die Sauna oder ins Solarium; lässt sich Schwimmen nicht vermeiden, mit wasserdichtem Wundpflaster.",
           "Nach Zungen- und Lippenpiercings: Eiswürfel (zum Beispiel aus Kamillentee) gegen die Schwellung; in der Heilungszeit möglichst nicht rauchen und keinen Alkohol trinken.",
-          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit frischem Pflaster schützen, vor allem gegen Reibung durch die Kleidung. Lässt sich Schwimmen in der Heilungszeit nicht vermeiden, ein wasserdichtes Wundpflaster nehmen.",
-          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen. Weiter nicht drehen, nicht wechseln, nicht baden oder schwimmen. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
+          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit frischem Pflaster schützen, vor allem gegen Reibung durch die Kleidung.",
+          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen (bei Knorpelpiercings nur sterile Kochsalzlösung, siehe oben). Weiter nicht drehen und nicht wechseln. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
           "Den Schmuck erst nach vollständiger Abheilung wechseln.",
           "Sofort zum Arzt bei Fieber, sich ausbreitender Rötung, starker oder zunehmender Schwellung und Schmerzen, Eiter oder wenn am Ohrknorpel die ganze Ohrmuschel heiß und rot wird. Den Schmuck nicht selbst herausnehmen, das entscheidet der Arzt."
         ] },
@@ -28,7 +29,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Wer pflegt das frische Piercing nach dem Stechen?", ["Der Kunde selbst", "Der Piercer bei täglichen Terminen", "Der Hausarzt", "Niemand, es heilt von selbst"], "Deshalb muss er genau angeleitet werden.", "S. 48"],
-        ["Wie gibst du Pflegehinweise am besten weiter?", ["Mündlich und zusätzlich schriftlich, mit dem Pflegemittel", "Nur mündlich, damit der Kunde zuhört", "Nur per Social Media", "Erst beim Nachkontrolltermin"], "Wie im Ablauf, Schritte 24 und 25.", "S. 48"]
+        ["Wie gibst du Pflegehinweise am besten weiter?", ["Mündlich und zusätzlich schriftlich, mit dem Pflegemittel", "Nur mündlich, damit der Kunde zuhört", "Nur per Social Media", "Erst beim Nachkontrolltermin"], "Wie im Ablauf, Schritte 24 und 25.", "S. 48"],
+        ["Eine Kundin mit frischem Helix-Piercing fragt, ob sie das Piercing beim Duschen abspülen darf. Was sagst du?", ["Nicht direkt abbrausen; danach mit steriler Kochsalzlösung nachspülen und trocken tupfen", "Ja, klares Leitungswasser reicht ab dem ersten Tag", "Ja, nach den ersten 2 Wochen mit Leitungswasser", "Nein, bis zur Abheilung darf sie gar nicht duschen"], "Bei Knorpelpiercings bis zur Abheilung kein Leitungswasser an die Wunde, ab dem ersten Tag. Zum Abspülen nur sterile Kochsalzlösung; Prontolind bleibt erlaubt.", "Ergänzung"]
       ]
     },
     {
@@ -39,10 +41,10 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Pflegemittel", "Einsatz"], zeilen: [
           ["Prontolind (Polihexanid)", "Für alle Piercings geeignet, auch für Knorpel"],
           ["Octenisept (Octenidin)", "Nicht auf Knorpel anwenden: Es kann Knorpelzellen schädigen"],
-          ["Einfache Kochsalzlösung", "Für alle Piercings geeignet"],
+          ["Sterile Kochsalzlösung", "Für alle Piercings geeignet; bei Knorpelpiercings zum Abspülen die einzige Wahl, kein Leitungswasser"],
           ["Chlorhexamed (Chlorhexidin)", "Für den Mundbereich; nur wenige Tage bis etwa 2 Wochen, längere Anwendung kann Zähne und Zunge verfärben"]
         ] },
-        { typ: "praxis", text: "Frag vor der Empfehlung immer, wo das Piercing sitzt. Beim Knorpel sind Kochsalzlösung und Prontolind die richtige Wahl, Octenisept nie." }
+        { typ: "praxis", text: "Frag vor der Empfehlung immer, wo das Piercing sitzt. Beim Knorpel sind sterile Kochsalzlösung und Prontolind die richtige Wahl, Octenisept nie. Und bis zur Abheilung kein Leitungswasser an die Wunde, ab dem ersten Tag." }
       ],
       fragen: [
         ["Welches Pflegemittel empfiehlst du bei einem Knorpelpiercing nie?", ["Octenisept", "Prontolind", "Kochsalzlösung", "Keins davon, alle sind am Knorpel erlaubt"], "Octenisept kann Knorpelzellen schädigen. Am Knorpel nimmst du Kochsalzlösung oder Prontolind.", "S. 48"],
@@ -56,7 +58,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Jeder Mensch heilt anders, und einige Umstände beeinflussen die Heilungszeit. Die folgenden Zeiten sind Richtwerte, wenn das Piercing optimal und ohne Komplikationen verheilt." },
         { typ: "tabelle", kopf: ["Piercing", "Abheilzeit"], zeilen: [
-          ["Knorpelpiercings", "mindestens 3 Monate"], ["Lobe", "ca. 2 Monate"], ["Bauchnabel", "ca. 4 bis 6 Monate"], ["Labret", "ca. 1 bis 2 Monate"], ["Lippenbändchen", "ca. 1 Monat"], ["Zunge", "ca. 1 Monat"], ["Brustwarze", "3 bis 12 Monate"], ["Augenbraue", "ca. 1 Monat"], ["Septum", "ca. 2 bis 3 Monate"], ["Nostril", "ca. 3 bis 6 Monate (wie Knorpel: mindestens 3 Monate)"], ["Surface", "6 bis 12 Monate, oft länger"], ["Intim", "2 bis 3 Monate (Ausnahmen: Frenulum schneller, etwa 1 bis 2 Monate; Christina und Pubic langsamer, wie Surface 6 bis 12 Monate)"]
+          ["Knorpelpiercings", "mindestens 3 Monate"], ["Lobe", "ca. 2 Monate"], ["Bauchnabel", "ca. 4 bis 6 Monate"], ["Labret", "ca. 1 bis 2 Monate"], ["Medusa, Monroe, Madonna", "wie Labret, ca. 1 bis 2 Monate"], ["Lippenbändchen", "ca. 1 Monat"], ["Zunge", "ca. 1 Monat"], ["Brustwarze", "3 bis 12 Monate"], ["Augenbraue", "ca. 1 Monat"], ["Septum", "ca. 2 bis 3 Monate"], ["Nostril", "ca. 3 bis 6 Monate (wie Knorpel: mindestens 3 Monate)"], ["Surface", "6 bis 12 Monate, oft länger"], ["Intim", "2 bis 3 Monate (Ausnahmen: Frenulum schneller, etwa 1 bis 2 Monate; Christina und Pubic langsamer, wie Surface 6 bis 12 Monate)"]
         ] },
         { typ: "diagramm", titel: "Abheilzeiten im Vergleich", einheit: "Monate, Richtwerte bei komplikationsfreier Heilung", max: 12, schritt: 1,
           alt: "Balkendiagramm der Abheilzeiten in Monaten: Zunge, Lippenbändchen und Augenbraue etwa 1, Labret 1 bis 2, Lobe etwa 2, Septum 2 bis 3, Intim 2 bis 3, Knorpel mindestens 3, Nostril 3 bis 6, Bauchnabel 4 bis 6, Surface 6 bis 12, Brustwarze 3 bis 12 Monate.",
@@ -143,7 +145,7 @@ KURS.module.push({
         { typ: "text", text: "Wildes Fleisch (Fachbegriff: Hypergranulation) entsteht durch dauerhafte Reizung der Wunde, zum Beispiel durch Druck, Reibung oder Bewegung des Schmucks: Das Granulationsgewebe wächst über den Wundrand hinaus und bildet eine rote, fleischähnliche Masse, sodass sich die Wunde nicht mehr mit Haut schließen kann." },
         { typ: "schritte", titel: "So kannst du vorgehen", punkte: [
           "Nichts tun: Es kann von selbst verschwinden; meist stößt der Körper es ab.",
-          "Dehydrieren: Kochsalzlösung oder Kamillentee können helfen, es zurückzudrängen. Teebaumöl oder Eukalyptusöl sind nicht sicher belegt, nur verdünnt (siehe Lektion „Entzündungen“). Kein Wasserstoffperoxid: Es schädigt auch gesundes Gewebe.",
+          "Keine Hausmittel: kein Kamillentee, kein Teebaumöl oder Eukalyptusöl und kein Wasserstoffperoxid (es schädigt auch gesundes Gewebe). Der Kunde pflegt weiter wie gewohnt, zum Beispiel mit Kochsalzlösung, und kommt zu dir als Piercer; du entscheidest über die nächsten Wege oder schickst ihn zum Arzt.",
           "Wildfleischdisk: eine Kunststoffscheibe, die auf den Schmuck gestülpt wird.",
           "Schmuckform oder Material ändern, zum Beispiel ein Titan-Labret gegen einen PTFE-Barbell tauschen. Das macht nur der Piercer, steril und mit Ersteinsatz-Material.",
           "Hilft nichts davon: Der Kunde geht zum Arzt oder Dermatologen, der das wilde Fleisch chirurgisch entfernt."

@@ -787,7 +787,7 @@ KURS.lektionsfragen = {
     "Aro segmento",
     "Labret"
    ],
-   "Ficha técnica Christina: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) de PTFE 1,6 × 14 mm (canal largo: 16 mm).",
+   "Ficha técnica Christina: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) 1,6 mm del largo adecuado (canal medido + unos 4 mm).",
    "S. 105"
   ],
   [
@@ -798,7 +798,7 @@ KURS.lektionsfragen = {
     "Punch de biopsia",
     "Cánula 20G"
    ],
-   "Ficha técnica Christina: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) de PTFE 1,6 × 14 mm (canal largo: 16 mm).",
+   "Ficha técnica Christina: Estándar de la Academia: cánula 16G, pinza de gasa, barbell curvo (banana) 1,6 mm del largo adecuado (canal medido + unos 4 mm).",
    "S. 105"
   ],
   [
@@ -1008,11 +1008,11 @@ KURS.lektionsfragen = {
  ],
  "9-1": [
   [
-   "Procedimiento, paso 7: «Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!)». ¿Qué viene después?",
+   "Procedimiento, paso 7: «Examinar la zona y comprobar la joya inicial preparada (¡longitud extra!)». ¿Qué viene después?",
    [
     "Desinfectar la zona (toallita con alcohol)",
     "Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente",
-    "Mientras tanto, preparar el puesto de trabajo y dejar todos los instrumentos a mano",
+    "Mientras el cliente rellena la declaración de consentimiento, preparar el puesto de trabajo",
     "Colocar la pinza o el tubo receptor"
    ],
    "Paso 8: Desinfectar la zona (toallita con alcohol).",

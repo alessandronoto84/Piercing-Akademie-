@@ -16,11 +16,12 @@ KURS.module.push({
           "Lavarse bien las manos antes de cada contacto.",
           "No girar ni mover la joya sin necesidad.",
           "Durante unas 2 semanas, limpiar 2 o 3 veces al día con el producto de cuidado entregado (cuál, lo ves en la lección siguiente).",
+          "En los piercings de cartílago (por ejemplo, hélix, trago, conch, rook, ala de la nariz), hasta la cicatrización nada de agua del grifo en la herida: para enjuagar, solo solución salina estéril; Prontolind sigue permitido. Desde el primer día. En la ducha, no dirigir el chorro directamente al piercing; después enjuagarlo con solución salina estéril y secarlo a toques.",
           "No dormir sobre el piercing recién hecho; evitar presión y roce (ropa, pelo, auriculares, teléfono).",
-          "Durante la cicatrización, evitar en lo posible piscinas, lagos, sauna y solárium.",
+          "Durante la cicatrización, en lo posible no bañarse, no nadar y no ir a la sauna ni al solárium; si no se puede evitar nadar, usar un apósito impermeable.",
           "Tras piercings de lengua y labio: cubitos de hielo (por ejemplo, de infusión de manzanilla) contra la hinchazón; durante la cicatrización, en lo posible no fumar ni beber alcohol.",
-          "En ombligo y pezón: proteger con un apósito nuevo los primeros 3 días, sobre todo del roce de la ropa. Si no se puede evitar nadar durante la cicatrización, usar un apósito impermeable.",
-          "Después de las 2 semanas y hasta la cicatrización completa: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable. Seguir sin girar ni cambiar la joya y sin bañarse ni nadar. En la boca, el Chlorhexamed se deja tras las 2 semanas; después, el cliente se enjuaga tras comer con agua o con un enjuague bucal sin alcohol.",
+          "En ombligo y pezón: proteger con un apósito nuevo los primeros 3 días, sobre todo del roce de la ropa.",
+          "Después de las 2 semanas y hasta la cicatrización completa: una vez al día enjuagar con agua limpia en la ducha o rociar con solución salina y secar con papel desechable (en los piercings de cartílago, solo solución salina estéril; ver arriba). Seguir sin girar ni cambiar la joya. En la boca, el Chlorhexamed se deja tras las 2 semanas; después, el cliente se enjuaga tras comer con agua o con un enjuague bucal sin alcohol.",
           "Cambiar la joya solo cuando haya cicatrizado por completo.",
           "Ir al médico de inmediato si hay fiebre, enrojecimiento que se extiende, hinchazón o dolor fuertes o en aumento, pus, o si en un piercing de cartílago de la oreja todo el pabellón se pone caliente y rojo. No quitar la joya uno mismo: lo decide el médico."
         ] },
@@ -28,7 +29,8 @@ KURS.module.push({
       ],
       fragen: [
         ["¿Quién cuida el piercing recién hecho después de la perforación?", ["El propio cliente", "El piercer, en citas diarias", "El médico de cabecera", "Nadie, se cura solo"], "Por eso hay que darle instrucciones precisas.", "S. 48"],
-        ["¿Cuál es la mejor forma de transmitir las instrucciones de cuidado?", ["De palabra y además por escrito, con el producto de cuidado", "Solo de palabra, para que el cliente escuche", "Solo por redes sociales", "Solo en la cita de control"], "Como en el procedimiento, pasos 24 y 25.", "S. 48"]
+        ["¿Cuál es la mejor forma de transmitir las instrucciones de cuidado?", ["De palabra y además por escrito, con el producto de cuidado", "Solo de palabra, para que el cliente escuche", "Solo por redes sociales", "Solo en la cita de control"], "Como en el procedimiento, pasos 24 y 25.", "S. 48"],
+        ["Una clienta con un piercing helix recién hecho pregunta si puede enjuagarlo en la ducha. ¿Qué le dices?", ["No dirigir el chorro directamente al piercing; después enjuagar con solución salina estéril y secar a toques", "Sí, el agua del grifo basta desde el primer día", "Sí, con agua del grifo después de las 2 primeras semanas", "No, hasta la cicatrización no puede ducharse"], "En los piercings de cartílago, nada de agua del grifo en la herida hasta la cicatrización, desde el primer día. Para enjuagar, solo solución salina estéril; Prontolind sigue permitido.", "Ergänzung"]
       ]
     },
     {
@@ -39,10 +41,10 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Producto de cuidado", "Uso"], zeilen: [
           ["Prontolind (polihexanida)", "Adecuado para todos los piercings, también para cartílago"],
           ["Octenisept (octenidina)", "No aplicar en cartílago: puede dañar las células del cartílago"],
-          ["Solución salina simple", "Adecuada para todos los piercings"],
+          ["Solución salina estéril", "Adecuada para todos los piercings; en los piercings de cartílago, la única opción para enjuagar, nada de agua del grifo"],
           ["Chlorhexamed (clorhexidina)", "Para la zona de la boca; solo unos pocos días hasta unas 2 semanas, un uso más prolongado puede manchar los dientes y la lengua"]
         ] },
-        { typ: "praxis", text: "Antes de recomendar algo, pregunta siempre dónde está el piercing. En el cartílago, la solución salina y Prontolind son la opción correcta; Octenisept, nunca." }
+        { typ: "praxis", text: "Antes de recomendar algo, pregunta siempre dónde está el piercing. En el cartílago, la solución salina estéril y Prontolind son la opción correcta; Octenisept, nunca. Y hasta la cicatrización nada de agua del grifo en la herida, desde el primer día." }
       ],
       fragen: [
         ["¿Qué producto de cuidado no recomiendas nunca para un piercing de cartílago?", ["Octenisept", "Prontolind", "Solución salina", "Ninguno, todos están permitidos en el cartílago"], "Octenisept puede dañar las células del cartílago. En el cartílago usas solución salina o Prontolind.", "S. 48"],
@@ -56,7 +58,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Cada persona cicatriza de forma distinta, y algunas circunstancias influyen en el tiempo de cicatrización. Los tiempos siguientes son valores orientativos cuando el piercing cicatriza de forma óptima y sin complicaciones." },
         { typ: "tabelle", kopf: ["Piercing", "Tiempo de cicatrización"], zeilen: [
-          ["Piercings de cartílago", "al menos 3 meses"], ["Lobe", "aprox. 2 meses"], ["Ombligo", "aprox. 4 a 6 meses"], ["Labret", "aprox. 1 a 2 meses"], ["Frenillo labial", "aprox. 1 mes"], ["Lengua", "aprox. 1 mes"], ["Pezón", "3 a 12 meses"], ["Ceja", "aprox. 1 mes"], ["Septum", "aprox. 2 a 3 meses"], ["Nostril", "aprox. 3 a 6 meses (como el cartílago: al menos 3 meses)"], ["Surface", "6 a 12 meses, a menudo más"], ["Genital", "2 a 3 meses (excepciones: Frenulum más rápido, unos 1 a 2 meses; Christina y Pubic más lentos, como surface 6 a 12 meses)"]
+          ["Piercings de cartílago", "al menos 3 meses"], ["Lobe", "aprox. 2 meses"], ["Ombligo", "aprox. 4 a 6 meses"], ["Labret", "aprox. 1 a 2 meses"], ["Medusa, Monroe, Madonna", "como el labret, aprox. 1 a 2 meses"], ["Frenillo labial", "aprox. 1 mes"], ["Lengua", "aprox. 1 mes"], ["Pezón", "3 a 12 meses"], ["Ceja", "aprox. 1 mes"], ["Septum", "aprox. 2 a 3 meses"], ["Nostril", "aprox. 3 a 6 meses (como el cartílago: al menos 3 meses)"], ["Surface", "6 a 12 meses, a menudo más"], ["Genital", "2 a 3 meses (excepciones: Frenulum más rápido, unos 1 a 2 meses; Christina y Pubic más lentos, como surface 6 a 12 meses)"]
         ] },
         { typ: "diagramm", titel: "Comparación de tiempos de cicatrización", einheit: "Meses, valores orientativos con cicatrización sin complicaciones", max: 12, schritt: 1,
           alt: "Gráfico de barras de los tiempos de cicatrización en meses: lengua, frenillo labial y ceja aprox. 1, labret 1 a 2, lobe aprox. 2, septum 2 a 3, genital 2 a 3, cartílago al menos 3, nostril 3 a 6, ombligo 4 a 6, surface 6 a 12, pezón 3 a 12 meses.",
@@ -143,7 +145,7 @@ KURS.module.push({
         { typ: "text", text: "La hipergranulación («carne salvaje») se produce por una irritación continua de la herida, por ejemplo por presión, roce o movimiento de la joya: el tejido de granulación crece más allá del borde de la herida y forma una masa roja con aspecto de carne, de modo que la herida ya no puede cerrarse con piel." },
         { typ: "schritte", titel: "Cómo puedes proceder", punkte: [
           "No hacer nada: puede desaparecer por sí sola; normalmente el cuerpo la elimina.",
-          "Deshidratarla: la solución salina o la infusión de manzanilla pueden ayudar a hacerla retroceder. El aceite de árbol de té o el de eucalipto no están demostrados con seguridad, solo diluidos (ver la lección «Inflamaciones»). Nada de agua oxigenada: también daña el tejido sano.",
+          "Nada de remedios caseros: ni infusión de manzanilla, ni aceite de árbol de té o de eucalipto, ni agua oxigenada (también daña el tejido sano). El cliente sigue con el cuidado habitual, por ejemplo con solución salina, y vuelve a ti como piercer; tú decides los siguientes pasos o lo envías al médico.",
           "Disco para hipergranulación: un disco de plástico que se coloca sobre la joya.",
           "Cambiar la forma o el material de la joya, por ejemplo sustituir un labret de titanio por un barbell de PTFE. Solo lo hace el piercer, en condiciones estériles y con material de joya inicial.",
           "Si nada de esto ayuda: el cliente acude a un médico o dermatólogo, que extirpa la hipergranulación quirúrgicamente."

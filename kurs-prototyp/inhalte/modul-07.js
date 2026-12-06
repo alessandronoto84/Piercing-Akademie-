@@ -83,8 +83,8 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Piercingzange, Braunüle, Nadelauffangrohr und Kugelgreifer auf steriler Abdeckung.", schleife: true },
-        { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septum-Zange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8). Die Klemme nimmst du erst ab, wenn die Stahlnadel herausgezogen und im Nadelabwurfbehälter ist (Modul 9, Schritte 13 und 13a)." },
-        { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein steriles Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ebenfalls steril, entweder als Einweg-Gazeklemme oder als Dauerwerkzeug, das nach jedem Kunden autoklaviert wird. Standard der Akademie ist das Snaptile; die Gazeklemme nimmst du dort, wo das Snaptile zu klein ist, zum Beispiel bei Zunge, Bauchnabel und Brustwarze. Was gilt, steht im Datenblatt." },
+        { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septumzange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8). Die Klemme nimmst du erst ab, wenn die Stahlnadel herausgezogen und im Nadelabwurfbehälter ist (Modul 9, Schritte 13 und 13a)." },
+        { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein steriles Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ebenfalls steril, entweder als Einweg-Gazeklemme oder als Dauerwerkzeug, das nach jedem Kunden sterilisiert wird (Autoklav oder Sterilisations-Dienstleister). Standard der Akademie ist das Snaptile; die Gazeklemme nimmst du dort, wo das Snaptile zu klein ist, zum Beispiel bei Zunge, Bauchnabel und Brustwarze. Was gilt, steht im Datenblatt." },
         { typ: "text", text: "Einige Piercings lassen sich nicht mit einer Zange stechen. Bei Piercings in der inneren Ohrmuschel, zum Beispiel Rook und Daith, nutzt man das Nadelauffangrohr (Receiving Tube). Es verhindert, dass die Kanüle das umliegende Gewebe verletzt." },
         { typ: "galerie", titel: "Zangen und Nadelauffangrohr", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]] },
         { typ: "praxis", text: "Bei manchen Piercings nennt das Datenblatt als Standard „freihand“, zum Beispiel beim Industrial (Gruppe B). Das setzt eine sichere Hand voraus, deshalb übst du das Freihandstechen am Übungsmodell (Silikonohr), bevor du es am Kunden machst." }
@@ -125,20 +125,20 @@ KURS.module.push({
       seite: "S. 69–72",
       inhalt: [
         { typ: "liste", titel: "Bei jedem Kunden neu", punkte: [
-          "Einmal-Hautmarker (Chirurgenstift): Ein- und Ausstichpunkt vor dem Stechen markieren",
+          "Steril verpackter Einmal-Hautmarker (Chirurgenstift; es gibt auch unsterile – nimm die sterilen): Ein- und Ausstichpunkt vor dem Stechen markieren",
           "Alkoholtupfer: die zu piercende Stelle desinfizieren",
           "Einmalrasierer: Haare an der Stelle möglichst entfernen, denn Haare enthalten stets Keime und können die Heilung beeinträchtigen",
           "Einmalhandschuhe: die Arbeit am Kunden stets mit desinfizierten Händen und frischen, sterilen Einmalhandschuhen durchführen",
           "Mund-Nasen-Schutz: zur eigenen Sicherheit und zur Sicherheit des Kunden",
           "Einmalunterlagen: Einweg-Matten als Unterlage am Arbeitsplatz"
         ] },
-        { typ: "text", text: "In der Instrumentenschale legst du dir Werkzeuge und Instrumente parat." },
-        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Instrumentenschale"]] },
+        { typ: "text", text: "Im Einmal-Instrumententray legst du dir die sterilen Werkzeuge und Instrumente parat." },
+        { typ: "galerie", titel: "Einmalmaterial und Arbeitsplatz", bilder: [["hautmarker", "Steriler Einmal-Hautmarker"], ["alkoholtupfer", "Alkoholtupfer"], ["einmalrasierer", "Einmalrasierer"], ["handschuhe", "Einmalhandschuhe"], ["mundschutz", "Mund-Nasen-Schutz"], ["einmalunterlage", "Einmalunterlage"], ["instrumentenschale", "Einmal-Instrumententray"]] },
         { typ: "text", text: "Es gibt unzählige Werkzeuge, Hilfsmittel und Ausführungen; hier siehst du die wichtigsten." }
       ],
       fragen: [
         ["Warum werden Haare an der Stichstelle entfernt?", ["Haare enthalten Keime und können die Heilung stören", "Damit der Hautmarker besser hält", "Damit der Kunde weniger Schmerz spürt", "Weil die Klemme sonst abrutscht"], "Dafür gibt es Einmalrasierer.", "S. 70"],
-        ["Womit markierst du Ein- und Ausstichpunkt?", ["Mit einem Einmal-Hautmarker", "Mit einem desinfizierten Kugelschreiber", "Mit einem Kajalstift", "Mit Jodlösung"], "Chirurgenstift.", "S. 69"],
+        ["Womit markierst du Ein- und Ausstichpunkt?", ["Mit einem sterilen Einmal-Hautmarker", "Mit einem desinfizierten Kugelschreiber", "Mit einem Kajalstift", "Mit Jodlösung"], "Steril verpackter Chirurgenstift.", "S. 69"],
         ["Womit desinfizierst du die zu piercende Stelle?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Octenisept bei jedem Piercing", "Mit Flächendesinfektionsmittel"], "Siehe Einmalmaterial.", "S. 70"],
         ["Wie arbeitest du am Kunden?", ["Stets mit desinfizierten Händen und frischen, sterilen Einmalhandschuhen", "Mit Einmalhandschuhen, die Hände müssen nicht desinfiziert sein", "Mit desinfizierten Händen ohne Handschuhe", "Mit wiederverwendbaren, desinfizierten Handschuhen"], "Handschuhe ersetzen die Händedesinfektion nicht: erst desinfizieren, dann Handschuhe anziehen.", "S. 71"]
       ]
@@ -147,19 +147,19 @@ KURS.module.push({
       titel: "Steril oder nur sauber?",
       seite: "S. 35",
       inhalt: [
-        { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Pinzette, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert." },
-        { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe oder der Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Ein Messschieber, der am Kunden die Haut berührt, ist steril und liegt im sterilen Tray. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
+        { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Pinzette, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente (Mehrweg) werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert, selbst oder über einen Sterilisations-Dienstleister. Ohne Autoklav und Dienstleister nimmst du sterile Einweg-Instrumente (Modul 11)." },
+        { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe, werden gereinigt und desinfiziert. Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert. Er liegt im sterilen Tray. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
         { typ: "text", text: "Warum auch Schere, Kugelgreifer und Klemmzange steril sein müssen: Die Schere schneidet den Kanülenansatz direkt am Überzug ab, der im frischen Stichkanal steckt, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
       ],
       fragen: [
         ["Was muss steril sein?", ["Alles, was Haut, Stichkanal oder Ersteinsatz berührt", "Nur die Kanülen, alles andere wird desinfiziert", "Nur Nadeln und Klemmen, nicht Schere und Kugelgreifer", "Nur die Ersteinsätze und ihre Kugeln"], "Also auch Schere, Kugelgreifer und Klemmzange. Nur Gegenstände ohne Kontakt zum Sterilfeld werden desinfiziert.", "Ergänzung"],
-        ["Wie wird ein Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt, deshalb muss er steril sein.", "Ergänzung"],
-        ["Wohin kommt eine benutzte Kanülennadel?", ["In den Nadelabwurfbehälter", "In die Instrumentenschale zur Aufbereitung", "In den Trittmülleimer", "In die Schutzkappe und dann in den Müll"], "Direkt nach dem Stich.", "S. 27"]
+        ["Wie wird ein wiederverwendbarer Kugelgreifer aufbereitet?", ["Gereinigt, desinfiziert und im Autoklav sterilisiert", "Nur im Ultraschallbad gereinigt und desinfiziert", "Nur mit einem Alkoholtupfer abgewischt", "Er muss nicht aufbereitet werden"], "Er hält die Kugel, die auf den Ersteinsatz kommt, deshalb muss er steril sein. Ein Einweg-Kugelgreifer wird nach dem Kunden entsorgt.", "Ergänzung"],
+        ["Wohin kommt eine benutzte Kanülennadel?", ["In den Nadelabwurfbehälter", "Ins Einmal-Instrumententray zur Aufbereitung", "In den Trittmülleimer", "In die Schutzkappe und dann in den Müll"], "Direkt nach dem Stich.", "S. 27"]
       ]
     }
   ],
   uebung: [
-    "Lege dein Instrumentenset in der Instrumentenschale bereit und benenne jedes Teil.",
+    "Lege dein Instrumentenset im Einmal-Instrumententray bereit und benenne jedes Teil.",
     "Ordne jeder Kanülenstärke die Farbe zu, ohne nachzusehen.",
     "Sortiere deine Werkzeuge in zwei Gruppen: muss steril sein / muss sauber und desinfiziert sein."
   ]

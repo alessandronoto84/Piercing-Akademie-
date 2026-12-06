@@ -45,7 +45,7 @@ KURS.module.push({
       seite: "S. 2, 114",
       inhalt: [
         { typ: "text", text: "Achte dringend auf das Alter des Kunden. Ist der Kunde unter 18, stichst du nur mit schriftlicher Einwilligung der Eltern bzw. der Erziehungsberechtigten." },
-        { typ: "liste", titel: "Mindestalter: Empfehlung der Akademie", punkte: ["Ohrlöcher (Lobe): ab 10 Jahren", "Andere Piercings: ab 14 Jahren", "Knorpelpiercings: ab 18 Jahren", "Brust- und Intimpiercings: ab 18 Jahren", "Unter 18 immer nur mit schriftlicher Einwilligung der Erziehungsberechtigten"] },
+        { typ: "liste", titel: "Mindestalter: Empfehlung der Akademie", punkte: ["Ohrlöcher (Lobe): ab 10 Jahren", "Andere Piercings, auch Upper Lobe (weiches Ohrläppchen, aber kein normales Ohrloch) und Septum: ab 14 Jahren", "Knorpelpiercings, auch Nostril (der Nasenflügel enthält Knorpel): ab 18 Jahren", "Brust- und Intimpiercings: ab 18 Jahren", "Unter 18 immer nur mit schriftlicher Einwilligung der Erziehungsberechtigten; ein Erziehungsberechtigter ist persönlich dabei und unterschreibt vor Ort"] },
         { typ: "merke", text: "Ab welchem Alter du stichst, entscheidest du für dein Studio selbst. Die Altersgrenzen oben sind die Empfehlung der Akademie." },
         { typ: "text", text: "Die Einverständniserklärung fragt deshalb Geburtsdatum und Ausweisnummer ab. Bei Minderjährigen und bei Volljährigen unter gesetzlicher Betreuung unterschreibt zusätzlich die erziehungsberechtigte Person bzw. der rechtliche Betreuer." },
         { typ: "text", text: "Bei unter 18-Jährigen kommt ein Erziehungsberechtigter immer persönlich mit. Er zeigt seinen Ausweis, und du prüfst auch den Ausweis des Jugendlichen. Er unterschreibt die Einwilligung vor Ort und darf beim Stechen dabei sein. Die Einwilligung bewahrst du mindestens 10 Jahre auf." },
@@ -53,7 +53,7 @@ KURS.module.push({
       ],
       fragen: [
         ["Ab welchem Alter dürfen Kunden ohne Einverständnis der Eltern gepierct werden?", ["Ab vollendetem 18. Lebensjahr", "Ab 16 Jahren", "Ab 16 Jahren bei Ohrpiercings", "Ab 14 Jahren mit Ausweis"], "Unter 18 stichst du nur mit schriftlicher Einwilligung der Erziehungsberechtigten.", "S. 2"],
-        ["Was gilt bei Kunden unter 18?", ["Die Eltern bzw. Erziehungsberechtigten willigen schriftlich ein", "Ab 16 Jahren genügt die eigene Unterschrift des Kunden", "Eine Kopie des Schülerausweises reicht als Nachweis", "Es gilt dasselbe wie bei volljährigen Kunden"], "Die Eltern bzw. Erziehungsberechtigten unterschreiben zusätzlich.", "S. 2"],
+        ["Was gilt bei Kunden unter 18?", ["Ein Erziehungsberechtigter kommt persönlich mit und willigt vor Ort schriftlich ein", "Ab 16 Jahren genügt die eigene Unterschrift des Kunden", "Eine Kopie des Schülerausweises reicht als Nachweis", "Es gilt dasselbe wie bei volljährigen Kunden"], "Die Eltern bzw. Erziehungsberechtigten unterschreiben zusätzlich.", "S. 2"],
         ["Wer unterschreibt bei Volljährigen unter gesetzlicher Betreuung zusätzlich?", ["Der rechtliche Betreuer", "Ein volljähriges Familienmitglied", "Der Hausarzt", "Niemand, Volljährige unterschreiben allein"], "So sieht es die Beispiel-Erklärung vor.", "S. 114"],
         ["Warum fragt die Erklärung die Ausweisnummer ab?", ["Zur Identifikation und zum Nachweis des Alters", "Für die Abrechnung mit der Krankenkasse", "Weil das Gewerbeamt sie verlangt", "Um den Kunden später anzuschreiben"], "Personalien mit Geburtsdatum und Ausweisnummer.", "S. 114"],
         ["Fall: Ein Kunde sagt, er sei 18, hat aber keinen Ausweis dabei. Was tust du?", ["Ich steche nicht, bis das Alter nachgewiesen ist", "Er kreuzt „mindestens 18“ an, das genügt", "Ich steche und lasse den Ausweis später nachreichen", "Ich steche nur ein Ohrläppchen"], "Das Alter muss feststehen.", "S. 114"],
@@ -132,12 +132,12 @@ KURS.module.push({
         { typ: "text", text: "Einigen Piercings wird eine heilende Wirkung nachgesagt: Das Daith (ein Piercing durch die Knorpelfalte direkt über dem Gehörgang) soll bei Migräne helfen, das Allergiepiercing sitzt auf einem Akupunkturpunkt und soll Allergien mildern." },
         { typ: "achtung", text: "Es ist verboten, als Piercer Heilversprechen zu geben oder damit zu werben." },
         { typ: "ergaenzung", text: "Eine Wirkung des Daith gegen Migräne ist wissenschaftlich nicht belegt; es gibt nur Einzelberichte." },
-        { typ: "praxis", text: "Fragt ein Kunde gezielt nach dem „Migräne-Piercing“, sagst du ehrlich: Manche berichten das, versprechen kannst du es nicht. Du stichst das Daith als Schmuckpiercing." }
+        { typ: "praxis", text: "Fragt ein Kunde gezielt nach dem „Migräne-Piercing“, sagst du ehrlich: Manche berichten das, versprechen kannst du es nicht. Als Anfänger verweist du das Daith (Gruppe B, siehe Modul 8) an einen erfahrenen Piercer; mit Erfahrung stichst du es als Schmuckpiercing." }
       ],
       fragen: [
         ["Darfst du mit der Wirkung eines Daith-Piercings gegen Migräne werben?", ["Nein, Heilversprechen sind verboten", "Ja, mit dem Zusatz „ohne Gewähr“", "Ja, wenn Kunden es selbst berichten", "Nur auf Nachfrage des Kunden"], "Das gilt auch für das Allergiepiercing.", "S. 81"],
         ["Was ist beim Allergiepiercing verboten?", ["Heilversprechen zu geben oder damit zu werben", "Es mit Titan-Schmuck zu stechen", "Es an beiden Ohren zu stechen", "Es bei Allergikern zu stechen"], "Wie beim Daith: keine Heilversprechen.", "S. 83"],
-        ["Fall: Ein Kunde will ein Daith „gegen seine Migräne“. Wie reagierst du?", ["Ich verspreche nichts und steche es als Schmuckpiercing", "Ich sage, dass es bei den meisten wirkt", "Ich lehne jedes Daith ab", "Ich verweise ihn an einen Akupunkteur, damit er die Stelle markiert"], "Heilversprechen sind verboten.", "S. 81"]
+        ["Fall: Ein Kunde will ein Daith „gegen seine Migräne“. Wie reagierst du?", ["Ich verspreche nichts und verweise ihn als Anfänger an einen erfahrenen Piercer", "Ich sage, dass es bei den meisten wirkt", "Ich steche es sofort und verspreche ihm Linderung", "Ich verweise ihn an einen Akupunkteur, damit er die Stelle markiert"], "Heilversprechen sind verboten. Das Daith gehört zu Gruppe B (Modul 8): Erst mit Erfahrung stichst du es, und dann als Schmuckpiercing.", "S. 81"]
       ]
     }
   ],

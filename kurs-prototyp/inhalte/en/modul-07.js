@@ -84,7 +84,7 @@ KURS.module.push({
       inhalt: [
         { typ: "video", id: "instrumente", text: "Piercing clamp, IV cannula (“Braunüle”), receiving tube and ball grabber on a sterile drape.", schleife: true },
         { typ: "text", text: "Piercing clamps hold the area to be pierced so that the skin stays in position while you pierce. There are different clamps for different piercings, for example Snaptile, gauze clamp, septum forceps, tragus forceps or tongue forceps. Which one fits is stated in the respective data sheet (module 8). You only remove the clamp once the steel needle has been pulled out and is in the sharps container (module 9, steps 13 and 13a)." },
-        { typ: "merke", text: "Single-use or reusable: the Snaptile is a sterile single-use tool and is thrown away after the client. The gauze clamp is sterile too, either as a single-use gauze clamp or as a reusable tool that is autoclaved after every client. The Academy standard is the Snaptile; you use the gauze clamp where the Snaptile is too small, for example for tongue, navel and nipple. The data sheet tells you which applies." },
+        { typ: "merke", text: "Single-use or reusable: the Snaptile is a sterile single-use tool and is thrown away after the client. The gauze clamp is sterile too, either as a single-use gauze clamp or as a reusable tool that is sterilised after every client (autoclave or sterilisation service provider). The Academy standard is the Snaptile; you use the gauze clamp where the Snaptile is too small, for example for tongue, navel and nipple. The data sheet tells you which applies." },
         { typ: "text", text: "Some piercings cannot be done with a clamp. For piercings in the inner part of the ear, for example Rook and Daith, you use the receiving tube. It prevents the cannula from injuring the surrounding tissue." },
         { typ: "galerie", titel: "Clamps and receiving tube", bilder: [["piercingzange", "Piercing clamps"], ["nadelauffangrohr", "Receiving tube"]] },
         { typ: "praxis", text: "For some piercings the data sheet gives “freehand” as the standard, for example for the Industrial (Group B). That requires a steady hand, so you practice freehand piercing on the practice model (silicone ear) before you do it on a client." }
@@ -125,20 +125,20 @@ KURS.module.push({
       seite: "S. 69–72",
       inhalt: [
         { typ: "liste", titel: "New for every client", punkte: [
-          "Single-use skin marker (surgical marker): mark the entry and exit points before piercing",
+          "Sterile-packed single-use skin marker (surgical marker; there are also non-sterile ones – take the sterile ones): mark the entry and exit points before piercing",
           "Alcohol swab: disinfect the area to be pierced",
           "Disposable razor: remove hair from the area where possible, because hair always carries germs and can impair healing",
           "Disposable gloves: always work on the client with disinfected hands and fresh, sterile disposable gloves",
           "Face mask: for your own safety and the client’s safety",
           "Disposable underpads: single-use mats as a base at the workstation"
         ] },
-        { typ: "text", text: "You lay out your tools and instruments ready in the instrument tray." },
-        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Instrument tray"]] },
+        { typ: "text", text: "You lay out your sterile tools and instruments ready in the disposable instrument tray." },
+        { typ: "galerie", titel: "Single-use materials and workstation", bilder: [["hautmarker", "Sterile single-use skin marker"], ["alkoholtupfer", "Alcohol swab"], ["einmalrasierer", "Disposable razor"], ["handschuhe", "Disposable gloves"], ["mundschutz", "Face mask"], ["einmalunterlage", "Disposable underpad"], ["instrumentenschale", "Disposable instrument tray"]] },
         { typ: "text", text: "There are countless tools, aids and versions; here you see the most important ones." }
       ],
       fragen: [
         ["Why is hair removed from the piercing site?", ["Hair carries germs and can impair healing", "So the skin marker holds better", "So the client feels less pain", "Because otherwise the clamp slips"], "That is what disposable razors are for.", "S. 70"],
-        ["What do you use to mark the entry and exit points?", ["A single-use skin marker", "A disinfected ballpoint pen", "A kohl pencil", "Iodine solution"], "Surgical marker.", "S. 69"],
+        ["What do you use to mark the entry and exit points?", ["A sterile single-use skin marker", "A disinfected ballpoint pen", "A kohl pencil", "Iodine solution"], "Sterile-packed surgical marker.", "S. 69"],
         ["What do you use to disinfect the area to be pierced?", ["An alcohol swab", "Saline solution", "Octenisept for every piercing", "Surface disinfectant"], "See single-use materials.", "S. 70"],
         ["How do you work on the client?", ["Always with disinfected hands and fresh, sterile disposable gloves", "With disposable gloves; hands need not be disinfected", "With disinfected hands, without gloves", "With reusable, disinfected gloves"], "Gloves do not replace hand disinfection: disinfect first, then put on gloves.", "S. 71"]
       ]
@@ -147,19 +147,19 @@ KURS.module.push({
       titel: "Sterile or just clean?",
       seite: "S. 35",
       inhalt: [
-        { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, tweezers, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave." },
-        { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight or a caliper used outside the sterile field, are cleaned and disinfected. A caliper that touches the client’s skin is sterile and lies in the sterile tray. Used cannula needles go straight into the sharps container." },
+        { typ: "merke", text: "Everything that injures the skin, comes into contact with blood or touches the piercing channel, plastic sheath, ball or initial jewelry must be sterile: clamps, receiving tube, scissors, ball grabber, tweezers, holding pliers, ring opening and ring closing pliers, insertion taper. Cannulas are sterile single-use material; reusable instruments are reprocessed after every client and sterilized in the autoclave, either by you or by a sterilisation service provider. Without an autoclave or a service provider you use sterile single-use instruments (module 11)." },
+        { typ: "text", text: "Only items without contact with the sterile field, such as the flashlight, are cleaned and disinfected. On the client the caliper is always sterile: single-use plastic, sterile-packed, or stainless steel, autoclaved. It lies in the sterile tray. Used cannula needles go straight into the sharps container." },
         { typ: "text", text: "Why the scissors, ball grabber and holding pliers must be sterile too: the scissors cut off the cannula hub right at the sheath that sits in the fresh channel, the ball grabber holds the ball that goes onto the initial jewelry, and the holding pliers hold the initial jewelry." }
       ],
       fragen: [
         ["What must be sterile?", ["Everything that touches skin, piercing channel or initial jewelry", "Only the cannulas; everything else is disinfected", "Only needles and clamps, not scissors and ball grabber", "Only the initial jewelry and its balls"], "So scissors, ball grabber and holding pliers too. Only items without contact with the sterile field are disinfected.", "Ergänzung"],
-        ["How is a ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry, so it must be sterile.", "Ergänzung"],
-        ["Where does a used cannula needle go?", ["Into the sharps container", "Into the instrument tray for reprocessing", "Into the step trash can", "Into its protective cap, then into the trash"], "Right after piercing.", "S. 27"]
+        ["How is a reusable ball grabber reprocessed?", ["Cleaned, disinfected and sterilized in the autoclave", "Only cleaned in the ultrasonic bath and disinfected", "Only wiped with an alcohol swab", "It does not need reprocessing"], "It holds the ball that goes onto the initial jewelry, so it must be sterile. A single-use ball grabber is disposed of after the client.", "Ergänzung"],
+        ["Where does a used cannula needle go?", ["Into the sharps container", "Into the disposable instrument tray for reprocessing", "Into the step trash can", "Into its protective cap, then into the trash"], "Right after piercing.", "S. 27"]
       ]
     }
   ],
   uebung: [
-    "Lay out your instrument set in the instrument tray and name every part.",
+    "Lay out your instrument set in the disposable instrument tray and name every part.",
     "Match each cannula size to its color without looking it up.",
     "Sort your tools into two groups: must be sterile / must be clean and disinfected."
   ]

@@ -137,7 +137,7 @@ window.KURS = window.KURS || { module: [] };
   // Augenbraue: Foto 431 × 480, Ausschnitt bis y = 360. Außen links, Nase rechts außerhalb des Bildes.
   G.augenbraue = { w: 463, h: 500,
     alt: "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: Stirnnerv (N. supraorbitalis) etwa über der Pupille und innerer Stirnnerv (N. supratrochlearis) weiter innen.",
-    text: "Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.",
+    text: "Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel, mit etwa 8 mm Stichkanal.",
     svg: "" };
   Object.defineProperty(G.augenbraue, "svg", { get: function () {
     var X = 16, Y = 10, q = function (x, y) { return [x + X, y + Y]; };
@@ -154,7 +154,7 @@ window.KURS = window.KURS || { module: [] };
       "</g>",
       nrPunkt(st[0] + 4, st[1] + 4, 1, "fok"), nrPunkt(so[0] + 16, so[1] + 12, 2), nrPunkt(sth[0] - 16, sth[1] + 14, 3),
       fotoLegende([
-        ["Augenbrauenpiercing", "nur im äußeren Drittel und oberflächlich", "fok"],
+        ["Augenbrauenpiercing", "nur im äußeren Drittel, etwa 8 mm Stichkanal", "fok"],
         ["Stirnnerv (N. supraorbitalis)", "Gefühlsnerv, tritt etwa über der Pupille aus"],
         ["Innerer Stirnnerv (N. supratrochlearis)", "weiter innen, über dem inneren Augenwinkel"]
       ], X, Y + 360 + 26)
@@ -702,10 +702,10 @@ window.KURS = window.KURS || { module: [] };
       box(350, 110, 0, 46, 70, 110, "schrank") + kistenZeichnen() +
       marke(76, 20, 76, "1") + marke(112, 18, 88, "2") + marke(175, 18, 64, "3") + marke(197, 71, 34, "4") + marke(110, 145, 50, "5") +
       marke(272, 19, 92, "6") + marke(331, 21, 106, "7") + marke(373, 145, 110, "8");
-    var legende = [["1", "Arbeitsfläche mit Folie und Instrumentenschale"], ["2", "Nadelabwurf in Griffweite"], ["3", "Waschbecken, Spender ohne Handkontakt"], ["4", "Trittmülleimer"], ["5", "Liege, glatt und abwaschbar"], ["6", "Ultraschallbad (unrein)"], ["7", "Autoklav"], ["8", "Sterilgut, geschlossen gelagert (rein)"]];
+    var legende = [["1", "Arbeitsfläche, Folie, Einmal-Instrumententray"], ["2", "Nadelabwurf in Griffweite"], ["3", "Waschbecken, Spender ohne Handkontakt"], ["4", "Trittmülleimer"], ["5", "Liege, glatt und abwaschbar"], ["6", "Ultraschallbad (unrein)"], ["7", "Autoklav"], ["8", "Sterilgut, geschlossen gelagert (rein)"]];
     legende.forEach(function (z, i) { var y = 560 + (i % 4) * 26, x = i < 4 ? 28 : 360; svg += nr(x, y - 4, z[0]) + t(x + 18, y, z[1], "tk"); });
     G.studio3d = { w: 680, h: 650,
-      alt: "Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Instrumentenschale, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.",
+      alt: "Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Einmal-Instrumententray, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.",
       text: "So kann ein Studio aufgebaut sein (schematisch). Behandlung und Aufbereitung sind räumlich getrennt; benutzte Instrumente wandern von unrein (Ultraschallbad) über den Autoklav nach rein (Schrank) und kreuzen sich nicht mit Sterilgut.",
       svg: svg };
   })();

@@ -10,7 +10,9 @@ Recherche zu den offenen `[Ausbilder]`-Punkten aus LAIEN-TEST-BERICHT-3 und LAIE
 - Das Procedure Manual der APP (Association of Professional Piercers) ist nicht frei zugänglich. Genutzt wurden die frei verfügbaren APP-Seiten und -Broschüren.
 - Die deutschen Hygieneregeln sind Ländersache. Zitiert werden beispielhaft die Hygieneverordnung NRW, die Hamburger Hygieneregeln, die Checkliste „Piercen“ des Gesundheitsreferats München und das Merkblatt Baden-Württemberg.
 
-**Ein Grundsatz für alle Punkte.** Die Akademie wählt für Anfänger wo möglich **Einwegwerkzeug** (Snaptile, sterile Einweg-Instrumente). Dann ist zum Start kein Autoklav nötig. Wiederverwendbare Instrumente, zum Beispiel eine Gazeklemme aus Stahl, müssen nach jedem Kunden validiert sterilisiert werden ([HygieneVO NRW § 2 Abs. 2](https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2004/07/12/7009f9/2024-05-15-verordnung-zur-verhuetung-uebertragbare.pdf); [Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf): „Es ist daher zu empfehlen, verpackt sterilisierte Einmalprodukte zu verwenden“).
+**Ein Grundsatz für alle Punkte.** Ab dem ersten Kunden muss jedes Instrument, das Haut, Stichkanal oder Schmuck berührt, steril sein. Dafür gibt es zwei Wege: **sterile Einweginstrumente** (Snaptile, Gazeklemme, Einwegschere, Einweg-Klemmen usw.; dann ist kein Autoklav nötig) oder **wiederverwendbare Instrumente** (Mehrweg). Mehrweg-Instrumente, zum Beispiel die Schere und die Klemmzangen aus dem Starterpaket, brauchen ab dem ersten Kunden einen Autoklav (mit Ultraschallbad) oder einen Sterilisations-Dienstleister mit Nachweis; sie müssen nach jedem Kunden validiert sterilisiert werden ([HygieneVO NRW § 2 Abs. 2](https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2004/07/12/7009f9/2024-05-15-verordnung-zur-verhuetung-uebertragbare.pdf); [Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf): „Es ist daher zu empfehlen, verpackt sterilisierte Einmalprodukte zu verwenden“).
+
+**Empfehlung für Anfänger (Festlegung der Akademie, Dezember 2026).** Für den Anfang empfehlen wir sterile Einweg-Instrumente. Die Mehrweg-Instrumente aus dem Starterpaket nutzt du, sobald du einen Autoklav (mit Sachkunde) oder einen Dienstleister hast. Steht in L11-7, auf der Abschluss-Seite und im Glossar („Einweg-/Mehrweg-Instrumente“). Der Autoklav (mit Ultraschallbad, Sterilisationsbeuteln) ist nur nötig, wenn du Mehrweg-Instrumente selbst aufbereitest; so steht es auf der Abschluss-Seite, in L7-7 und in der Checkliste „Instrumente aufbereiten“.
 
 ---
 
@@ -25,7 +27,7 @@ Recherche zu den offenen `[Ausbilder]`-Punkten aus LAIEN-TEST-BERICHT-3 und LAIE
 | **C – Als Anfänger ablehnen** | Bridge, Cheek, vertikales Labret, Surface, Dermal Anchor, jede Punch-Technik (auch Conch und Tragus mit Punch), Prinz Albert, Dydoe, Pubic |
 | **D – Nie** | Ampallang, Apadravya, Klitoris direkt, Prinzessin Albertina, Fourchette |
 
-**Was „mit Erfahrung“ heißt (Faustregel der Akademie).** Du hast mindestens 50 Piercings aus Gruppe A gestochen, und sie sind ohne Komplikationen abgeheilt. Gruppe B übst du zusätzlich am Silikonmodell, idealerweise mit einem Praxistag oder Coaching.
+**Was „mit Erfahrung“ heißt.** Du stichst die Piercings aus Gruppe A sicher und ohne Komplikationen. Eine feste Zahl gibt die Akademie bewusst nicht vor. Gruppe B übst du zusätzlich am Silikonmodell, idealerweise mit einem Praxistag oder Coaching.
 
 **Begründung.**
 - Gruppe A sind Stellen mit gut tastbarem, gut klemmbarem Gewebe und einer Standardtechnik (Klemme, gerader Stich).
@@ -147,7 +149,7 @@ Damit gilt die Regel des Ausbilders („Klemme nach dem Herausziehen der Nadel a
 
 ## 5. Handschuh berührt etwas Unsteriles
 
-**Entscheidung.** Berührt ein Handschuh etwas Unsteriles, wird er gewechselt. Unsteril sind zum Beispiel Mülleimer, Telefon, Spiegel, Liege, Haare, Kleidung oder ein Stift außerhalb des Trays. So gehst du vor:
+**Entscheidung.** Berührt ein Handschuh etwas Unsteriles, wird er gewechselt. Unsteril sind zum Beispiel Mülleimer, Telefon, Spiegel, Liege, Haare, Kleidung oder ein unsteriler Stift (ein normaler Stift oder ein unsteriler Hautmarker; im Tray liegt nur der steril verpackte Einmal-Hautmarker). So gehst du vor:
 
 1. Handschuhe ausziehen.
 2. Hygienische Händedesinfektion.
@@ -163,6 +165,8 @@ Behandschuhte Hände werden nicht desinfiziert. Ist ein Sterilteil (Kanüle, Sch
 **Ergänzung zu L9-2 Schritt 5.**
 - Sterilverpackungen öffnest du erst unmittelbar vor der Benutzung und legst den Inhalt ohne Berührung auf die sterile Unterlage oder ins Tray. Das verlangen die [Hamburger Hygieneregeln](https://www.hamburg.de/resource/blob/980518/ea163c1ccb2e9b18b0bef83b8080d0c3/hygieneregeln-taetowier-und-piercingbetriebe-data.pdf) und das [Merkblatt Baden-Württemberg](https://www.lallf.de/fileadmin/media/PDF/lebensm/2010BWMerkblTattoPierc.pdf).
 - Die Schutzkappe der Kanüle ziehst du erst direkt vor dem Stich ab.
+- Ausnahme Kugeln (feste Regel des Ausbilders): Die zum Ersteinsatz passenden Kugeln kommen beim Aufbau ausgepackt in die kleinen Fächer des Trays und werden dort mit Kodan desinfiziert.
+- Die Schmuckart besprichst du schon im Beratungsgespräch (Schritt 3), also vor dem Aufbau. In Schritt 5 legst du den Ersteinsatz in dieser Schmuckart noch verpackt links neben das Tray. In Schritt 7 prüfst du nur, ob die besprochene Schmuckart zur Stelle passt; die Länge legst du erst nach dem Messen fest.
 
 ---
 
@@ -186,11 +190,11 @@ Danach ziehst du sterile Handschuhe an. Die chirurgische Händedesinfektion (L5-
 
 ## 7. Messschieber am Kunden
 
-**Entscheidung.** Ein Messschieber, der die Haut berührt, ist steril. Das kann ein steriler Einweg-Messschieber aus Kunststoff sein oder ein Edelstahl-Messschieber, der im Sterilbeutel autoklaviert wurde. Er liegt im sterilen Tray.
+**Entscheidung.** Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert. Er liegt im sterilen Tray. Diesen Satz verwenden L5-1, L5-13, L7-7, L9-2, das Glossar und die Hygieneplan-Vorlage gleich; der Messschieber steht dort nicht mehr bei den Gegenständen, die nur desinfiziert werden.
 
 Gemessen wird nur zwischen Anzeichnen (9) und zweitem Alkoholtupfer (9a). Die Stelle wird danach also ohnehin nochmals desinfiziert.
 
-Wer keinen sterilen Messschieber hat, misst ohne Hautkontakt mit einem sterilen Lineal oder nach Augenmaß und fasst den Messschieber nicht mit den sterilen Handschuhen an.
+Wer keinen sterilen Messschieber hat, misst nicht an der Haut, sondern nach Augenmaß, und fasst den Messschieber nicht mit den sterilen Handschuhen an. (Das „sterile Lineal“ ist gestrichen; es stand in keiner Materialliste.)
 
 **Begründung.**
 - Instrumente, die nur intakte Haut berühren, müssen eigentlich nur gereinigt und desinfiziert werden ([Checkliste München, Teil IV](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf)).
@@ -229,8 +233,10 @@ Im Kurs steht bei „Intim“ der Zusatz „Ausnahmen: Frenulum schneller, Chris
 ## 9. Pflege nach den ersten 2 Wochen
 
 **Entscheidung.** Nach den 2 Wochen bis zur vollständigen Abheilung gilt:
-- Einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen.
-- Weiter nicht drehen, nicht wechseln, nicht baden oder schwimmen.
+- Einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen (bei Knorpelpiercings nur sterile Kochsalzlösung, siehe unten).
+- Weiter nicht drehen und nicht wechseln.
+- In der Heilungszeit möglichst nicht baden, schwimmen, in die Sauna oder ins Solarium; lässt sich Schwimmen nicht vermeiden, mit wasserdichtem Wundpflaster.
+- Knorpelregel (gilt ab dem ersten Tag, nicht erst nach den 2 Wochen): Bei Knorpelpiercings (zum Beispiel Helix, Tragus, Conch, Rook, Nasenflügel) bis zur Abheilung kein Leitungswasser an die Wunde: zum Abspülen nur sterile Kochsalzlösung; Prontolind bleibt erlaubt. Beim Duschen das Piercing nicht direkt abbrausen; danach mit steriler Kochsalzlösung nachspülen und trocken tupfen.
 - Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt. Danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.
 
 **Begründung.**
@@ -417,7 +423,7 @@ So läuft der Wechsel ab:
 
 ### Hautmarker-Menge
 
-**Entscheidung.** Pro Kunde nimmst du einen sterilen Einmal-Hautmarker, danach wird er entsorgt. Im Starterpaket stehen deshalb 50 Stück statt 5, passend zu den 50 Instrumententrays.
+**Entscheidung.** Pro Kunde nimmst du einen steril verpackten Einmal-Hautmarker, danach wird er entsorgt. Es gibt auch unsterile Hautmarker; du nimmst die sterilen. Bei Übungen am Silikonmodell darf es ein normaler Stift sein. Im Starterpaket stehen deshalb 50 Stück statt 5, passend zu den 50 Instrumententrays.
 
 **Quelle.** Die Münchner Checkliste verlangt sterile Hautschreiber. Unsterile Stifte können Erreger in die Stichstelle bringen ([Checkliste München, Teil II, 3.2](https://stadt.muenchen.de/dam/Home/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Dokumente/Hygiene_und_Umweltmedizin/Praxishygiene_Schoenheitspflege/gsr_checkliste_piercen.pdf)).
 
@@ -444,9 +450,11 @@ Für Trays und Kochsalzlösung steht nur der Satz: „Gibt es bei verschiedenen 
 ### Neue Lektion „Wie geht es nach dem Kurs weiter?“ (Modul 11), Stichpunkte
 
 **1. Womit anfangen**
-- Nur Gruppe A aus Punkt 1, zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril.
+- Nur Gruppe A aus Punkt 1, zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril (Nostril, sobald du es an der Silikonnase geübt hast).
 - Bei Paket Basis vorher am Silikonmodell üben, bis du dich sicher fühlst.
-- Mit Paket Praxis oder Komplett am Praxistag unter Aufsicht stechen.
+- Am Menschen nur Piercings, die vorher genau so am passenden Silikonmodell geübt wurden. Ohne Silikonnase, -mund, -zunge oder -bauchnabel bleiben diese Piercings tabu, bis sie geübt sind. Die Stichübungen 11–16 heißen deshalb „Pflicht, bevor du dieses Piercing am Menschen stichst“, nicht mehr „freiwillig“.
+- Mit Paket Praxis oder Komplett am Praxistag unter Aufsicht stechen; dort gilt die Übungsregel nicht, weil der Ausbilder daneben steht.
+- Brustwarze im Paket Basis ohne Praxistag: am Pad besonders gründlich üben und die erste Brustwarze erst stechen, wenn die Augenbraue am Übungspad sicher gestochen wird.
 - Jedes Piercing dokumentieren (Foto, Datum, Abheilung).
 
 **2. Gewerbe anmelden**
@@ -481,7 +489,9 @@ Für Trays und Kochsalzlösung steht nur der Satz: „Gibt es bei verschiedenen 
 **7. Grobe Kosten, Rest**
 - Starterpaket (siehe Materialliste).
 - Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Einen eigenen Wert aus der Akademie-Preisliste einsetzen.
-- Später gegebenenfalls ein Autoklav (Dampfsterilisator Klasse B, in NRW Pflicht für die Aufbereitung) und ein Ultraschallbad, nur wenn wiederverwendbare Instrumente genutzt werden.
+- Mit wiederverwendbaren Instrumenten (wie im Starterpaket) ab dem ersten Kunden ein Autoklav (Dampfsterilisator Klasse B, in NRW Pflicht für die Aufbereitung) mit Ultraschallbad oder ein Sterilisations-Dienstleister mit Nachweis. Mit reinen sterilen Einweginstrumenten ist kein Autoklav nötig.
+- Für den Anfang empfehlen wir sterile Einweg-Instrumente; die Mehrweg-Instrumente aus dem Starterpaket erst, wenn ein Autoklav (mit Sachkunde) oder ein Dienstleister da ist.
+- Einweg-Ausstattung pro Kunde: Klemme (Snaptile oder Gazeklemme), Schere, für Stäbe Kugelgreifer und Klemmzange, für Ringe Pinzette und Ringöffnungszange, Messschieber aus Kunststoff, bei Septum die Septumzange, Einführhilfe nur bei Bedarf.
 
 **8. Rechtliches**
 - Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung.

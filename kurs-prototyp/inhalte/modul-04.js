@@ -46,7 +46,7 @@ KURS.module.push({
       seite: "S. 11–12",
       inhalt: [
         { typ: "achtung", text: "Beim Piercen ist es unüblich und in Deutschland verboten, verschreibungspflichtige Betäubungs- und Schmerzmittel, zum Beispiel Opiate, einzusetzen. Die Teilbetäubung von Rückenmark, Nervengeflechten oder einzelnen Nerven darf nur ein Arzt durchführen. Erlaubt sind rezeptfreie Präparate zur äußerlichen Anwendung aus der Apotheke, zum Beispiel lidocainhaltige Cremes wie EMLA. Jede Spritze ist Ärzten vorbehalten." },
-        { typ: "merke", text: "Du arbeitest ausschließlich in einem abgegrenzten, ruhigen Raum, zu dem nur der Kunde und du Zutritt haben: wegen der Hygiene und damit keine Stressfaktoren wie Publikumsverkehr, Telefon oder Klingel stören. In diesem Moment gibt es nichts Wichtigeres, was diese Ruhe stören darf." }
+        { typ: "merke", text: "Du arbeitest ausschließlich in einem abgegrenzten, ruhigen Raum, zu dem nur der Kunde und du Zutritt haben (bei Minderjährigen zusätzlich ein Erziehungsberechtigter): wegen der Hygiene und damit keine Stressfaktoren wie Publikumsverkehr, Telefon oder Klingel stören. In diesem Moment gibt es nichts Wichtigeres, was diese Ruhe stören darf." }
       ],
       fragen: [
         ["Dürfen Piercer verschreibungspflichtige Betäubungs- oder Schmerzmittel wie Opiate einsetzen?", ["Nein", "Ja, mit schriftlicher Einwilligung", "Nur bei Intimpiercings", "Ja, wenn ein Arzt sie verschrieben hat"], "Unüblich und in Deutschland verboten.", "S. 11"],

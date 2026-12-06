@@ -64,7 +64,7 @@ KURS.lektionsfragen = {
    "Womit hältst du beim Tragus-Piercing laut Datenblatt die Stelle?",
    [
     "Snaptile",
-    "Septum-Zange",
+    "Septumzange",
     "Kugelgreifer",
     "Zungenklemme"
    ],
@@ -97,7 +97,7 @@ KURS.lektionsfragen = {
    "Welches Instrument nennt das Datenblatt für das Anti-Tragus-Piercing?",
    [
     "Nadelauffangrohr",
-    "Septum-Zange",
+    "Septumzange",
     "Traguszange",
     "Snaptile"
    ],
@@ -244,7 +244,7 @@ KURS.lektionsfragen = {
    "Welches Instrument nennt das Datenblatt für das Snug-Piercing?",
    [
     "Nadelauffangrohr",
-    "Septum-Zange",
+    "Septumzange",
     "Traguszange",
     "Zungenklemme"
    ],
@@ -281,7 +281,7 @@ KURS.lektionsfragen = {
     "Nadelauffangrohr",
     "Snaptile",
     "Zungenklemme",
-    "Septum-Zange"
+    "Septumzange"
    ],
    "Datenblatt Rook: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 80"
@@ -351,7 +351,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
+   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septumzange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
    "S. 88"
   ],
   [
@@ -362,18 +362,18 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
+   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septumzange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
    "S. 88"
   ],
   [
    "Welches Instrument nennt das Datenblatt für das Septum-Piercing?",
    [
-    "Septum-Zange",
+    "Septumzange",
     "Snaptile",
     "Zungenklemme",
     "Gazeklemme"
    ],
-   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
+   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septumzange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
    "S. 88"
   ]
  ],
@@ -478,7 +478,7 @@ KURS.lektionsfragen = {
     "Barbell",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
+   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septumzange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
    "S. 87"
   ],
   [
@@ -489,18 +489,18 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "20G-Kanüle"
    ],
-   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
+   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septumzange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
    "S. 87"
   ],
   [
    "Welches Instrument nennt das Datenblatt für das Lippenbändchen-(Smiley)-Piercing?",
    [
-    "Septum-Zange",
+    "Septumzange",
     "Nadelauffangrohr",
     "Zungenklemme",
     "Traguszange"
    ],
-   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
+   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septumzange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
    "S. 87"
   ],
   [
@@ -531,7 +531,7 @@ KURS.lektionsfragen = {
     "Gazeklemme",
     "Nadelauffangrohr",
     "Traguszange",
-    "Septum-Zange"
+    "Septumzange"
    ],
    "Datenblatt Zunge: Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 20 mm aus Titan, nie PTFE (mindestens 19 mm; nach 10 bis 14 Tagen ggf. kürzer).",
    "S. 90"
@@ -661,7 +661,7 @@ KURS.lektionsfragen = {
    [
     "Freihand",
     "Mit der Traguszange",
-    "Mit der Septum-Zange",
+    "Mit der Septumzange",
     "Mit der Zungenklemme"
    ],
    "Datenblatt Frenulum: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 14 mm.",
@@ -787,7 +787,7 @@ KURS.lektionsfragen = {
     "Segmentring",
     "Labret"
    ],
-   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm).",
+   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane 1,6 mm in passender Länge (gemessener Stichkanal + etwa 4 mm).",
    "S. 105"
   ],
   [
@@ -798,7 +798,7 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm).",
+   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane 1,6 mm in passender Länge (gemessener Stichkanal + etwa 4 mm).",
    "S. 105"
   ],
   [
@@ -1008,11 +1008,11 @@ KURS.lektionsfragen = {
  ],
  "9-1": [
   [
-   "Ablauf, Schritt 7: „Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!)“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 7: „Die Stelle begutachten und den bereitgelegten Ersteinsatz prüfen (Überlänge!)“. Was kommt als Nächstes?",
    [
     "Die Stelle desinfizieren (Alkoholtupfer)",
     "Hände desinfizieren und vor jedem Kunden frische, sterile Handschuhe anziehen",
-    "Währenddessen den Arbeitsplatz vorbereiten und alle Instrumente parat legen",
+    "Während der Kunde die Einverständniserklärung ausfüllt, den Arbeitsplatz vorbereiten",
     "Klemme bzw. Nadelauffangrohr anlegen"
    ],
    "Schritt 8: Die Stelle desinfizieren (Alkoholtupfer).",
@@ -1039,7 +1039,7 @@ KURS.lektionsfragen = {
     "Stechen, im Idealfall immer in die sichtbare Seite",
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
    ],
-   "Schritt 13a: In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen. Erst danach die Klemme (Snaptile, Gazeklemme, Septum-Zange) bzw. das Nadelauffangrohr abnehmen.",
+   "Schritt 13a: In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen. Erst danach die Klemme (Snaptile, Gazeklemme, Septumzange) bzw. das Nadelauffangrohr abnehmen.",
    "Ergänzung"
   ],
   [

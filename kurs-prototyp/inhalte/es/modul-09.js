@@ -14,14 +14,14 @@ KURS.module.push({
         { typ: "schritte", start: 1, punkte: [
           "El cliente entra al estudio de piercing.",
           "Saludo, conversación informal.",
-          "Preguntar qué piercings desea y, si hace falta, quitarle el miedo.",
+          "Preguntar qué piercings desea y acordar con él el tipo de joya; si hace falta, quitarle el miedo.",
           "Pedirle que rellene el formulario de consentimiento."
         ] },
         { typ: "praxis", text: "La conversación es más que cortesía. Aquí descubres lo que el cliente realmente quiere y detectas inseguridad, miedo o riesgos como medicamentos antes de que alguien esté tumbado en la camilla." }
       ],
       fragen: [
         ["¿Cómo empieza la conversación cuando el cliente entra al estudio?", ["Saludo y conversación informal", "Rellenar el formulario de consentimiento", "Preparar el puesto de trabajo", "Aclarar el piercing deseado"], "Paso 2.", "S. 111"],
-        ["¿Qué aclaras en el paso 3?", ["Qué piercings desea y, si hace falta, quitarle el miedo", "Qué cánula vas a usar", "Cuánto tiempo tiene disponible", "Qué producto de cuidado tiene"], "Paso 3.", "S. 111"],
+        ["¿Qué aclaras en el paso 3?", ["Qué piercings y qué tipo de joya desea y, si hace falta, quitarle el miedo", "Qué cánula vas a usar", "Cuánto tiempo tiene disponible", "Qué producto de cuidado tiene"], "Paso 3.", "S. 111"],
         ["¿Cuándo pides que rellene el formulario de consentimiento?", ["Antes de perforar, en el paso 4", "Después de marcar, justo antes de perforar", "Después de perforar, junto con las instrucciones de cuidado", "Al reservar la cita por teléfono"], "Al mismo tiempo preparas el puesto de trabajo.", "S. 111"]
       ]
     },
@@ -31,25 +31,25 @@ KURS.module.push({
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
           { nr: "4a", text: "Antes de preparar el puesto de trabajo: desinfección higiénica de manos (un producto de base alcohólica de la lista VAH, unos 3 ml, es decir, el hueco de la mano lleno, frotando 30 segundos según el método EN 1500 hasta que las manos estén secas) y ponerse guantes estériles nuevos. Los guantes se quedan puestos durante todo el procedimiento." },
-          "Mientras tanto, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable con pinza de bolas, rotulador, aguja, pinza de sujeción y tijeras (de izquierda a derecha). La toallita con alcohol va en el compartimento grande y las bolas en los pequeños. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano, y el contenedor de agujas al alcance de la mano de trabajo. Los envases estériles se abren justo antes de usarlos y su contenido se deja sin tocarlo sobre el empapador estéril o en la bandeja. El capuchón protector de la cánula se quita justo antes de perforar.",
+          "Mientras el cliente rellena la declaración de consentimiento, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable. La bandeja está vacía; tú colocas dentro los instrumentos estériles: pinza de bolas, rotulador (marcador cutáneo desechable estéril), aguja, pinza de sujeción y tijeras (de izquierda a derecha) y, si hace falta, el calibre estéril. Según el piercing, la ficha técnica añade más instrumentos, por ejemplo para el helix las pinzas de precisión y los alicates para abrir aros (además de la pinza para bolas y la pinza de sujeción). Los instrumentos los colocas en la bandeja dentro de su envase estéril; cada envase lo abres justo antes de usarlo. Las toallitas con alcohol van en el compartimento grande. Las bolas adecuadas se ponen ya desenvasadas en los compartimentos pequeños durante el montaje y allí se desinfectan con Kodan. El Snaptile (o la pinza que indica la ficha técnica, por ejemplo la pinza de gasa) va encima de la bandeja, y la joya inicial del tipo acordado con el cliente, aún envasada, a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano, y el contenedor de agujas al alcance de la mano de trabajo. La cánula, el Snaptile y la barra de la joya inicial siguen envasados hasta justo antes de usarlos. El capuchón protector de la cánula se quita justo antes de perforar.",
           "El cliente entra a la sala de piercing: crear un ambiente agradable y quitarle el miedo.",
-          "Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!). En el cartílago de la oreja, el ala de la nariz y el labio, transiluminar con la linterna (luz verde); en la lengua, iluminar la parte inferior, para ver los vasos sanguíneos y no perforarlos. La linterna se deja preparada antes del 4a o se coge con una funda protectora desechable; si no, después hay que cambiarse los guantes.",
+          "Examinar la zona y comprobar la joya inicial preparada (¡longitud extra!): ¿encaja el tipo de joya acordado con la zona? Si no encaja, las bolas ya desinfectadas se desechan y se preparan otras nuevas. La longitud exacta la fijas después de medir (entre el 9 y el 9a); si está preparada otra longitud, la cambias por la adecuada. Solo entonces abres el envase. En el cartílago de la oreja, el ala de la nariz y el labio, transiluminar con la linterna (luz verde); en la lengua, iluminar la parte inferior, para ver los vasos sanguíneos y no perforarlos. La linterna solo se coge con una funda protectora desechable; si no, después te cambias los guantes. Lo mejor es dejarla preparada ya antes del 4a.",
           "Desinfectar la zona (toallita con alcohol). Excepción en la boca: en la lengua y la mucosa bucal, sin toallita con alcohol. Antes de lengua, Smiley y piercings de labio (labret, Medusa, Monroe, Madonna), el cliente se enjuaga 1 minuto con Chlorhexamed; después secas la zona con una gasa estéril. En los piercings de labio, la piel de fuera se desinfecta como siempre con toallitas con alcohol.",
           { nr: "8a", text: "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar después." },
           "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable.",
           { nr: "9a", text: "Desinfectar de nuevo la zona marcada con una toallita con alcohol sin borrar la marca y esperar el tiempo de actuación. Antes de perforar, la piel se desinfecta siempre con toallitas con alcohol, no con Kodan. En la lengua y la mucosa bucal no se usa toallita con alcohol (ver paso 8)." },
-          "Dejar que el cliente compruebe si le parece bien."
+          "Dejar que el cliente compruebe si le parece bien. El espejo lo sujeta el propio cliente."
         ] },
-        { typ: "achtung", text: "Si un guante toca algo no estéril, por ejemplo el cubo de basura, el teléfono, el espejo, la camilla, el pelo, la ropa o un rotulador fuera de la bandeja, lo cambias: quitarse los guantes, desinfectarse las manos de forma higiénica y ponerse guantes estériles nuevos. Las manos con guantes no se desinfectan. Si el guante no estéril ha tocado una pieza estéril (cánula, joya, Snaptile), sustitúyela también." },
-        { typ: "merke", text: "Si quieres medir en el cliente, coge un calibre estéril de la bandeja (un calibre estéril desechable de plástico o uno autoclavado en bolsa de esterilización). Solo se mide entre el marcado (9) y la segunda toallita con alcohol (9a). Sin calibre estéril, mides sin contacto con la piel con una regla estéril o a ojo." },
+        { typ: "achtung", text: "Los guantes estériles del 4a se quedan puestos durante todo el procedimiento. Lo que forma parte del procedimiento lo haces con ellos: desinfectar la superficie y la camilla, desinfectar la piel del cliente, rasurar. Solo tienes que cambiarlos si tocan algo que no forma parte del procedimiento (por ejemplo el cubo de basura, el móvil, el pomo de la puerta, tu propia cara o tu pelo) o si un guante se daña: quitarse los guantes, desinfectarse las manos de forma higiénica y ponerse guantes estériles nuevos. Las manos con guantes no se desinfectan. Si un guante así ha tocado una pieza estéril (cánula, joya, Snaptile), sustitúyela también. El espejo lo sujeta el propio cliente." },
+        { typ: "merke", text: "En el cliente el calibre es siempre estéril: desechable de plástico, en envase estéril, o de acero inoxidable, autoclavado. Si quieres medir en el cliente, lo coges de la bandeja. Solo se mide entre el marcado (9) y la segunda toallita con alcohol (9a). Sin calibre estéril no mides sobre la piel, sino a ojo." },
         { typ: "merke", text: "El paso 10 es tu red de seguridad: el cliente ve la marca antes de que se perfore. Lo que ahora no encaje todavía se puede cambiar." },
         { typ: "achtung", text: "La desinfección de manos y los guantes estériles nuevos (4a), el rasurado si hace falta (8a), la segunda desinfección con toallita con alcohol después de marcar (9a) y la eliminación inmediata de la aguja (13a) son obligatorios. No te saltes ninguno de estos pasos." }
       ],
       fragen: [
         ["¿Cuándo preparas el puesto de trabajo y los instrumentos?", ["Mientras el cliente rellena el formulario de consentimiento", "Antes de que el cliente entre al estudio, para todo el día", "Después de marcar", "Cuando el cliente ya está tumbado en la camilla"], "Paso 5.", "S. 111"],
-        ["¿En qué te fijas al elegir la joya inicial?", ["En la longitud extra", "En una bola lo más grande posible", "En un modelo lo más corto posible", "En una rosca externa"], "Paso 7.", "S. 111"],
+        ["¿En qué te fijas al comprobar la joya inicial?", ["En la longitud extra", "En una bola lo más grande posible", "En un modelo lo más corto posible", "En una rosca externa"], "Paso 7. La longitud exacta la fijas solo después de medir (entre el 9 y el 9a).", "S. 111"],
         ["¿Con qué desinfectas la zona en el paso 8?", ["Con una toallita con alcohol", "Con solución salina", "Con Kodan", "Con Octenisept"], "Procedimiento, paso 8. Excepción en la boca: en la lengua y la mucosa bucal, sin toallita con alcohol; ahí el cliente se enjuaga antes con Chlorhexamed.", "S. 111"],
-        ["¿Con qué marcas los puntos de entrada y de salida?", ["Con el marcador desechable", "Con un bolígrafo desinfectado", "Con la punta de la cánula", "Con un lápiz kohl"], "Paso 9.", "S. 111"],
+        ["¿Con qué marcas los puntos de entrada y de salida?", ["Con el marcador desechable estéril", "Con un bolígrafo desinfectado", "Con la punta de la cánula", "Con un lápiz kohl"], "Paso 9.", "S. 111"],
         ["¿Por qué dejas que el cliente mire después de marcar?", ["Para que compruebe si le parece bien", "Para que se acostumbre a la aguja", "Para que el desinfectante haga efecto", "Para que vea las instrucciones de cuidado"], "Paso 10.", "S. 111"],
         ["¿Qué haces antes de preparar el puesto de trabajo?", ["Desinfectarme las manos y ponerme guantes estériles nuevos", "Hacer que el cliente firme las instrucciones de cuidado", "Sacar ya la cánula de su envase", "Lavar la zona con solución salina"], "Paso 4a.", "Ergänzung"],
         ["¿Qué haces después de marcar y antes de perforar?", ["Desinfectar de nuevo con una toallita con alcohol sin borrar la marca", "Repasar la marca con alcohol para que dure", "Perforar enseguida, mientras la marca está fresca", "Tapar la zona con una tirita"], "Paso 9a: esperar el tiempo de actuación.", "Ergänzung"]
@@ -70,7 +70,7 @@ KURS.module.push({
           "Empujarla a través del canal de la perforación, no tirar de ella; si no, la joya puede salirse. Es doloroso: pide al cliente que exhale mientras tanto."
         ] },
         { typ: "merke", text: "La pinza (Snaptile, pinza de gasa, pinza para septum) o el tubo receptor se queda puesto durante la perforación. Solo lo quitas cuando ya has retirado la aguja de acero y está en el contenedor para objetos punzantes (pasos 13 y 13a). Así nunca tienes una aguja abierta en la mano mientras sueltas la pinza." },
-        { typ: "merke", text: "Bueno saber: donde detrás del punto de perforación no hay nada que puedas perforar sin querer (por ejemplo, lobe, helix o conch), los piercers con experiencia perforan con rapidez. Cuanto más rápido, menos lo nota el cliente. Pero como principiante, perforas siempre de forma limpia y controlada." },
+        { typ: "merke", text: "Bueno saber: donde detrás del punto de perforación no hay nada que puedas perforar sin querer (por ejemplo, lobe o helix), los piercers con experiencia perforan con rapidez. Cuanto más rápido, menos lo nota el cliente. Pero como principiante, perforas siempre de forma limpia y controlada." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
@@ -88,7 +88,7 @@ KURS.module.push({
         { typ: "schritte", start: 17, punkte: [
           "Retirar con cuidado el tubito de la joya.",
           "Tomar la bola.",
-          "Sujetar la joya con la pinza de sujeción y enroscar la bola firmemente.",
+          "Sujetar la joya con la pinza de sujeción y enroscar la bola firmemente o, en el aro de bola cautiva, colocar la bola con las pinzas de precisión (antes abrir un poco el aro con los alicates para abrir aros).",
           "Rociar con Kodan. Excepción en la boca: nada de Kodan en la lengua ni en el frenillo labial; en los piercings de labio solo se rocía la piel de fuera, con una gasa delante de la boca, y el cliente mantiene la boca cerrada.",
           "Mostrar al cliente el piercing en el espejo."
         ] }

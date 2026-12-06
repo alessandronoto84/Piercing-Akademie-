@@ -16,11 +16,12 @@ KURS.module.push({
           "Wash your hands thoroughly before every touch.",
           "Do not turn or move the jewelry unnecessarily.",
           "Clean 2 to 3 times a day for about 2 weeks with the aftercare product provided (which one is in the next lesson).",
+          "For cartilage piercings (for example helix, tragus, conch, rook, nostril) no tap water on the wound until fully healed: for rinsing use only sterile saline solution; Prontolind is still allowed. From the first day. In the shower, do not spray the piercing directly; afterwards rinse it with sterile saline solution and dab dry.",
           "Do not sleep on the fresh piercing; avoid pressure and friction (clothing, hair, headphones, phone).",
-          "During healing, avoid swimming pools, lakes, saunas and solariums as far as possible.",
+          "During healing, if possible do not take baths, go swimming, use a sauna or a solarium; if swimming cannot be avoided, use a waterproof wound dressing.",
           "After tongue and lip piercings: ice cubes (for example made from chamomile tea) against the swelling; during healing, avoid smoking and alcohol as far as possible.",
-          "For navel and nipple: protect with a fresh bandage for the first 3 days, especially against friction from clothing. If swimming during healing cannot be avoided, use a waterproof wound dressing.",
-          "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper. Still do not turn or change the jewelry, and do not bathe or swim. In the mouth, Chlorhexamed is stopped after the 2 weeks; after that the client rinses with water or an alcohol-free mouthwash after eating.",
+          "For navel and nipple: protect with a fresh bandage for the first 3 days, especially against friction from clothing.",
+          "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper (for cartilage piercings only sterile saline solution, see above). Still do not turn or change the jewelry. In the mouth, Chlorhexamed is stopped after the 2 weeks; after that the client rinses with water or an alcohol-free mouthwash after eating.",
           "Only change the jewelry once it has fully healed.",
           "See a doctor immediately in case of fever, spreading redness, severe or increasing swelling and pain, pus, or if the whole auricle becomes hot and red with an ear cartilage piercing. Do not remove the jewelry yourself; the doctor decides."
         ] },
@@ -28,7 +29,8 @@ KURS.module.push({
       ],
       fragen: [
         ["Who cares for the fresh piercing after it has been done?", ["The client themselves", "The piercer, at daily appointments", "The family doctor", "No one, it heals by itself"], "That is why the client must be instructed precisely.", "S. 48"],
-        ["What is the best way to pass on aftercare instructions?", ["Verbally and also in writing, with the aftercare product", "Only verbally, so the client listens", "Only via social media", "Only at the check-up appointment"], "As in the procedure, steps 24 and 25.", "S. 48"]
+        ["What is the best way to pass on aftercare instructions?", ["Verbally and also in writing, with the aftercare product", "Only verbally, so the client listens", "Only via social media", "Only at the check-up appointment"], "As in the procedure, steps 24 and 25.", "S. 48"],
+        ["A client with a fresh helix piercing asks whether she may rinse the piercing in the shower. What do you say?", ["Do not hold it directly under the shower; afterwards rinse with sterile saline and pat dry", "Yes, clear tap water is fine from the first day", "Yes, with tap water after the first 2 weeks", "No, she must not shower at all until it has healed"], "For cartilage piercings: no tap water on the wound until it has healed, from the first day. Rinse only with sterile saline; Prontolind is still allowed.", "Ergänzung"]
       ]
     },
     {
@@ -39,10 +41,10 @@ KURS.module.push({
         { typ: "tabelle", kopf: ["Aftercare product", "Use"], zeilen: [
           ["Prontolind (polihexanide)", "Suitable for all piercings, including cartilage"],
           ["Octenisept (octenidine)", "Do not use on cartilage: it can damage cartilage cells"],
-          ["Plain saline solution", "Suitable for all piercings"],
+          ["Sterile saline solution", "Suitable for all piercings; for cartilage piercings the only choice for rinsing, no tap water"],
           ["Chlorhexamed (chlorhexidine)", "For the mouth area; only for a few days up to about 2 weeks, longer use can stain teeth and tongue"]
         ] },
-        { typ: "praxis", text: "Before recommending anything, always ask where the piercing is. For cartilage, saline solution and Prontolind are the right choice, Octenisept never." }
+        { typ: "praxis", text: "Before recommending anything, always ask where the piercing is. For cartilage, sterile saline solution and Prontolind are the right choice, Octenisept never. And no tap water on the wound until fully healed, from the first day." }
       ],
       fragen: [
         ["Which aftercare product do you never recommend for a cartilage piercing?", ["Octenisept", "Prontolind", "Saline solution", "None of them, all are allowed on cartilage"], "Octenisept can damage cartilage cells. On cartilage, use saline solution or Prontolind.", "S. 48"],
@@ -56,7 +58,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Everyone heals differently, and a number of factors affect healing time. The following times are guide values for a piercing that heals optimally and without complications." },
         { typ: "tabelle", kopf: ["Piercing", "Healing time"], zeilen: [
-          ["Cartilage piercings", "at least 3 months"], ["Lobe", "approx. 2 months"], ["Navel", "approx. 4 to 6 months"], ["Labret", "approx. 1 to 2 months"], ["Lip frenulum", "approx. 1 month"], ["Tongue", "approx. 1 month"], ["Nipple", "3 to 12 months"], ["Eyebrow", "approx. 1 month"], ["Septum", "approx. 2 to 3 months"], ["Nostril", "approx. 3 to 6 months (like cartilage: at least 3 months)"], ["Surface", "6 to 12 months, often longer"], ["Genital", "2 to 3 months (exceptions: Frenulum faster, about 1 to 2 months; Christina and Pubic slower, like surface 6 to 12 months)"]
+          ["Cartilage piercings", "at least 3 months"], ["Lobe", "approx. 2 months"], ["Navel", "approx. 4 to 6 months"], ["Labret", "approx. 1 to 2 months"], ["Medusa, Monroe, Madonna", "like labret, approx. 1 to 2 months"], ["Lip frenulum", "approx. 1 month"], ["Tongue", "approx. 1 month"], ["Nipple", "3 to 12 months"], ["Eyebrow", "approx. 1 month"], ["Septum", "approx. 2 to 3 months"], ["Nostril", "approx. 3 to 6 months (like cartilage: at least 3 months)"], ["Surface", "6 to 12 months, often longer"], ["Genital", "2 to 3 months (exceptions: Frenulum faster, about 1 to 2 months; Christina and Pubic slower, like surface 6 to 12 months)"]
         ] },
         { typ: "diagramm", titel: "Healing times compared", einheit: "Months, guide values for complication-free healing", max: 12, schritt: 1,
           alt: "Bar chart of healing times in months: tongue, lip frenulum and eyebrow about 1, labret 1 to 2, lobe about 2, septum 2 to 3, genital 2 to 3, cartilage at least 3, nostril 3 to 6, navel 4 to 6, surface 6 to 12, nipple 3 to 12 months.",
@@ -143,7 +145,7 @@ KURS.module.push({
         { typ: "text", text: "Hypergranulation (“proud flesh”) is caused by persistent irritation of the wound, for example through pressure, friction or movement of the jewelry: the granulation tissue grows beyond the wound edge and forms a red, flesh-like mass, so the wound can no longer close over with skin." },
         { typ: "schritte", titel: "How you can proceed", punkte: [
           "Do nothing: it may disappear on its own; the body usually rejects it.",
-          "Dehydrate it: saline solution or chamomile tea can help to push it back. Tea tree oil or eucalyptus oil are not reliably proven, only diluted (see the lesson “Inflammation”). No hydrogen peroxide: it also damages healthy tissue.",
+          "No home remedies: no chamomile tea, no tea tree oil or eucalyptus oil and no hydrogen peroxide (it also damages healthy tissue). The client keeps up the usual aftercare, for example with saline solution, and comes back to you as the piercer; you decide on the next steps or send them to a doctor.",
           "Hypergranulation disc: a plastic disc that is slipped over the jewelry.",
           "Change the shape or material of the jewelry, for example swap a titanium labret for a PTFE barbell. Only the piercer does this, under sterile conditions and with initial-jewelry material.",
           "If none of this helps: the client goes to a doctor or dermatologist, who removes the hypergranulation surgically."

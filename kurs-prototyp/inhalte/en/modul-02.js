@@ -45,7 +45,7 @@ KURS.module.push({
       seite: "S. 2, 114",
       inhalt: [
         { typ: "text", text: "Always check the client’s age carefully. If the client is under 18, you only pierce with the written consent of the parents or legal guardians." },
-        { typ: "liste", titel: "Minimum age: the Academy’s recommendation", punkte: ["Ear lobes (lobe): from age 10", "Other piercings: from age 14", "Cartilage piercings: from age 18", "Nipple and intimate piercings: from age 18", "Under 18 always only with the written consent of the parents or legal guardians"] },
+        { typ: "liste", titel: "Minimum age: the Academy’s recommendation", punkte: ["Ear lobes (lobe): from age 10", "Other piercings, including upper lobe (soft earlobe tissue, but not a normal ear lobe piercing) and septum: from age 14", "Cartilage piercings, including nostril (the side of the nose contains cartilage): from age 18", "Nipple and intimate piercings: from age 18", "Under 18 always only with the written consent of the parents or legal guardians; a parent or legal guardian is present in person and signs on site"] },
         { typ: "merke", text: "You decide for your own studio from what age you pierce. The age limits above are the Academy’s recommendation." },
         { typ: "text", text: "The consent form therefore asks for the date of birth and ID number. For minors and for adults under legal guardianship, the parent or guardian, or the court-appointed legal representative, also signs." },
         { typ: "text", text: "For clients under 18, a parent or legal guardian always comes along in person. They show their ID, and you also check the young person’s ID. They sign the consent on site and may be present during the piercing. You keep the consent for at least 10 years." },
@@ -53,7 +53,7 @@ KURS.module.push({
       ],
       fragen: [
         ["From what age may clients be pierced without their parents’ consent?", ["From their 18th birthday", "From age 16", "From age 16 for ear piercings", "From age 14 with ID"], "Under 18 you only pierce with the written consent of the parents or legal guardians.", "S. 2"],
-        ["What applies to clients under 18?", ["The parents or legal guardians give written consent", "From age 16, the client’s own signature is enough", "A copy of the student ID is enough as proof", "The same rules apply as for adult clients"], "The parents or legal guardians also sign.", "S. 2"],
+        ["What applies to clients under 18?", ["A parent or legal guardian comes along in person and gives written consent on site", "From age 16, the client’s own signature is enough", "A copy of the student ID is enough as proof", "The same rules apply as for adult clients"], "The parents or legal guardians also sign.", "S. 2"],
         ["Who also signs for adults under legal guardianship?", ["The court-appointed legal representative", "An adult family member", "The family doctor", "Nobody, adults sign alone"], "That is what the sample form provides for.", "S. 114"],
         ["Why does the form ask for the ID number?", ["For identification and as proof of age", "For billing the health insurer", "Because the trade office requires it", "To contact the client later"], "Personal details with date of birth and ID number.", "S. 114"],
         ["Case: A client says he is 18 but has no ID with him. What do you do?", ["I don’t pierce until his age has been proven", "He ticks “at least 18”, that is enough", "I pierce and have him bring the ID later", "I only pierce an earlobe"], "The age must be established.", "S. 114"],
@@ -132,12 +132,12 @@ KURS.module.push({
         { typ: "text", text: "Some piercings are said to have a healing effect: the daith (a piercing through the cartilage fold directly above the ear canal) is supposed to help with migraine, and the allergy piercing sits on an acupuncture point and is supposed to relieve allergies." },
         { typ: "achtung", text: "As a piercer, you are prohibited from making health claims or using them in advertising." },
         { typ: "ergaenzung", text: "There is no scientific evidence that a daith helps against migraine; there are only anecdotal reports." },
-        { typ: "praxis", text: "If a client specifically asks for the “migraine piercing”, tell them honestly: some people report this, but you can’t promise it. You pierce the daith as a decorative piercing." }
+        { typ: "praxis", text: "If a client specifically asks for the “migraine piercing”, tell them honestly: some people report this, but you can’t promise it. As a beginner you refer the daith (Group B, see module 8) to an experienced piercer; once you have experience, you pierce it as a decorative piercing." }
       ],
       fragen: [
         ["Are you allowed to advertise a daith piercing as a remedy for migraine?", ["No, health claims are prohibited", "Yes, with the addition “no guarantee”", "Yes, if clients report it themselves", "Only if the client asks"], "This also applies to the allergy piercing.", "S. 81"],
         ["What is prohibited with the allergy piercing?", ["Making health claims or using them in advertising", "Piercing it with titanium jewelry", "Piercing it on both ears", "Piercing it on people with allergies"], "As with the daith: no health claims.", "S. 83"],
-        ["Case: A client wants a daith “for his migraine”. How do you react?", ["I promise nothing and pierce it as a decorative piercing", "I say it works for most people", "I refuse to do any daith piercings", "I refer him to an acupuncturist to mark the spot"], "Health claims are prohibited.", "S. 81"]
+        ["Case: A client wants a daith “for his migraine”. How do you react?", ["I promise nothing and, as a beginner, refer him to an experienced piercer", "I say it works for most people", "I pierce it straight away and promise him relief", "I refer him to an acupuncturist to mark the spot"], "Health claims are prohibited. The daith belongs to Group B (module 8): you only pierce it once you have experience, and then as a decorative piercing.", "S. 81"]
       ]
     }
   ],

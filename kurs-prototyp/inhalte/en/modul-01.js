@@ -68,7 +68,7 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Adequate hygiene must be ensured during piercing and aftercare, otherwise the piercing can become inflamed. The piercing room must be as clean as an operating room in a hospital: thoroughly cleaned and disinfected. Everything that touches the piercing channel is sterile, including the instruments." },
         { typ: "text", text: "You must always inform the client about proper aftercare and healing times. For about two weeks, the client should clean the fresh piercing themselves two to three times a day with a suitable product, for example saline solution, Prontolind or Octenisept." },
-        { typ: "achtung", text: "Never recommend Octenisept for cartilage piercings; it can damage cartilage cells. Prontolind, on the other hand, may also be recommended for cartilage piercings." },
+        { typ: "achtung", text: "Never recommend Octenisept for cartilage piercings; it can damage cartilage cells. Prontolind, on the other hand, may also be recommended for cartilage piercings. For cartilage piercings, no tap water on the wound until fully healed: for rinsing use only sterile saline solution, from the first day (more in module 10)." },
         { typ: "text", text: "The jewelry must not be changed for up to several months after piercing. Changing it too early can disrupt healing and trigger infections." }
       ],
       fragen: [

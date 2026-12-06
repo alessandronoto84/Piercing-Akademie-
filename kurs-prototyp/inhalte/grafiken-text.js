@@ -33,13 +33,13 @@ en: {
 "Mitte": "middle",
 "innen": "inner",
 "Augenbrauenpiercing": "Eyebrow piercing",
-"nur im äußeren Drittel und oberflächlich": "only in the outer third, superficially",
+"nur im äußeren Drittel, etwa 8 mm Stichkanal": "only in the outer third, about 8 mm channel",
 "Stirnnerv (N. supraorbitalis)": "Forehead nerve (N. supraorbitalis)",
 "Gefühlsnerv, tritt etwa über der Pupille aus": "sensory nerve, exits roughly above the pupil",
 "Innerer Stirnnerv (N. supratrochlearis)": "Inner forehead nerve (N. supratrochlearis)",
 "weiter innen, über dem inneren Augenwinkel": "further in, above the inner corner of the eye",
 "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: Stirnnerv (N. supraorbitalis) etwa über der Pupille und innerer Stirnnerv (N. supratrochlearis) weiter innen.": "Photo of an eyebrow with an eyebrow piercing in the outer third. Marked are the three thirds of the brow, the piercing zone on the outside and the exit points of the sensory nerves of the forehead: forehead nerve (N. supraorbitalis) roughly above the pupil and inner forehead nerve (N. supratrochlearis) further in.",
-"Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.": "The eyebrow in thirds (photo with nerves drawn in, position varies from person to person). Above the inner and middle thirds, sensory nerves and vessels emerge from small openings in the bone. That is why you only pierce in the outer third and superficially.",
+"Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel, mit etwa 8 mm Stichkanal.": "The eyebrow in thirds (photo with nerves drawn in, position varies from person to person). Above the inner and middle thirds, sensory nerves and vessels emerge from small openings in the bone. That is why you only pierce in the outer third, with a piercing channel of about 8 mm.",
 // wange
 "Gesichtsnerv (N. facialis)": "Facial nerve (N. facialis)",
 "tritt unter dem Ohr aus, fächert vor dem Ohr auf": "exits below the ear, fans out in front of it",
@@ -261,7 +261,7 @@ en: {
 "Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.": "Colors of anodized titanium, from low to high voltage: bronze, purple, dark blue, blue, light blue, gold, pink, turquoise and green.",
 "Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.": "Anodizing colors titanium without dye: the higher the voltage, the thicker the oxide layer, and the light is refracted differently.",
 // studio3d
-"Arbeitsfläche mit Folie und Instrumentenschale": "Work surface with film and instrument tray",
+"Arbeitsfläche, Folie, Einmal-Instrumententray": "Work surface, film, disposable instrument tray",
 "Nadelabwurf in Griffweite": "Sharps container within reach",
 "Waschbecken, Spender ohne Handkontakt": "Sink, touch-free dispensers",
 "Trittmülleimer": "Step trash can",
@@ -269,7 +269,7 @@ en: {
 "Ultraschallbad (unrein)": "Ultrasonic bath (unclean)",
 "Autoklav": "Autoclave",
 "Sterilgut, geschlossen gelagert (rein)": "Sterile goods, stored closed (clean)",
-"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Instrumentenschale, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Isometric view of a piercing studio: treatment room with work surface, instrument tray, sharps container, sink, step trash can and couch; separated by a wall, the reprocessing room with ultrasonic bath, autoclave and sterile goods cabinet.",
+"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Einmal-Instrumententray, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Isometric view of a piercing studio: treatment room with work surface, disposable instrument tray, sharps container, sink, step trash can and couch; separated by a wall, the reprocessing room with ultrasonic bath, autoclave and sterile goods cabinet.",
 "So kann ein Studio aufgebaut sein (schematisch). Behandlung und Aufbereitung sind räumlich getrennt; benutzte Instrumente wandern von unrein (Ultraschallbad) über den Autoklav nach rein (Schrank) und kreuzen sich nicht mit Sterilgut.": "This is how a studio can be laid out (schematic). Treatment and reprocessing are physically separated; used instruments move from unclean (ultrasonic bath) via the autoclave to clean (cabinet) and never cross paths with sterile goods."
 },
 es: {
@@ -302,13 +302,13 @@ es: {
 "Mitte": "centro",
 "innen": "interior",
 "Augenbrauenpiercing": "Piercing de ceja",
-"nur im äußeren Drittel und oberflächlich": "solo en el tercio exterior, superficial",
+"nur im äußeren Drittel, etwa 8 mm Stichkanal": "solo en el tercio exterior, canal de unos 8 mm",
 "Stirnnerv (N. supraorbitalis)": "Nervio de la frente (N. supraorbitario)",
 "Gefühlsnerv, tritt etwa über der Pupille aus": "nervio sensitivo, sale sobre la pupila",
 "Innerer Stirnnerv (N. supratrochlearis)": "Nervio interno de la frente (N. supratroclear)",
 "weiter innen, über dem inneren Augenwinkel": "más adentro, sobre el ángulo interno del ojo",
 "Foto einer Augenbraue mit Augenbrauenpiercing im äußeren Drittel. Eingezeichnet sind die drei Drittel der Braue, die Stichzone außen und die Austrittspunkte der Gefühlsnerven der Stirn: Stirnnerv (N. supraorbitalis) etwa über der Pupille und innerer Stirnnerv (N. supratrochlearis) weiter innen.": "Foto de una ceja con piercing de ceja en el tercio exterior. Están marcados los tres tercios de la ceja, la zona de perforación exterior y los puntos de salida de los nervios sensitivos de la frente: el nervio de la frente (N. supraorbitario) aproximadamente sobre la pupila y el nervio interno de la frente (N. supratroclear) más hacia dentro.",
-"Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel und oberflächlich.": "La ceja en tercios (foto con los nervios dibujados, la posición varía según la persona). Sobre el tercio interior y el central salen nervios sensitivos y vasos por pequeñas aberturas del hueso. Por eso solo se perfora en el tercio exterior y de forma superficial.",
+"Die Augenbraue in Dritteln (Foto mit eingezeichneten Nerven, Lage individuell verschieden). Über dem inneren und mittleren Drittel treten Gefühlsnerven und Gefäße aus kleinen Öffnungen im Knochen. Deshalb sticht man nur im äußeren Drittel, mit etwa 8 mm Stichkanal.": "La ceja en tercios (foto con los nervios dibujados, la posición varía según la persona). Sobre el tercio interior y el central salen nervios sensitivos y vasos por pequeñas aberturas del hueso. Por eso solo se perfora en el tercio exterior, con un canal de unos 8 mm.",
 // wange
 "Gesichtsnerv (N. facialis)": "Nervio facial (N. facial)",
 "tritt unter dem Ohr aus, fächert vor dem Ohr auf": "sale bajo la oreja, se ramifica delante de ella",
@@ -530,7 +530,7 @@ es: {
 "Farben von anodisiertem Titan, von niedriger zu hoher Spannung: Bronze, Violett, Dunkelblau, Blau, Hellblau, Gold, Rosa, Türkis und Grün.": "Colores del titanio anodizado, de tensión baja a alta: bronce, violeta, azul oscuro, azul, celeste, dorado, rosa, turquesa y verde.",
 "Anodisieren färbt Titan ohne Farbstoff: Je höher die Spannung, desto dicker die Oxidschicht, und das Licht wird anders gebrochen.": "El anodizado colorea el titanio sin tintes: cuanto mayor es la tensión, más gruesa es la capa de óxido y la luz se refracta de otra forma.",
 // studio3d
-"Arbeitsfläche mit Folie und Instrumentenschale": "Superficie con film y bandeja de instrumental",
+"Arbeitsfläche, Folie, Einmal-Instrumententray": "Superficie, film y bandeja desechable",
 "Nadelabwurf in Griffweite": "Contenedor de punzantes al alcance",
 "Waschbecken, Spender ohne Handkontakt": "Lavabo, dispensadores sin contacto",
 "Trittmülleimer": "Cubo de pedal",
@@ -538,7 +538,7 @@ es: {
 "Ultraschallbad (unrein)": "Baño de ultrasonidos (sucio)",
 "Autoklav": "Autoclave",
 "Sterilgut, geschlossen gelagert (rein)": "Material estéril, cerrado (limpio)",
-"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Instrumentenschale, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Vista isométrica de un estudio de piercing: sala de tratamiento con superficie de trabajo, bandeja de instrumental, contenedor para objetos punzantes, lavabo, cubo de pedal y camilla; separada por una pared, la sala de reprocesamiento con baño de ultrasonidos, autoclave y armario de material estéril.",
+"Isometrische Ansicht eines Piercingstudios: Behandlungsraum mit Arbeitsfläche, Einmal-Instrumententray, Nadelabwurf, Waschbecken, Trittmülleimer und Liege; durch eine Wand getrennt der Aufbereitungsraum mit Ultraschallbad, Autoklav und Sterilgutschrank.": "Vista isométrica de un estudio de piercing: sala de tratamiento con superficie de trabajo, bandeja de instrumental desechable, contenedor para objetos punzantes, lavabo, cubo de pedal y camilla; separada por una pared, la sala de reprocesamiento con baño de ultrasonidos, autoclave y armario de material estéril.",
 "So kann ein Studio aufgebaut sein (schematisch). Behandlung und Aufbereitung sind räumlich getrennt; benutzte Instrumente wandern von unrein (Ultraschallbad) über den Autoklav nach rein (Schrank) und kreuzen sich nicht mit Sterilgut.": "Así puede organizarse un estudio (esquema). El tratamiento y el reprocesamiento están separados físicamente; los instrumentos usados pasan de la zona sucia (baño de ultrasonidos), a través del autoclave, a la zona limpia (armario) y no se cruzan con el material estéril."
 }
 };

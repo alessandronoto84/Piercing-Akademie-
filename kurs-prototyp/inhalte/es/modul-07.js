@@ -84,7 +84,7 @@ KURS.module.push({
       inhalt: [
         { typ: "video", id: "instrumente", text: "Pinza de piercing, cánula intravenosa («Braunüle»), tubo receptor y pinza para bolas sobre un campo estéril.", schleife: true },
         { typ: "text", text: "Las pinzas de piercing sujetan la zona que se va a perforar para que la piel se mantenga en posición durante la perforación. Hay distintas pinzas para distintos piercings, por ejemplo Snaptile, pinza de gasa, pinza para septum, pinza para tragus o pinza para lengua. Cuál es la adecuada lo indica la ficha técnica correspondiente (módulo 8). La pinza solo se quita cuando ya se ha retirado la aguja de acero y está en el contenedor para objetos punzantes (módulo 9, pasos 13 y 13a)." },
-        { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es una herramienta estéril de un solo uso y se desecha tras el cliente. La pinza de gasa también es estéril, ya sea de un solo uso o reutilizable y autoclavada tras cada cliente. El estándar de la Academia es el Snaptile; la pinza de gasa la usas donde el Snaptile es demasiado pequeño, por ejemplo en lengua, ombligo y pezón. Lo que se aplica lo indica la ficha técnica." },
+        { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es una herramienta estéril de un solo uso y se desecha tras el cliente. La pinza de gasa también es estéril, ya sea de un solo uso o reutilizable y esterilizada tras cada cliente (autoclave o empresa de servicios de esterilización). El estándar de la Academia es el Snaptile; la pinza de gasa la usas donde el Snaptile es demasiado pequeño, por ejemplo en lengua, ombligo y pezón. Lo que se aplica lo indica la ficha técnica." },
         { typ: "text", text: "Algunos piercings no se pueden hacer con pinza. En los piercings del interior de la oreja, por ejemplo Rook y Daith, se utiliza el tubo receptor (receiving tube). Evita que la cánula lesione el tejido circundante." },
         { typ: "galerie", titel: "Pinzas y tubo receptor", bilder: [["piercingzange", "Pinzas de piercing"], ["nadelauffangrohr", "Tubo receptor"]] },
         { typ: "praxis", text: "En algunos piercings la ficha técnica indica «a mano alzada» como estándar, por ejemplo en el Industrial (grupo B). Eso requiere una mano segura; por eso practicas la perforación a mano alzada en el modelo de práctica (oreja de silicona) antes de hacerlo con un cliente." }
@@ -125,20 +125,20 @@ KURS.module.push({
       seite: "S. 69–72",
       inhalt: [
         { typ: "liste", titel: "Nuevo para cada cliente", punkte: [
-          "Marcador cutáneo desechable (rotulador quirúrgico): marcar los puntos de entrada y salida antes de perforar",
+          "Marcador cutáneo desechable en envase estéril (rotulador quirúrgico; también los hay no estériles: usa los estériles): marcar los puntos de entrada y salida antes de perforar",
           "Toallita con alcohol: desinfectar la zona que se va a perforar",
           "Maquinilla de afeitar desechable: eliminar en lo posible el vello de la zona, porque el vello siempre contiene gérmenes y puede perjudicar la cicatrización",
           "Guantes desechables: trabajar siempre con el cliente con las manos desinfectadas y guantes desechables estériles nuevos",
           "Mascarilla: por tu propia seguridad y la del cliente",
           "Empapadores desechables: protectores de un solo uso como base en el puesto de trabajo"
         ] },
-        { typ: "text", text: "En la bandeja de instrumental preparas tus herramientas e instrumentos." },
-        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental"]] },
+        { typ: "text", text: "En la bandeja de instrumental desechable preparas tus herramientas e instrumentos estériles." },
+        { typ: "galerie", titel: "Material desechable y puesto de trabajo", bilder: [["hautmarker", "Marcador cutáneo desechable estéril"], ["alkoholtupfer", "Toallita con alcohol"], ["einmalrasierer", "Maquinilla desechable"], ["handschuhe", "Guantes desechables"], ["mundschutz", "Mascarilla"], ["einmalunterlage", "Empapador desechable"], ["instrumentenschale", "Bandeja de instrumental desechable"]] },
         { typ: "text", text: "Existen innumerables herramientas, accesorios y modelos; aquí ves los más importantes." }
       ],
       fragen: [
         ["¿Por qué se elimina el vello de la zona de perforación?", ["El vello contiene gérmenes y puede perjudicar la cicatrización", "Para que el marcador se adhiera mejor", "Para que el cliente sienta menos dolor", "Porque si no la pinza resbala"], "Para eso están las maquinillas desechables.", "S. 70"],
-        ["¿Con qué marcas los puntos de entrada y salida?", ["Con un marcador cutáneo desechable", "Con un bolígrafo desinfectado", "Con un lápiz kohl", "Con solución yodada"], "Rotulador quirúrgico.", "S. 69"],
+        ["¿Con qué marcas los puntos de entrada y salida?", ["Con un marcador cutáneo desechable estéril", "Con un bolígrafo desinfectado", "Con un lápiz kohl", "Con solución yodada"], "Rotulador quirúrgico en envase estéril.", "S. 69"],
         ["¿Con qué desinfectas la zona que se va a perforar?", ["Con una toallita con alcohol", "Con solución salina", "Con Octenisept en cada piercing", "Con desinfectante de superficies"], "Ver material desechable.", "S. 70"],
         ["¿Cómo trabajas con el cliente?", ["Siempre con manos desinfectadas y guantes desechables estériles nuevos", "Con guantes desechables, sin necesidad de desinfectar las manos", "Con manos desinfectadas, sin guantes", "Con guantes reutilizables desinfectados"], "Los guantes no sustituyen la desinfección de manos: primero desinfectar, luego ponerse los guantes.", "S. 71"]
       ]
@@ -147,19 +147,19 @@ KURS.module.push({
       titel: "¿Estéril o solo limpio?",
       seite: "S. 35",
       inhalt: [
-        { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinzas (para colocar piezas pequeñas), pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave." },
-        { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Un calibre que toca la piel del cliente es estéril y está en la bandeja estéril. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
+        { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinzas (para colocar piezas pequeñas), pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave, tú mismo o a través de una empresa de servicios de esterilización. Sin autoclave ni empresa de servicios usas instrumentos estériles de un solo uso (módulo 11)." },
+        { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna, se limpian y se desinfectan. En el cliente el calibre es siempre estéril: desechable de plástico, en envase estéril, o de acero inoxidable, autoclavado. Está en la bandeja estéril. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
         { typ: "text", text: "Por qué también las tijeras, la pinza para bolas y la pinza de sujeción deben estar estériles: las tijeras cortan el cono de la cánula justo en la vaina que está dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
       ],
       fragen: [
         ["¿Qué debe ser estéril?", ["Todo lo que toca la piel, el canal o la joya inicial", "Solo las cánulas; todo lo demás se desinfecta", "Solo agujas y pinzas, no tijeras ni pinza para bolas", "Solo las joyas iniciales y sus bolas"], "Es decir, también las tijeras, la pinza para bolas y la pinza de sujeción. Solo se desinfectan los objetos sin contacto con el campo estéril.", "Ergänzung"],
-        ["¿Cómo se reprocesa una pinza para bolas?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial, por eso debe estar estéril.", "Ergänzung"],
-        ["¿Adónde va una aguja de cánula usada?", ["Al contenedor para objetos punzantes", "A la bandeja de instrumental para reprocesarla", "Al cubo de basura con pedal", "A su capuchón y luego a la basura"], "Justo después de la perforación.", "S. 27"]
+        ["¿Cómo se reprocesa una pinza para bolas reutilizable?", ["Se limpia, se desinfecta y se esteriliza en el autoclave", "Solo se limpia en el baño de ultrasonidos y se desinfecta", "Solo se limpia con una toallita de alcohol", "No necesita reprocesamiento"], "Sujeta la bola que va en la joya inicial, por eso debe estar estéril. Una pinza para bolas de un solo uso se desecha después del cliente.", "Ergänzung"],
+        ["¿Adónde va una aguja de cánula usada?", ["Al contenedor para objetos punzantes", "A la bandeja de instrumental desechable para reprocesarla", "Al cubo de basura con pedal", "A su capuchón y luego a la basura"], "Justo después de la perforación.", "S. 27"]
       ]
     }
   ],
   uebung: [
-    "Prepara tu set de instrumental en la bandeja de instrumental y nombra cada pieza.",
+    "Prepara tu set de instrumental en la bandeja de instrumental desechable y nombra cada pieza.",
     "Asigna a cada calibre de cánula su color sin mirar.",
     "Clasifica tus herramientas en dos grupos: debe ser estéril / debe estar limpia y desinfectada."
   ]

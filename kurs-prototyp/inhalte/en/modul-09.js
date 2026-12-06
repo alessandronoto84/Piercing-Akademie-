@@ -14,14 +14,14 @@ KURS.module.push({
         { typ: "schritte", start: 1, punkte: [
           "The client enters the piercing studio.",
           "Greeting, small talk.",
-          "Ask which piercings the client wants; ease any anxiety if needed.",
+          "Ask which piercings the client wants and agree on the type of jewelry with them; ease any anxiety if needed.",
           "Have the client fill in the consent form."
         ] },
         { typ: "praxis", text: "The conversation is more than politeness. This is where you find out what the client really wants, and where you notice uncertainty, anxiety or risks such as medication before anyone is lying on the couch." }
       ],
       fragen: [
         ["How does the conversation begin when the client enters the studio?", ["Greeting and small talk", "Filling in the consent form", "Preparing the workstation", "Clarifying the desired piercing"], "Step 2.", "S. 111"],
-        ["What do you clarify in step 3?", ["Which piercings are wanted; easing any anxiety", "Which cannula you will use", "How much time the client has", "Which aftercare product the client has"], "Step 3.", "S. 111"],
+        ["What do you clarify in step 3?", ["Which piercings and which type of jewelry are wanted; easing any anxiety", "Which cannula you will use", "How much time the client has", "Which aftercare product the client has"], "Step 3.", "S. 111"],
         ["When do you have the consent form filled in?", ["Before piercing, in step 4", "After marking, just before piercing", "After piercing, together with the aftercare instructions", "When booking the appointment by phone"], "At the same time, you prepare the workstation.", "S. 111"]
       ]
     },
@@ -31,25 +31,25 @@ KURS.module.push({
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
           { nr: "4a", text: "Before you prepare the workstation: hygienic hand disinfection (a VAH-listed alcohol-based product, about 3 ml, i.e. a cupped handful, rubbed in for 30 seconds using the EN 1500 rubbing method until your hands are dry) and put on fresh, sterile gloves. Keep the gloves on for the whole procedure." },
-          "Meanwhile, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it with ball grabber, marker, needle, holding pliers and scissors (from the left). The alcohol swab goes in the large compartment, the balls in the small ones. The Snaptile goes above the tray, the initial jewelry to its left. Kodan, wipes and a pedal bin are within reach, the sharps container within reach of your working hand. Open sterile packaging only immediately before use and place the contents onto the sterile underpad or into the tray without touching them. Only pull the protective cap off the cannula directly before piercing.",
+          "While the client fills in the consent form, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it. The tray is empty; you place the sterile instruments in it: ball grabber, marker (sterile single-use skin marker), needle, holding pliers and scissors (from the left), and the sterile caliper if needed. Depending on the piercing, the data sheet adds further instruments, for example tweezers and ring-opening pliers for the helix (in addition to the ball grabber and holding pliers). You place the instruments in the tray in their sterile packaging; you open each package only immediately before use. The alcohol swabs go in the large compartment. During setup the matching balls go unpacked into the small compartments and are disinfected there with Kodan. The Snaptile (or the clamp from the data sheet, for example the gauze clamp) goes above the tray, and the initial jewelry in the type agreed with the client, still packed, to its left. Kodan, wipes and a pedal bin are within reach, the sharps container within reach of your working hand. The cannula, Snaptile and the bar of the initial jewelry stay packed until directly before use. Only pull the protective cap off the cannula directly before piercing.",
           "The client enters the piercing room: create a pleasant atmosphere and ease the client’s anxiety.",
-          "Examine the area and choose suitable initial jewelry (extra length!). For ear cartilage, the side of the nose and the lip, shine the flashlight (green light) through the area; for the tongue, light up the underside so that you see blood vessels and do not pierce into them. Put the flashlight ready before 4a or handle it in a disposable protective cover; otherwise you have to change your gloves afterwards.",
+          "Examine the area and check the initial jewelry you laid out (extra length!): does the agreed type of jewelry suit the area? If it does not, the balls you have already disinfected are disposed of and fresh ones are prepared. You fix the exact length after measuring (between 9 and 9a); if a different length is lying ready, you swap the pack. Only then do you open the packaging. For ear cartilage, the side of the nose and the lip, shine the flashlight (green light) through the area; for the tongue, light up the underside so that you see blood vessels and do not pierce into them. Only handle the flashlight in a disposable protective cover; otherwise you change your gloves afterwards. Ideally put it ready before 4a.",
           "Disinfect the area (alcohol swab). Exception for the mouth: no alcohol swab on the tongue or the oral mucosa. Before tongue, Smiley and lip piercings (labret, Medusa, Monroe, Madonna), the client rinses with Chlorhexamed for 1 minute; then you dab the area dry with a sterile swab. For lip piercings you disinfect the skin outside with alcohol swabs as usual.",
           { nr: "8a", text: "Shave if necessary (disposable razor) and disinfect again afterwards." },
           "Mark the entry and exit points of the cannula with the single-use marker.",
           { nr: "9a", text: "Disinfect the marked area again with an alcohol swab without wiping off the marking, and wait for the contact time. Before piercing, the skin is always disinfected with alcohol swabs, not with Kodan. On the tongue and the oral mucosa there is no alcohol swab (see step 8)." },
-          "Let the client check whether it looks right."
+          "Let the client check whether it looks right. The client holds the mirror."
         ] },
-        { typ: "achtung", text: "If a glove touches something non-sterile, for example the bin, the phone, the mirror, the couch, hair, clothing or a pen outside the tray, you change it: take the gloves off, disinfect your hands hygienically, put on new sterile gloves. Gloved hands are not disinfected. If the non-sterile glove touched a sterile item (cannula, jewelry, Snaptile), replace that item too." },
-        { typ: "merke", text: "If you want to measure on the client, take a sterile caliper from the tray (a sterile single-use plastic caliper or one autoclaved in a sterilisation pouch). You only measure between marking (9) and the second alcohol swab (9a). Without a sterile caliper, measure without skin contact using a sterile ruler or by eye." },
+        { typ: "achtung", text: "The sterile gloves from 4a stay on for the whole procedure. Whatever is part of the procedure, you do with them: disinfecting the surface and the couch, disinfecting the client’s skin, shaving. You only have to change them if they touch something that is not part of the procedure (for example the bin, your phone, a door handle, your own face or hair) or if a glove is damaged: take the gloves off, disinfect your hands hygienically, put on new sterile gloves. Gloved hands are not disinfected. If such a glove touched a sterile item (cannula, jewelry, Snaptile), replace that item too. The client holds the mirror." },
+        { typ: "merke", text: "On the client the caliper is always sterile: single-use plastic, sterile-packed, or stainless steel, autoclaved. If you want to measure on the client, take it from the tray. You only measure between marking (9) and the second alcohol swab (9a). Without a sterile caliper you do not measure on the skin; you judge by eye." },
         { typ: "merke", text: "Step 10 is your safety net: the client sees the marking before the piercing is done. Anything that isn’t right can still be changed now." },
         { typ: "achtung", text: "Hand disinfection and fresh, sterile gloves (4a), shaving if necessary (8a), a second alcohol swab after marking (9a) and disposing of the needle immediately (13a) are mandatory. Never skip any of these steps." }
       ],
       fragen: [
         ["When do you prepare the workstation and instruments?", ["While the client fills in the consent form", "Before the client enters the studio, for the whole day", "After marking", "When the client is already lying on the couch"], "Step 5.", "S. 111"],
-        ["What do you pay attention to when choosing the initial jewelry?", ["Extra length", "The largest possible ball", "The shortest possible model", "External threading"], "Step 7.", "S. 111"],
+        ["What do you pay attention to when checking the initial jewelry?", ["Extra length", "The largest possible ball", "The shortest possible model", "External threading"], "Step 7. You fix the exact length only after measuring (between 9 and 9a).", "S. 111"],
         ["What do you use to disinfect the area in step 8?", ["An alcohol swab", "Saline solution", "Kodan", "Octenisept"], "Procedure, step 8. Exception for the mouth: no alcohol swab on the tongue or the oral mucosa; there the client rinses with Chlorhexamed beforehand.", "S. 111"],
-        ["What do you use to mark the entry and exit points?", ["The single-use marker", "A disinfected ballpoint pen", "The tip of the cannula", "A kohl pencil"], "Step 9.", "S. 111"],
+        ["What do you use to mark the entry and exit points?", ["The sterile single-use marker", "A disinfected ballpoint pen", "The tip of the cannula", "A kohl pencil"], "Step 9.", "S. 111"],
         ["Why do you let the client look after marking?", ["So the client can check whether it looks right", "So the client gets used to the needle", "So the disinfectant can take effect", "So the client sees the aftercare instructions"], "Step 10.", "S. 111"],
         ["What do you do before preparing the workstation?", ["Disinfect your hands and put on fresh, sterile gloves", "Have the client sign the aftercare instructions", "Take the cannula out of its packaging already", "Wash the area with saline solution"], "Step 4a.", "Ergänzung"],
         ["What do you do after marking, before piercing?", ["Disinfect again with an alcohol swab without wiping off the marking", "Trace the marking again with alcohol so it lasts", "Pierce right away while the marking is fresh", "Cover the area with a plaster"], "Step 9a: wait for the contact time.", "Ergänzung"]
@@ -70,7 +70,7 @@ KURS.module.push({
           "Push it through the piercing channel, don’t pull, or the jewelry may slip off. This is painful: have the client breathe out while you do it."
         ] },
         { typ: "merke", text: "The clamp (Snaptile, gauze clamp, septum forceps) or the receiving tube stays in place while you pierce. You only remove it once the steel needle has been pulled out and is in the sharps container (steps 13 and 13a). That way you never hold an open needle while you release the clamp." },
-        { typ: "merke", text: "Good to know: where there is nothing behind the piercing site that you could accidentally pierce (for example lobe, helix or conch), experienced piercers pierce briskly. The more briskly, the less the client feels. As a beginner, however, you always pierce cleanly and in a controlled way." },
+        { typ: "merke", text: "Good to know: where there is nothing behind the piercing site that you could accidentally pierce (for example lobe or helix), experienced piercers pierce briskly. The more briskly, the less the client feels. As a beginner, however, you always pierce cleanly and in a controlled way." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
@@ -88,7 +88,7 @@ KURS.module.push({
         { typ: "schritte", start: 17, punkte: [
           "Carefully pull the tube off the jewelry.",
           "Pick up the ball.",
-          "Hold the jewelry with the holding pliers and screw the ball on firmly.",
+          "Hold the jewelry with the holding pliers and screw the ball on firmly, or with a ball closure ring insert the ball with the tweezers (first open the ring slightly with the ring-opening pliers).",
           "Spray with Kodan. Exception for the mouth: no Kodan on the tongue or the lip frenulum; for lip piercings you only spray the skin outside, holding a swab in front of the mouth, and the client keeps their mouth closed.",
           "Show the client the piercing in the mirror."
         ] }

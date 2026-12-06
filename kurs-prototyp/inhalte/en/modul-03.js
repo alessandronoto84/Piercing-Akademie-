@@ -43,7 +43,7 @@ KURS.module.push({
         ] },
         { typ: "grafik", id: "ohr" },
         { typ: "text", text: "Cartilage has no blood vessels of its own. That is why it heals slowly and is sensitive to irritation." },
-        { typ: "achtung", text: "Never recommend Octenisept for cartilage piercings; it can damage cartilage cells. Prontolind is allowed on cartilage." }
+        { typ: "achtung", text: "Never recommend Octenisept for cartilage piercings; it can damage cartilage cells. Prontolind is allowed on cartilage. For rinsing use only sterile saline solution, no tap water, from the first day until fully healed." }
       ],
       fragen: [
         ["Why do cartilage piercings heal more slowly than a lobe (earlobe)?", ["Cartilage has no blood vessels of its own", "Cartilage has a particularly large number of nerves", "Cartilage is thinner than the earlobe", "Cartilage is crushed more during piercing"], "Without its own blood vessels, it heals slowly.", "Entwurf"],

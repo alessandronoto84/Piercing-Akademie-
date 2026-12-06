@@ -14,14 +14,14 @@ KURS.module.push({
         { typ: "schritte", start: 1, punkte: [
           "Der Kunde betritt das Piercingstudio.",
           "Begrüßung, Small Talk.",
-          "Fragen, welche Piercings gewünscht sind, eventuell Angst nehmen.",
+          "Fragen, welche Piercings gewünscht sind, und mit dem Kunden die Schmuckart besprechen; eventuell Angst nehmen.",
           "Einverständniserklärung ausfüllen lassen."
         ] },
         { typ: "praxis", text: "Das Gespräch ist mehr als Höflichkeit. Hier erfährst du, was der Kunde wirklich will, und du erkennst Unsicherheit, Angst oder Risiken wie Medikamente, bevor jemand auf der Liege liegt." }
       ],
       fragen: [
         ["Womit beginnt das Gespräch, wenn der Kunde das Studio betritt?", ["Begrüßung und Small Talk", "Einverständniserklärung ausfüllen", "Arbeitsplatz vorbereiten", "Gewünschtes Piercing klären"], "Schritt 2.", "S. 111"],
-        ["Was klärst du in Schritt 3?", ["Welche Piercings gewünscht sind, eventuell Angst nehmen", "Welche Kanüle du nimmst", "Wie viel Zeit er mitgebracht hat", "Welches Pflegemittel er hat"], "Schritt 3.", "S. 111"],
+        ["Was klärst du in Schritt 3?", ["Welche Piercings gewünscht sind und welche Schmuckart, eventuell Angst nehmen", "Welche Kanüle du nimmst", "Wie viel Zeit er mitgebracht hat", "Welches Pflegemittel er hat"], "Schritt 3.", "S. 111"],
         ["Wann lässt du die Einverständniserklärung ausfüllen?", ["Vor dem Stich, in Schritt 4", "Nach dem Anzeichnen, kurz vor dem Stich", "Nach dem Stich, zusammen mit den Pflegehinweisen", "Bei der Terminvereinbarung am Telefon"], "Parallel bereitest du den Arbeitsplatz vor.", "S. 111"]
       ]
     },
@@ -31,25 +31,25 @@ KURS.module.push({
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
           { nr: "4a", text: "Bevor du den Arbeitsplatz vorbereitest: hygienische Händedesinfektion (ein VAH-gelistetes Mittel auf Alkoholbasis, etwa 3 ml, also eine Hohlhand voll, 30 Sekunden nach der Einreibemethode EN 1500 einreiben, bis die Hände trocken sind) und frische, sterile Handschuhe anziehen. Die Handschuhe bleiben den ganzen Vorgang über an." },
-          "Währenddessen den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray mit Kugelgreifer, Stift, Nadel, Klemmzange und Schere (von links). Im großen Fach liegt der Alkoholtupfer, in den kleinen Fächern die Kugeln. Das Snaptile kommt oben über das Tray, der Ersteinsatz links daneben. Kodan, Tücher und ein Treteimer stehen griffbereit, der Nadelabwurfbehälter in Reichweite der Arbeitshand. Sterilverpackungen öffnest du erst unmittelbar vor der Benutzung und legst den Inhalt ohne Berührung auf die sterile Unterlage oder ins Tray. Die Schutzkappe der Kanüle ziehst du erst direkt vor dem Stich ab.",
+          "Während der Kunde die Einverständniserklärung ausfüllt, den Arbeitsplatz vorbereiten: Platz desinfizieren, Einmal-Unterlage hinlegen, darauf das Einmal-Instrumententray. Das Tray ist leer; du legst die sterilen Instrumente hinein: Kugelgreifer, Stift (steriler Einmal-Hautmarker), Nadel, Klemmzange und Schere (von links), bei Bedarf den sterilen Messschieber. Je nach Piercing kommen laut Datenblatt weitere Instrumente dazu, zum Beispiel beim Helix Pinzette und Ringöffnungszange (zusätzlich zu Kugelgreifer und Klemmzange). Die Instrumente legst du in ihrer Sterilverpackung ins Tray; jede Verpackung öffnest du erst unmittelbar vor der Benutzung. Im großen Fach liegen die Alkoholtupfer. Die passenden Kugeln kommen beim Aufbau ausgepackt in die kleinen Fächer und werden dort mit Kodan desinfiziert. Das Snaptile (bzw. die Klemme aus dem Datenblatt, zum Beispiel die Gazeklemme) kommt oben über das Tray, der Ersteinsatz in der mit dem Kunden besprochenen Schmuckart, noch verpackt, links daneben. Kodan, Tücher und ein Treteimer stehen griffbereit, der Nadelabwurfbehälter in Reichweite der Arbeitshand. Kanüle, Snaptile und der Schmuckstab des Ersteinsatzes bleiben bis direkt vor der Benutzung verpackt. Die Schutzkappe der Kanüle ziehst du erst direkt vor dem Stich ab.",
           "Der Kunde betritt den Piercingraum: für eine angenehme Atmosphäre sorgen, dem Kunden die Angst nehmen.",
-          "Die Stelle begutachten und den passenden Ersteinsatz wählen (Überlänge!). Bei Ohrknorpel, Nasenflügel und Lippe mit der Taschenlampe (Grünlicht) durchleuchten, bei der Zunge die Unterseite ableuchten, damit du Adern siehst und nicht hineinstichst. Die Lampe legst du vor 4a bereit oder fasst sie in einer Einweg-Schutzhülle an; sonst musst du danach die Handschuhe wechseln.",
+          "Die Stelle begutachten und den bereitgelegten Ersteinsatz prüfen (Überlänge!): Passt die besprochene Schmuckart zur Stelle? Passt sie doch nicht, werden die schon desinfizierten Kugeln entsorgt und frische vorbereitet. Die genaue Länge legst du nach dem Messen (zwischen 9 und 9a) fest; liegt eine andere Länge bereit, tauschst du die Packung. Erst dann öffnest du die Verpackung. Bei Ohrknorpel, Nasenflügel und Lippe mit der Taschenlampe (Grünlicht) durchleuchten, bei der Zunge die Unterseite ableuchten, damit du Adern siehst und nicht hineinstichst. Die Lampe fasst du nur in einer Einweg-Schutzhülle an; sonst wechselst du danach die Handschuhe. Am besten legst du sie schon vor 4a bereit.",
           "Die Stelle desinfizieren (Alkoholtupfer). Ausnahme Mund: An Zunge und Mundschleimhaut kein Alkoholtupfer. Vor Zunge, Smiley und Lippenpiercings (Labret, Medusa, Monroe, Madonna) spült der Kunde 1 Minute mit Chlorhexamed; danach tupfst du die Stelle mit einem sterilen Tupfer trocken. Bei Lippenpiercings desinfizierst du außen die Haut wie gewohnt mit Alkoholtupfern.",
           { nr: "8a", text: "Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren." },
           "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren.",
           { nr: "9a", text: "Die markierte Stelle nochmals mit einem Alkoholtupfer desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten. Vor dem Stich wird die Haut immer mit Alkoholtupfern desinfiziert, nicht mit Kodan. An Zunge und Mundschleimhaut entfällt der Alkoholtupfer (siehe Schritt 8)." },
-          "Den Kunden schauen lassen, ob es so passt."
+          "Den Kunden schauen lassen, ob es so passt. Den Spiegel hält der Kunde selbst."
         ] },
-        { typ: "achtung", text: "Berührt ein Handschuh etwas Unsteriles, zum Beispiel Mülleimer, Telefon, Spiegel, Liege, Haare, Kleidung oder einen Stift außerhalb des Trays, wechselst du ihn: Handschuhe ausziehen, Hände hygienisch desinfizieren, neue sterile Handschuhe anziehen. Behandschuhte Hände werden nicht desinfiziert. Hat der unsterile Handschuh ein Sterilteil berührt (Kanüle, Schmuck, Snaptile), ersetzt du es ebenfalls." },
-        { typ: "merke", text: "Willst du am Kunden messen, nimmst du einen sterilen Messschieber aus dem Tray (steriler Einweg-Messschieber aus Kunststoff oder im Sterilbeutel autoklaviert). Gemessen wird nur zwischen dem Anzeichnen (9) und dem zweiten Alkoholtupfer (9a). Ohne sterilen Messschieber misst du ohne Hautkontakt mit einem sterilen Lineal oder nach Augenmaß." },
+        { typ: "achtung", text: "Die sterilen Handschuhe aus 4a bleiben den ganzen Vorgang über an. Was zum Ablauf gehört, machst du mit ihnen: Platz und Liege desinfizieren, die Haut des Kunden desinfizieren, rasieren. Wechseln musst du sie nur, wenn sie etwas berühren, das nicht zum Ablauf gehört (zum Beispiel Mülleimer, Handy, Türklinke, dein eigenes Gesicht oder deine Haare), oder wenn ein Handschuh beschädigt ist: Handschuhe ausziehen, Hände hygienisch desinfizieren, neue sterile Handschuhe anziehen. Behandschuhte Hände werden nicht desinfiziert. Hat ein solcher Handschuh ein Sterilteil berührt (Kanüle, Schmuck, Snaptile), ersetzt du es ebenfalls. Den Spiegel hält der Kunde selbst." },
+        { typ: "merke", text: "Am Kunden ist der Messschieber immer steril: Einweg aus Kunststoff, steril verpackt, oder Edelstahl, autoklaviert. Willst du am Kunden messen, nimmst du ihn aus dem Tray. Gemessen wird nur zwischen dem Anzeichnen (9) und dem zweiten Alkoholtupfer (9a). Ohne sterilen Messschieber misst du nicht an der Haut, sondern nach Augenmaß." },
         { typ: "merke", text: "Schritt 10 ist dein Sicherheitsnetz: Der Kunde sieht die Markierung, bevor gestochen wird. Was jetzt nicht passt, lässt sich noch ändern." },
         { typ: "achtung", text: "Händedesinfektion und frische, sterile Handschuhe (4a), Rasur bei Bedarf (8a), zweiter Alkoholtupfer nach dem Anzeichnen (9a) und der sofortige Nadelabwurf (13a) sind Pflicht. Lass keinen dieser Schritte aus." }
       ],
       fragen: [
         ["Wann bereitest du Arbeitsplatz und Instrumente vor?", ["Während der Kunde die Einverständniserklärung ausfüllt", "Bevor der Kunde das Studio betritt, für den ganzen Tag", "Nach dem Anzeichnen", "Wenn der Kunde schon auf der Liege liegt"], "Schritt 5.", "S. 111"],
-        ["Worauf achtest du beim Wählen des Ersteinsatzes?", ["Auf die Überlänge", "Auf eine möglichst große Kugel", "Auf ein möglichst kurzes Modell", "Auf ein Außengewinde"], "Schritt 7.", "S. 111"],
+        ["Worauf achtest du beim Prüfen des Ersteinsatzes?", ["Auf die Überlänge", "Auf eine möglichst große Kugel", "Auf ein möglichst kurzes Modell", "Auf ein Außengewinde"], "Schritt 7. Die genaue Länge legst du erst nach dem Messen fest (zwischen 9 und 9a).", "S. 111"],
         ["Womit desinfizierst du die Stelle in Schritt 8?", ["Mit einem Alkoholtupfer", "Mit Kochsalzlösung", "Mit Kodan", "Mit Octenisept"], "Ablauf Schritt 8. Ausnahme Mund: An Zunge und Mundschleimhaut kein Alkoholtupfer, dort spült der Kunde vorher mit Chlorhexamed.", "S. 111"],
-        ["Womit markierst du Ein- und Austrittsstelle?", ["Mit dem Einmalstift", "Mit einem desinfizierten Kugelschreiber", "Mit der Kanülenspitze", "Mit einem Kajalstift"], "Schritt 9.", "S. 111"],
+        ["Womit markierst du Ein- und Austrittsstelle?", ["Mit dem sterilen Einmalstift", "Mit einem desinfizierten Kugelschreiber", "Mit der Kanülenspitze", "Mit einem Kajalstift"], "Schritt 9.", "S. 111"],
         ["Warum lässt du den Kunden nach dem Anzeichnen schauen?", ["Damit er prüft, ob es so passt", "Damit er sich an die Nadel gewöhnt", "Damit die Desinfektion einwirkt", "Damit er die Pflegehinweise sieht"], "Schritt 10.", "S. 111"],
         ["Was tust du, bevor du den Arbeitsplatz vorbereitest?", ["Hände desinfizieren und frische, sterile Handschuhe anziehen", "Den Kunden die Pflegehinweise unterschreiben lassen", "Die Kanüle schon aus der Verpackung nehmen", "Die Stelle mit Kochsalzlösung abwaschen"], "Schritt 4a.", "Ergänzung"],
         ["Was tust du nach dem Anzeichnen, bevor gestochen wird?", ["Nochmals mit einem Alkoholtupfer desinfizieren, ohne die Markierung abzuwischen", "Die Markierung mit Alkohol nachziehen, damit sie hält", "Sofort stechen, solange die Markierung frisch ist", "Die Stelle mit einem Pflaster abdecken"], "Schritt 9a: Einwirkzeit abwarten.", "Ergänzung"]
@@ -64,13 +64,13 @@ KURS.module.push({
           "Klemme bzw. Nadelauffangrohr anlegen.",
           "Stechen, im Idealfall immer in die sichtbare Seite, beim Labret zum Beispiel dort, wo die Kugel sitzt. Ausnahmen: Zunge von unten, Septum seitlich (siehe Datenblatt und Animation in Modul 8). Sauber und kontrolliert stechen.",
           "Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal. Klemme bzw. Nadelauffangrohr bleiben noch angelegt.",
-          { nr: "13a", text: "In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen. Erst danach die Klemme (Snaptile, Gazeklemme, Septum-Zange) bzw. das Nadelauffangrohr abnehmen." },
+          { nr: "13a", text: "In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen. Erst danach die Klemme (Snaptile, Gazeklemme, Septumzange) bzw. das Nadelauffangrohr abnehmen." },
           "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, denn er hat Gewicht; im Stichkanal bleibt nur das transparente Röhrchen (der Kunststoffüberzug). Geht der Schmuck schwer hinein, das Röhrchen bei Bedarf mit der Schere leicht kürzen.",
           "Ersteinsatz nur 2–3 mm in den Kunststoffüberzug stecken. Der Schmuck schiebt das Röhrchen dann vor sich her durch den Stichkanal. Von welcher Seite der Schmuck eingesetzt wird, hängt vom Piercing ab (siehe Animationen in Modul 8 und im Praxislabor).",
           "Durch den Stichkanal drücken, nicht ziehen, sonst kann der Schmuck abrutschen. Das ist schmerzhaft: den Kunden dabei ausatmen lassen."
         ] },
         { typ: "merke", text: "Die Klemme (Snaptile, Gazeklemme, Septumzange) bzw. das Nadelauffangrohr bleibt beim Stich sitzen. Du nimmst sie erst ab, wenn die Stahlnadel herausgezogen und im Nadelabwurfbehälter ist (Schritte 13 und 13a). So hast du nie eine offene Nadel in der Hand, während du die Klemme löst." },
-        { typ: "merke", text: "Gut zu wissen: Wo hinter der Stichstelle nichts liegt, in das man aus Versehen stechen könnte (zum Beispiel Lobe, Helix oder Conch), stechen erfahrene Piercer zügig. Je zügiger, desto weniger spürt der Kunde. Als Anfänger stichst du aber immer sauber und kontrolliert." },
+        { typ: "merke", text: "Gut zu wissen: Wo hinter der Stichstelle nichts liegt, in das man aus Versehen stechen könnte (zum Beispiel Lobe oder Helix), stechen erfahrene Piercer zügig. Je zügiger, desto weniger spürt der Kunde. Als Anfänger stichst du aber immer sauber und kontrolliert." },
         { typ: "grafik", id: "stich" }
       ],
       fragen: [
@@ -88,7 +88,7 @@ KURS.module.push({
         { typ: "schritte", start: 17, punkte: [
           "Röhrchen vorsichtig vom Schmuck abziehen.",
           "Kugel greifen.",
-          "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen.",
+          "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen bzw. beim Klemmkugelring die Kugel mit der Pinzette einsetzen (den Ring vorher mit der Ringöffnungszange leicht öffnen).",
           "Mit Kodan einsprühen. Ausnahme Mund: An Zunge und Lippenbändchen kein Kodan; bei Lippenpiercings sprühst du nur außen auf die Haut, mit einem Tupfer vor dem Mund, und der Kunde hält den Mund geschlossen.",
           "Dem Kunden das Piercing im Spiegel zeigen."
         ] }
