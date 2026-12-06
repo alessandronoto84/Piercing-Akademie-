@@ -171,7 +171,7 @@ KURS.checklisten = [
     "Empujar la joya a través del canal, no tirar de ella; el cliente exhala",
     "Retirar con cuidado el tubito de la joya",
     "Tomar la bola, sujetar la joya con la pinza de sujeción y enroscar la bola firmemente",
-    "Rociar de nuevo con Kodan",
+    "Rociar con Kodan",
     "Mostrar al cliente el piercing en el espejo"
   ] }
 ];

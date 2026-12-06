@@ -171,7 +171,7 @@ KURS.checklisten = [
     "Schmuck durch den Stichkanal drücken, nicht ziehen; Kunde atmet aus",
     "Röhrchen vorsichtig vom Schmuck abziehen",
     "Kugel greifen, Schmuck mit der Klemmzange halten, Kugel fest aufdrehen",
-    "Nochmals mit Kodan einsprühen",
+    "Mit Kodan einsprühen",
     "Dem Kunden das Piercing im Spiegel zeigen"
   ] }
 ];

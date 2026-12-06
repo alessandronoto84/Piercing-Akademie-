@@ -87,14 +87,14 @@ KURS.module.push({
           "Retirar con cuidado el tubito de la joya.",
           "Tomar la bola.",
           "Sujetar la joya con la pinza de sujeción y enroscar la bola firmemente.",
-          "Rociar de nuevo con Kodan.",
+          "Rociar con Kodan.",
           "Mostrar al cliente el piercing en el espejo."
         ] }
       ],
       fragen: [
         ["¿Con qué sujetas la joya mientras enroscas la bola?", ["Con la pinza de sujeción", "Con la pinza para bolas", "Con la pinza con ventana", "Con el calibre"], "Paso 19.", "S. 112"],
-        ["¿Con qué se rocía de nuevo después de colocar la joya?", ["Con Kodan", "Con Octenisept", "Con espray de frío", "Con solución salina"], "Paso 20.", "S. 112"],
-        ["¿Qué haces cuando la bola ya está bien enroscada y has vuelto a rociar con Kodan?", ["Mostrar al cliente el piercing en el espejo", "Rociar con Kodan", "Enroscar la bola firmemente", "Cubrir con un apósito"], "Paso 21.", "S. 112"]
+        ["¿Con qué se rocía después de colocar la joya?", ["Con Kodan", "Con Octenisept", "Con espray de frío", "Con solución salina"], "Paso 20.", "S. 112"],
+        ["¿Qué haces cuando la bola ya está bien enroscada y has rociado con Kodan?", ["Mostrar al cliente el piercing en el espejo", "Rociar con Kodan", "Enroscar la bola firmemente", "Cubrir con un apósito"], "Paso 21.", "S. 112"]
       ]
     },
     {

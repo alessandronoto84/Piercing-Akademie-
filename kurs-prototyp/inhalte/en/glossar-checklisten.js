@@ -171,7 +171,7 @@ KURS.checklisten = [
     "Push the jewelry through the piercing channel, don’t pull; the client breathes out",
     "Carefully pull the tube off the jewelry",
     "Pick up the ball, hold the jewelry with the holding pliers, screw the ball on firmly",
-    "Spray again with Kodan",
+    "Spray with Kodan",
     "Show the client the piercing in the mirror"
   ] }
 ];

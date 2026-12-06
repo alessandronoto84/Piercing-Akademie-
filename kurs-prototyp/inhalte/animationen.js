@@ -372,9 +372,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Place the forceps at the front, just before the thread, so the post does not turn. Then screw the ball on with the ball grabber until it is tight.",
         es: "Coloca las pinzas delante, justo antes de la rosca, para que la barra no gire. Después enrosca la bola con el agarrador de bolas hasta que quede firme." },
       svg: bild(lappen(true) + labret(258, false) + klemmzangeVorn() + bewegt(-70, 0, kugel(249) + kugelgreifer(249)) + drehen() + hinweis(470, 300, 272, Y + 6, "gewinde", 260)) },
-    { text: { de: "Fertig: Kugel vorn auf der sichtbaren Seite, Platte hinten. Nochmals mit Kodan einsprühen und dem Kunden das Piercing im Spiegel zeigen.",
-        en: "Done: ball at the front on the visible side, disc at the back. Spray with Kodan once more and show the client the piercing in the mirror.",
-        es: "Listo: bola delante en el lado visible y disco detrás. Vuelve a pulverizar con Kodan y enséñale el piercing al cliente en el espejo." },
+    { text: { de: "Fertig: Kugel vorn auf der sichtbaren Seite, Platte hinten. Mit Kodan einsprühen und dem Kunden das Piercing im Spiegel zeigen.",
+        en: "Done: ball at the front on the visible side, disc at the back. Spray with Kodan and show the client the piercing in the mirror.",
+        es: "Listo: bola delante en el lado visible y disco detrás. Pulveriza con Kodan y enséñale el piercing al cliente en el espejo." },
       svg: bild(lappen(true) + labret(258, true) + hinweis(150, 300, 272, Y + 8, "ueberlaenge", 180) + haken()) }
   ];
 
@@ -744,9 +744,9 @@ window.KURS = window.KURS || { module: [] };
         en: "Steps 15–17: jewelry only 2–3 mm into the tube, push it through the channel while the client breathes out. Pull off the tube.",
         es: "Pasos 15–17: joya solo 2–3 mm en el tubo, empújala por el canal mientras el cliente espira. Retira el tubo." },
       svg: lobe[6].svg },
-    { text: { de: "Schritte 18–21: Kugel mit Klemmzange und Kugelgreifer fest aufdrehen, nochmals mit Kodan einsprühen und das Piercing im Spiegel zeigen.",
-        en: "Steps 18–21: screw the ball on firmly with the clamp and ball grabber, spray with Kodan again and show the piercing in the mirror.",
-        es: "Pasos 18–21: enrosca la bola con firmeza con la pinza y la pinza de bolas, vuelve a rociar con Kodan y muestra el piercing en el espejo." },
+    { text: { de: "Schritte 18–21: Kugel mit Klemmzange und Kugelgreifer fest aufdrehen, mit Kodan einsprühen und das Piercing im Spiegel zeigen.",
+        en: "Steps 18–21: screw the ball on firmly with the clamp and ball grabber, spray with Kodan and show the piercing in the mirror.",
+        es: "Pasos 18–21: enrosca la bola con firmeza con la pinza y la pinza de bolas, rocía con Kodan y muestra el piercing en el espejo." },
       svg: lobe[8].svg },
     { text: { de: "Schritte 22–26: Pflegehinweise mündlich erklären und schriftlich mitgeben, nach dem Befinden fragen. Bei Problemen kommt der Kunde zur Beratung wieder.",
         en: "Steps 22–26: explain the aftercare verbally and hand it over in writing, ask how the client feels. If there are problems, the client comes back for advice.",
@@ -1064,9 +1064,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die obere Kugel mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw on the upper ball with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la bola de arriba con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Fertig: Die Banane sitzt senkrecht in der Falte, mit Überlänge für die Schwellung. Nochmals mit Kodan einsprühen und im Spiegel zeigen.",
-        en: "Done: the curved barbell sits vertically in the fold, with extra length for swelling. Spray with Kodan again and show it in the mirror.",
-        es: "Listo: la banana queda vertical en el pliegue, con longitud extra para la hinchazón. Vuelve a rociar con Kodan y muéstralo en el espejo." }
+      fertig: { de: "Fertig: Die Banane sitzt senkrecht in der Falte, mit Überlänge für die Schwellung. Mit Kodan einsprühen und im Spiegel zeigen.",
+        en: "Done: the curved barbell sits vertically in the fold, with extra length for swelling. Spray with Kodan and show it in the mirror.",
+        es: "Listo: la banana queda vertical en el pliegue, con longitud extra para la hinchazón. Rocía con Kodan y muéstralo en el espejo." }
     }
   };
   var rookBasis = piercingSchritte(rookO);
@@ -1133,9 +1133,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die Kugel außen mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw the ball on outside with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la bola por fuera con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Fertig: Kugel außen, Platte innen im Nasenloch, mit Überlänge für die Schwellung. Nochmals mit Kodan einsprühen und im Spiegel zeigen.",
-        en: "Done: ball outside, disc inside the nostril, with extra length for swelling. Spray with Kodan again and show it in the mirror.",
-        es: "Listo: bola por fuera, disco dentro del orificio, con longitud extra para la hinchazón. Vuelve a rociar con Kodan y muéstralo en el espejo." }
+      fertig: { de: "Fertig: Kugel außen, Platte innen im Nasenloch, mit Überlänge für die Schwellung. Mit Kodan einsprühen und im Spiegel zeigen.",
+        en: "Done: ball outside, disc inside the nostril, with extra length for swelling. Spray with Kodan and show it in the mirror.",
+        es: "Listo: bola por fuera, disco dentro del orificio, con longitud extra para la hinchazón. Rocía con Kodan y muéstralo en el espejo." }
     }
   };
   var nostrilBasis = piercingSchritte(nostrilO);
@@ -1180,9 +1180,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Die zweite Kugel auf das freie Ende aufdrehen.",
         en: "Screw the second ball onto the free end.",
         es: "Enrosca la segunda bola en el extremo libre." },
-      fertig: { de: "Fertig: Das Hufeisen sitzt im Sweet Spot, die Kugeln zeigen nach unten. Nochmals mit Kodan einsprühen und im Spiegel zeigen.",
-        en: "Done: the horseshoe sits in the sweet spot with the balls pointing down. Spray with Kodan again and show it in the mirror.",
-        es: "Listo: la herradura queda en el punto dulce con las bolas hacia abajo. Vuelve a rociar con Kodan y muéstralo en el espejo." }
+      fertig: { de: "Fertig: Das Hufeisen sitzt im Sweet Spot, die Kugeln zeigen nach unten. Mit Kodan einsprühen und im Spiegel zeigen.",
+        en: "Done: the horseshoe sits in the sweet spot with the balls pointing down. Spray with Kodan and show it in the mirror.",
+        es: "Listo: la herradura queda en el punto dulce con las bolas hacia abajo. Rocía con Kodan y muéstralo en el espejo." }
     }
   };
   var septumBasis = piercingSchritte(septumO);
@@ -1237,9 +1237,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die Kugel außen mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw the ball on outside with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la bola por fuera con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Fertig: Kugel außen, Platte innen im Mund, mit etwa 4 mm Überlänge, weil die Lippe stark anschwellen kann. Nochmals mit Kodan einsprühen und im Spiegel zeigen.",
-        en: "Done: ball outside, disc inside the mouth, with about 4 mm of extra length because the lip can swell a lot. Spray with Kodan again and show it in the mirror.",
-        es: "Listo: bola por fuera, disco dentro de la boca, con unos 4 mm de longitud extra porque el labio puede hincharse mucho. Vuelve a rociar con Kodan y muéstralo en el espejo." }
+      fertig: { de: "Fertig: Kugel außen, Platte innen im Mund, mit etwa 4 mm Überlänge, weil die Lippe stark anschwellen kann. Mit Kodan einsprühen und im Spiegel zeigen.",
+        en: "Done: ball outside, disc inside the mouth, with about 4 mm of extra length because the lip can swell a lot. Spray with Kodan and show it in the mirror.",
+        es: "Listo: bola por fuera, disco dentro de la boca, con unos 4 mm de longitud extra porque el labio puede hincharse mucho. Rocía con Kodan y muéstralo en el espejo." }
     }
   };
   var labretBasis = piercingSchritte(labretO);
@@ -1378,9 +1378,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die obere Kugel mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw on the upper ball with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la bola de arriba con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Die Banane sitzt mit Überlänge für die Schwellung. Nochmals mit Kodan einsprühen.",
-        en: "The curved barbell sits with extra length for swelling. Spray with Kodan again.",
-        es: "La banana queda con longitud extra para la hinchazón. Vuelve a rociar con Kodan." }
+      fertig: { de: "Die Banane sitzt mit Überlänge für die Schwellung. Mit Kodan einsprühen.",
+        en: "The curved barbell sits with extra length for swelling. Spray with Kodan.",
+        es: "La banana queda con longitud extra para la hinchazón. Rocía con Kodan." }
     }
   };
   var nabelBasis = piercingSchritte(nabelO);
@@ -1444,9 +1444,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die zweite Kugel mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw on the second ball with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la segunda bola con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Der Barbell sitzt mit Überlänge für die Schwellung. Nochmals mit Kodan einsprühen.",
-        en: "The barbell sits with extra length for swelling. Spray with Kodan again.",
-        es: "El barbell queda con longitud extra para la hinchazón. Vuelve a rociar con Kodan." }
+      fertig: { de: "Der Barbell sitzt mit Überlänge für die Schwellung. Mit Kodan einsprühen.",
+        en: "The barbell sits with extra length for swelling. Spray with Kodan.",
+        es: "El barbell queda con longitud extra para la hinchazón. Rocía con Kodan." }
     }
   };
   var brustBasis = piercingSchritte(brustO);
@@ -1510,9 +1510,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die obere Kugel mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw on the upper ball with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la bola de arriba con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Fertig: Die Banane sitzt mit Überlänge für die Schwellung. Nochmals mit Kodan einsprühen.",
-        en: "Done: the curved barbell sits with extra length for swelling. Spray with Kodan again.",
-        es: "Listo: la banana queda con longitud extra para la hinchazón. Vuelve a rociar con Kodan." }
+      fertig: { de: "Fertig: Die Banane sitzt mit Überlänge für die Schwellung. Mit Kodan einsprühen.",
+        en: "Done: the curved barbell sits with extra length for swelling. Spray with Kodan.",
+        es: "Listo: la banana queda con longitud extra para la hinchazón. Rocía con Kodan." }
     }
   };
   var christinaBasis = piercingSchritte(christinaO);
@@ -1589,9 +1589,9 @@ window.KURS = window.KURS || { module: [] };
       kugel: { de: "Röhrchen abziehen. Die Kugel vorn mit dem Kugelgreifer aufdrehen, den Stab dabei mit der Klemmzange kurz vor dem Gewinde halten.",
         en: "Pull off the tube. Screw the ball on at the front with the ball grabber, holding the bar with the clamp just before the thread.",
         es: "Retira el tubo. Enrosca la bola delante con la pinza de bolas, sujetando la barra con la pinza justo antes de la rosca." },
-      fertig: { de: "Fertig: Kugel vorn, Platte hinten, mit Überlänge für die Schwellung. Nochmals mit Kodan einsprühen und im Spiegel zeigen.",
-        en: "Done: ball at the front, disc at the back, with extra length for swelling. Spray with Kodan again and show it in the mirror.",
-        es: "Listo: bola delante, disco detrás, con longitud extra para la hinchazón. Vuelve a rociar con Kodan y muéstralo en el espejo." }
+      fertig: { de: "Fertig: Kugel vorn, Platte hinten, mit Überlänge für die Schwellung. Mit Kodan einsprühen und im Spiegel zeigen.",
+        en: "Done: ball at the front, disc at the back, with extra length for swelling. Spray with Kodan and show it in the mirror.",
+        es: "Listo: bola delante, disco detrás, con longitud extra para la hinchazón. Rocía con Kodan y muéstralo en el espejo." }
     }
   };
   var tragusBasis = piercingSchritte(tragusO);

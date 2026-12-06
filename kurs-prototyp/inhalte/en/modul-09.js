@@ -87,14 +87,14 @@ KURS.module.push({
           "Carefully pull the tube off the jewelry.",
           "Pick up the ball.",
           "Hold the jewelry with the holding pliers and screw the ball on firmly.",
-          "Spray again with Kodan.",
+          "Spray with Kodan.",
           "Show the client the piercing in the mirror."
         ] }
       ],
       fragen: [
         ["What do you hold the jewelry with while screwing on the ball?", ["The holding pliers", "The ball grabber", "The clamp with a window", "The caliper"], "Step 19.", "S. 112"],
-        ["What is sprayed on again after inserting the jewelry?", ["Kodan", "Octenisept", "Ice spray", "Saline solution"], "Step 20.", "S. 112"],
-        ["What do you do once the ball is secure and you have sprayed with Kodan again?", ["Showing the client the piercing in the mirror", "Spraying with Kodan", "Screwing the ball on firmly", "Covering with a bandage"], "Step 21.", "S. 112"]
+        ["What is sprayed on after inserting the jewelry?", ["Kodan", "Octenisept", "Ice spray", "Saline solution"], "Step 20.", "S. 112"],
+        ["What do you do once the ball is secure and you have sprayed with Kodan?", ["Showing the client the piercing in the mirror", "Spraying with Kodan", "Screwing the ball on firmly", "Covering with a bandage"], "Step 21.", "S. 112"]
       ]
     },
     {

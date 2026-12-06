@@ -87,14 +87,14 @@ KURS.module.push({
           "Röhrchen vorsichtig vom Schmuck abziehen.",
           "Kugel greifen.",
           "Schmuck mit der Klemmzange festhalten und die Kugel fest aufdrehen.",
-          "Nochmals mit Kodan einsprühen.",
+          "Mit Kodan einsprühen.",
           "Dem Kunden das Piercing im Spiegel zeigen."
         ] }
       ],
       fragen: [
         ["Womit hältst du den Schmuck fest, während du die Kugel aufdrehst?", ["Mit der Klemmzange", "Mit dem Kugelgreifer", "Mit der Piercing-Zange mit Fenster", "Mit dem Messschieber"], "Schritt 19.", "S. 112"],
-        ["Womit wird nach dem Einsetzen nochmals eingesprüht?", ["Mit Kodan", "Mit Octenisept", "Mit Eisspray", "Mit Kochsalzlösung"], "Schritt 20.", "S. 112"],
-        ["Was tust du, wenn die Kugel fest sitzt und du nochmals mit Kodan eingesprüht hast?", ["Dem Kunden das Piercing im Spiegel zeigen", "Mit Kodan einsprühen", "Die Kugel fest aufdrehen", "Mit Pflaster abkleben"], "Schritt 21.", "S. 112"]
+        ["Womit wird nach dem Einsetzen eingesprüht?", ["Mit Kodan", "Mit Octenisept", "Mit Eisspray", "Mit Kochsalzlösung"], "Schritt 20.", "S. 112"],
+        ["Was tust du, wenn die Kugel fest sitzt und du mit Kodan eingesprüht hast?", ["Dem Kunden das Piercing im Spiegel zeigen", "Mit Kodan einsprühen", "Die Kugel fest aufdrehen", "Mit Pflaster abkleben"], "Schritt 21.", "S. 112"]
       ]
     },
     {
