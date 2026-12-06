@@ -37,7 +37,7 @@ KURS.module.push({
           "Die Stelle desinfizieren (Alkoholtupfer).",
           { nr: "8a", text: "Bei Bedarf rasieren (Einmalrasierer) und danach erneut desinfizieren." },
           "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren.",
-          { nr: "9a", text: "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten. Warum zweimal: Der Alkoholtupfer (Schritt 8) reinigt die Stelle vor dem Anzeichnen, Kodan desinfiziert danach die fertig markierte Stichstelle." },
+          { nr: "9a", text: "Die markierte Stelle nochmals mit einem Alkoholtupfer desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten. Vor dem Stich wird die Haut immer mit Alkoholtupfern desinfiziert, nicht mit Kodan." },
           "Den Kunden schauen lassen, ob es so passt."
         ] },
         { typ: "merke", text: "Schritt 10 ist dein Sicherheitsnetz: Der Kunde sieht die Markierung, bevor gestochen wird. Was jetzt nicht passt, lässt sich noch ändern." },

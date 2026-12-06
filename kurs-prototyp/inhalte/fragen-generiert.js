@@ -1021,12 +1021,12 @@ KURS.lektionsfragen = {
   [
    "Ablauf, Schritt 9: „Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren“. Was kommt als Nächstes?",
    [
-    "Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren",
-    "Die Stelle desinfizieren (Alkoholtupfer)",
+    "Die markierte Stelle nochmals mit einem Alkoholtupfer desinfizieren, ohne die Markierung abzuwischen",
+    "Die Stelle mit Kodan einsprühen",
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Der Kunde betritt den Piercingraum"
    ],
-   "Schritt 9a: Die Stelle mit Hautantiseptikum (zum Beispiel Kodan) desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten.",
+   "Schritt 9a: Die markierte Stelle nochmals mit einem Alkoholtupfer desinfizieren, die Markierung nicht abwischen, Einwirkzeit abwarten. Kodan kommt erst nach dem Einsetzen.",
    "Ergänzung"
   ]
  ],

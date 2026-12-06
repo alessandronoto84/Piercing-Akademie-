@@ -37,7 +37,7 @@ KURS.module.push({
           "Desinfectar la zona (toallita con alcohol).",
           { nr: "8a", text: "Rasurar si hace falta (cuchilla desechable) y volver a desinfectar después." },
           "Marcar los puntos de entrada y de salida de la cánula con el marcador desechable.",
-          { nr: "9a", text: "Desinfectar la zona con un antiséptico cutáneo (por ejemplo, Kodan) sin borrar la marca y esperar el tiempo de actuación. Por qué dos veces: la toallita con alcohol (paso 8) limpia la zona antes de marcar; después, Kodan desinfecta el punto ya marcado." },
+          { nr: "9a", text: "Desinfectar de nuevo la zona marcada con una toallita con alcohol sin borrar la marca y esperar el tiempo de actuación. Antes de perforar, la piel se desinfecta siempre con toallitas con alcohol, no con Kodan." },
           "Dejar que el cliente compruebe si le parece bien."
         ] },
         { typ: "merke", text: "El paso 10 es tu red de seguridad: el cliente ve la marca antes de que se perfore. Lo que ahora no encaje todavía se puede cambiar." },

@@ -37,7 +37,7 @@ KURS.module.push({
           "Disinfect the area (alcohol swab).",
           { nr: "8a", text: "Shave if necessary (disposable razor) and disinfect again afterwards." },
           "Mark the entry and exit points of the cannula with the single-use marker.",
-          { nr: "9a", text: "Disinfect the area with a skin antiseptic (for example Kodan) without wiping off the marking, and wait for the contact time. Why twice: the alcohol swab (step 8) cleans the area before marking; Kodan then disinfects the marked piercing site." },
+          { nr: "9a", text: "Disinfect the marked area again with an alcohol swab without wiping off the marking, and wait for the contact time. Before piercing, the skin is always disinfected with alcohol swabs, not with Kodan." },
           "Let the client check whether it looks right."
         ] },
         { typ: "merke", text: "Step 10 is your safety net: the client sees the marking before the piercing is done. Anything that isn’t right can still be changed now." },
