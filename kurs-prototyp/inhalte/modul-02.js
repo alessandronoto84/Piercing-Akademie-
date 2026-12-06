@@ -48,6 +48,7 @@ KURS.module.push({
         { typ: "liste", titel: "Mindestalter: Empfehlung der Akademie", punkte: ["Ohrlöcher (Lobe): ab 10 Jahren", "Andere Piercings: ab 14 Jahren", "Knorpelpiercings: ab 18 Jahren", "Brust- und Intimpiercings: ab 18 Jahren", "Unter 18 immer nur mit schriftlicher Einwilligung der Erziehungsberechtigten"] },
         { typ: "merke", text: "Ab welchem Alter du stichst, entscheidest du für dein Studio selbst. Die Altersgrenzen oben sind die Empfehlung der Akademie." },
         { typ: "text", text: "Die Einverständniserklärung fragt deshalb Geburtsdatum und Ausweisnummer ab. Bei Minderjährigen und bei Volljährigen unter gesetzlicher Betreuung unterschreibt zusätzlich die erziehungsberechtigte Person bzw. der rechtliche Betreuer." },
+        { typ: "text", text: "Bei unter 18-Jährigen kommt ein Erziehungsberechtigter immer persönlich mit. Er zeigt seinen Ausweis, und du prüfst auch den Ausweis des Jugendlichen. Er unterschreibt die Einwilligung vor Ort und darf beim Stechen dabei sein. Die Einwilligung bewahrst du mindestens 10 Jahre auf." },
         { typ: "ergaenzung", text: "In der Piercing Akademie gilt: Teilnehmende sind mindestens 18 Jahre alt, und alle Modelle am Praxistag sind volljährig." }
       ],
       fragen: [

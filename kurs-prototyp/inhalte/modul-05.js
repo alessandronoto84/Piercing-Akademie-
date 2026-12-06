@@ -16,12 +16,12 @@ KURS.module.push({
           "Händewaschen vor Dienstbeginn und bei Verschmutzung, mit hautfreundlicher Waschlotion; Abtrocknen mit Einmalhandtüchern",
           "Händedesinfektion mit speziellem Mittel (mindestens 30 Sekunden) aus einem geeigneten Spender",
           "Sterile bzw. Einweg-Werkzeuge mit Hautkontakt (Zangen, Nadeln, Ersteinsätze)",
-          "Reinigung und Desinfektion von Gegenständen ohne Kontakt zum Sterilfeld (zum Beispiel Taschenlampe oder Messschieber)",
+          "Reinigung und Desinfektion von Gegenständen ohne Kontakt zum Sterilfeld (zum Beispiel Taschenlampe oder ein Messschieber, der nur Schmuck misst)",
           "Spülen von medizinischen Instrumenten getrennt vom Piercingraum",
           "Arbeitskleidung regelmäßig mit kochheißem Wasser und Waschmittel waschen",
           "Fußboden und Arbeitsflächen mit geeigneten Mitteln reinigen"
         ] },
-        { typ: "merke", text: "Steril (einzeln verpackt sterilisiert oder steriles Einwegmaterial) ist alles, was Haut, Schleimhaut, Stichkanal, Kanüle bzw. Kunststoffüberzug oder den Ersteinsatz berührt. Dazu gehören auch Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, die Zangen und die Einführhilfe; diese Werkzeuge lernst du in Modul 7 kennen. Nur Gegenstände ohne Kontakt zum Sterilfeld, zum Beispiel Taschenlampe oder Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert." }
+        { typ: "merke", text: "Steril (einzeln verpackt sterilisiert oder steriles Einwegmaterial) ist alles, was Haut, Schleimhaut, Stichkanal, Kanüle bzw. Kunststoffüberzug oder den Ersteinsatz berührt. Dazu gehören auch Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, die Zangen und die Einführhilfe; diese Werkzeuge lernst du in Modul 7 kennen. Nur Gegenstände ohne Kontakt zum Sterilfeld, zum Beispiel Taschenlampe oder Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Ein Messschieber, der am Kunden die Haut berührt, ist steril: ein steriler Einweg-Messschieber aus Kunststoff oder ein Edelstahl-Messschieber, der im Sterilbeutel autoklaviert wurde. Er liegt im sterilen Tray." }
       ],
       fragen: [
         ["Wie lange desinfizierst du die Hände mindestens?", ["30 Sekunden", "10 Sekunden", "90 Sekunden", "3 Minuten"], "Mindestens 30 Sekunden bzw. nach Herstellerangabe.", "S. 16"],
@@ -83,14 +83,15 @@ KURS.module.push({
           ["haende-6", "Schritt 6"],
           ["haende-7", "Schritt 7"],
           ["haende-8", "Schritt 8"]
-        ], text: "Jeder Schritt wird mehrmals wiederholt, bis die Einwirkzeit erreicht ist." }
+        ], text: "Jeder Schritt wird mehrmals wiederholt, bis die Einwirkzeit erreicht ist." },
+        { typ: "merke", text: "So machst du es vor dem Piercen: ein VAH-gelistetes Mittel auf Alkoholbasis, etwa 3 ml (eine Hohlhand voll), 30 Sekunden nach der Einreibemethode EN 1500 einreiben, bis die Hände trocken sind. Danach ziehst du sterile Handschuhe an. Behandschuhte Hände werden nicht desinfiziert: Berührt ein Handschuh etwas Unsteriles, ziehst du ihn aus, desinfizierst die Hände und ziehst neue sterile Handschuhe an." }
       ],
       fragen: [
         ["Was soll die hygienische Händedesinfektion vor allem beseitigen?", ["Die transiente Hautflora", "Die residente Hautflora", "Bakteriensporen", "Sichtbaren Schmutz"], "Sie verhindert Übertragung zwischen Kunden.", "S. 19"],
         ["Wann führst du die hygienische Händedesinfektion durch?", ["Vor und nach dem Kontakt mit dem Kunden", "Nur vor dem Kundenkontakt", "Nur nach dem Ausziehen der Handschuhe", "Einmal morgens vor Dienstbeginn"], "Dazu vor sterilen Tätigkeiten und nach infektiösem Material.", "S. 19"],
         ["Welche Bereiche der Hand sind besonders zu beachten?", ["Handgelenke, Daumen, Fingerspitzen und Fingerzwischenräume", "Handflächen und Handrücken, der Rest folgt von selbst", "Nur die Fingerspitzen und die Nägel", "Nur die Nagelfalze und die Handflächen"], "Sie müssen dauerhaft benetzt sein.", "S. 19"],
         ["Wie lange wird eingerieben?", ["Über die vom Hersteller empfohlene Einwirkzeit", "Bis die Hände trocken sind, egal wie lange", "Genau 10 Sekunden", "Bis zum Ellenbogen, dann sofort Handschuhe"], "Mindestens 30 Sekunden.", "S. 19"],
-        ["Fall: Du hast den Mülleimer berührt und willst die Kanüle vorbereiten. Was tust du?", ["Hände erneut desinfizieren", "Die Handschuhe wechseln genügt ohne Desinfektion", "Die Hände kurz mit Wasser abspülen", "Weiterarbeiten, weil der Deckel desinfiziert ist"], "Nach Kontakt mit der Umgebung und vor sterilen Tätigkeiten desinfizieren.", "S. 19"]
+        ["Fall: Du trägst sterile Handschuhe, hast den Mülleimer berührt und willst die Kanüle vorbereiten. Was tust du?", ["Handschuhe ausziehen, Hände desinfizieren, neue sterile Handschuhe anziehen", "Die Handschuhe wechseln genügt ohne Desinfektion", "Die behandschuhten Hände desinfizieren und weiterarbeiten", "Weiterarbeiten, weil der Deckel desinfiziert ist"], "Behandschuhte Hände werden nicht desinfiziert. Nach dem Ausziehen der Handschuhe folgt die hygienische Händedesinfektion, dann ziehst du neue sterile Handschuhe an (Modul 9).", "S. 19"]
       ]
     },
     {
@@ -98,6 +99,7 @@ KURS.module.push({
       seite: "S. 21",
       inhalt: [
         { typ: "text", text: "Mit der chirurgischen Händedesinfektion soll die transiente Hautflora zerstört und die residente Hautflora reduziert werden. Sie wird vor operativen Eingriffen durchgeführt. Zwar trägt der Chirurg sterile Handschuhe, doch die Desinfektion verhindert die Übertragung von Keimen über den Handschuhschaft." },
+        { typ: "merke", text: "Gut zu wissen: Die chirurgische Händedesinfektion brauchst du beim Piercen nicht, sie ist Hintergrundwissen. Vor dem Piercen gilt die hygienische Händedesinfektion aus der vorigen Lektion, danach ziehst du sterile Handschuhe an." },
         { typ: "text", text: "Voraussetzung: Fingernägel kurz und rund geschnitten, keine Nagelbettverletzung. Bei Bedarf gibt es desinfizierte Kunststoffbürsten für die Fingernägel." },
         { typ: "schritte", punkte: [
           "Desinfektionsmittel in die trockene, gereinigte Hand geben; den Spender mit dem Ellenbogen betätigen.",
@@ -203,7 +205,7 @@ KURS.module.push({
           "Der Arbeitsplatz ist deutlich vom übrigen Studio getrennt, am besten ein eigener Raum.",
           "Behandlung und Aufbereitung trennst du räumlich, damit sich benutzte Instrumente und Sterilgut nicht kreuzen (unreine und reine Seite).",
           "Im Arbeitsbereich stehen nur die Möbel und Gegenstände, die für das Piercen unbedingt nötig sind.",
-          "Während des Piercens halten sich nur Piercer und Kunde dort auf, keine Haustiere oder Zuschauer.",
+          "Während des Piercens halten sich nur Piercer und Kunde dort auf, keine Haustiere oder Zuschauer. Ausnahme: Bei Minderjährigen darf der Erziehungsberechtigte dabei sein.",
           "Liege und Mobiliar, die mit Blut oder Sekreten in Kontakt kommen können, haben eine glatte, abwaschbare Oberfläche (eventuell Einweg-Liegenbezüge).",
           "In der Nähe ein Waschbecken mit fließendem Wasser, Wandspendern und Einmalhandtüchern, ohne Handkontakt bedienbar und ohne Wasserspritzer am Arbeitsbereich."
         ] },
@@ -212,7 +214,7 @@ KURS.module.push({
         { typ: "merke", text: "Alle wiederverwendbaren Instrumente, Geräte, Werkzeuge und Arbeitsflächen, die während der Behandlung mit Blut oder anderen Körperflüssigkeiten verunreinigt wurden oder verunreinigt sein könnten, werden anschließend sorgfältig desinfiziert." }
       ],
       fragen: [
-        ["Wer darf sich während des Piercens im Arbeitsbereich aufhalten?", ["Nur der Piercer und der Kunde", "Eine Begleitperson, wenn sie Abstand hält", "Auszubildende ohne Handschuhe", "Eine Begleitperson, wenn die Kundin Angst hat"], "Keine Zuschauer.", "S. 26"],
+        ["Wer darf sich während des Piercens im Arbeitsbereich aufhalten?", ["Nur der Piercer und der Kunde", "Eine Begleitperson, wenn sie Abstand hält", "Auszubildende ohne Handschuhe", "Eine Begleitperson, wenn die Kundin Angst hat"], "Keine Zuschauer. Einzige Ausnahme: Bei Minderjährigen darf der Erziehungsberechtigte dabei sein.", "S. 26"],
         ["Was muss klar sichtbar und schnell zugänglich im Studio hängen?", ["Ein aktueller Erste-Hilfe-Kasten", "Der Rahmenhygieneplan", "Die Preisliste", "Der Gewerbeschein"], "Dazu die Notfallnummern.", "S. 26"],
         ["Welche Oberfläche brauchen Liege und Möbel?", ["Glatt und abwaschbar", "Aus Kunstleder mit Ziernähten", "Aus Stoff mit Schonbezug", "Aus lackiertem Holz mit Fugen"], "Eventuell Einweg-Liegenbezüge.", "S. 26"],
         ["Warum werden Behandlung und Aufbereitung räumlich getrennt?", ["Damit benutzte Instrumente und Sterilgut sich nicht kreuzen", "Damit Kunden die Aufbereitung nicht sehen", "Damit du kürzere Wege hast", "Weil der Autoklav Wärme abgibt"], "Unreine und reine Seite bleiben getrennt.", "Ergänzung"],
@@ -308,7 +310,7 @@ KURS.module.push({
           "Spender brauchen ein Sichtfenster, durch das das Etikett erkennbar ist."
         ] },
         { typ: "achtung", text: "Kanülen und Nadeln sind immer steriles Einwegmaterial und kommen sofort nach dem Stich in den Nadelabwurfbehälter; sie werden nie aufbereitet. Wiederverwendbare Instrumente, die Haut, Stichkanal, Überzug oder Ersteinsatz berühren (Klemmen, Schere, Kugelgreifer, Klemmzange), werden nach jeder Behandlung aufbereitet, im Autoklav sterilisiert und steril verpackt gelagert, sofern du kein steriles Einwegmaterial verwendest. Nur der Autoklav tötet auch Bakteriensporen ab." },
-        { typ: "text", text: "Die zu sterilisierenden Geräte werden idealerweise einzeln in Sterilisationsbeuteln verpackt und aufbewahrt. Bei unverpackter Aufbewahrung in Containern ist auch der Container zu sterilisieren. Vor dem Sterilisieren werden die Instrumente im Ultraschallbad gereinigt und desinfiziert; verschiedene Metalle dabei nicht mischen. Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa Taschenlampe oder Messschieber, werden lediglich gereinigt und desinfiziert." }
+        { typ: "text", text: "Die zu sterilisierenden Geräte werden idealerweise einzeln in Sterilisationsbeuteln verpackt und aufbewahrt. Bei unverpackter Aufbewahrung in Containern ist auch der Container zu sterilisieren. Vor dem Sterilisieren werden die Instrumente im Ultraschallbad gereinigt und desinfiziert; verschiedene Metalle dabei nicht mischen. Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa Taschenlampe oder ein Messschieber, der nur Schmuck misst, werden lediglich gereinigt und desinfiziert. Ein Messschieber, der am Kunden die Haut berührt, wird wie die Instrumente im Sterilbeutel autoklaviert." }
       ],
       fragen: [
         ["Was bedeutet „viruzid“?", ["Wirksam gegen Viren", "Wirksam gegen Pilze", "Wirksam gegen Bakteriensporen", "Wirksam gegen Bakterien"], "Mittel für Flächen und Instrumente sollten viruzid sein.", "S. 35"],

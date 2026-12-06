@@ -41,7 +41,7 @@ KURS.module.push({
           ["Lobe, nur wenn ein Tunnel gewünscht ist", "14G (orange)", "2,2 mm"]
         ] },
         { typ: "grafik", id: "gauge" },
-        { typ: "merke", text: "Standard der Akademie: 18G-Kanüle für 1,2-mm-Schmuck, 16G-Kanüle für 1,6-mm-Schmuck. Die 14G-Kanüle nimmt die Akademie nur für das Prinz Albert (Datenblatt S. 98) und beim Lobe, wenn ein Tunnel gewünscht ist; sonst wird das Lobe mit 18G gestochen. Die Kanüle ist also eine Gauge-Stufe dünner benannt als der Schmuck, aber im Durchmesser etwas dicker." },
+        { typ: "merke", text: "Standard der Akademie: 18G-Kanüle für 1,2-mm-Schmuck, 16G-Kanüle für 1,6-mm-Schmuck. Die 14G-Kanüle nimmt die Akademie nur für das Prinz Albert (Datenblatt S. 98) und beim Lobe, wenn ein Tunnel gewünscht ist; sonst wird das Lobe mit 18G gestochen. Die Kanüle ist also eine Gauge-Stufe dünner benannt als der Schmuck, aber im Durchmesser etwas dicker. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht: Beides gehört zu Gruppe C (Modul 8)." },
         { typ: "liste", punkte: [
           "Je größer die Gauge-Zahl, desto dünner: Das gilt für Kanülen und Schmuck gleichermaßen.",
           "Der Schmuck wird in den Kunststoffüberzug der Kanüle gesteckt. Die Kanüle ist deshalb etwas dicker als der Schmuck, der durch sie hindurchgeht.",
@@ -68,14 +68,14 @@ KURS.module.push({
       titel: "Biopsiestanzen",
       seite: "S. 65",
       inhalt: [
-        { typ: "text", text: "Biopsiestanzen (Biopsy Punch) für die Haut sind für die einmalige Stanzung konzipiert und in verschiedenen Größen bzw. Durchmessern erhältlich. Das Hautgewebe wird bei der Stanzung nur geringfügig traumatisiert, so dass eine schnelle Wundheilung möglich ist." },
-        { typ: "text", text: "Eingesetzt werden sie hauptsächlich für Dermal Anchor, Tunnel und Conch. Im Datenblatt steht der Punch auch bei Tragus und Surface; als Anfänger stichst du dort mit der Kanüle." },
+        { typ: "text", text: "Biopsiestanzen (Biopsy Punch) für die Haut sind für die einmalige Stanzung konzipiert und in verschiedenen Größen bzw. Durchmessern erhältlich. Die Stanzung selbst traumatisiert das Hautgewebe nur geringfügig. Anders als die Kanüle entfernt die Stanze aber ein Stück Gewebe, beim Conch ein Stück Knorpel: Es blutet stärker, und die Heilung dauert länger." },
+        { typ: "text", text: "Eingesetzt werden sie hauptsächlich für Dermal Anchor und Tunnel, manchmal auch bei Tragus, Conch und Surface; als Anfänger stichst du dort mit der Kanüle. Jede Punch-Technik gehört zu Gruppe C (Modul 8)." },
         { typ: "foto", id: "biopsiestanze", text: "Biopsiestanze (Biopsy Punch)." }
       ],
       fragen: [
         ["Wofür sind Biopsiestanzen konzipiert?", ["Für die einmalige Stanzung der Haut", "Für mehrfache Verwendung nach Autoklavieren", "Zum Dehnen abgeheilter Stichkanäle", "Zum Kürzen des Kunststoffüberzugs"], "In verschiedenen Durchmessern erhältlich.", "S. 65"],
-        ["Wofür werden Biopsiestanzen vor allem eingesetzt?", ["Dermal Anchor, Tunnel und Conch", "Zunge, Lippe und Augenbraue", "Zunge und Lippenbändchen", "Bauchnabel und Brustwarze"], "Sie stanzen die Haut einmalig.", "S. 65"],
-        ["Wie stark wird das Gewebe bei einer Stanzung traumatisiert?", ["Nur geringfügig", "Stärker als bei einer Kanüle", "Gar nicht, weil kein Gewebe entfernt wird", "So stark, dass immer genäht werden muss"], "So ist schnelle Heilung möglich.", "S. 65"]
+        ["Wofür werden Biopsiestanzen vor allem eingesetzt?", ["Dermal Anchor und Tunnel", "Zunge, Lippe und Augenbraue", "Zunge und Lippenbändchen", "Bauchnabel und Brustwarze"], "Sie stanzen die Haut einmalig.", "S. 65"],
+        ["Warum stichst du als Anfänger nicht mit dem Punch?", ["Die Stanze entfernt Gewebe: Es blutet stärker und heilt länger", "Weil eine Stanze nur einmal verwendet werden darf", "Weil die Stanze den Schmuck verbiegt", "Weil ein Punch nur am Ohrläppchen erlaubt ist"], "Jede Punch-Technik gehört zu Gruppe C (Modul 8); als Anfänger stichst du mit der Kanüle.", "Akademie"]
       ]
     },
     {
@@ -83,11 +83,11 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Piercingzange, Braunüle, Nadelauffangrohr und Kugelgreifer auf steriler Abdeckung.", schleife: true },
-        { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septum-Zange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8). Die Klemme nimmst du erst ab, wenn die Stahlnadel herausgezogen ist (Modul 9, Schritt 13)." },
-        { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ein Dauerwerkzeug: Sie wird nach jedem Kunden sterilisiert und wiederverwendet. Beide halten die Stelle gleich gut, du kannst sie austauschen." },
+        { typ: "text", text: "Piercing-Zangen bzw. Klemmen halten die zu piercende Stelle, damit die Haut beim Stechen in Position bleibt. Für verschiedene Piercings gibt es verschiedene Zangen, zum Beispiel Snaptile, Gazeklemme, Septum-Zange, Traguszange oder Zungenklemme. Welche passt, steht im jeweiligen Datenblatt (Modul 8). Die Klemme nimmst du erst ab, wenn die Stahlnadel herausgezogen und im Nadelabwurfbehälter ist (Modul 9, Schritte 13 und 13a)." },
+        { typ: "merke", text: "Einmal- oder Dauerwerkzeug: Das Snaptile ist ein steriles Einmalwerkzeug und wird nach dem Kunden entsorgt. Die Gazeklemme ist ebenfalls steril, entweder als Einweg-Gazeklemme oder als Dauerwerkzeug, das nach jedem Kunden autoklaviert wird. Standard der Akademie ist das Snaptile; die Gazeklemme nimmst du dort, wo das Snaptile zu klein ist, zum Beispiel bei Zunge, Bauchnabel und Brustwarze. Was gilt, steht im Datenblatt." },
         { typ: "text", text: "Einige Piercings lassen sich nicht mit einer Zange stechen. Bei Piercings in der inneren Ohrmuschel, zum Beispiel Rook und Daith, nutzt man das Nadelauffangrohr (Receiving Tube). Es verhindert, dass die Kanüle das umliegende Gewebe verletzt." },
         { typ: "galerie", titel: "Zangen und Nadelauffangrohr", bilder: [["piercingzange", "Piercing-Zangen und Klemmen"], ["nadelauffangrohr", "Nadelauffangrohr"]] },
-        { typ: "praxis", text: "Manche Piercings, etwa Helix oder Bauchnabel, können auch freihand gestochen werden. Bei anderen, zum Beispiel dem Industrial, nennt das Datenblatt keine Klemme: Dort stichst du freihand, auch als Anfänger. Das setzt eine sichere Hand voraus, deshalb übst du das Freihandstechen am Übungsmodell (Silikonohr), bevor du es am Kunden machst." }
+        { typ: "praxis", text: "Bei manchen Piercings nennt das Datenblatt als Standard „freihand“, zum Beispiel beim Industrial (Gruppe B). Das setzt eine sichere Hand voraus, deshalb übst du das Freihandstechen am Übungsmodell (Silikonohr), bevor du es am Kunden machst." }
       ],
       fragen: [
         ["Wozu dient eine Piercing-Zange bzw. Klemme?", ["Sie hält die Stelle, damit die Haut beim Stechen in Position bleibt", "Sie hält den Schmuck beim Aufdrehen der Kugel", "Sie fängt die Kanüle bei Rook und Daith auf", "Sie spreizt Klemmkugelringe"], "Es gibt viele Zangen für verschiedene Piercings.", "S. 65"],
@@ -148,7 +148,7 @@ KURS.module.push({
       seite: "S. 35",
       inhalt: [
         { typ: "merke", text: "Steril sein muss alles, was die Haut verletzt, mit Blut in Kontakt kommt oder Stichkanal, Kunststoffüberzug, Kugel oder Ersteinsatz berührt: Klemmen, Nadelauffangrohr, Schere, Kugelgreifer, Pinzette, Klemmzange, Ringöffnungs- und Ringschließzange, Einführhilfe. Kanülen sind steriles Einwegmaterial; wiederverwendbare Instrumente werden nach jedem Kunden aufbereitet und im Autoklav sterilisiert." },
-        { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe oder der Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
+        { typ: "text", text: "Nur Gegenstände ohne Kontakt zum Sterilfeld, etwa die Taschenlampe oder der Messschieber außerhalb des Sterilfelds, werden gereinigt und desinfiziert. Ein Messschieber, der am Kunden die Haut berührt, ist steril und liegt im sterilen Tray. Benutzte Kanülennadeln kommen sofort in den Nadelabwurfbehälter." },
         { typ: "text", text: "Warum auch Schere, Kugelgreifer und Klemmzange steril sein müssen: Die Schere schneidet den Kanülenansatz direkt am Überzug ab, der im frischen Stichkanal steckt, der Kugelgreifer hält die Kugel, die auf den Ersteinsatz kommt, und die Klemmzange hält den Ersteinsatz." }
       ],
       fragen: [

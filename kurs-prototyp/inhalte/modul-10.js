@@ -19,7 +19,8 @@ KURS.module.push({
           "Nicht auf dem frischen Piercing schlafen; Druck und Reibung vermeiden (Kleidung, Haare, Kopfhörer, Telefon).",
           "In der Heilungszeit Schwimmbad, Badesee, Sauna und Solarium möglichst meiden.",
           "Nach Zungen- und Lippenpiercings: Eiswürfel (zum Beispiel aus Kamillentee) gegen die Schwellung; in der Heilungszeit möglichst nicht rauchen und keinen Alkohol trinken.",
-          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit Pflaster schützen.",
+          "Bei Bauchnabel und Brustwarze: in den ersten 3 Tagen mit frischem Pflaster schützen, vor allem gegen Reibung durch die Kleidung. Lässt sich Schwimmen in der Heilungszeit nicht vermeiden, ein wasserdichtes Wundpflaster nehmen.",
+          "Nach den 2 Wochen bis zur vollständigen Abheilung: einmal täglich beim Duschen mit klarem Wasser abspülen oder mit Kochsalzlösung besprühen und mit Einmal-Papier trocken tupfen. Weiter nicht drehen, nicht wechseln, nicht baden oder schwimmen. Im Mund wird Chlorhexamed nach den 2 Wochen abgesetzt; danach spült der Kunde nach dem Essen mit Wasser oder einer alkoholfreien Mundspülung.",
           "Den Schmuck erst nach vollständiger Abheilung wechseln.",
           "Sofort zum Arzt bei Fieber, sich ausbreitender Rötung, starker oder zunehmender Schwellung und Schmerzen, Eiter oder wenn am Ohrknorpel die ganze Ohrmuschel heiß und rot wird. Den Schmuck nicht selbst herausnehmen, das entscheidet der Arzt."
         ] },
@@ -55,14 +56,14 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Jeder Mensch heilt anders, und einige Umstände beeinflussen die Heilungszeit. Die folgenden Zeiten sind Richtwerte, wenn das Piercing optimal und ohne Komplikationen verheilt." },
         { typ: "tabelle", kopf: ["Piercing", "Abheilzeit"], zeilen: [
-          ["Knorpelpiercings", "mindestens 3 Monate"], ["Lobe", "ca. 2 Monate"], ["Bauchnabel", "ca. 4 bis 6 Monate"], ["Labret", "ca. 1 bis 2 Monate"], ["Lippenbändchen", "ca. 1 Monat"], ["Zunge", "ca. 1 Monat"], ["Brustwarze", "3 bis 12 Monate"], ["Augenbraue", "ca. 1 Monat"], ["Intim", "2 bis 3 Monate"]
+          ["Knorpelpiercings", "mindestens 3 Monate"], ["Lobe", "ca. 2 Monate"], ["Bauchnabel", "ca. 4 bis 6 Monate"], ["Labret", "ca. 1 bis 2 Monate"], ["Lippenbändchen", "ca. 1 Monat"], ["Zunge", "ca. 1 Monat"], ["Brustwarze", "3 bis 12 Monate"], ["Augenbraue", "ca. 1 Monat"], ["Septum", "ca. 2 bis 3 Monate"], ["Nostril", "ca. 3 bis 6 Monate (wie Knorpel: mindestens 3 Monate)"], ["Surface", "6 bis 12 Monate, oft länger"], ["Intim", "2 bis 3 Monate (Ausnahmen: Frenulum schneller, etwa 1 bis 2 Monate; Christina und Pubic langsamer, wie Surface 6 bis 12 Monate)"]
         ] },
         { typ: "diagramm", titel: "Abheilzeiten im Vergleich", einheit: "Monate, Richtwerte bei komplikationsfreier Heilung", max: 12, schritt: 1,
-          alt: "Balkendiagramm der Abheilzeiten in Monaten: Zunge, Lippenbändchen und Augenbraue etwa 1, Labret 1 bis 2, Lobe etwa 2, Intim 2 bis 3, Knorpel mindestens 3, Bauchnabel 4 bis 6, Brustwarze 3 bis 12 Monate.",
-          text: "Dunkel: Richtwert bzw. Untergrenze, hell: Spanne. Zunge, Lippenbändchen und Augenbraue heilen am schnellsten; Knorpel, Bauchnabel und Brustwarze brauchen am längsten.",
-          zeilen: [["Zunge", 1, null, false, "ca. 1"], ["Lippenbändchen", 1, null, false, "ca. 1"], ["Augenbraue", 1, null, false, "ca. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "ca. 2"], ["Intim", 2, 3, false, "2–3"], ["Knorpel", 3, null, true, "mindestens 3"], ["Bauchnabel", 4, 6, false, "4–6"], ["Brustwarze", 3, 12, false, "3–12"]] },
-        { typ: "ergaenzung", text: "Nenne dem Kunden die Zeit aus der Tabelle und sag dazu: Bei manchen dauert es länger. Lieber zu lange warten als zu früh wechseln." },
-        { typ: "achtung", text: "Erst nach vollständiger Ausheilung darf der Schmuck gewechselt werden, sonst besteht die Gefahr von Komplikationen wie einer Infektion. Ausnahmen sind das Kürzen des Ersteinsatzes (zum Beispiel bei der Zunge) und ein Wechsel wegen Komplikationen: Das macht nur der Piercer, steril und mit Material, das als Ersteinsatz geeignet ist." }
+          alt: "Balkendiagramm der Abheilzeiten in Monaten: Zunge, Lippenbändchen und Augenbraue etwa 1, Labret 1 bis 2, Lobe etwa 2, Septum 2 bis 3, Intim 2 bis 3, Knorpel mindestens 3, Nostril 3 bis 6, Bauchnabel 4 bis 6, Surface 6 bis 12, Brustwarze 3 bis 12 Monate.",
+          text: "Dunkel: Richtwert bzw. Untergrenze, hell: Spanne. Zunge, Lippenbändchen und Augenbraue heilen am schnellsten; Knorpel, Bauchnabel, Surface und Brustwarze brauchen am längsten.",
+          zeilen: [["Zunge", 1, null, false, "ca. 1"], ["Lippenbändchen", 1, null, false, "ca. 1"], ["Augenbraue", 1, null, false, "ca. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "ca. 2"], ["Septum", 2, 3, false, "2–3"], ["Intim", 2, 3, false, "2–3"], ["Knorpel", 3, null, true, "mindestens 3"], ["Nostril", 3, 6, false, "3–6"], ["Bauchnabel", 4, 6, false, "4–6"], ["Surface", 6, 12, false, "6–12"], ["Brustwarze", 3, 12, false, "3–12"]] },
+        { typ: "ergaenzung", text: "Nenne dem Kunden die Zeit aus der Tabelle und sag dazu: Bei manchen dauert es länger. Die Angaben in den Quellen streuen stark; die Akademie wählt jeweils die vorsichtigere Mitte. Lieber zu lange warten als zu früh wechseln." },
+        { typ: "achtung", text: "Erst nach vollständiger Ausheilung darf der Schmuck gewechselt werden, sonst besteht die Gefahr von Komplikationen wie einer Infektion. Ausnahmen sind das Kürzen des Ersteinsatzes (zum Beispiel bei der Zunge nach 10 bis 14 Tagen, Ablauf im Datenblatt Zunge in Modul 8) und ein Wechsel wegen Komplikationen: Das macht nur der Piercer, steril und mit Material, das als Ersteinsatz geeignet ist." }
       ],
       fragen: [
         ["Sind die Abheilzeiten feste Garantien?", ["Nein, es sind Richtwerte bei optimaler Heilung", "Ja, für gesunde Erwachsene", "Ja, wenn die Pflege eingehalten wird", "Nur bei PTFE-Schmuck"], "Jeder Mensch heilt anders.", "S. 49"],

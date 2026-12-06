@@ -120,7 +120,8 @@ KURS.module.push({
           "Innengewinde oder gewindelos (Push-Pin): Der Stab ist glatt und reibt nicht durch den frischen Stichkanal.",
           "Spiegelglatt polierte Oberfläche ohne Kratzer, Grate oder Gussnähte; Kanten gerundet.",
           "Autoklavierbar; steril verpackt oder vor dem Einsatz sterilisiert.",
-          "Nickelabgabe nach EU-Recht: höchstens 0,2 µg pro cm² und Woche für Schmuck in frischen Piercings (Modul 11)."
+          "Nickelabgabe nach EU-Recht: höchstens 0,2 µg pro cm² und Woche für Schmuck in frischen Piercings (Modul 11).",
+          "Glitzerstein am Ersteinsatz nur, wenn er fest gefasst ist (mit Krappen oder in einer Zarge, also einer Fassung rundum), das ganze Teil steril ist, aus Implantat-Titan bzw. PTFE besteht und der Stein außen sitzt, nicht im Stichkanal. Glitzerkugeln mit Kunstharz und geklebte Steine sind als Ersteinsatz nicht erlaubt; fällt ein Stein heraus, ersetzt du das ganze Schmuckstück."
         ] },
         { typ: "ergaenzung", text: "Fachverbände von Piercern lassen auch Implantatstahl und Gold als Ersteinsatz zu. Die Akademie bleibt bei ihrer strengeren Regel: G23-Titan oder PTFE." }
       ],
@@ -177,7 +178,8 @@ KURS.module.push({
         { typ: "achtung", text: "Der Ersteinsatz muss stets eine Überlänge von etwa 4 mm haben. Der frische Stichkanal kann anschwellen und darf während der Heilungsphase niemals durch Kugeln oder Plättchen verschlossen bzw. eingeengt werden. Das gilt für Stäbe; bei Ringen (zum Beispiel Helix, Septum, Prinz Albert) kommt es auf einen ausreichend großen Innendurchmesser an." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Miss die Stelle mit dem Messschieber (einem Messwerkzeug, das Schmuck und Abstände millimetergenau misst; mehr dazu in Modul 7) und plane die Überlänge ein, bevor du den Ersteinsatz aus der Sterilverpackung nimmst. Nach der Abheilung kann ein kürzerer Zweiteinsatz folgen." }
+        { typ: "praxis", text: "Miss die Stelle mit dem Messschieber (einem Messwerkzeug, das Schmuck und Abstände millimetergenau misst; mehr dazu in Modul 7) und plane die Überlänge ein, bevor du den Ersteinsatz aus der Sterilverpackung nimmst. Berührt der Messschieber am Kunden die Haut, muss er steril sein (Modul 9). Nach der Abheilung kann ein kürzerer Zweiteinsatz folgen." },
+        { typ: "merke", text: "Faustregel für Ringe: Innendurchmesser = doppelter Abstand vom Stichkanal zur Kante + etwa 2 mm, aufgerundet auf die nächste lieferbare Größe. Startwerte der Akademie: Septum Hufeisen 1,2 mm mit 8 mm (große Nase: 9 mm), Smiley Hufeisen 1,2 mm mit 6 mm (hohes Bändchen: 8 mm), Helix Klemmkugelring 1,2 mm mit 10 mm. Rook und Daith bekommen zuerst eine Banane, einen Ring (etwa 8–10 mm) erst nach der Heilung. Die Faustregel liegt bewusst über den Werten für abgeheilte Piercings." }
       ],
       fragen: [
         ["Wie viel Überlänge braucht ein Ersteinsatz?", ["Etwa 4 mm", "Etwa 1 mm", "Etwa 8 mm", "Etwa 1 cm"], "Der frische Stichkanal kann anschwellen.", "S. 74"],

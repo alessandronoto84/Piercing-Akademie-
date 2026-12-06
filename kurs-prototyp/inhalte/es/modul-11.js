@@ -56,7 +56,7 @@ KURS.module.push({
           "Plan marco de higiene con plan de limpieza y desinfección (acordarlo con la oficina local de salud pública)",
           "Material estéril: cada lote con fecha de esterilización y número de lote",
           "Registros de control del autoclave (pruebas y revisiones según el manual del equipo y las indicaciones de la autoridad sanitaria)",
-          "Formularios de consentimiento de cada cliente, guardados de forma segura",
+          "Formularios de consentimiento de cada cliente, guardados de forma segura (en el caso de menores, al menos 10 años)",
           "Consentimientos para fotos, antes de publicar imágenes de clientes"
         ] }
       ],
@@ -94,7 +94,16 @@ KURS.module.push({
           "Cánulas, pinzas y material fungible de proveedores especializados en material médico o para estudios."
         ] },
         { typ: "merke", text: "Compra solo a proveedores que te aporten los justificantes indicados arriba: certificado de material para las joyas iniciales, inclusión en la lista VAH para los desinfectantes y envase estéril individual para las cánulas." },
-        { typ: "praxis", text: "Encontrarás una lista de materiales con cantidades (el paquete inicial de la Academia y los modelos de práctica de silicona) en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) para casi todo y Murostar (www.murostar.com) para agujas o cánulas, joyas y expositores de joyas. Las bandejas de instrumental y la solución salina las compras en otro sitio. Con los modelos de práctica de silicona practicas hasta que te sientas seguro." }
+        { typ: "liste", titel: "Vista previa: paquete inicial de la Academia", punkte: [
+          "Cánulas: 50 × 18G y 50 × 16G, además de 30 Snaptiles y 1 tubo receptor. El 14G no lo necesitas al principio.",
+          "Herramientas: 2 pinzas de sujeción, tijeras, pinzas para bolas (2, 3, 4 y 5 mm), calibre, alicates para abrir y para cerrar aros, cónicos de inserción de 1,2 y 1,6 mm.",
+          "Material desechable: 100 pares de guantes desechables estériles, 50 marcadores cutáneos desechables (uno por cliente), 50 bandejas de instrumental desechables, toallitas con alcohol, empapadores desechables, fundas para la camilla, apósitos estériles.",
+          "Desinfección y cuidado: Kodan, desinfectante de superficies y de instrumental, 20 × solución salina, contenedor para objetos punzantes.",
+          "Joyas iniciales, estériles, de titanio o PTFE: labrets de 1,2 mm (7 a 12 mm), barbells de 1,2 y 1,6 mm (lengua: titanio 1,6 × 20 mm), barbells curvos de 1,2 y 1,6 mm, herraduras de 1,2 mm (6, 8 y 9 mm), además de bolas de titanio.",
+          "Modelos de práctica de silicona: oreja, nariz, boca, lengua, ombligo.",
+          "Además: espejo de mano, gomas y pinzas para el pelo, linterna (idealmente de luz verde)."
+        ] },
+        { typ: "praxis", text: "Arriba ya ves una vista previa del paquete inicial. La lista completa de materiales con cantidades y la oferta para cambiar de paquete están en la página final «Cierre: lista de materiales y oferta»; se abre en cuanto apruebes el simulacro de examen. Allí aparecen también las tiendas donde compramos: Youlindo (tienda asociada de la Academia, www.youlindo.de) para casi todo y Murostar (www.murostar.com) para agujas o cánulas, joyas y expositores de joyas. Las bandejas de instrumental y la solución salina se encuentran a buen precio en distintos proveedores; compara tú mismo los precios. Con los modelos de práctica de silicona practicas hasta que te sientas seguro." }
       ],
       fragen: [
         ["¿Qué joyas iniciales compras?", ["Titanio G23 o PTFE con certificado de material", "316L, porque es más barato", "Titanio oro circonio", "Acero 303"], "Ver módulo 6.", "S. 56"],
@@ -110,7 +119,7 @@ KURS.module.push({
           "Antes de cada piercing, un formulario de consentimiento por escrito (módulo 2).",
           "Comprobar la edad (módulo 2): la Academia recomienda los agujeros en el lóbulo (lobe) a partir de los 10 años, los demás piercings a partir de los 14 y los de cartílago, pezón e íntimos a partir de los 18; a los menores de 18, solo con el consentimiento por escrito de los padres o tutores legales. A partir de qué edad perforas lo decides tú para tu estudio.",
           "Ninguna promesa de curación, tampoco en la publicidad.",
-          "Rechazas los piercings que no dominas con seguridad; los piercings marcados con «No realizar» no los realizas nunca (módulo 8).",
+          "Rechazas los piercings que no dominas con seguridad: como principiante solo perforas el grupo A y rechazas el grupo C; los piercings marcados con «No realizar» (grupo D) no los realizas nunca (módulo 8).",
           "Si hay complicaciones, remites al cliente a un médico."
         ] }
       ],
@@ -120,6 +129,59 @@ KURS.module.push({
         ["¿El certificado de la Academia sustituye a una autorización oficial?", ["No, es un justificante de participación y formación práctica", "Sí, en Niedersachsen", "Sí, junto con el registro comercial", "Sí, está reconocido por el Estado"], "Deciden la oficina de comercio y la oficina local de salud pública.", "Akademie"],
         ["¿Cuándo publicas fotos de piercings de clientes?", ["Solo tras un consentimiento por escrito", "Enseguida, si no se ve la cara", "Tras un consentimiento verbal", "Al terminar el plazo de desistimiento"], "Ver módulo 2.", "S. 1"],
         ["Caso: un chico de 16 años viene solo y quiere un piercing. ¿Qué haces?", ["Sin el consentimiento por escrito de los padres o tutores legales no perforas", "Perforas si te enseña su documento de identidad", "Perforas un lobe, eso siempre está permitido", "Perforas si él mismo firma el formulario de consentimiento"], "Menores de 18 solo con el consentimiento por escrito de los padres o tutores legales; la Academia recomienda los piercings de cartílago, pezón e íntimos solo a partir de los 18 (módulo 2).", "Modul 2 und 8"]
+      ]
+    },
+    {
+      titel: "¿Cómo sigues después del curso?",
+      seite: "Ergänzung",
+      entwurf: true,
+      inhalt: [
+        { typ: "text", text: "Aquí ves los siguientes pasos después del curso. Los costes son valores orientativos aproximados; lo que rige en tu estado federado lo aclaras con las autoridades locales." },
+        { typ: "liste", titel: "Por dónde empezar", punkte: [
+          "Solo el grupo A del módulo 8: primero lobe y upper lobe, después helix, tragus y nostril.",
+          "En el Paquete Básico practicas antes en el modelo de silicona hasta que te sientas seguro.",
+          "Con el Paquete Práctica o Completo perforas bajo supervisión en el día de práctica.",
+          "Documenta cada piercing: foto, fecha, cicatrización."
+        ] },
+        { typ: "liste", titel: "Dar de alta la actividad", punkte: [
+          "Por regla general no se necesita un permiso especial: basta con dar de alta la actividad en la oficina de comercio. Según la ciudad cuesta unos 20–60 €."
+        ] },
+        { typ: "liste", titel: "Oficina de salud pública", punkte: [
+          "Contacta antes de abrir: plan de higiene, formación en higiene, inspección de los locales.",
+          "El estudio está sometido a vigilancia según el § 36 de la Ley alemana de Protección contra Infecciones, también sin previo aviso.",
+          "Las normas son derecho del estado federado: lee el reglamento de higiene de tu estado.",
+          "Pregunta a la oficina de salud pública: ¿Qué formación en higiene o certificado de competencia se reconoce? ¿Basta con instrumental exclusivamente desechable sin autoclave? ¿Qué requisitos rigen para el local y el lavamanos? ¿Cómo debe ser el plan de higiene?"
+        ] },
+        { typ: "liste", titel: "Certificado de competencia y formación en higiene", punkte: [
+          "Según el estado o la oficina de salud pública, la formación en higiene es obligatoria o muy recomendable.",
+          "Quien reprocesa él mismo instrumental reutilizable (autoclave) suele necesitar un certificado de competencia para el reprocesamiento; los cursos duran unas 30–40 horas.",
+          "Con instrumental exclusivamente desechable, el reprocesamiento se elimina en gran parte.",
+          "Pregunta los costes al proveedor."
+        ] },
+        { typ: "liste", titel: "Primeros auxilios", punkte: [
+          "Un curso de primeros auxilios de 9 unidades lectivas (1 día), renovado cada 2 años; cuesta unos 45–70 €."
+        ] },
+        { typ: "liste", titel: "Seguro de responsabilidad civil", punkte: [
+          "Un seguro de responsabilidad civil profesional que incluya expresamente el piercing no es obligatorio por ley, pero sí muy necesario.",
+          "No todas las aseguradoras cubren el piercing.",
+          "Costes: unos pocos cientos de euros al año; todos los seguros de un estudio juntos, unos 1.000–2.000 € al año. Las primas dependen mucho de cada caso."
+        ] },
+        { typ: "liste", titel: "Costes aproximados", punkte: [
+          "El paquete inicial (vista previa en la lección «Compras»).",
+          "Material por piercing: cánula, Snaptile, bandeja, guantes, marcador cutáneo, gasas, joya inicial estéril y producto de cuidado. Usa para ello tus propios precios de compra.",
+          "Más adelante, si hace falta, un autoclave (esterilizador de vapor clase B) y un baño de ultrasonidos, pero solo si usas instrumental reutilizable."
+        ] },
+        { typ: "liste", titel: "Aspectos legales", punkte: [
+          "Información y consentimiento por escrito; sin información, la intervención es una lesión corporal (módulo 2).",
+          "Con menores: consentimiento de los padres o tutores legales.",
+          "Ni anestesia ni espray de frío (módulo 4).",
+          "Ninguna promesa de curación, por ejemplo con el daith o el piercing antialergia."
+        ] }
+      ],
+      fragen: [
+        ["¿Con qué piercings empiezas después del curso?", ["Solo con el grupo A, primero lobe y upper lobe", "Con todos los piercings del módulo 8", "Primero con el grupo B, porque es con el que más se aprende", "Con surface y dermal anchor"], "Después helix, tragus y nostril. El grupo B, solo cuando perfores los piercings del grupo A con seguridad y sin complicaciones.", "Akademie"],
+        ["¿Qué aclaras con la oficina de salud pública antes de abrir?", ["Plan de higiene, formación en higiene y la inspección de los locales", "Solo los precios de tus piercings", "El alta de la actividad", "Nada, la oficina se pondrá en contacto sola"], "Las normas son derecho del estado federado. El estudio está sometido a vigilancia según la Ley de Protección contra Infecciones, también sin previo aviso.", "Ergänzung"],
+        ["¿Es obligatorio por ley un seguro de responsabilidad civil para piercing?", ["No, pero es muy necesario; no todas las aseguradoras cubren el piercing", "Sí, sin él no puedes dar de alta la actividad", "No, y tampoco hace falta", "Solo en Niedersachsen"], "Pide asesoramiento antes del primer cliente (lección «Seguro y precios»).", "Ergänzung"]
       ]
     }
   ],

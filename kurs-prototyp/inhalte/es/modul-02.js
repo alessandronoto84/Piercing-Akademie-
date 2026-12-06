@@ -48,6 +48,7 @@ KURS.module.push({
         { typ: "liste", titel: "Edad mínima: recomendación de la Academia", punkte: ["Agujeros en el lóbulo (lobe): a partir de los 10 años", "Otros piercings: a partir de los 14 años", "Piercings de cartílago: a partir de los 18 años", "Piercings de pezón e íntimos: a partir de los 18 años", "Menores de 18: siempre solo con el consentimiento por escrito de los padres o tutores legales"] },
         { typ: "merke", text: "A partir de qué edad perforas lo decides tú para tu estudio. Los límites de edad de arriba son la recomendación de la Academia." },
         { typ: "text", text: "Por eso, el formulario de consentimiento pide la fecha de nacimiento y el número del documento de identidad. En el caso de menores y de adultos bajo tutela legal, firma además la persona con la patria potestad o el tutor legal." },
+        { typ: "text", text: "Con menores de 18 años, el padre, la madre o el tutor legal viene siempre en persona. Muestra su documento de identidad y tú compruebas también el del menor. Firma el consentimiento allí mismo y puede estar presente durante la perforación. El consentimiento lo guardas al menos 10 años." },
         { typ: "ergaenzung", text: "En la Piercing Akademie rige lo siguiente: los participantes tienen al menos 18 años y todos los modelos del día de práctica son mayores de edad." }
       ],
       fragen: [

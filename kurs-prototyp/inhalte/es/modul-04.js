@@ -65,7 +65,8 @@ KURS.module.push({
           "Producto",
           "Efecto",
           "Observación"
-        ], zeilen: [["Espray de frío", "El frío intenso y breve insensibiliza las terminaciones nerviosas durante poco tiempo", "Actúa de inmediato"], ["Pomada de lidocaína (Xylocaína)", "Sin receta en la farmacia, por ejemplo como crema EMLA; se absorbe bien a través de la mucosa (boca, zona íntima), también disponible en espray", "Permitida (sin receta, uso externo), aunque la Academia no la recomienda"]] },
+        ], zeilen: [["Espray de frío", "El frío intenso y breve insensibiliza las terminaciones nerviosas durante poco tiempo", "Actúa de inmediato. La Academia no usa espray de frío."], ["Pomada de lidocaína (Xylocaína)", "Sin receta en la farmacia, por ejemplo como crema EMLA; se absorbe bien a través de la mucosa (boca, zona íntima), también disponible en espray", "Permitida (sin receta, uso externo), aunque la Academia no la recomienda"]] },
+        { typ: "merke", text: "La Academia no usa espray de frío ni anestesia: el cliente espira durante la perforación y eso basta. En algunas regiones el espray congelante está prohibido expresamente en los estudios de piercing, y la anestesia inyectada está reservada a los médicos." },
         { typ: "achtung", text: "Al usar lidocaína, respeta siempre el tiempo de actuación, informa sobre los efectos secundarios y descarta interacciones con otros medicamentos (por ejemplo, betabloqueantes, es decir, medicamentos para el ritmo y la frecuencia cardíaca), sobre todo en la boca. Pregunta obligatoriamente al cliente antes sobre la tolerancia: por escrito y de nuevo de forma oral." },
         { typ: "praxis", text: "No tienes que saberte de memoria una lista de medicamentos. Lo importante es esto: si un cliente indica que toma medicamentos y no puedes aclarar con seguridad la tolerancia, renuncias a la lidocaína." }
       ],

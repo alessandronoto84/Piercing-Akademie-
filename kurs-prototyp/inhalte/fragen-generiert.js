@@ -4,25 +4,25 @@ window.KURS = window.KURS || { module: [] };
 KURS.lektionsfragen = {
  "8-1": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Lobe-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Lobe-Piercing?",
    [
     "Labret",
     "Hufeisen (Threaded Ring)",
     "Segmentring",
     "BCR (Klemmkugelring)"
    ],
-   "Datenblatt Lobe: Ersteinsatz Labret; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Lobe: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.",
    "S. 74"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Upper-Lobe-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Upper-Lobe-Piercing?",
    [
     "Labret",
     "Banane (Curved Barbell)",
     "Barbell",
     "Segmentring"
    ],
-   "Datenblatt Upper Lobe: Ersteinsatz Labret; Kanüle 18G, 16G; Snaptile, Gazeklemme.",
+   "Datenblatt Upper Lobe: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.",
    "S. 75"
   ],
   [
@@ -33,20 +33,20 @@ KURS.lektionsfragen = {
     "20G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Upper Lobe: Ersteinsatz Labret; Kanüle 18G, 16G; Snaptile, Gazeklemme.",
+   "Datenblatt Upper Lobe: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.",
    "S. 75"
   ]
  ],
  "8-2": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Tragus-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Tragus-Piercing?",
    [
-    "Barbell",
+    "Labret",
     "Banane (Curved Barbell)",
     "Segmentring",
     "Clicker-Ring"
    ],
-   "Datenblatt Tragus: Ersteinsatz Labret, BCR, Barbell; Kanüle Punch, 18G, 16G; Traguszange oder Snaptile, Nadelauffangrohr.",
+   "Datenblatt Tragus: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.",
    "S. 76"
   ],
   [
@@ -57,29 +57,29 @@ KURS.lektionsfragen = {
     "12G-Kanüle",
     "14G-Kanüle"
    ],
-   "Datenblatt Tragus: Kanüle Punch, 18G, 16G. Standard der Akademie ist die 18G-Kanüle (Modul 7); die Biopsiestanze (Punch) ist vor allem für Dermal Anchor, Tunnel und Conch gedacht.",
+   "Datenblatt Tragus: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.",
    "S. 76"
   ],
   [
-   "Welches Instrument nennt das Datenblatt für das Tragus-Piercing?",
+   "Womit hältst du beim Tragus-Piercing laut Datenblatt die Stelle?",
    [
-    "Traguszange",
+    "Snaptile",
     "Septum-Zange",
     "Kugelgreifer",
     "Zungenklemme"
    ],
-   "Datenblatt Tragus: Ersteinsatz Labret, BCR, Barbell; Kanüle Punch, 18G, 16G; Traguszange oder Snaptile, Nadelauffangrohr.",
+   "Datenblatt Tragus: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.",
    "S. 76"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Anti-Tragus-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Anti-Tragus-Piercing?",
    [
-    "BCR (Klemmkugelring)",
+    "Banane (Curved Barbell)",
     "Labret",
     "Segmentring",
     "Clicker-Ring"
    ],
-   "Datenblatt Anti-Tragus: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
+   "Datenblatt Anti-Tragus: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 77"
   ],
   [
@@ -90,7 +90,7 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "12G-Kanüle"
    ],
-   "Datenblatt Anti-Tragus: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
+   "Datenblatt Anti-Tragus: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 77"
   ],
   [
@@ -101,20 +101,20 @@ KURS.lektionsfragen = {
     "Traguszange",
     "Snaptile"
    ],
-   "Datenblatt Anti-Tragus: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
+   "Datenblatt Anti-Tragus: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 77"
   ]
  ],
  "8-3": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Helix-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Helix-Piercing?",
    [
-    "Labret",
+    "BCR (Klemmkugelring)",
     "Segmentring",
     "Barbell",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Helix: Ersteinsatz Labret, BCR, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme, Freihand.",
+   "Datenblatt Helix: Standard der Akademie: 18G-Kanüle, Snaptile, Klemmkugelring (BCR) 1,2 mm, Innendurchmesser 10 mm.",
    "S. 78"
   ],
   [
@@ -125,18 +125,18 @@ KURS.lektionsfragen = {
     "12G-Kanüle",
     "16G-Kanüle"
    ],
-   "Datenblatt Helix: Ersteinsatz Labret, BCR, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme, Freihand.",
+   "Datenblatt Helix: Standard der Akademie: 18G-Kanüle, Snaptile, Klemmkugelring (BCR) 1,2 mm, Innendurchmesser 10 mm.",
    "S. 78"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Industrial-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Industrial-Piercing?",
    [
     "Barbell",
     "Segmentring",
     "Hufeisen (Threaded Ring)",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Industrial: Ersteinsatz Barbell 38 mm; Kanüle 16G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Industrial: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 38 mm.",
    "S. 84"
   ],
   [
@@ -147,7 +147,7 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "12G-Kanüle"
    ],
-   "Datenblatt Industrial: Ersteinsatz Barbell 38 mm; Kanüle 16G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Industrial: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 38 mm.",
    "S. 84"
   ],
   [
@@ -158,18 +158,18 @@ KURS.lektionsfragen = {
     "Mit dem Snaptile",
     "Mit der Zungenklemme"
    ],
-   "Datenblatt Industrial: Ersteinsatz Barbell 38 mm; Kanüle 16G; Freihand, Nadelauffangrohr. Gestochen wird freihand, wie in Modul 7 und in der Animation.",
+   "Datenblatt Industrial: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 38 mm.",
    "S. 84"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Allergiepiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Allergiepiercing?",
    [
     "Banane (Curved Barbell)",
     "Labret",
     "Segmentring",
     "Barbell"
    ],
-   "Datenblatt Allergiepiercing: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Allergiepiercing: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm.",
    "S. 83"
   ],
   [
@@ -180,7 +180,7 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt Allergiepiercing: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Allergiepiercing: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm.",
    "S. 83"
   ],
   [
@@ -191,20 +191,20 @@ KURS.lektionsfragen = {
     "Snaptile",
     "Zungenklemme"
    ],
-   "Datenblatt Allergiepiercing: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Allergiepiercing: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm.",
    "S. 83"
   ]
  ],
  "8-4": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Conch-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Conch-Piercing?",
    [
     "Labret",
     "Hufeisen (Threaded Ring)",
     "Segmentring",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Conch: Ersteinsatz Labret, Barbell, BCR; Kanüle 18G, 16G, Punch; Snaptile, Gazeklemme.",
+   "Datenblatt Conch: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 9 mm.",
    "S. 79"
   ],
   [
@@ -215,18 +215,18 @@ KURS.lektionsfragen = {
     "14G-Kanüle",
     "20G-Kanüle"
    ],
-   "Datenblatt Conch: Ersteinsatz Labret, Barbell, BCR; Kanüle 18G, 16G, Punch; Snaptile, Gazeklemme.",
+   "Datenblatt Conch: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 9 mm.",
    "S. 79"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Snug-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Snug-Piercing?",
    [
     "Banane (Curved Barbell)",
     "Segmentring",
     "Labret",
     "Clicker-Ring"
    ],
-   "Datenblatt Snug: Ersteinsatz Banane, Barbell, BCR, Hufeisen; Kanüle 18G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Snug: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 82"
   ],
   [
@@ -237,7 +237,7 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Snug: Ersteinsatz Banane, Barbell, BCR, Hufeisen; Kanüle 18G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Snug: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 82"
   ],
   [
@@ -248,20 +248,20 @@ KURS.lektionsfragen = {
     "Traguszange",
     "Zungenklemme"
    ],
-   "Datenblatt Snug: Ersteinsatz Banane, Barbell, BCR, Hufeisen; Kanüle 18G; Freihand, Nadelauffangrohr.",
+   "Datenblatt Snug: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 82"
   ]
  ],
  "8-5": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Rook-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Rook-Piercing?",
    [
-    "Hufeisen (Threaded Ring)",
+    "Banane (Curved Barbell)",
     "Barbell",
     "Segmentring",
     "Clicker-Ring"
    ],
-   "Datenblatt Rook: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
+   "Datenblatt Rook: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 80"
   ],
   [
@@ -272,7 +272,7 @@ KURS.lektionsfragen = {
     "12G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Rook: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
+   "Datenblatt Rook: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 80"
   ],
   [
@@ -283,18 +283,18 @@ KURS.lektionsfragen = {
     "Zungenklemme",
     "Septum-Zange"
    ],
-   "Datenblatt Rook: Ersteinsatz Hufeisen, Banane, BCR; Kanüle 18G; Nadelauffangrohr.",
+   "Datenblatt Rook: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.",
    "S. 80"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Daith-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Daith-Piercing?",
    [
     "Banane (Curved Barbell)",
     "Segmentring",
     "Barbell",
     "Clicker-Ring"
    ],
-   "Datenblatt Daith: Ersteinsatz Banane, BCR; Kanüle 18G (evtl. biegen); Nadelauffangrohr.",
+   "Datenblatt Daith: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm.",
    "S. 81"
   ],
   [
@@ -305,7 +305,7 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Daith: Ersteinsatz Banane, BCR; Kanüle 18G (evtl. biegen); Nadelauffangrohr.",
+   "Datenblatt Daith: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm.",
    "S. 81"
   ],
   [
@@ -316,20 +316,20 @@ KURS.lektionsfragen = {
     "Zungenklemme",
     "Traguszange"
    ],
-   "Datenblatt Daith: Ersteinsatz Banane, BCR; Kanüle 18G (evtl. biegen); Nadelauffangrohr.",
+   "Datenblatt Daith: Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm.",
    "S. 81"
   ]
  ],
  "8-6": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Nostril?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Nostril?",
    [
     "Labret",
     "Banane (Curved Barbell)",
     "Segmentring",
     "Clicker-Ring"
    ],
-   "Datenblatt Nase (Nostril): Ersteinsatz Labret; Kanüle 18G; Gazeklemme, Snaptile.",
+   "Datenblatt Nase (Nostril): Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 7 mm, Platte innen.",
    "S. 85"
   ],
   [
@@ -340,29 +340,29 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Nase (Nostril): Ersteinsatz Labret; Kanüle 18G; Gazeklemme, Snaptile.",
+   "Datenblatt Nase (Nostril): Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 7 mm, Platte innen.",
    "S. 85"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Septum-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Septum-Piercing?",
    [
     "Hufeisen (Threaded Ring)",
     "Segmentring",
     "Barbell",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Septum: Ersteinsatz Hufeisen; Kanüle 18G, 16G; Septum-Zange.",
+   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
    "S. 88"
   ],
   [
    "Womit wird das Septum-Piercing laut Datenblatt gestochen?",
    [
-    "16G-Kanüle",
+    "18G-Kanüle",
     "12G-Kanüle",
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt Septum: Ersteinsatz Hufeisen; Kanüle 18G, 16G; Septum-Zange.",
+   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
    "S. 88"
   ],
   [
@@ -373,20 +373,20 @@ KURS.lektionsfragen = {
     "Zungenklemme",
     "Gazeklemme"
    ],
-   "Datenblatt Septum: Ersteinsatz Hufeisen; Kanüle 18G, 16G; Septum-Zange.",
+   "Datenblatt Septum: Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm).",
    "S. 88"
   ]
  ],
  "8-7": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Augenbrauenpiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Augenbrauenpiercing?",
    [
-    "Hufeisen (Threaded Ring)",
+    "Banane (Curved Barbell)",
     "Segmentring",
     "Labret",
     "Clicker-Ring"
    ],
-   "Datenblatt Augenbraue: Ersteinsatz Banane, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Augenbraue: Standard der Akademie: 18G-Kanüle, Snaptile, Banane 1,2 × 12 mm.",
    "S. 89"
   ],
   [
@@ -397,18 +397,18 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Augenbraue: Ersteinsatz Banane, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Augenbraue: Standard der Akademie: 18G-Kanüle, Snaptile, Banane 1,2 × 12 mm.",
    "S. 89"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Bridge-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Bridge-Piercing?",
    [
-    "Banane (Curved Barbell)",
+    "Barbell",
     "BCR (Klemmkugelring)",
     "Labret",
     "Hufeisen (Threaded Ring)"
    ],
-   "Datenblatt Bridge: Ersteinsatz Barbell, Banane; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Bridge: Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Barbell 1,2 × 12 mm (nicht im Starterpaket).",
    "S. 91"
   ],
   [
@@ -419,20 +419,20 @@ KURS.lektionsfragen = {
     "14G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Bridge: Ersteinsatz Barbell, Banane; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Bridge: Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Barbell 1,2 × 12 mm (nicht im Starterpaket).",
    "S. 91"
   ]
  ],
  "8-8": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Labret-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Labret-Piercing?",
    [
+    "Labret 1,2 × 10 mm",
+    "Labret 1,2 × 6 mm",
     "Hufeisen (Threaded Ring)",
-    "Segmentring",
-    "Clicker-Ring",
-    "Banane (Curved Barbell)"
+    "Barbell 1,6 × 20 mm"
    ],
-   "Datenblatt Labret: Ersteinsatz Labret, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Labret: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 10 mm.",
    "S. 86"
   ],
   [
@@ -443,18 +443,18 @@ KURS.lektionsfragen = {
     "12G-Kanüle",
     "16G-Kanüle"
    ],
-   "Datenblatt Labret: Ersteinsatz Labret, Hufeisen; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Labret: Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 10 mm.",
    "S. 86"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das vertikale Labret?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das vertikale Labret?",
    [
-    "Barbell",
+    "Banane (Curved Barbell)",
     "Hufeisen (Threaded Ring)",
     "BCR (Klemmkugelring)",
     "Segmentring"
    ],
-   "Datenblatt vertikales Labret: Ersteinsatz Barbell, Banane; Kanüle 18G; Snaptile, Gazeklemme, Freihand.",
+   "Datenblatt Vertikales Labret: Standard der Akademie (erst für Erfahrene): 18G-Kanüle, freihand, Banane 1,2 × 10 mm.",
    "S. 93"
   ],
   [
@@ -465,20 +465,20 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt vertikales Labret: Ersteinsatz Barbell, Banane; Kanüle 18G; Snaptile, Gazeklemme, Freihand.",
+   "Datenblatt Vertikales Labret: Standard der Akademie (erst für Erfahrene): 18G-Kanüle, freihand, Banane 1,2 × 10 mm.",
    "S. 93"
   ]
  ],
  "8-9": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Lippenbändchen-(Smiley)-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Lippenbändchen-(Smiley)-Piercing?",
    [
     "Hufeisen (Threaded Ring)",
     "Segmentring",
     "Barbell",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Lippenbändchen (Smiley): Ersteinsatz Hufeisen, BCR; Kanüle 18G; Septum-Zange, Freihand.",
+   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
    "S. 87"
   ],
   [
@@ -489,7 +489,7 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "20G-Kanüle"
    ],
-   "Datenblatt Lippenbändchen (Smiley): Ersteinsatz Hufeisen, BCR; Kanüle 18G; Septum-Zange, Freihand.",
+   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
    "S. 87"
   ],
   [
@@ -500,18 +500,18 @@ KURS.lektionsfragen = {
     "Zungenklemme",
     "Traguszange"
    ],
-   "Datenblatt Lippenbändchen (Smiley): Ersteinsatz Hufeisen, BCR; Kanüle 18G; Septum-Zange, Freihand.",
+   "Datenblatt Lippenbändchen (Smiley): Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm).",
    "S. 87"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Zungenpiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Zungenpiercing?",
    [
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "BCR (Klemmkugelring)",
     "Banane (Curved Barbell)"
    ],
-   "Datenblatt Zunge: Ersteinsatz Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
+   "Datenblatt Zunge: Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 20 mm aus Titan, nie PTFE (mindestens 19 mm; nach 10 bis 14 Tagen ggf. kürzer).",
    "S. 90"
   ],
   [
@@ -522,31 +522,31 @@ KURS.lektionsfragen = {
     "12G-Kanüle",
     "14G-Kanüle"
    ],
-   "Datenblatt Zunge: Ersteinsatz Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
+   "Datenblatt Zunge: Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 20 mm aus Titan, nie PTFE (mindestens 19 mm; nach 10 bis 14 Tagen ggf. kürzer).",
    "S. 90"
   ],
   [
-   "Welches Instrument nennt das Datenblatt für das Zungenpiercing?",
+   "Womit hältst du beim Zungenpiercing laut Datenblatt die Zunge?",
    [
-    "Zungenklemme",
+    "Gazeklemme",
     "Nadelauffangrohr",
     "Traguszange",
     "Septum-Zange"
    ],
-   "Datenblatt Zunge: Ersteinsatz Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer); Kanüle 16G; Snaptile, Gazeklemme, Zungenklemme.",
+   "Datenblatt Zunge: Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 20 mm aus Titan, nie PTFE (mindestens 19 mm; nach 10 bis 14 Tagen ggf. kürzer).",
    "S. 90"
   ]
  ],
  "8-10": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Cheek-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Cheek-Piercing?",
    [
     "Labret",
     "Hufeisen (Threaded Ring)",
     "Banane (Curved Barbell)",
     "Segmentring"
    ],
-   "Datenblatt Cheek: Ersteinsatz Barbell, Labret; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Cheek: Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Labret 1,2 × 12 mm.",
    "S. 92"
   ],
   [
@@ -557,20 +557,20 @@ KURS.lektionsfragen = {
     "16G-Kanüle",
     "20G-Kanüle"
    ],
-   "Datenblatt Cheek: Ersteinsatz Barbell, Labret; Kanüle 18G; Snaptile, Gazeklemme.",
+   "Datenblatt Cheek: Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Labret 1,2 × 12 mm.",
    "S. 92"
   ]
  ],
  "8-11": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Bauchnabelpiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Bauchnabelpiercing?",
    [
-    "BCR (Klemmkugelring)",
+    "Banane (Curved Barbell)",
     "Hufeisen (Threaded Ring)",
     "Segmentring",
     "Barbell"
    ],
-   "Datenblatt Bauchnabel: Ersteinsatz Banane, BCR; Kanüle 16G; Gazeklemme oder Snaptile, Freihand.",
+   "Datenblatt Bauchnabel: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm.",
    "S. 94"
   ],
   [
@@ -581,20 +581,20 @@ KURS.lektionsfragen = {
     "20G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Bauchnabel: Ersteinsatz Banane, BCR; Kanüle 16G; Gazeklemme oder Snaptile, Freihand.",
+   "Datenblatt Bauchnabel: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm.",
    "S. 94"
   ]
  ],
  "8-12": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Brustwarzenpiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Brustwarzenpiercing?",
    [
-    "BCR (Klemmkugelring)",
+    "Barbell",
     "Segmentring",
     "Hufeisen (Threaded Ring)",
     "Clicker-Ring"
    ],
-   "Datenblatt Brustwarze: Ersteinsatz Barbell, BCR; Kanüle 16G; Snaptile, Gazeklemme.",
+   "Datenblatt Brustwarze: Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 16 mm (kleine Brustwarze: 14 mm).",
    "S. 95"
   ],
   [
@@ -605,20 +605,20 @@ KURS.lektionsfragen = {
     "18G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Brustwarze: Ersteinsatz Barbell, BCR; Kanüle 16G; Snaptile, Gazeklemme.",
+   "Datenblatt Brustwarze: Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 16 mm (kleine Brustwarze: 14 mm).",
    "S. 95"
   ]
  ],
  "8-13": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Surface-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Surface-Piercing?",
    [
-    "Banane (Curved Barbell)",
+    "Surface Bar",
     "Labret",
     "BCR (Klemmkugelring)",
-    "Barbell"
+    "Hufeisen (Threaded Ring)"
    ],
-   "Datenblatt Surface: Ersteinsatz Surface Bar, Banane, Dermal Anchor; Kanüle 16G, 18G, Punch; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Surface: Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Surface Bar 1,6 mm, Länge nach Messung (nicht im Starterpaket).",
    "S. 96"
   ],
   [
@@ -629,53 +629,53 @@ KURS.lektionsfragen = {
     "14G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Surface: Kanüle 16G, 18G, Punch. Als Anfänger stichst du das Surface mit der Kanüle (Modul 7); die Biopsiestanze (Punch) ist vor allem für Dermal Anchor, Tunnel und Conch gedacht.",
+   "Datenblatt Surface: Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Surface Bar 1,6 mm, Länge nach Messung (nicht im Starterpaket).",
    "S. 96"
   ]
  ],
  "8-14": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Frenulum-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Frenulum-Piercing?",
    [
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "Labret",
     "Segmentring"
    ],
-   "Datenblatt Frenulum: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Nadelauffangrohr, Freihand, Gazeklemme.",
+   "Datenblatt Frenulum: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 14 mm.",
    "S. 97"
   ],
   [
    "Womit wird das Frenulum-Piercing laut Datenblatt gestochen?",
    [
-    "18G-Kanüle",
+    "16G-Kanüle",
     "20G-Kanüle",
     "Biopsiestanze (Punch)",
     "14G-Kanüle"
    ],
-   "Datenblatt Frenulum: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Nadelauffangrohr, Freihand, Gazeklemme.",
+   "Datenblatt Frenulum: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 14 mm.",
    "S. 97"
   ],
   [
-   "Welches Instrument nennt das Datenblatt für das Frenulum-Piercing?",
+   "Wie stichst du das Frenulum-Piercing?",
    [
-    "Nadelauffangrohr",
-    "Traguszange",
-    "Septum-Zange",
-    "Zungenklemme"
+    "Freihand",
+    "Mit der Traguszange",
+    "Mit der Septum-Zange",
+    "Mit der Zungenklemme"
    ],
-   "Datenblatt Frenulum: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Nadelauffangrohr, Freihand, Gazeklemme.",
+   "Datenblatt Frenulum: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 14 mm.",
    "S. 97"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Prinz-Albert-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Prinz-Albert-Piercing?",
    [
     "BCR (Klemmkugelring)",
     "Segmentring",
     "Labret",
     "Barbell"
    ],
-   "Datenblatt Prinz Albert: Ersteinsatz BCR; Kanüle 14G; Freihand.",
+   "Datenblatt Prinz Albert: Standard der Akademie (erst für Erfahrene): 14G-Kanüle, freihand, Klemmkugelring (BCR) 2,0 mm, Innendurchmesser etwa 12–14 mm (nicht im Starterpaket).",
    "S. 98"
   ],
   [
@@ -686,18 +686,18 @@ KURS.lektionsfragen = {
     "18G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Prinz Albert: Ersteinsatz BCR; Kanüle 14G; Freihand.",
+   "Datenblatt Prinz Albert: Standard der Akademie (erst für Erfahrene): 14G-Kanüle, freihand, Klemmkugelring (BCR) 2,0 mm, Innendurchmesser etwa 12–14 mm (nicht im Starterpaket).",
    "S. 98"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Dydoe-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Dydoe-Piercing?",
    [
-    "Barbell",
+    "Banane (Curved Barbell)",
     "Hufeisen (Threaded Ring)",
     "BCR (Klemmkugelring)",
     "Segmentring"
    ],
-   "Datenblatt Dydoe: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Freihand.",
+   "Datenblatt Dydoe: Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Banane 1,6 × 12 mm (nicht im Starterpaket).",
    "S. 99"
   ],
   [
@@ -708,40 +708,40 @@ KURS.lektionsfragen = {
     "14G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Dydoe: Ersteinsatz Banane, Barbell; Kanüle 16G, 18G; Freihand.",
+   "Datenblatt Dydoe: Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Banane 1,6 × 12 mm (nicht im Starterpaket).",
    "S. 99"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Pubic-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Pubic-Piercing?",
    [
-    "BCR (Klemmkugelring)",
+    "Surface Bar",
     "Segmentring",
     "Labret",
     "Hufeisen (Threaded Ring)"
    ],
-   "Datenblatt Pubic: Ersteinsatz BCR, Barbell, Surface Bar, Banane; Kanüle 16G, 18G; Freihand, Gazeklemme.",
+   "Datenblatt Pubic: Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Surface Bar 1,6 × 16 mm (nicht im Starterpaket).",
    "S. 100"
   ],
   [
    "Womit wird das Pubic-Piercing laut Datenblatt gestochen?",
    [
-    "18G-Kanüle",
+    "16G-Kanüle",
     "14G-Kanüle",
     "20G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Pubic: Ersteinsatz BCR, Barbell, Surface Bar, Banane; Kanüle 16G, 18G; Freihand, Gazeklemme.",
+   "Datenblatt Pubic: Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Surface Bar 1,6 × 16 mm (nicht im Starterpaket).",
    "S. 100"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Hafada-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Hafada-Piercing?",
    [
     "Banane (Curved Barbell)",
     "Segmentring",
     "Clicker-Ring",
     "Labret"
    ],
-   "Datenblatt Hafada: Ersteinsatz BCR, Banane; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Hafada: Standard der Akademie: 16G-Kanüle, Snaptile, Banane PTFE 1,6 × 14 mm.",
    "S. 101"
   ],
   [
@@ -752,18 +752,18 @@ KURS.lektionsfragen = {
     "20G-Kanüle",
     "12G-Kanüle"
    ],
-   "Datenblatt Hafada: Ersteinsatz BCR, Banane; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Hafada: Standard der Akademie: 16G-Kanüle, Snaptile, Banane PTFE 1,6 × 14 mm.",
    "S. 101"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Guiche-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Guiche-Piercing?",
    [
     "Barbell",
     "Hufeisen (Threaded Ring)",
     "Banane (Curved Barbell)",
     "Segmentring"
    ],
-   "Datenblatt Guiche: Ersteinsatz BCR, Barbell; Kanüle 16G, 18G; Freihand.",
+   "Datenblatt Guiche: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 16 mm.",
    "S. 102"
   ],
   [
@@ -774,75 +774,75 @@ KURS.lektionsfragen = {
     "Biopsiestanze (Punch)",
     "14G-Kanüle"
    ],
-   "Datenblatt Guiche: Ersteinsatz BCR, Barbell; Kanüle 16G, 18G; Freihand.",
+   "Datenblatt Guiche: Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 16 mm.",
    "S. 102"
   ]
  ],
  "8-15": [
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Christina-Piercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Christina-Piercing?",
    [
-    "BCR (Klemmkugelring)",
+    "Banane (Curved Barbell)",
     "Hufeisen (Threaded Ring)",
     "Segmentring",
     "Labret"
    ],
-   "Datenblatt Christina: Ersteinsatz Banane, Barbell, BCR; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm).",
    "S. 105"
   ],
   [
    "Womit wird das Christina-Piercing laut Datenblatt gestochen?",
    [
-    "18G-Kanüle",
+    "16G-Kanüle",
     "14G-Kanüle",
     "Biopsiestanze (Punch)",
     "20G-Kanüle"
    ],
-   "Datenblatt Christina: Ersteinsatz Banane, Barbell, BCR; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Christina: Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm).",
    "S. 105"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Klitorisvorhautpiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Klitorisvorhautpiercing?",
    [
     "Banane (Curved Barbell)",
     "Segmentring",
     "Hufeisen (Threaded Ring)",
     "Clicker-Ring"
    ],
-   "Datenblatt Klitorisvorhaut: Ersteinsatz BCR, Banane, Barbell; Kanüle 16G, 18G; Freihand.",
+   "Datenblatt Klitorisvorhaut: Standard der Akademie: 16G-Kanüle, freihand, Banane 1,6 × 10 mm (nicht im Starterpaket).",
    "S. 106"
   ],
   [
    "Womit wird das Klitorisvorhautpiercing laut Datenblatt gestochen?",
    [
-    "18G-Kanüle",
+    "16G-Kanüle",
     "12G-Kanüle",
     "14G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Klitorisvorhaut: Ersteinsatz BCR, Banane, Barbell; Kanüle 16G, 18G; Freihand.",
+   "Datenblatt Klitorisvorhaut: Standard der Akademie: 16G-Kanüle, freihand, Banane 1,6 × 10 mm (nicht im Starterpaket).",
    "S. 106"
   ],
   [
-   "Welcher Schmuck ist laut Datenblatt ein passender Ersteinsatz für das Schamlippenpiercing?",
+   "Welcher Schmuck ist laut Datenblatt der Standard-Ersteinsatz für das Schamlippenpiercing?",
    [
     "BCR (Klemmkugelring)",
     "Labret",
     "Barbell",
     "Segmentring"
    ],
-   "Datenblatt Schamlippe: Ersteinsatz BCR; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Schamlippe: Standard der Akademie: 16G-Kanüle, Snaptile, Klemmkugelring (BCR) 1,6 mm, Innendurchmesser 10 mm (nicht im Starterpaket).",
    "S. 107"
   ],
   [
    "Womit wird das Schamlippenpiercing laut Datenblatt gestochen?",
    [
-    "18G-Kanüle",
+    "16G-Kanüle",
     "12G-Kanüle",
     "14G-Kanüle",
     "Biopsiestanze (Punch)"
    ],
-   "Datenblatt Schamlippe: Ersteinsatz BCR; Kanüle 16G, 18G; Freihand, Snaptile, Gazeklemme.",
+   "Datenblatt Schamlippe: Standard der Akademie: 16G-Kanüle, Snaptile, Klemmkugelring (BCR) 1,6 mm, Innendurchmesser 10 mm (nicht im Starterpaket).",
    "S. 107"
   ]
  ],
@@ -1032,22 +1032,22 @@ KURS.lektionsfragen = {
  ],
  "9-2": [
   [
-   "Ablauf, Schritt 13: „Stahlnadel am Griff herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 13: „Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal“. Was kommt als Nächstes?",
    [
-    "Die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
+    "In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen",
     "Durch den Stichkanal drücken",
     "Stechen, im Idealfall immer in die sichtbare Seite",
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt"
    ],
-   "Schritt 13a: Die Stahlnadel sofort in den Nadelabwurfbehälter werfen.",
+   "Schritt 13a: In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen. Erst danach die Klemme (Snaptile, Gazeklemme, Septum-Zange) bzw. das Nadelauffangrohr abnehmen.",
    "Ergänzung"
   ],
   [
-   "Ablauf, Schritt 13a: „Die Stahlnadel sofort in den Nadelabwurfbehälter werfen“. Was kommt als Nächstes?",
+   "Ablauf, Schritt 13a: „In derselben Bewegung die Stahlnadel sofort in den Nadelabwurfbehälter werfen; erst danach die Klemme bzw. das Nadelauffangrohr abnehmen“. Was kommt als Nächstes?",
    [
     "Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, sodass nur das transparente Röhrchen (der Kunststoffüberzug) im Stichkanal bleibt",
     "Ein- und Austrittsstelle der Kanüle mit dem Einmalstift markieren",
-    "Stahlnadel am Griff herausziehen, danach die Klemme abnehmen; der Kunststoffüberzug bleibt im Stichkanal",
+    "Stahlnadel am Griff herausziehen; der Kunststoffüberzug bleibt im Stichkanal",
     "Stechen, im Idealfall immer in die sichtbare Seite"
    ],
    "Schritt 14: Den Ansatz der Kanüle (bei 18G grün, bei 16G grau) mit der Schere abschneiden, denn er hat Gewicht; im Stichkanal bleibt nur das transparente Röhrchen (der Kunststoffüberzug). Geht der Schmuck schwer hinein, das Röhrchen bei Bedarf mit der Schere leicht kürzen.",

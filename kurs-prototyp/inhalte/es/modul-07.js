@@ -41,7 +41,7 @@ KURS.module.push({
           ["Lobe, solo si se desea un túnel", "14G (naranja)", "2,2 mm"]
         ] },
         { typ: "grafik", id: "gauge" },
-        { typ: "merke", text: "Estándar de la Academia: cánula 18G para joyas de 1,2 mm, cánula 16G para joyas de 1,6 mm. La Academia usa la cánula 14G solo para el Príncipe Alberto (ficha técnica pág. 98) y para el Lobe cuando se desea un túnel; en los demás casos, el Lobe se perfora con 18G. Es decir, la cánula lleva un número gauge que corresponde a un calibre más fino que el de la joya, pero su diámetro es algo mayor." },
+        { typ: "merke", text: "Estándar de la Academia: cánula 18G para joyas de 1,2 mm, cánula 16G para joyas de 1,6 mm. La Academia usa la cánula 14G solo para el Príncipe Alberto (ficha técnica pág. 98) y para el Lobe cuando se desea un túnel; en los demás casos, el Lobe se perfora con 18G. Es decir, la cánula lleva un número gauge que corresponde a un calibre más fino que el de la joya, pero su diámetro es algo mayor. El 14G (Príncipe Alberto, túnel) no lo necesitas al principio: ambos pertenecen al grupo C (módulo 8)." },
         { typ: "liste", punkte: [
           "Cuanto mayor es el número gauge, más fino: esto vale tanto para cánulas como para joyas.",
           "La joya se introduce en la vaina de plástico de la cánula. Por eso la cánula es algo más gruesa que la joya que pasa por ella.",
@@ -68,14 +68,14 @@ KURS.module.push({
       titel: "Punches de biopsia",
       seite: "S. 65",
       inhalt: [
-        { typ: "text", text: "Los punches de biopsia (biopsy punch) para la piel están diseñados para un solo uso y se ofrecen en distintos tamaños o diámetros. Al perforar con el punch, el tejido cutáneo sufre solo un traumatismo leve, lo que permite una cicatrización rápida de la herida." },
-        { typ: "text", text: "Se utilizan principalmente para dermal anchors, túneles y Conch. La ficha técnica también indica el punch para Tragus y Surface; como principiante, ahí perforas con la cánula." },
+        { typ: "text", text: "Los punches de biopsia (biopsy punch) para la piel están diseñados para un solo uso y se ofrecen en distintos tamaños o diámetros. El punzonado en sí solo causa un traumatismo leve en el tejido cutáneo. Pero, a diferencia de la cánula, el punch extrae un trozo de tejido, en el conch un trozo de cartílago: sangra más y tarda más en cicatrizar." },
+        { typ: "text", text: "Se utilizan principalmente para dermal anchors y túneles, a veces también en Tragus, Conch y Surface; como principiante, ahí perforas con la cánula. Cualquier técnica con punch pertenece al grupo C (módulo 8)." },
         { typ: "foto", id: "biopsiestanze", text: "Punch de biopsia (biopsy punch)." }
       ],
       fragen: [
         ["¿Para qué están diseñados los punches de biopsia?", ["Para perforar la piel una sola vez", "Para varios usos tras el autoclave", "Para dilatar canales ya cicatrizados", "Para acortar la vaina de plástico"], "Disponibles en distintos diámetros.", "S. 65"],
-        ["¿Para qué se usan principalmente los punches de biopsia?", ["Dermal anchor, túnel y Conch", "Lengua, labio y ceja", "Lengua y frenillo labial", "Ombligo y pezón"], "Perforan la piel una sola vez.", "S. 65"],
-        ["¿Cuánto se traumatiza el tejido con el punch?", ["Solo levemente", "Más que con una cánula", "Nada, porque no se extrae tejido", "Tanto que siempre hay que suturar"], "Así es posible una cicatrización rápida.", "S. 65"]
+        ["¿Para qué se usan principalmente los punches de biopsia?", ["Dermal anchor y túnel", "Lengua, labio y ceja", "Lengua y frenillo labial", "Ombligo y pezón"], "Perforan la piel una sola vez.", "S. 65"],
+        ["¿Por qué no usas el punch como principiante?", ["El punch extrae tejido: sangra más y tarda más en cicatrizar", "Porque un punch solo puede usarse una vez", "Porque el punch dobla la joya", "Porque el punch solo está permitido en el lóbulo"], "Cualquier técnica con punch pertenece al grupo C (módulo 8); como principiante perforas con la cánula.", "Akademie"]
       ]
     },
     {
@@ -83,11 +83,11 @@ KURS.module.push({
       seite: "S. 65, 68",
       inhalt: [
         { typ: "video", id: "instrumente", text: "Pinza de piercing, cánula intravenosa («Braunüle»), tubo receptor y pinza para bolas sobre un campo estéril.", schleife: true },
-        { typ: "text", text: "Las pinzas de piercing sujetan la zona que se va a perforar para que la piel se mantenga en posición durante la perforación. Hay distintas pinzas para distintos piercings, por ejemplo Snaptile, pinza de gasa, pinza para septum, pinza para tragus o pinza para lengua. Cuál es la adecuada lo indica la ficha técnica correspondiente (módulo 8). La pinza solo se quita cuando ya se ha retirado la aguja de acero (módulo 9, paso 13)." },
-        { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es de un solo uso y se desecha tras el cliente. La pinza de gasa es reutilizable: se esteriliza tras cada cliente y se vuelve a usar. Las dos sujetan la zona igual de bien, puedes usar cualquiera." },
+        { typ: "text", text: "Las pinzas de piercing sujetan la zona que se va a perforar para que la piel se mantenga en posición durante la perforación. Hay distintas pinzas para distintos piercings, por ejemplo Snaptile, pinza de gasa, pinza para septum, pinza para tragus o pinza para lengua. Cuál es la adecuada lo indica la ficha técnica correspondiente (módulo 8). La pinza solo se quita cuando ya se ha retirado la aguja de acero y está en el contenedor para objetos punzantes (módulo 9, pasos 13 y 13a)." },
+        { typ: "merke", text: "De un solo uso o reutilizable: el Snaptile es una herramienta estéril de un solo uso y se desecha tras el cliente. La pinza de gasa también es estéril, ya sea de un solo uso o reutilizable y autoclavada tras cada cliente. El estándar de la Academia es el Snaptile; la pinza de gasa la usas donde el Snaptile es demasiado pequeño, por ejemplo en lengua, ombligo y pezón. Lo que se aplica lo indica la ficha técnica." },
         { typ: "text", text: "Algunos piercings no se pueden hacer con pinza. En los piercings del interior de la oreja, por ejemplo Rook y Daith, se utiliza el tubo receptor (receiving tube). Evita que la cánula lesione el tejido circundante." },
         { typ: "galerie", titel: "Pinzas y tubo receptor", bilder: [["piercingzange", "Pinzas de piercing"], ["nadelauffangrohr", "Tubo receptor"]] },
-        { typ: "praxis", text: "Algunos piercings, como el Helix o el ombligo, también pueden hacerse a mano alzada. En otros, por ejemplo el Industrial, la ficha técnica no indica ninguna pinza: ahí perforas a mano alzada, también como principiante. Eso requiere una mano segura; por eso practicas la perforación a mano alzada en el modelo de práctica (oreja de silicona) antes de hacerlo con un cliente." }
+        { typ: "praxis", text: "En algunos piercings la ficha técnica indica «a mano alzada» como estándar, por ejemplo en el Industrial (grupo B). Eso requiere una mano segura; por eso practicas la perforación a mano alzada en el modelo de práctica (oreja de silicona) antes de hacerlo con un cliente." }
       ],
       fragen: [
         ["¿Para qué sirve una pinza de piercing?", ["Sujeta la zona para que la piel se mantenga en posición al perforar", "Sujeta la joya mientras se enrosca la bola", "Recibe la cánula en Rook y Daith", "Abre los aros de bola cautiva"], "Hay muchas pinzas para distintos piercings.", "S. 65"],
@@ -148,7 +148,7 @@ KURS.module.push({
       seite: "S. 35",
       inhalt: [
         { typ: "merke", text: "Debe ser estéril todo lo que lesiona la piel, entra en contacto con sangre o toca el canal, la vaina de plástico, la bola o la joya inicial: pinzas, tubo receptor, tijeras, pinza para bolas, pinzas (para colocar piezas pequeñas), pinza de sujeción, pinzas para abrir y cerrar aros, cónico de inserción. Las cánulas son material estéril de un solo uso; los instrumentos reutilizables se reprocesan después de cada cliente y se esterilizan en el autoclave." },
-        { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
+        { typ: "text", text: "Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Un calibre que toca la piel del cliente es estéril y está en la bandeja estéril. Las agujas de cánula usadas van de inmediato al contenedor para objetos punzantes." },
         { typ: "text", text: "Por qué también las tijeras, la pinza para bolas y la pinza de sujeción deben estar estériles: las tijeras cortan el cono de la cánula justo en la vaina que está dentro del canal recién perforado, la pinza para bolas sujeta la bola que va en la joya inicial y la pinza de sujeción sujeta la joya inicial." }
       ],
       fragen: [

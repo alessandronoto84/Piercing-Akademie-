@@ -16,10 +16,12 @@ window.KURS = window.KURS || { module: [] };
         titel: "So liest du ein Datenblatt",
         seite: "S. 74",
         inhalt: [
-          { typ: "text", text: "Zu jedem Piercing gibt es ein Datenblatt mit vier Angaben: wo es sitzt, welcher Ersteinsatz passt, welche Kanülenstärke (oder Stanze) du nimmst und womit du die Stelle hältst (Klemme, Nadelauffangrohr oder freihand)." },
+          { typ: "text", text: "Zu jedem Piercing gibt es ein Datenblatt mit vier Angaben: wo es sitzt, welcher Ersteinsatz passt, welche Kanülenstärke du nimmst und womit du die Stelle hältst (Klemme, Nadelauffangrohr oder freihand). Im Hinweis stehen die Gruppe (A bis D, siehe Liste unten) und genau ein Standard der Akademie: eine Kanüle, eine Klemme (oder freihand) und ein Ersteinsatz mit Stärke und Länge bzw. Innendurchmesser. Andere Möglichkeiten stehen höchstens als „Alternative“ dabei." },
           { typ: "achtung", text: "Der Ersteinsatz braucht stets eine Überlänge von etwa 4 mm, weil der frische Stichkanal anschwellen kann. Er darf während der Heilung nie durch Kugeln oder Plättchen eingeengt werden. Das gilt für Stäbe; bei Ringen (zum Beispiel Helix, Septum, Prinz Albert) kommt es auf einen ausreichend großen Innendurchmesser an." },
           { typ: "text", text: "Mindestalter (Empfehlung der Akademie, Modul 2): Ohrlöcher (Lobe) ab 10 Jahren, andere Piercings ab 14, Knorpelpiercings sowie Brust und Intim ab 18. Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst." },
-          { typ: "merke", text: "In den folgenden Lektionen lernst du jedes Piercing einzeln. Nach jeder Lektion fragt der Kurs die Datenblätter ab: Ersteinsatz, Kanüle und Klemme." }
+          { typ: "liste", titel: "Welche Piercings du als Anfänger stichst", punkte: ["Gruppe A – als Anfänger: ja. Lobe, Upper Lobe, Helix, Tragus, Conch (nur mit Kanüle), Nostril, Septum, Augenbraue (vertikal), Labret (Unterlippe), Medusa, Monroe, Madonna, Zunge, Bauchnabel, Brustwarze (horizontal).", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Rook, Daith, Anti-Tragus, Snug, Industrial, Allergiepiercing, Lippenbändchen (Smiley), Christina, Klitorisvorhaut (vertikal), Schamlippe, Frenulum, Hafada, Guiche. Gruppe B übst du zusätzlich am Silikonmodell, idealerweise mit einem Praxistag oder Coaching.", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Bridge, Cheek, vertikales Labret, Surface, Dermal Anchor, jede Punch-Technik (auch Conch und Tragus mit Punch), Prinz Albert, Dydoe, Pubic.", "Gruppe D – nie. Ampallang, Apadravya, Klitoris direkt, Prinzessin Albertina, Fourchette."] },
+          { typ: "merke", text: "So liest du den Standard: Bei Stäben gilt Länge = gemessener Stichkanal + etwa 4 mm; das Datenblatt nennt die Startgröße, die meist passt. Kanüle und Schmuckstärke gehören zusammen: 18G → 1,2 mm, 16G → 1,6 mm. Snaptile heißt immer: Einweg, steril. Gazeklemme heißt: steril, als Einweg-Gazeklemme oder autoklaviert; sie kommt nur dort zum Einsatz, wo das Snaptile zu klein ist. Ersteinsätze sind immer aus Titan oder PTFE. 14G (Prinz Albert, Tunnel) brauchst du am Anfang nicht." },
+          { typ: "merke", text: "In den folgenden Lektionen lernst du jedes Piercing einzeln. Nach jeder Lektion fragt der Kurs den Standard aus den Datenblättern ab: Ersteinsatz, Kanüle und Klemme." }
         ],
         fragen: [
           ["Welche Informationen enthält jedes Datenblatt?", ["Lage, Ersteinsatz, Kanüle und Klemme", "Lage, Preis und Abheilzeit", "Ersteinsatz, Pflegemittel und Preis", "Nur Kanüle und Klemme"], "So sind alle Datenblätter aufgebaut.", "S. 74"],
@@ -32,8 +34,8 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 74–75",
         inhalt: [
           { typ: "grafik", id: "ohr" },
-          db("Lobe", "Ohrläppchen. Kann zu einem Tunnel gepuncht oder gedehnt werden: mit Gleitgel und Dehnstab bzw. Dehnschnecke den abgeheilten Stichkanal um 1 bis 2 mm pro Monat dehnen.", "Labret", "18G", "Snaptile, Gazeklemme", "Standard der Akademie: 18G. Nur wenn ein Tunnel gewünscht ist: 14G oder Punch.", "S. 74"),
-          db("Upper Lobe", "Durch das obere Ohrläppchen. Neben dem herkömmlichen Ohrloch werden oft mehrere Upper Lobes in einer Reihe getragen.", "Labret", "18G, 16G", "Snaptile, Gazeklemme", "", "S. 75")
+          db("Lobe", "Ohrläppchen. Kann zu einem Tunnel gepuncht oder gedehnt werden: mit Gleitgel und Dehnstab bzw. Dehnschnecke den abgeheilten Stichkanal um 1 bis 2 mm pro Monat dehnen.", "Labret 1,2 × 8 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm. Ein Tunnel (14G oder Punch) gehört zu Gruppe C und ist kein Anfänger-Thema.", "S. 74"),
+          db("Upper Lobe", "Durch das obere Ohrläppchen. Neben dem herkömmlichen Ohrloch werden oft mehrere Upper Lobes in einer Reihe getragen.", "Labret 1,2 × 8 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm.", "S. 75")
         ],
         fragen: [
           ["Wie dehnst du einen abgeheilten Lobe?", ["Mit Gleitgel und Dehnstab um 1 bis 2 mm pro Monat", "Mit Dehnstab um 1 bis 2 mm pro Woche", "Direkt nach dem Stechen mit 14G", "Um 5 mm pro Monat"], "Oder zu einem Tunnel punchen.", "S. 74"],
@@ -44,9 +46,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Tragus und Anti-Tragus",
         seite: "S. 76–77",
         inhalt: [
-          db("Tragus", "Knorpelfortsatz am Gehöreingang.", "Labret, BCR, Barbell", "Punch, 18G, 16G", "Traguszange oder Snaptile, Nadelauffangrohr", "", "S. 76"),
+          db("Tragus", "Knorpelfortsatz am Gehöreingang.", "Labret 1,2 × 8 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 8 mm. Gestochen wird wie in der Animation. Alternative: Traguszange. Kein Punch (Gruppe C).", "S. 76"),
           { typ: "animation", id: "labor-tragus" },
-          db("Anti-Tragus", "Der dem Tragus gegenüberliegende Knorpelfortsatz.", "Hufeisen, Banane, BCR", "18G", "Nadelauffangrohr", "", "S. 77")
+          db("Anti-Tragus", "Der dem Tragus gegenüberliegende Knorpelfortsatz.", "Banane 1,2 × 10 mm", "18G", "Nadelauffangrohr", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.", "S. 77")
         ],
         fragen: [
           ["Was ist der Tragus?", ["Der Knorpelfortsatz am Gehöreingang", "Der Knorpelfortsatz gegenüber dem Gehöreingang", "Die innere Ohrmuschel", "Die Helixwurzel"], "Datenblatt Tragus.", "S. 76"],
@@ -57,9 +59,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Helix, Industrial und Allergiepiercing",
         seite: "S. 78, 83–84",
         inhalt: [
-          db("Helix", "Überall an der Ohrkante möglich, von direkt oberhalb des Ohrläppchens bis oberhalb um die Ohrmuschel-Rundung herum.", "Labret, BCR, Hufeisen", "18G", "Snaptile, Gazeklemme, Freihand", "", "S. 78"),
-          db("Industrial", "Auch Scaffold. Der obere Rand der Ohrmuschel wird nahe dem Kopf und gegenüberliegend am äußeren Rand durchstochen, sodass ein langer Barbell durch beide Stichkanäle geht. Anatomisch sind es zwei Helix-Piercings.", "Barbell 38 mm", "16G", "Freihand, Nadelauffangrohr", "", "S. 84"),
-          db("Allergiepiercing", "Oben mittig durch die Wölbung des Helix, am Akupunkturpunkt „Antihistamin“. Durch die dauerhafte Stimulation sollen Allergien gemildert werden.", "Hufeisen, Banane, BCR", "18G", "Freihand, Nadelauffangrohr", "Keine Heilversprechen geben oder damit werben.", "S. 83")
+          db("Helix", "Überall an der Ohrkante möglich, von direkt oberhalb des Ohrläppchens bis oberhalb um die Ohrmuschel-Rundung herum.", "Klemmkugelring (BCR) 1,2 mm, Innendurchmesser 10 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Klemmkugelring (BCR) 1,2 mm, Innendurchmesser 10 mm. Den Ring nur mit der Ringöffnungszange leicht öffnen, wie in der Animation. Alternative: Labret 1,2 × 8 mm.", "S. 78"),
+          db("Industrial", "Auch Scaffold. Der obere Rand der Ohrmuschel wird nahe dem Kopf und gegenüberliegend am äußeren Rand durchstochen, sodass ein langer Barbell durch beide Stichkanäle geht. Anatomisch sind es zwei Helix-Piercings.", "Barbell 1,6 × 38 mm", "16G", "Freihand", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 38 mm. Gestochen wird wie in der Animation.", "S. 84"),
+          db("Allergiepiercing", "Oben mittig durch die Wölbung des Helix, am Akupunkturpunkt „Antihistamin“. Durch die dauerhafte Stimulation sollen Allergien gemildert werden.", "Banane 1,2 × 8 mm", "18G", "Nadelauffangrohr", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm. Keine Heilversprechen geben oder damit werben.", "S. 83")
         ],
         fragen: [
           ["Wo kann ein Helix gestochen werden?", ["Überall an der Ohrkante", "Nur am oberen Ohrrand", "Nur in der Antihelix", "Nur an der Helixwurzel"], "Von oberhalb des Ohrläppchens bis um die Rundung.", "S. 78"],
@@ -70,8 +72,8 @@ window.KURS = window.KURS || { module: [] };
         titel: "Conch und Snug",
         seite: "S. 79, 82",
         inhalt: [
-          db("Conch", "Durch die innere oder äußere Ohrmuschel.", "Labret, Barbell, BCR", "18G, 16G, Punch", "Snaptile, Gazeklemme", "", "S. 79"),
-          db("Snug", "Durch den Ohrknorpel in der inneren Knorpelauswölbung parallel zur Ohrkante. Nur möglich, wenn der Bereich der Ohrmuschel ausreichend ausgeprägt ist.", "Banane, Barbell, BCR, Hufeisen", "18G", "Freihand, Nadelauffangrohr", "", "S. 82")
+          db("Conch", "Durch die innere oder äußere Ohrmuschel.", "Labret 1,2 × 9 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 9 mm. Nur mit der Kanüle: Ein Conch mit Punch gehört zu Gruppe C.", "S. 79"),
+          db("Snug", "Durch den Ohrknorpel in der inneren Knorpelauswölbung parallel zur Ohrkante. Nur möglich, wenn der Bereich der Ohrmuschel ausreichend ausgeprägt ist.", "Banane 1,2 × 10 mm", "18G", "Nadelauffangrohr", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm.", "S. 82")
         ],
         fragen: [
           ["Wo sitzt das Conch?", ["In der inneren oder äußeren Ohrmuschel", "In der Helixwurzel", "Im Knorpelsteg der Antihelix", "Am Gehöreingang"], "Datenblatt Conch.", "S. 79"],
@@ -82,9 +84,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Rook und Daith",
         seite: "S. 80–81",
         inhalt: [
-          db("Rook", "Senkrecht in der Antihelix, dem Knorpelsteg, der die Ohrmuschelhöhle nach hinten umrandet.", "Hufeisen, Banane, BCR", "18G", "Nadelauffangrohr", "", "S. 80"),
+          db("Rook", "Senkrecht in der Antihelix, dem Knorpelsteg, der die Ohrmuschelhöhle nach hinten umrandet.", "Banane 1,2 × 10 mm", "18G", "Nadelauffangrohr", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 10 mm. Gestochen wird wie in der Animation. Einen Ring (Innendurchmesser 8–10 mm) erst nach der Heilung.", "S. 80"),
           { typ: "animation", id: "labor-rook" },
-          db("Daith", "Durch die Helixwurzel, die Knorpelfalte direkt über dem Gehörgang. Die Wirkung gegen Migräne ist wissenschaftlich nicht belegt.", "Banane, BCR", "18G (evtl. biegen)", "Nadelauffangrohr", "Keine Heilversprechen geben oder damit werben.", "S. 81")
+          db("Daith", "Durch die Helixwurzel, die Knorpelfalte direkt über dem Gehörgang. Die Wirkung gegen Migräne ist wissenschaftlich nicht belegt.", "Banane 1,2 × 8 mm", "18G, gerade", "Nadelauffangrohr", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Nadelauffangrohr, Banane 1,2 × 8 mm. Gestochen wird gerade: Die sterile Kanüle nie von Hand biegen, sonst kann der Kunststoffüberzug abknicken und die Sterilität ist gefährdet. Einen Ring (Innendurchmesser 8–10 mm) erst nach der Heilung. Keine Heilversprechen geben oder damit werben.", "S. 81")
         ],
         fragen: [
           ["Wo sitzt der Rook?", ["Senkrecht in der Antihelix", "Waagerecht in der Helixwurzel", "Im Tragus", "In der inneren Conch"], "Der Knorpelsteg um die Ohrmuschelhöhle.", "S. 80"],
@@ -96,9 +98,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Nase: Nostril und Septum",
         seite: "S. 85, 88",
         inhalt: [
-          db("Nase (Nostril)", "Durch den Nasenflügel.", "Labret", "18G", "Gazeklemme, Snaptile", "", "S. 85"),
+          db("Nase (Nostril)", "Durch den Nasenflügel.", "Labret 1,2 × 7 mm, Platte innen", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 7 mm, Platte innen.", "S. 85"),
           { typ: "animation", id: "labor-nostril" },
-          db("Septum", "Durch das Bindegewebe unterhalb des Nasenscheidewandknorpels, den „Sweet Spot“, den du vor dem Stich ertastest. Dehnbar für größeren Schmuck.", "Hufeisen", "18G, 16G", "Septum-Zange", "", "S. 88"),
+          db("Septum", "Durch das Bindegewebe unterhalb des Nasenscheidewandknorpels, den „Sweet Spot“, den du vor dem Stich ertastest. Dehnbar für größeren Schmuck.", "Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm)", "18G", "Septum-Zange", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 8 mm (große Nase: 9 mm). Gestochen wird wie in der Animation.", "S. 88"),
           { typ: "animation", id: "labor-septum" }
         ],
         fragen: [
@@ -111,8 +113,8 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 89, 91",
         inhalt: [
           { typ: "grafik", id: "augenbraue" },
-          db("Augenbraue", "Meist vertikal durch die Augenbraue, etwa 8 mm Stichkanal.", "Banane, Hufeisen", "18G", "Snaptile, Gazeklemme", "Nur im äußeren Drittel der Augenbraue stechen: Innen treten Nerven und Gefäße aus (siehe Modul 3).", "S. 89"),
-          db("Bridge", "Auch Erl. Am oberen Ende des Nasenrückens, waagerecht auf dem Nasenbein zwischen den Augen. Zu tief kann es auf Nervenbahnen drücken, zu oberflächlich wächst es heraus.", "Barbell, Banane", "18G", "Snaptile, Gazeklemme", "Als Piercing-Anfänger ablehnen.", "S. 91")
+          db("Augenbraue", "Nur vertikal, also senkrecht oder leicht schräg der Wuchsrichtung folgend. Die beiden Punkte liegen etwa 8 mm auseinander (etwa 8 mm Stichkanal).", "Banane 1,2 × 12 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Banane 1,2 × 12 mm. Nur im äußeren Drittel der Augenbraue stechen: Innen treten Nerven und Gefäße aus (siehe Modul 3). Horizontal ist es ein Surface-Piercing (Gruppe C).", "S. 89"),
+          db("Bridge", "Auch Erl. Am oberen Ende des Nasenrückens, waagerecht auf dem Nasenbein zwischen den Augen. Zu tief kann es auf Nervenbahnen drücken, zu oberflächlich wächst es heraus.", "Barbell 1,2 × 12 mm", "18G", "Snaptile", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Barbell 1,2 × 12 mm (nicht im Starterpaket).", "S. 91")
         ],
         fragen: [
           ["Wie lang ist der Stichkanal beim Augenbrauenpiercing etwa?", ["8 mm", "4 mm", "12 mm", "2 cm"], "Datenblatt Augenbraue.", "S. 89"],
@@ -124,9 +126,9 @@ window.KURS = window.KURS || { module: [] };
         titel: "Lippe: Labret, vertikales Labret und Medusa",
         seite: "S. 86, 93",
         inhalt: [
-          db("Labret", "Im engeren Sinn ein Piercing der Unterlippe; an der Oberlippe heißt es Medusa (mittig im Philtrum, der Rinne unter der Nase) bzw. Madonna oder Monroe (seitlich versetzt). Mehr als 3 mm Abstand zum Lippenrot.", "Labret, Hufeisen", "18G", "Snaptile, Gazeklemme", "", "S. 86"),
+          db("Labret", "Im engeren Sinn ein Piercing der Unterlippe; an der Oberlippe heißt es Medusa (mittig im Philtrum, der Rinne unter der Nase) bzw. Madonna oder Monroe (seitlich versetzt). Mehr als 3 mm Abstand zum Lippenrot.", "Labret 1,2 × 10 mm", "18G", "Snaptile", "Gruppe A – als Anfänger: ja. Standard der Akademie: 18G-Kanüle, Snaptile, Labret 1,2 × 10 mm. Medusa, Monroe und Madonna stichst du wie das Labret: 18G, Snaptile, Labret 1,2 × 10 mm, Stich von außen, Platte innen, Kugel außen. Medusa sitzt mittig im Philtrum, Monroe über der Oberlippe auf der linken Gesichtsseite des Kunden, Madonna auf der rechten. Abstand zum Lippenrot mehr als 3 mm; die Platte darf nicht auf das Zahnfleisch drücken. Mund: Vorher spült der Kunde 1 Minute mit Chlorhexamed, innen tupfst du trocken. Außen desinfizierst du die Haut mit Alkoholtupfern (auch 9a), innen nicht. Kodan sprühst du nur außen auf die Haut, mit einem Tupfer vor dem Mund; der Kunde hält den Mund geschlossen.", "S. 86"),
           { typ: "animation", id: "labor-labret" },
-          db("Vertikales Labret", "Senkrecht durch die Mitte der Unterlippe: ein Ende sitzt oben auf der Lippe, das andere unterhalb der Lippe. Falsch gestochen kann die Lippe einreißen oder dauerhaft einfallen.", "Barbell, Banane", "18G", "Snaptile, Gazeklemme, Freihand", "Nur für erfahrene Piercer. Als Lernender stichst du das vertikale Labret nicht und stichst nicht ins Lippenrot.", "S. 93")
+          db("Vertikales Labret", "Senkrecht durch die Mitte der Unterlippe: ein Ende sitzt oben auf der Lippe, das andere unterhalb der Lippe. Falsch gestochen kann die Lippe einreißen oder dauerhaft einfallen.", "Banane 1,2 × 10 mm", "18G", "Freihand", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 18G-Kanüle, freihand, Banane 1,2 × 10 mm. Als Lernender stichst du nicht ins Lippenrot.", "S. 93")
         ],
         fragen: [
           ["Wie viel Abstand hält ein Labret-Piercing zum Lippenrot?", ["Mehr als 3 mm", "Genau 1 mm", "Kein Abstand, direkt am Lippenrot", "Mehr als 1 cm"], "Datenblatt Labret.", "S. 86"],
@@ -138,15 +140,24 @@ window.KURS = window.KURS || { module: [] };
         titel: "Lippenbändchen und Zunge",
         seite: "S. 87, 90",
         inhalt: [
-          db("Lippenbändchen (Smiley)", "Durch das Frenulum, das die Oberlippe in der Mitte mit dem Zahnfleisch verbindet; nur beim Lächeln sichtbar.", "Hufeisen, BCR", "18G", "Septum-Zange, Freihand", "", "S. 87"),
-          db("Zunge", "Vertikal in der Mitte der Zunge. Vorher mit Chlorhexamed spülen lassen und die Zunge trocken tupfen. Das Zungenbändchen nicht verletzen, von unten nach oben stechen, sofort mit Eiswürfel kühlen (Eiswürfel aus Kamillentee empfehlen), kein PTFE verwenden, auf mögliche Zahnschäden hinweisen.", "Barbell, mindestens 19 mm, wir nehmen 20 mm (nach 10 Tagen ggf. kürzer)", "16G", "Snaptile, Gazeklemme, Zungenklemme", "Kürzen nur durch den Piercer, steril und mit Ersteinsatz-Material (siehe Modul 10).", "S. 90"),
-          { typ: "animation", id: "labor-zunge" }
+          db("Lippenbändchen (Smiley)", "Durch das Frenulum, das die Oberlippe in der Mitte mit dem Zahnfleisch verbindet; nur beim Lächeln sichtbar.", "Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm)", "18G", "Septum-Zange", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 18G-Kanüle, Septum-Zange, Hufeisen 1,2 mm, Innendurchmesser 6 mm (hohes Bändchen: 8 mm). Im Mund kein Alkoholtupfer und kein Kodan: Vorher spült der Kunde 1 Minute mit Chlorhexamed, danach tupfst du die Stelle mit einem sterilen Tupfer trocken.", "S. 87"),
+          db("Zunge", "Vertikal durch die Mitte der Zunge, von unten nach oben gestochen. Der Einstich liegt unten mittig vor dem Zungenbändchen, zwischen den beiden sichtbaren Venen; weder das Bändchen noch die Venen dürfen verletzt werden. Der Austritt liegt oben mittig, etwa 1,5–2 cm hinter der Zungenspitze. Die Venen vorher mit der Taschenlampe ansehen. Kein Alkoholtupfer und kein Kodan an der Zunge: Vorher spült der Kunde 1 Minute mit Chlorhexamed, danach tupfst du die Zunge mit einem sterilen Tupfer trocken. Sofort mit Eiswürfel kühlen (Eiswürfel aus Kamillentee empfehlen), auf mögliche Zahnschäden hinweisen.", "Barbell 1,6 × 20 mm aus Titan, nie PTFE (mindestens 19 mm; nach 10 bis 14 Tagen ggf. kürzer)", "16G", "Gazeklemme", "Gruppe A – als Anfänger: ja. Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 20 mm aus Titan, nie PTFE (mindestens 19 mm; nach 10 bis 14 Tagen ggf. kürzer). Kürzen nur durch den Piercer, steril und mit Ersteinsatz-Material (siehe unten und Modul 10).", "S. 90"),
+          { typ: "animation", id: "labor-zunge" },
+          { typ: "schritte", titel: "Zunge kürzen nach 10 bis 14 Tagen", punkte: [
+            "Der Kunde kommt nach 10 bis 14 Tagen wieder. Gekürzt wird nur, wenn die Schwellung abgeklungen ist und die Kugeln nicht mehr eindrücken.",
+            "Hände desinfizieren und sterile Handschuhe anziehen. Der Kunde spült mit Chlorhexamed.",
+            "Einen neuen sterilen Titan-Barbell 1,6 × 16 mm vorbereiten. Die Länge ist Zungendicke + etwa 2–3 mm.",
+            "Die Zunge mit einem sterilen Tupfer festhalten und die obere Kugel abdrehen.",
+            "Die Einführhilfe 1,6 mm unten in den alten Stab schrauben bzw. stecken. Den alten Stab nach oben herausschieben, sodass die Einführhilfe im Kanal bleibt.",
+            "Den neuen Barbell auf die Einführhilfe setzen, nach unten durchschieben und die obere Kugel fest aufdrehen.",
+            "Nicht mit Kodan behandeln, den Kunden mit Chlorhexamed spülen lassen."
+          ] }
         ],
         fragen: [
           ["Warum heißt das Lippenbändchen-Piercing auch Smiley?", ["Weil es nur beim Lächeln sichtbar ist", "Weil es ein Lächeln formt", "Weil es durch die Mundwinkel geht", "Weil es ein Labret mit Smiley-Kugel ist"], "Durch das Frenulum.", "S. 87"],
           ["In welche Richtung wird die Zunge gestochen?", ["Von unten nach oben", "Von oben nach unten", "Seitlich von links", "Schräg von vorn"], "Datenblatt Zunge.", "S. 90"],
           ["Womit kühlt der Kunde nach dem Zungenpiercing?", ["Mit Eiswürfeln, am besten aus Kamillentee", "Mit Eisspray direkt auf die Zunge", "Mit kalter Milch oder Joghurt", "Mit Lidocain-Spray aus der Apotheke"], "Sofort nach dem Stechen.", "S. 90"],
-          ["Wann kann der Barbell beim Zungenpiercing gekürzt werden?", ["Nach etwa 10 Tagen", "Nach 2 Tagen", "Nach 3 Monaten", "Nie, die Länge bleibt"], "Ersteinsatz: Barbell, mindestens 19 mm, wir nehmen 20 mm. Gekürzt wird nur durch den Piercer, steril.", "S. 90"],
+          ["Wann kann der Barbell beim Zungenpiercing gekürzt werden?", ["Nach etwa 10 bis 14 Tagen, wenn die Schwellung abgeklungen ist", "Nach 2 Tagen", "Nach 3 Monaten", "Nie, die Länge bleibt"], "Ersteinsatz: Barbell 1,6 × 20 mm aus Titan. Gekürzt wird nur durch den Piercer, steril, mit einem neuen Titan-Barbell, zum Beispiel 1,6 × 16 mm.", "S. 90"],
           ["Wie lang ist der Barbell beim Zungenpiercing?", ["Mindestens 19 mm; die Akademie nimmt 20 mm", "Mindestens 12 mm; die Akademie nimmt 14 mm", "Genau 16 mm", "Mindestens 38 mm"], "Datenblatt Zunge: Die Zunge schwillt an, deshalb braucht der Barbell Überlänge.", "S. 90"]
         ]
       },
@@ -155,7 +166,7 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 92",
         inhalt: [
           { typ: "grafik", id: "wange" },
-          db("Cheek", "Wangenpiercing, oft an der Stelle eines Grübchens. Hier verlaufen wichtige Arterien und Nerven; es droht eine Verunstaltung, durchs Piercen entstandene Grübchen können dauerhaft bleiben.", "Barbell, Labret", "18G", "Snaptile, Gazeklemme", "Nur durch professionelle Piercer. Als Anfänger ablehnen.", "S. 92")
+          db("Cheek", "Wangenpiercing, oft an der Stelle eines Grübchens. Hier verlaufen wichtige Arterien und Nerven; es droht eine Verunstaltung, durchs Piercen entstandene Grübchen können dauerhaft bleiben.", "Labret 1,2 × 12 mm", "18G", "Snaptile", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 18G-Kanüle, Snaptile, Labret 1,2 × 12 mm. Nur durch professionelle Piercer.", "S. 92")
         ],
         fragen: [
           ["Was droht laut Datenblatt bei einem Cheek-Piercing?", ["Eine Verunstaltung des Gesichts", "Ein Verlust des Geschmackssinns", "Eine Lähmung der Zunge", "Ein Einriss des Lippenrots"], "Dort verlaufen wichtige Arterien und Nerven; Anfänger lehnen das Cheek ab.", "S. 92"],
@@ -166,7 +177,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Bauchnabel",
         seite: "S. 94",
         inhalt: [
-          db("Bauchnabel", "Vertikal oberhalb oder unterhalb des Nabels, etwa 1 cm Stichkanallänge. Im Liegen stechen: Das erleichtert die Arbeit und beugt Kreislaufproblemen vor. Die Markierung vorher im Stehen kontrollieren, weil sich der Nabel im Liegen verschiebt. Mit sterilem Pflaster abkleben und Pflaster für die nächsten 3 Tage empfehlen.", "Banane, BCR", "16G", "Gazeklemme oder Snaptile, Freihand", "", "S. 94"),
+          db("Bauchnabel", "Vertikal oberhalb oder unterhalb des Nabels, etwa 1 cm Stichkanallänge. Im Liegen stechen: Das erleichtert die Arbeit und beugt Kreislaufproblemen vor. Die Markierung vorher im Stehen kontrollieren, weil sich der Nabel im Liegen verschiebt. Danach immer mit sterilem Pflaster abkleben. Der Kunde schützt die Stelle die nächsten 3 Tage mit frischem Pflaster, vor allem gegen Reibung durch die Kleidung; zum Schwimmen in der Heilungszeit nimmt er ein wasserdichtes Wundpflaster.", "Banane PTFE 1,6 × 14 mm", "16G", "Gazeklemme", "Gruppe A – als Anfänger: ja. Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm. Gestochen wird wie in der Animation. Ein Glitzerstein am Ersteinsatz nur, wenn er fest gefasst ist (nicht geklebt) und außen sitzt (Modul 6).", "S. 94"),
           { typ: "animation", id: "labor-bauchnabel" }
         ],
         fragen: [
@@ -179,7 +190,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Brustwarze",
         seite: "S. 95",
         inhalt: [
-          db("Brustwarze", "Abheilzeit 3 bis 12 Monate. Durch die Brustwarze bzw. den Warzenhof, meist horizontal oder vertikal, bei Frauen und Männern. Mehrere Piercings übereinander sind möglich. Zum Anzeichnen den Oberkörper komplett frei machen; mit sterilem Pflaster abkleben und Pflaster für 3 Tage empfehlen.", "Barbell, BCR", "16G", "Snaptile, Gazeklemme", "", "S. 95"),
+          db("Brustwarze", "Abheilzeit 3 bis 12 Monate. Als Anfänger stichst du nur horizontal, durch die Basis der Brustwarze, dort, wo sie in den Warzenhof übergeht. Die beiden Punkte liegen auf gleicher Höhe; ihr Abstand ist die Breite der Brustwarze an der Basis. Bei Frauen und Männern möglich. Zum Anzeichnen den Oberkörper komplett frei machen. Danach immer mit sterilem Pflaster abkleben und Pflaster für 3 Tage empfehlen.", "Barbell 1,6 × 16 mm (kleine Brustwarze: 14 mm)", "16G", "Gazeklemme", "Gruppe A – als Anfänger: ja. Standard der Akademie: 16G-Kanüle, Gazeklemme, Barbell 1,6 × 16 mm (kleine Brustwarze: 14 mm). Gestochen wird wie in der Animation. Vertikal nur mit Erfahrung und nur, wenn die Brustwarze hoch genug ist.", "S. 95"),
           { typ: "animation", id: "labor-brustwarze" }
         ],
         fragen: [
@@ -191,7 +202,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Surface",
         seite: "S. 96",
         inhalt: [
-          db("Surface", "Oberflächenpiercing an Stellen, die weder konvex noch konkav sind; Ein- und Austritt liegen auf einer Ebene. Wird häufiger abgestoßen und wächst heraus, die Heilung dauert deutlich länger. Passender Schmuck und präzise Platzierung senken das Risiko.", "Surface Bar, Banane, Dermal Anchor", "16G, 18G, Punch", "Freihand, Snaptile, Gazeklemme", "Dermal Anchor: nicht für Anfänger.", "S. 96")
+          db("Surface", "Oberflächenpiercing an Stellen, die weder konvex noch konkav sind; Ein- und Austritt liegen auf einer Ebene. Wird häufiger abgestoßen und wächst heraus, die Heilung dauert deutlich länger. Passender Schmuck und präzise Platzierung senken das Risiko.", "Surface Bar 1,6 mm, Länge nach Messung", "16G", "Freihand", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Surface Bar 1,6 mm, Länge nach Messung (nicht im Starterpaket). Dermal Anchor: nicht für Anfänger (Gruppe C), wie jede Punch-Technik.", "S. 96")
         ],
         fragen: [
           ["Was ist typisch für Surface-Piercings?", ["Sie werden häufiger abgestoßen und heilen deutlich länger", "Sie heilen schneller als Lobe", "Sie liegen immer an gewölbten Stellen", "Sie werden nur mit Nadelauffangrohr gestochen"], "Ein- und Austritt auf einer Ebene.", "S. 96"],
@@ -203,12 +214,12 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 97–102",
         inhalt: [
           { typ: "text", text: "Diese Lektion behandelt die Intimpiercings beim Mann, ohne Abbildungen." },
-          db("Frenulum", "Etwas unterhalb des Vorhautbändchens, damit das Bändchen nicht ausreißt. Heilt meist in vier bis acht Wochen; bei beschnittenen Männern nur möglich, wenn genug Bändchen vorhanden ist.", "Banane, Barbell", "16G, 18G", "Nadelauffangrohr, Freihand, Gazeklemme", "", "S. 97"),
-          db("Prinz Albert", "Von der Harnröhre bis zur Unterseite des Penis. Die Nadel zuerst etwas in die Kanüle zurückziehen, richtig platzieren, dann durch Vorschieben der Nadel stechen. Der Kunststoffüberzug darf nicht abknicken.", "BCR", "14G", "Freihand", "Standard der Akademie: 14G-Kanüle.", "S. 98"),
-          db("Dydoe", "Durch den Rand der Eichel, überwiegend bei beschnittenen Männern.", "Banane, Barbell", "16G, 18G", "Freihand", "", "S. 99"),
-          db("Pubic", "Am Penisansatz, meist waagerecht genau an der Übergangsstelle. Oberflächenpiercing, neigt zum Herauswachsen; Schambehaarung vorher entfernen.", "BCR, Barbell, Surface Bar, Banane", "16G, 18G", "Freihand, Gazeklemme", "", "S. 100"),
-          db("Hafada", "Auch Scrotal. In der Haut des Hodensacks, nicht sehr tief; geringe Gefahr des Herauswachsens.", "BCR, Banane", "16G, 18G", "Freihand, Snaptile, Gazeklemme", "", "S. 101"),
-          db("Guiche", "Durch die Raphe (Damm), quer zur Naht; auch bei Frauen möglich.", "BCR, Barbell", "16G, 18G", "Freihand", "", "S. 102")
+          db("Frenulum", "Etwas unterhalb des Vorhautbändchens, damit das Bändchen nicht ausreißt. Heilt meist in vier bis acht Wochen; bei beschnittenen Männern nur möglich, wenn genug Bändchen vorhanden ist.", "Barbell 1,6 × 14 mm", "16G", "Freihand", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 14 mm.", "S. 97"),
+          db("Prinz Albert", "Von der Harnröhre bis zur Unterseite des Penis. Die Kunststoffkanüle wird mit zurückgezogener Nadel vorsichtig in die Harnröhrenöffnung eingeführt, bis ihre Spitze an der Unterseite des Penis knapp hinter der Eichel unter der Haut liegt. Dann wird die Nadel vorgeschoben und tritt dort an der markierten Stelle aus; danach wird der Ring durch das Röhrchen nachgezogen. Der Kunststoffüberzug darf nicht abknicken.", "Klemmkugelring (BCR) 2,0 mm, Innendurchmesser etwa 12–14 mm", "14G", "Freihand", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 14G-Kanüle, freihand, Klemmkugelring (BCR) 2,0 mm, Innendurchmesser etwa 12–14 mm (nicht im Starterpaket). Üblich ist sonst ein Auffangrohr in der Harnröhre.", "S. 98"),
+          db("Dydoe", "Durch den Rand der Eichel, überwiegend bei beschnittenen Männern.", "Banane 1,6 × 12 mm", "16G", "Freihand", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Banane 1,6 × 12 mm (nicht im Starterpaket).", "S. 99"),
+          db("Pubic", "Am Penisansatz, meist waagerecht genau an der Übergangsstelle. Oberflächenpiercing, neigt zum Herauswachsen; Schambehaarung vorher entfernen.", "Surface Bar 1,6 × 16 mm", "16G", "Freihand", "Gruppe C – als Anfänger ablehnen und an einen erfahrenen Piercer verweisen. Standard der Akademie (erst für Erfahrene): 16G-Kanüle, freihand, Surface Bar 1,6 × 16 mm (nicht im Starterpaket). Alternative: Banane 1,6 × 16 mm.", "S. 100"),
+          db("Hafada", "Auch Scrotal. In der Haut des Hodensacks, nicht sehr tief; geringe Gefahr des Herauswachsens.", "Banane PTFE 1,6 × 14 mm", "16G", "Snaptile", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, Snaptile, Banane PTFE 1,6 × 14 mm.", "S. 101"),
+          db("Guiche", "Durch die Raphe (Damm), quer zur Naht; auch bei Frauen möglich.", "Barbell 1,6 × 16 mm", "16G", "Freihand", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, freihand, Barbell 1,6 × 16 mm.", "S. 102")
         ],
         fragen: [
           ["Was ist beim Prinz Albert besonders zu beachten?", ["Die Kunststoffkanüle darf beim Vorschieben nicht abknicken", "Er wird mit 18G und Klemme gestochen", "Er wird mit Barbell gestochen", "Er wird durch die Schwellkörper gestochen"], "Sonst kann die Nadel die Kanüle durchstechen.", "S. 98"],
@@ -221,10 +232,10 @@ window.KURS = window.KURS || { module: [] };
         seite: "S. 105–107",
         inhalt: [
           { typ: "text", text: "Diese Lektion behandelt die Intimpiercings bei der Frau, ohne Abbildungen." },
-          db("Christina", "Vertikal in die Falte der oben zusammenlaufenden großen Schamlippen, Austritt am Venushügel. Nicht bei jeder Frau anatomisch möglich.", "Banane, Barbell, BCR", "16G, 18G", "Freihand, Snaptile, Gazeklemme", "", "S. 105"),
+          db("Christina", "Vertikal in die Falte der oben zusammenlaufenden großen Schamlippen, Austritt am Venushügel. Nicht bei jeder Frau anatomisch möglich. So prüfst du es: Dort, wo die großen Schamlippen oben zusammenlaufen, muss sich eine deutliche, weiche Falte mit zwei Fingern greifen lassen (Greiftest), so tief, dass zwischen den beiden Punkten etwa 14 mm Stichkanal entstehen. Über der Klitorisvorhaut muss eine deutliche Mulde sein. Ist die Stelle flach, lässt sich kaum Gewebe greifen oder liegen sichtbare Adern im Weg, lehnst du ab.", "Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm)", "16G", "Gazeklemme", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, Gazeklemme, Banane PTFE 1,6 × 14 mm (langer Stichkanal: 16 mm). Keine Bauchnabel-Banane: Ihre große untere Kugel bzw. ihr großer Stein ist für den Bauchnabel gemacht.", "S. 105"),
           { typ: "animation", id: "labor-christina" },
-          db("Klitorisvorhaut", "Durch die Klitorisvorhaut, vertikal oder horizontal; die Klitoris selbst wird nicht durchstochen.", "BCR, Banane, Barbell", "16G, 18G", "Freihand", "", "S. 106"),
-          db("Schamlippe", "In den inneren oder äußeren Schamlippen.", "BCR", "16G, 18G", "Freihand, Snaptile, Gazeklemme", "", "S. 107")
+          db("Klitorisvorhaut", "Durch die Klitorisvorhaut, vertikal oder horizontal; die Klitoris selbst wird nicht durchstochen.", "Banane 1,6 × 10 mm", "16G", "Freihand", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, freihand, Banane 1,6 × 10 mm (nicht im Starterpaket). Gestochen wird vertikal. Die Anatomie vorher sicher beurteilen.", "S. 106"),
+          db("Schamlippe", "In den inneren oder äußeren Schamlippen.", "Klemmkugelring (BCR) 1,6 mm, Innendurchmesser 10 mm", "16G", "Snaptile", "Gruppe B – erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst. Standard der Akademie: 16G-Kanüle, Snaptile, Klemmkugelring (BCR) 1,6 mm, Innendurchmesser 10 mm (nicht im Starterpaket).", "S. 107")
         ],
         fragen: [
           ["Was gilt für das Christina-Piercing?", ["Es ist nicht bei jeder Frau anatomisch möglich", "Es wird durch die Klitorisvorhaut gestochen", "Es ist mit „Nicht durchführen“ markiert", "Es heilt in 2 Wochen"], "Datenblatt Christina.", "S. 105"],
@@ -235,7 +246,7 @@ window.KURS = window.KURS || { module: [] };
         titel: "Diese Piercings führst du nicht durch",
         seite: "S. 103–110",
         inhalt: [
-          { typ: "text", text: "Einige Intimpiercings sind ausdrücklich mit „Nicht durchführen“ markiert. Du stichst sie nie, auch nicht auf ausdrücklichen Wunsch." },
+          { typ: "text", text: "Einige Intimpiercings sind ausdrücklich mit „Nicht durchführen“ markiert. Sie bilden Gruppe D: Du stichst sie nie, auch nicht auf ausdrücklichen Wunsch." },
           db("Ampallang", "Horizontal durch die Eichel.", "–", "–", "–", NICHT, "S. 103"),
           db("Apadravya", "Vertikal durch die Eichel.", "–", "–", "–", NICHT + " Nie durch die Schwellkörper stechen: es drohen ernsthafte Schäden bis zum Verbluten.", "S. 104"),
           db("Klitoris direkt", "Durch die Klitoris selbst.", "–", "–", "–", "NICHT DURCHFÜHREN. Gefahr einer Schädigung der Libido.", "S. 108"),

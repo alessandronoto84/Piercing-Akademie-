@@ -56,7 +56,7 @@ KURS.module.push({
           "Rahmenhygieneplan mit Reinigungs- und Desinfektionsplan (mit dem Gesundheitsamt abstimmen)",
           "Sterilgut: jede Charge mit Sterilisierdatum und Chargennummer",
           "Prüfprotokolle des Autoklaven (Tests und Prüfungen nach Anleitung des Geräts und Vorgabe des Gesundheitsamts)",
-          "Einverständniserklärungen jedes Kunden, sicher aufbewahrt",
+          "Einverständniserklärungen jedes Kunden, sicher aufbewahrt (bei Minderjährigen mindestens 10 Jahre)",
           "Foto-Einwilligungen, bevor du Kundenbilder veröffentlichst"
         ] }
       ],
@@ -94,7 +94,16 @@ KURS.module.push({
           "Kanülen, Klemmen und Verbrauchsmaterial aus dem Fachhandel für medizinischen bzw. Studiobedarf."
         ] },
         { typ: "merke", text: "Kaufe nur bei Händlern, die dir die oben genannten Nachweise liefern: Materialnachweis für Ersteinsätze, VAH-Listung für Desinfektionsmittel, sterile Einzelverpackung für Kanülen." },
-        { typ: "praxis", text: "Eine fertige Materialliste mit Mengen (Starterpaket der Akademie und Silikon-Übungsmodelle) bekommst du auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung kaufst du woanders. Mit den Silikon-Übungsmodellen übst du so lange, bis du dich sicher fühlst." }
+        { typ: "liste", titel: "Vorschau: Starterpaket der Akademie", punkte: [
+          "Kanülen: 50 × 18G und 50 × 16G, dazu 30 Snaptiles und 1 Nadelauffangrohr. 14G brauchst du am Anfang nicht.",
+          "Werkzeug: 2 Klemmzangen, Schere, Kugelgreifer (2, 3, 4 und 5 mm), Messschieber, Ringöffnungs- und Ringschließzange, Einführhilfen 1,2 und 1,6 mm.",
+          "Einmalmaterial: 100 Paar sterile Einmalhandschuhe, 50 Einmal-Hautmarker (einer pro Kunde), 50 Einmal-Instrumententrays, Alkoholtupfer, Einmalunterlagen, Liegenüberzüge, sterile Pflaster.",
+          "Desinfektion und Pflege: Kodan, Flächen- und Instrumentendesinfektion, 20 × Kochsalzlösung, Nadelabwurfbehälter.",
+          "Ersteinsätze, steril, aus Titan oder PTFE: Labrets 1,2 mm (7 bis 12 mm), Barbells 1,2 und 1,6 mm (Zunge: Titan 1,6 × 20 mm), Bananen 1,2 und 1,6 mm, Hufeisen 1,2 mm (6, 8 und 9 mm), dazu Kugeln aus Titan.",
+          "Silikon-Übungsmodelle: Ohr, Nase, Mund, Zunge, Bauchnabel.",
+          "Außerdem: Handspiegel, Haargummis und Haarklammern, Taschenlampe (idealerweise mit Grünlicht)."
+        ] },
+        { typ: "praxis", text: "Oben siehst du schon jetzt eine Vorschau des Starterpakets. Die vollständige Materialliste mit Mengen und das Angebot zum Paketwechsel stehen auf der Abschluss-Seite „Abschluss: Materialliste und Angebot“; sie öffnet sich, sobald du die Prüfungssimulation bestanden hast. Dort stehen auch die Shops, bei denen wir einkaufen: Youlindo (Partner-Shop der Akademie, www.youlindo.de) für fast alles und Murostar (www.murostar.com) für Nadeln bzw. Kanülen, Schmuck und Schmuckdisplays. Instrumententrays und Kochsalzlösung gibt es bei verschiedenen Händlern günstig; vergleiche die Preise selbst. Mit den Silikon-Übungsmodellen übst du so lange, bis du dich sicher fühlst." }
       ],
       fragen: [
         ["Welche Ersteinsätze kaufst du ein?", ["G23-Titan oder PTFE mit Materialnachweis", "316L, weil er günstiger ist", "Zirkon-Gold-Titan", "303er Stahl"], "Siehe Modul 6.", "S. 56"],
@@ -110,7 +119,7 @@ KURS.module.push({
           "Vor jedem Piercing eine schriftliche Einverständniserklärung (Modul 2).",
           "Alter prüfen (Modul 2): Die Akademie empfiehlt Ohrlöcher (Lobe) ab 10, andere Piercings ab 14, Knorpel, Brust und Intim ab 18 Jahren; unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten. Ab welchem Alter du stichst, entscheidest du für dein Studio selbst.",
           "Keine Heilversprechen und keine Werbung damit.",
-          "Piercings, die du nicht sicher beherrschst, lehnst du ab; Piercings mit „Nicht durchführen“ stichst du nie (Modul 8).",
+          "Piercings, die du nicht sicher beherrschst, lehnst du ab: Als Anfänger stichst du nur Gruppe A, Gruppe C lehnst du ab; Piercings mit „Nicht durchführen“ (Gruppe D) stichst du nie (Modul 8).",
           "Bei Komplikationen verweist du den Kunden an einen Arzt."
         ] }
       ],
@@ -120,6 +129,59 @@ KURS.module.push({
         ["Ersetzt das Zertifikat der Akademie eine behördliche Erlaubnis?", ["Nein, es ist ein Teilnahme- und Trainingsnachweis", "Ja, in Niedersachsen", "Ja, zusammen mit der Gewerbeanmeldung", "Ja, es ist staatlich anerkannt"], "Gewerbeamt und Gesundheitsamt entscheiden.", "Akademie"],
         ["Wann veröffentlichst du Fotos von Kundenpiercings?", ["Erst nach schriftlicher Einwilligung", "Sofort, wenn das Gesicht nicht zu sehen ist", "Nach mündlicher Zustimmung", "Nach Ablauf der Widerrufsfrist"], "Siehe Modul 2.", "S. 1"],
         ["Fall: Ein 16-Jähriger kommt allein und möchte ein Piercing. Was tust du?", ["Ohne schriftliche Einwilligung der Erziehungsberechtigten stichst du nicht", "Du stichst, wenn er seinen Ausweis zeigt", "Du stichst ein Lobe, das ist immer erlaubt", "Du stichst, wenn er die Einverständniserklärung selbst unterschreibt"], "Unter 18 nur mit schriftlicher Einwilligung der Erziehungsberechtigten; Knorpel, Brust und Intim empfiehlt die Akademie erst ab 18 (Modul 2).", "Modul 2 und 8"]
+      ]
+    },
+    {
+      titel: "Wie geht es nach dem Kurs weiter?",
+      seite: "Ergänzung",
+      entwurf: true,
+      inhalt: [
+        { typ: "text", text: "Hier siehst du die nächsten Schritte nach dem Kurs. Die Kosten sind grobe Richtwerte; was in deinem Bundesland gilt, klärst du mit den Behörden vor Ort." },
+        { typ: "liste", titel: "Womit du anfängst", punkte: [
+          "Nur Gruppe A aus Modul 8: zuerst Lobe und Upper Lobe, dann Helix, Tragus und Nostril.",
+          "Im Paket Basis übst du vorher am Silikonmodell, bis du dich sicher fühlst.",
+          "Mit Paket Praxis oder Komplett stichst du am Praxistag unter Aufsicht.",
+          "Jedes Piercing dokumentieren: Foto, Datum, Abheilung."
+        ] },
+        { typ: "liste", titel: "Gewerbe anmelden", punkte: [
+          "In der Regel gibt es keine besondere Erlaubnispflicht: Die Gewerbeanmeldung beim Gewerbeamt genügt. Sie kostet je nach Stadt etwa 20–60 €."
+        ] },
+        { typ: "liste", titel: "Gesundheitsamt", punkte: [
+          "Vor der Eröffnung Kontakt aufnehmen: Hygieneplan, Hygieneschulung, Abnahme der Räume.",
+          "Das Studio wird nach § 36 Infektionsschutzgesetz überwacht, auch unangemeldet.",
+          "Die Regeln sind Landesrecht: Lies die Hygieneverordnung deines Bundeslandes.",
+          "Frag das Gesundheitsamt: Welche Hygieneschulung oder Sachkunde wird anerkannt? Reicht reines Einweg-Instrumentarium ohne Autoklav? Welche Anforderungen gelten für Raum und Waschplatz? Wie soll der Hygieneplan aussehen?"
+        ] },
+        { typ: "liste", titel: "Sachkunde und Hygieneschulung", punkte: [
+          "Eine Hygieneschulung ist je nach Land bzw. Gesundheitsamt verlangt oder dringend empfohlen.",
+          "Wer wiederverwendbare Instrumente selbst aufbereitet (Autoklav), braucht in der Regel eine Sachkunde zur Aufbereitung; die Kurse dauern etwa 30–40 Stunden.",
+          "Mit reinem Einweg-Instrumentarium entfällt die Aufbereitung weitgehend.",
+          "Die Kosten erfragst du beim Anbieter."
+        ] },
+        { typ: "liste", titel: "Erste Hilfe", punkte: [
+          "Ein Erste-Hilfe-Kurs mit 9 Unterrichtseinheiten (1 Tag), alle 2 Jahre auffrischen; Kosten etwa 45–70 €."
+        ] },
+        { typ: "liste", titel: "Haftpflicht", punkte: [
+          "Eine Betriebshaftpflicht, die Piercing ausdrücklich einschließt, ist gesetzlich nicht vorgeschrieben, aber dringend nötig.",
+          "Nicht jeder Versicherer deckt Piercing ab.",
+          "Kosten: etwa einige hundert Euro im Jahr; alle Versicherungen eines Studios zusammen etwa 1.000–2.000 € im Jahr. Die Beiträge hängen stark vom Einzelfall ab."
+        ] },
+        { typ: "liste", titel: "Grobe Kosten", punkte: [
+          "Das Starterpaket (Vorschau in der Lektion „Einkauf“).",
+          "Material pro Piercing: Kanüle, Snaptile, Tray, Handschuhe, Hautmarker, Tupfer, steriler Ersteinsatz und Pflegemittel. Setz dafür deine eigenen Einkaufspreise ein.",
+          "Später gegebenenfalls ein Autoklav (Dampfsterilisator Klasse B) und ein Ultraschallbad, aber nur, wenn du wiederverwendbare Instrumente nutzt."
+        ] },
+        { typ: "liste", titel: "Rechtliches", punkte: [
+          "Schriftliche Aufklärung und Einwilligung; ohne Aufklärung ist der Eingriff eine Körperverletzung (Modul 2).",
+          "Bei Minderjährigen: Einwilligung der Erziehungsberechtigten.",
+          "Keine Betäubung und kein Eisspray (Modul 4).",
+          "Keine Heilversprechen, zum Beispiel beim Daith oder beim Allergiepiercing."
+        ] }
+      ],
+      fragen: [
+        ["Mit welchen Piercings fängst du nach dem Kurs an?", ["Nur mit Gruppe A, zuerst Lobe und Upper Lobe", "Mit allen Piercings aus Modul 8", "Zuerst mit Gruppe B, weil man daran am meisten lernt", "Mit Surface und Dermal Anchor"], "Danach Helix, Tragus und Nostril. Gruppe B erst, wenn du die Piercings aus Gruppe A sicher und ohne Komplikationen stichst.", "Akademie"],
+        ["Was klärst du vor der Eröffnung mit dem Gesundheitsamt?", ["Hygieneplan, Hygieneschulung und die Abnahme der Räume", "Nur die Preise für deine Piercings", "Die Gewerbeanmeldung", "Nichts, das Amt meldet sich von selbst"], "Die Regeln sind Landesrecht. Das Studio wird nach dem Infektionsschutzgesetz überwacht, auch unangemeldet.", "Ergänzung"],
+        ["Ist eine Betriebshaftpflicht für Piercing gesetzlich vorgeschrieben?", ["Nein, aber sie ist dringend nötig; nicht jeder Versicherer deckt Piercing ab", "Ja, ohne sie gibt es keine Gewerbeanmeldung", "Nein, und sie ist auch nicht nötig", "Nur in Niedersachsen"], "Lass dich vor dem ersten Kunden beraten (Lektion „Versicherung und Preise“).", "Ergänzung"]
       ]
     }
   ],

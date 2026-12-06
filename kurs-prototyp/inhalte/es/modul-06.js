@@ -120,7 +120,8 @@ KURS.module.push({
           "Rosca interna o sin rosca (push-pin): la barra es lisa y no raspa el canal de la perforación recién hecho.",
           "Superficie pulida a espejo, sin arañazos, rebabas ni costuras de fundición; bordes redondeados.",
           "Apta para autoclave; envasada estéril o esterilizada antes de colocarla.",
-          "Liberación de níquel según la legislación de la UE: como máximo 0,2 µg por cm² y semana para joyas en piercings recientes (módulo 11)."
+          "Liberación de níquel según la legislación de la UE: como máximo 0,2 µg por cm² y semana para joyas en piercings recientes (módulo 11).",
+          "Piedra brillante en la joya inicial solo si está bien engastada (con garras o en un bisel, es decir, una montura alrededor), toda la pieza es estéril, de titanio para implantes o PTFE, y la piedra queda por fuera, no en el canal. Las bolas brillantes con resina y las piedras pegadas no se permiten como joya inicial; si se cae una piedra, sustituyes toda la joya."
         ] },
         { typ: "ergaenzung", text: "Las asociaciones profesionales de piercers también admiten acero para implantes y oro como joya inicial. La Academia se mantiene en su regla más estricta: titanio G23 o PTFE." }
       ],
@@ -177,7 +178,8 @@ KURS.module.push({
         { typ: "achtung", text: "La joya inicial debe tener siempre una longitud extra de unos 4 mm. El canal de la perforación recién hecho puede hincharse y nunca debe quedar cerrado ni oprimido por bolas o discos durante la fase de cicatrización. Esto vale para las barras; en los aros (por ejemplo helix, septum, Príncipe Alberto) lo que importa es un diámetro interior suficientemente grande." },
         { typ: "grafik", id: "ueberlaenge" },
         { typ: "grafik", id: "lobe3d" },
-        { typ: "praxis", text: "Mide la zona con el calibre (una herramienta que mide joyas y distancias al milímetro; más en el módulo 7) y planifica la longitud extra antes de sacar la joya inicial de su envase estéril. Tras la cicatrización puede colocarse una segunda joya más corta." }
+        { typ: "praxis", text: "Mide la zona con el calibre (una herramienta que mide joyas y distancias al milímetro; más en el módulo 7) y planifica la longitud extra antes de sacar la joya inicial de su envase estéril. Si el calibre toca la piel del cliente, debe ser estéril (módulo 9). Tras la cicatrización puede colocarse una segunda joya más corta." },
+        { typ: "merke", text: "Regla práctica para aros: diámetro interior = el doble de la distancia del canal al borde + unos 2 mm, redondeado hacia arriba a la siguiente medida disponible. Valores iniciales de la Academia: septum herradura 1,2 mm de 8 mm (nariz grande: 9 mm), Smiley herradura 1,2 mm de 6 mm (frenillo alto: 8 mm), helix aro de bola cautiva 1,2 mm de 10 mm. Rook y daith llevan primero un barbell curvo; un aro (unos 8–10 mm), solo tras la cicatrización. La regla queda a propósito por encima de los valores de los piercings ya cicatrizados." }
       ],
       fragen: [
         ["¿Cuánta longitud extra necesita una joya inicial?", ["Unos 4 mm", "Aproximadamente 1 mm", "Unos 8 mm", "Aproximadamente 1 cm"], "El canal recién hecho puede hincharse.", "S. 74"],

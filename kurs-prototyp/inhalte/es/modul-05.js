@@ -16,12 +16,12 @@ KURS.module.push({
           "Lavado de manos antes de empezar a trabajar y cuando estén sucias, con jabón líquido suave para la piel; secado con toallas desechables",
           "Desinfección de manos con un producto específico (al menos 30 segundos) desde un dispensador adecuado",
           "Herramientas estériles o desechables que entran en contacto con la piel (pinzas, agujas, joyas iniciales)",
-          "Limpieza y desinfección de los objetos sin contacto con el campo estéril (por ejemplo, la linterna o el calibre)",
+          "Limpieza y desinfección de los objetos sin contacto con el campo estéril (por ejemplo, la linterna o un calibre que solo mide joyas)",
           "Lavado del instrumental médico separado de la sala de piercing",
           "Lavar la ropa de trabajo con regularidad con agua muy caliente y detergente",
           "Limpiar el suelo y las superficies de trabajo con productos adecuados"
         ] },
-        { typ: "merke", text: "Estéril (esterilizado en envase individual o material estéril de un solo uso) debe ser todo lo que toca la piel, la mucosa, el canal de la perforación, la cánula o la vaina de plástico, o la joya inicial. Esto incluye también pinzas, tubo receptor, tijeras, pinza para bolas, las demás pinzas y el cónico de inserción; conocerás estas herramientas en el módulo 7. Solo los objetos sin contacto con el campo estéril, por ejemplo la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan." }
+        { typ: "merke", text: "Estéril (esterilizado en envase individual o material estéril de un solo uso) debe ser todo lo que toca la piel, la mucosa, el canal de la perforación, la cánula o la vaina de plástico, o la joya inicial. Esto incluye también pinzas, tubo receptor, tijeras, pinza para bolas, las demás pinzas y el cónico de inserción; conocerás estas herramientas en el módulo 7. Solo los objetos sin contacto con el campo estéril, por ejemplo la linterna o un calibre usado fuera del campo estéril, se limpian y se desinfectan. Un calibre que toca la piel del cliente es estéril: un calibre estéril desechable de plástico o uno de acero inoxidable autoclavado en bolsa de esterilización. Está en la bandeja estéril." }
       ],
       fragen: [
         ["¿Durante cuánto tiempo, como mínimo, te desinfectas las manos?", ["30 segundos", "10 segundos", "90 segundos", "3 minutos"], "Al menos 30 segundos o según las indicaciones del fabricante.", "S. 16"],
@@ -83,14 +83,15 @@ KURS.module.push({
           ["haende-6", "Paso 6"],
           ["haende-7", "Paso 7"],
           ["haende-8", "Paso 8"]
-        ], text: "Cada paso se repite varias veces hasta alcanzar el tiempo de actuación." }
+        ], text: "Cada paso se repite varias veces hasta alcanzar el tiempo de actuación." },
+        { typ: "merke", text: "Así lo haces antes de perforar: un producto de base alcohólica de la lista VAH, unos 3 ml (el hueco de la mano lleno), frotando 30 segundos según el método EN 1500 hasta que las manos estén secas. Después te pones guantes estériles. Las manos con guantes no se desinfectan: si un guante toca algo no estéril, te lo quitas, te desinfectas las manos y te pones guantes estériles nuevos." }
       ],
       fragen: [
         ["¿Qué debe eliminar sobre todo la desinfección higiénica de manos?", ["La flora cutánea transitoria", "La flora cutánea residente", "Las esporas bacterianas", "La suciedad visible"], "Evita la transmisión entre clientes.", "S. 19"],
         ["¿Cuándo realizas la desinfección higiénica de manos?", ["Antes y después del contacto con el cliente", "Solo antes del contacto con el cliente", "Solo después de quitarte los guantes", "Una vez por la mañana antes de empezar"], "Además, antes de tareas estériles y después de tocar material infeccioso.", "S. 19"],
         ["¿Qué zonas de la mano requieren especial atención?", ["Muñecas, pulgares, yemas y espacios entre los dedos", "Palmas y dorsos; el resto se moja solo", "Solo las yemas de los dedos y las uñas", "Solo los pliegues de las uñas y las palmas"], "Deben permanecer húmedas todo el tiempo.", "S. 19"],
         ["¿Durante cuánto tiempo se frota?", ["Durante el tiempo de actuación recomendado por el fabricante", "Hasta que las manos estén secas, sin importar cuánto tarde", "Exactamente 10 segundos", "Hasta el codo y enseguida los guantes"], "Al menos 30 segundos.", "S. 19"],
-        ["Caso: Has tocado el cubo de basura y quieres preparar la cánula. ¿Qué haces?", ["Desinfectarme de nuevo las manos", "Basta con cambiar los guantes sin desinfectar", "Enjuagarme las manos un momento con agua", "Seguir trabajando, porque la tapa está desinfectada"], "Desinfecta después del contacto con el entorno y antes de tareas estériles.", "S. 19"]
+        ["Caso: Llevas guantes estériles, has tocado el cubo de basura y quieres preparar la cánula. ¿Qué haces?", ["Quitarme los guantes, desinfectarme las manos y ponerme guantes estériles nuevos", "Basta con cambiar los guantes sin desinfectar", "Desinfectar las manos con los guantes puestos y seguir", "Seguir trabajando, porque la tapa está desinfectada"], "Las manos con guantes no se desinfectan. Tras quitarte los guantes viene la desinfección higiénica de manos y después te pones guantes estériles nuevos (módulo 9).", "S. 19"]
       ]
     },
     {
@@ -98,6 +99,7 @@ KURS.module.push({
       seite: "S. 21",
       inhalt: [
         { typ: "text", text: "La desinfección quirúrgica de manos tiene como objetivo destruir la flora cutánea transitoria y reducir la flora cutánea residente. Se realiza antes de intervenciones quirúrgicas. Aunque el cirujano lleva guantes estériles, la desinfección evita la transmisión de gérmenes a través del puño del guante." },
+        { typ: "merke", text: "Bueno saber: para perforar no necesitas la desinfección quirúrgica de manos; es conocimiento de fondo. Antes de perforar se aplica la desinfección higiénica de manos de la lección anterior y después te pones guantes estériles." },
         { typ: "text", text: "Requisito: uñas cortas y limadas en redondo, sin lesiones en el lecho ungueal. Si es necesario, hay cepillos de plástico desinfectados para las uñas." },
         { typ: "schritte", punkte: [
           "Poner el desinfectante en la mano seca y limpia; accionar el dispensador con el codo.",
@@ -203,7 +205,7 @@ KURS.module.push({
           "El puesto de trabajo está claramente separado del resto del estudio, idealmente en una sala propia.",
           "El tratamiento y el reprocesamiento se hacen en zonas separadas para que los instrumentos usados y el material estéril no se crucen (lado sucio y lado limpio).",
           "En la zona de trabajo solo están los muebles y objetos estrictamente necesarios para perforar.",
-          "Durante la perforación solo están allí el piercer y el cliente: ni mascotas ni espectadores.",
+          "Durante la perforación solo están allí el piercer y el cliente: ni mascotas ni espectadores. Excepción: con menores, puede estar presente el padre, la madre o el tutor legal.",
           "La camilla y el mobiliario que puedan entrar en contacto con sangre o secreciones tienen una superficie lisa y lavable (eventualmente, fundas desechables para la camilla).",
           "Cerca, un lavabo con agua corriente, dispensadores de pared y toallas desechables, accionable sin contacto de las manos y sin salpicar agua sobre la zona de trabajo."
         ] },
@@ -212,7 +214,7 @@ KURS.module.push({
         { typ: "merke", text: "Todos los instrumentos, aparatos, herramientas y superficies de trabajo reutilizables que se hayan contaminado o puedan haberse contaminado con sangre u otros fluidos corporales durante el tratamiento se desinfectan cuidadosamente después." }
       ],
       fragen: [
-        ["¿Quién puede estar en la zona de trabajo durante la perforación?", ["Solo el piercer y el cliente", "Un acompañante, si mantiene la distancia", "Aprendices sin guantes", "Un acompañante, si la clienta tiene miedo"], "Nada de espectadores.", "S. 26"],
+        ["¿Quién puede estar en la zona de trabajo durante la perforación?", ["Solo el piercer y el cliente", "Un acompañante, si mantiene la distancia", "Aprendices sin guantes", "Un acompañante, si la clienta tiene miedo"], "Nada de espectadores. Única excepción: con menores, puede estar presente el padre, la madre o el tutor legal.", "S. 26"],
         ["¿Qué debe estar en el estudio bien visible y de acceso rápido?", ["Un botiquín de primeros auxilios actualizado", "El plan marco de higiene", "La lista de precios", "La licencia comercial"], "Además, los números de emergencia.", "S. 26"],
         ["¿Qué superficie necesitan la camilla y los muebles?", ["Lisa y lavable", "De cuero sintético con costuras decorativas", "De tela con funda protectora", "De madera lacada con juntas"], "Eventualmente, fundas desechables para la camilla.", "S. 26"],
         ["¿Por qué se separan físicamente el tratamiento y el reprocesamiento?", ["Para que el instrumental usado y el material estéril no se crucen", "Para que los clientes no vean el reprocesamiento", "Para que tengas recorridos más cortos", "Porque el autoclave desprende calor"], "El lado sucio y el limpio se mantienen separados.", "Ergänzung"],
@@ -308,7 +310,7 @@ KURS.module.push({
           "Los dispensadores necesitan una ventana a través de la cual se vea la etiqueta."
         ] },
         { typ: "achtung", text: "Las cánulas y agujas son siempre material estéril de un solo uso y van al contenedor para objetos punzantes justo después de perforar; nunca se reprocesan. Los instrumentos reutilizables que tocan la piel, el canal, la vaina o la joya inicial (pinzas, tijeras, pinza para bolas, pinza de sujeción) se reprocesan después de cada tratamiento, se esterilizan en el autoclave y se guardan en envase estéril, salvo que uses material estéril de un solo uso. Solo el autoclave destruye también las esporas bacterianas." },
-        { typ: "text", text: "Lo ideal es embolsar y guardar los aparatos que se van a esterilizar por separado en bolsas de esterilización. Si se guardan sin envolver en contenedores, también hay que esterilizar el contenedor. Antes de esterilizarlos, los instrumentos se limpian en un baño de ultrasonidos y se desinfectan; no mezcles metales distintos en el proceso. Solo los objetos sin contacto con el campo estéril, como la linterna o el calibre, se limitan a limpiarse y desinfectarse." }
+        { typ: "text", text: "Lo ideal es embolsar y guardar los aparatos que se van a esterilizar por separado en bolsas de esterilización. Si se guardan sin envolver en contenedores, también hay que esterilizar el contenedor. Antes de esterilizarlos, los instrumentos se limpian en un baño de ultrasonidos y se desinfectan; no mezcles metales distintos en el proceso. Solo los objetos sin contacto con el campo estéril, como la linterna o un calibre que solo mide joyas, se limitan a limpiarse y desinfectarse. Un calibre que toca la piel del cliente se autoclava en bolsa de esterilización como los instrumentos." }
       ],
       fragen: [
         ["¿Qué significa «virucida»?", ["Eficaz contra los virus", "Eficaz contra los hongos", "Eficaz contra las esporas bacterianas", "Eficaz contra las bacterias"], "Los productos para superficies e instrumental deberían ser virucidas.", "S. 35"],

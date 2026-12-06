@@ -19,7 +19,8 @@ KURS.module.push({
           "Do not sleep on the fresh piercing; avoid pressure and friction (clothing, hair, headphones, phone).",
           "During healing, avoid swimming pools, lakes, saunas and solariums as far as possible.",
           "After tongue and lip piercings: ice cubes (for example made from chamomile tea) against the swelling; during healing, avoid smoking and alcohol as far as possible.",
-          "For navel and nipple: protect with a bandage for the first 3 days.",
+          "For navel and nipple: protect with a fresh bandage for the first 3 days, especially against friction from clothing. If swimming during healing cannot be avoided, use a waterproof wound dressing.",
+          "After the 2 weeks until fully healed: once a day rinse with clean water in the shower or spray with saline solution and dab dry with disposable paper. Still do not turn or change the jewelry, and do not bathe or swim. In the mouth, Chlorhexamed is stopped after the 2 weeks; after that the client rinses with water or an alcohol-free mouthwash after eating.",
           "Only change the jewelry once it has fully healed.",
           "See a doctor immediately in case of fever, spreading redness, severe or increasing swelling and pain, pus, or if the whole auricle becomes hot and red with an ear cartilage piercing. Do not remove the jewelry yourself; the doctor decides."
         ] },
@@ -55,14 +56,14 @@ KURS.module.push({
       inhalt: [
         { typ: "text", text: "Everyone heals differently, and a number of factors affect healing time. The following times are guide values for a piercing that heals optimally and without complications." },
         { typ: "tabelle", kopf: ["Piercing", "Healing time"], zeilen: [
-          ["Cartilage piercings", "at least 3 months"], ["Lobe", "approx. 2 months"], ["Navel", "approx. 4 to 6 months"], ["Labret", "approx. 1 to 2 months"], ["Lip frenulum", "approx. 1 month"], ["Tongue", "approx. 1 month"], ["Nipple", "3 to 12 months"], ["Eyebrow", "approx. 1 month"], ["Genital", "2 to 3 months"]
+          ["Cartilage piercings", "at least 3 months"], ["Lobe", "approx. 2 months"], ["Navel", "approx. 4 to 6 months"], ["Labret", "approx. 1 to 2 months"], ["Lip frenulum", "approx. 1 month"], ["Tongue", "approx. 1 month"], ["Nipple", "3 to 12 months"], ["Eyebrow", "approx. 1 month"], ["Septum", "approx. 2 to 3 months"], ["Nostril", "approx. 3 to 6 months (like cartilage: at least 3 months)"], ["Surface", "6 to 12 months, often longer"], ["Genital", "2 to 3 months (exceptions: Frenulum faster, about 1 to 2 months; Christina and Pubic slower, like surface 6 to 12 months)"]
         ] },
         { typ: "diagramm", titel: "Healing times compared", einheit: "Months, guide values for complication-free healing", max: 12, schritt: 1,
-          alt: "Bar chart of healing times in months: tongue, lip frenulum and eyebrow about 1, labret 1 to 2, lobe about 2, genital 2 to 3, cartilage at least 3, navel 4 to 6, nipple 3 to 12 months.",
-          text: "Dark: guide value or lower limit, light: range. Tongue, lip frenulum and eyebrow heal fastest; cartilage, navel and nipple take the longest.",
-          zeilen: [["Tongue", 1, null, false, "approx. 1"], ["Lip frenulum", 1, null, false, "approx. 1"], ["Eyebrow", 1, null, false, "approx. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "approx. 2"], ["Genital", 2, 3, false, "2–3"], ["Cartilage", 3, null, true, "at least 3"], ["Navel", 4, 6, false, "4–6"], ["Nipple", 3, 12, false, "3–12"]] },
-        { typ: "ergaenzung", text: "Tell the client the time from the table and add: for some people it takes longer. Better to wait too long than to change too early." },
-        { typ: "achtung", text: "The jewelry may only be changed once the piercing has fully healed; otherwise there is a risk of complications such as an infection. Exceptions are shortening the initial jewelry (for example in the tongue) and a change because of complications: only the piercer does this, under sterile conditions and with material suitable as initial jewelry." }
+          alt: "Bar chart of healing times in months: tongue, lip frenulum and eyebrow about 1, labret 1 to 2, lobe about 2, septum 2 to 3, genital 2 to 3, cartilage at least 3, nostril 3 to 6, navel 4 to 6, surface 6 to 12, nipple 3 to 12 months.",
+          text: "Dark: guide value or lower limit, light: range. Tongue, lip frenulum and eyebrow heal fastest; cartilage, navel, surface and nipple take the longest.",
+          zeilen: [["Tongue", 1, null, false, "approx. 1"], ["Lip frenulum", 1, null, false, "approx. 1"], ["Eyebrow", 1, null, false, "approx. 1"], ["Labret", 1, 2, false, "1–2"], ["Lobe", 2, null, false, "approx. 2"], ["Septum", 2, 3, false, "2–3"], ["Genital", 2, 3, false, "2–3"], ["Cartilage", 3, null, true, "at least 3"], ["Nostril", 3, 6, false, "3–6"], ["Navel", 4, 6, false, "4–6"], ["Surface", 6, 12, false, "6–12"], ["Nipple", 3, 12, false, "3–12"]] },
+        { typ: "ergaenzung", text: "Tell the client the time from the table and add: for some people it takes longer. The figures in the sources vary widely; the Academy always picks the more cautious middle. Better to wait too long than to change too early." },
+        { typ: "achtung", text: "The jewelry may only be changed once the piercing has fully healed; otherwise there is a risk of complications such as an infection. Exceptions are shortening the initial jewelry (for example in the tongue after 10 to 14 days, procedure on the tongue data sheet in module 8) and a change because of complications: only the piercer does this, under sterile conditions and with material suitable as initial jewelry." }
       ],
       fragen: [
         ["Are the healing times fixed guarantees?", ["No, they are guide values for optimal healing", "Yes, for healthy adults", "Yes, if the aftercare is followed", "Only with PTFE jewelry"], "Everyone heals differently.", "S. 49"],

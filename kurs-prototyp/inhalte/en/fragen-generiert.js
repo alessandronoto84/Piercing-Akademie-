@@ -4,25 +4,25 @@ window.KURS = window.KURS || { module: [] };
 KURS.lektionsfragen = {
  "8-1": [
   [
-   "Which jewelry does the “Lobe” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Lobe” data sheet list as the standard initial jewelry?",
    [
     "Labret",
     "Horseshoe (circular barbell)",
     "Segment ring",
     "BCR (ball closure ring)"
    ],
-   "Lobe data sheet: initial jewelry labret; cannula 18G; Snaptile, gauze clamp.",
+   "Lobe data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.",
    "S. 74"
   ],
   [
-   "Which jewelry does the “Upper Lobe” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Upper Lobe” data sheet list as the standard initial jewelry?",
    [
     "Labret",
     "Curved barbell (banana)",
     "Barbell",
     "Segment ring"
    ],
-   "Upper Lobe data sheet: initial jewelry labret; cannula 18G, 16G; Snaptile, gauze clamp.",
+   "Upper Lobe data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.",
    "S. 75"
   ],
   [
@@ -33,20 +33,20 @@ KURS.lektionsfragen = {
     "20G cannula",
     "Biopsy punch"
    ],
-   "Upper Lobe data sheet: initial jewelry labret; cannula 18G, 16G; Snaptile, gauze clamp.",
+   "Upper Lobe data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.",
    "S. 75"
   ]
  ],
  "8-2": [
   [
-   "Which jewelry does the “Tragus” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Tragus” data sheet list as the standard initial jewelry?",
    [
-    "Barbell",
+    "Labret",
     "Curved barbell (banana)",
     "Segment ring",
     "Clicker ring"
    ],
-   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps or Snaptile, receiving tube.",
+   "Tragus data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.",
    "S. 76"
   ],
   [
@@ -57,29 +57,29 @@ KURS.lektionsfragen = {
     "12G cannula",
     "14G cannula"
    ],
-   "Tragus data sheet: cannula biopsy punch, 18G, 16G. The Academy standard is the 18G cannula (module 7); the biopsy punch is mainly intended for dermal anchors, tunnels and conch.",
+   "Tragus data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.",
    "S. 76"
   ],
   [
-   "Which instrument does the “Tragus” data sheet list?",
+   "According to the “Tragus” data sheet, what do you hold the area with?",
    [
-    "Tragus forceps",
+    "Snaptile",
     "Septum forceps",
     "Ball grabber",
     "Tongue forceps"
    ],
-   "Tragus data sheet: initial jewelry labret, BCR, barbell; cannula biopsy punch, 18G, 16G; tragus forceps or Snaptile, receiving tube.",
+   "Tragus data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 8 mm.",
    "S. 76"
   ],
   [
-   "Which jewelry does the “Anti-Tragus” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Anti-Tragus” data sheet list as the standard initial jewelry?",
    [
-    "BCR (ball closure ring)",
+    "Curved barbell (banana)",
     "Labret",
     "Segment ring",
     "Clicker ring"
    ],
-   "Anti-Tragus data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
+   "Anti-Tragus data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 77"
   ],
   [
@@ -90,7 +90,7 @@ KURS.lektionsfragen = {
     "Biopsy punch",
     "12G cannula"
    ],
-   "Anti-Tragus data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
+   "Anti-Tragus data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 77"
   ],
   [
@@ -101,20 +101,20 @@ KURS.lektionsfragen = {
     "Tragus forceps",
     "Snaptile"
    ],
-   "Anti-Tragus data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
+   "Anti-Tragus data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 77"
   ]
  ],
  "8-3": [
   [
-   "Which jewelry does the “Helix” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Helix” data sheet list as the standard initial jewelry?",
    [
-    "Labret",
+    "BCR (ball closure ring)",
     "Segment ring",
     "Barbell",
     "Curved barbell (banana)"
    ],
-   "Helix data sheet: initial jewelry labret, BCR, horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp, freehand.",
+   "Helix data sheet: Academy standard: 18G cannula, Snaptile, ball closure ring (BCR) 1.2 mm, inner diameter 10 mm.",
    "S. 78"
   ],
   [
@@ -125,18 +125,18 @@ KURS.lektionsfragen = {
     "12G cannula",
     "16G cannula"
    ],
-   "Helix data sheet: initial jewelry labret, BCR, horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp, freehand.",
+   "Helix data sheet: Academy standard: 18G cannula, Snaptile, ball closure ring (BCR) 1.2 mm, inner diameter 10 mm.",
    "S. 78"
   ],
   [
-   "Which jewelry does the “Industrial” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Industrial” data sheet list as the standard initial jewelry?",
    [
     "Barbell",
     "Segment ring",
     "Horseshoe (circular barbell)",
     "Curved barbell (banana)"
    ],
-   "Industrial data sheet: initial jewelry barbell 38 mm; cannula 16G; freehand, receiving tube.",
+   "Industrial data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 38 mm.",
    "S. 84"
   ],
   [
@@ -147,7 +147,7 @@ KURS.lektionsfragen = {
     "Biopsy punch",
     "12G cannula"
    ],
-   "Industrial data sheet: initial jewelry barbell 38 mm; cannula 16G; freehand, receiving tube.",
+   "Industrial data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 38 mm.",
    "S. 84"
   ],
   [
@@ -158,18 +158,18 @@ KURS.lektionsfragen = {
     "With the Snaptile",
     "With the tongue forceps"
    ],
-   "Industrial data sheet: initial jewelry barbell 38 mm; cannula 16G; freehand, receiving tube. You pierce freehand, as in module 7 and in the animation.",
+   "Industrial data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 38 mm.",
    "S. 84"
   ],
   [
-   "Which jewelry does the “Allergy piercing” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Allergy piercing” data sheet list as the standard initial jewelry?",
    [
     "Curved barbell (banana)",
     "Labret",
     "Segment ring",
     "Barbell"
    ],
-   "Allergy piercing data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; freehand, receiving tube.",
+   "Allergy piercing data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm.",
    "S. 83"
   ],
   [
@@ -180,7 +180,7 @@ KURS.lektionsfragen = {
     "Biopsy punch",
     "20G cannula"
    ],
-   "Allergy piercing data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; freehand, receiving tube.",
+   "Allergy piercing data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm.",
    "S. 83"
   ],
   [
@@ -191,20 +191,20 @@ KURS.lektionsfragen = {
     "Snaptile",
     "Tongue forceps"
    ],
-   "Allergy piercing data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; freehand, receiving tube.",
+   "Allergy piercing data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm.",
    "S. 83"
   ]
  ],
  "8-4": [
   [
-   "Which jewelry does the “Conch” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Conch” data sheet list as the standard initial jewelry?",
    [
     "Labret",
     "Horseshoe (circular barbell)",
     "Segment ring",
     "Curved barbell (banana)"
    ],
-   "Conch data sheet: initial jewelry labret, barbell, BCR; cannula 18G, 16G, biopsy punch; Snaptile, gauze clamp.",
+   "Conch data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 9 mm.",
    "S. 79"
   ],
   [
@@ -215,18 +215,18 @@ KURS.lektionsfragen = {
     "14G cannula",
     "20G cannula"
    ],
-   "Conch data sheet: initial jewelry labret, barbell, BCR; cannula 18G, 16G, biopsy punch; Snaptile, gauze clamp.",
+   "Conch data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 9 mm.",
    "S. 79"
   ],
   [
-   "Which jewelry does the “Snug” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Snug” data sheet list as the standard initial jewelry?",
    [
     "Curved barbell (banana)",
     "Segment ring",
     "Labret",
     "Clicker ring"
    ],
-   "Snug data sheet: initial jewelry curved barbell (banana), barbell, BCR, horseshoe (circular barbell); cannula 18G; freehand, receiving tube.",
+   "Snug data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 82"
   ],
   [
@@ -237,7 +237,7 @@ KURS.lektionsfragen = {
     "16G cannula",
     "Biopsy punch"
    ],
-   "Snug data sheet: initial jewelry curved barbell (banana), barbell, BCR, horseshoe (circular barbell); cannula 18G; freehand, receiving tube.",
+   "Snug data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 82"
   ],
   [
@@ -248,20 +248,20 @@ KURS.lektionsfragen = {
     "Tragus forceps",
     "Tongue forceps"
    ],
-   "Snug data sheet: initial jewelry curved barbell (banana), barbell, BCR, horseshoe (circular barbell); cannula 18G; freehand, receiving tube.",
+   "Snug data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 82"
   ]
  ],
  "8-5": [
   [
-   "Which jewelry does the “Rook” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Rook” data sheet list as the standard initial jewelry?",
    [
-    "Horseshoe (circular barbell)",
+    "Curved barbell (banana)",
     "Barbell",
     "Segment ring",
     "Clicker ring"
    ],
-   "Rook data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
+   "Rook data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 80"
   ],
   [
@@ -272,7 +272,7 @@ KURS.lektionsfragen = {
     "12G cannula",
     "Biopsy punch"
    ],
-   "Rook data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
+   "Rook data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 80"
   ],
   [
@@ -283,18 +283,18 @@ KURS.lektionsfragen = {
     "Tongue forceps",
     "Septum forceps"
    ],
-   "Rook data sheet: initial jewelry horseshoe (circular barbell), curved barbell (banana), BCR; cannula 18G; receiving tube.",
+   "Rook data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 10 mm.",
    "S. 80"
   ],
   [
-   "Which jewelry does the “Daith” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Daith” data sheet list as the standard initial jewelry?",
    [
     "Curved barbell (banana)",
     "Segment ring",
     "Barbell",
     "Clicker ring"
    ],
-   "Daith data sheet: initial jewelry curved barbell (banana), BCR; cannula 18G (bend if necessary); receiving tube.",
+   "Daith data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm.",
    "S. 81"
   ],
   [
@@ -305,7 +305,7 @@ KURS.lektionsfragen = {
     "16G cannula",
     "Biopsy punch"
    ],
-   "Daith data sheet: initial jewelry curved barbell (banana), BCR; cannula 18G (bend if necessary); receiving tube.",
+   "Daith data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm.",
    "S. 81"
   ],
   [
@@ -316,20 +316,20 @@ KURS.lektionsfragen = {
     "Tongue forceps",
     "Tragus forceps"
    ],
-   "Daith data sheet: initial jewelry curved barbell (banana), BCR; cannula 18G (bend if necessary); receiving tube.",
+   "Daith data sheet: Academy standard: 18G cannula, receiving tube, curved barbell (banana) 1.2 × 8 mm.",
    "S. 81"
   ]
  ],
  "8-6": [
   [
-   "Which jewelry does the “Nose (Nostril)” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Nose (Nostril)” data sheet list as the standard initial jewelry?",
    [
     "Labret",
     "Curved barbell (banana)",
     "Segment ring",
     "Clicker ring"
    ],
-   "Nose (Nostril) data sheet: initial jewelry labret; cannula 18G; gauze clamp, Snaptile.",
+   "Nose (Nostril) data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 7 mm, disc inside.",
    "S. 85"
   ],
   [
@@ -340,29 +340,29 @@ KURS.lektionsfragen = {
     "16G cannula",
     "Biopsy punch"
    ],
-   "Nose (Nostril) data sheet: initial jewelry labret; cannula 18G; gauze clamp, Snaptile.",
+   "Nose (Nostril) data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 7 mm, disc inside.",
    "S. 85"
   ],
   [
-   "Which jewelry does the “Septum” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Septum” data sheet list as the standard initial jewelry?",
    [
     "Horseshoe (circular barbell)",
     "Segment ring",
     "Barbell",
     "Curved barbell (banana)"
    ],
-   "Septum data sheet: initial jewelry horseshoe (circular barbell); cannula 18G, 16G; septum forceps.",
+   "Septum data sheet: Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 8 mm (large nose: 9 mm).",
    "S. 88"
   ],
   [
    "What does the “Septum” data sheet say you pierce with?",
    [
-    "16G cannula",
+    "18G cannula",
     "12G cannula",
     "Biopsy punch",
     "20G cannula"
    ],
-   "Septum data sheet: initial jewelry horseshoe (circular barbell); cannula 18G, 16G; septum forceps.",
+   "Septum data sheet: Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 8 mm (large nose: 9 mm).",
    "S. 88"
   ],
   [
@@ -373,20 +373,20 @@ KURS.lektionsfragen = {
     "Tongue forceps",
     "Gauze clamp"
    ],
-   "Septum data sheet: initial jewelry horseshoe (circular barbell); cannula 18G, 16G; septum forceps.",
+   "Septum data sheet: Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 8 mm (large nose: 9 mm).",
    "S. 88"
   ]
  ],
  "8-7": [
   [
-   "Which jewelry does the “Eyebrow” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Eyebrow” data sheet list as the standard initial jewelry?",
    [
-    "Horseshoe (circular barbell)",
+    "Curved barbell (banana)",
     "Segment ring",
     "Labret",
     "Clicker ring"
    ],
-   "Eyebrow data sheet: initial jewelry curved barbell (banana), horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp.",
+   "Eyebrow data sheet: Academy standard: 18G cannula, Snaptile, curved barbell (banana) 1.2 × 12 mm.",
    "S. 89"
   ],
   [
@@ -397,18 +397,18 @@ KURS.lektionsfragen = {
     "16G cannula",
     "12G cannula"
    ],
-   "Eyebrow data sheet: initial jewelry curved barbell (banana), horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp.",
+   "Eyebrow data sheet: Academy standard: 18G cannula, Snaptile, curved barbell (banana) 1.2 × 12 mm.",
    "S. 89"
   ],
   [
-   "Which jewelry does the “Bridge” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Bridge” data sheet list as the standard initial jewelry?",
    [
-    "Curved barbell (banana)",
+    "Barbell",
     "BCR (ball closure ring)",
     "Labret",
     "Horseshoe (circular barbell)"
    ],
-   "Bridge data sheet: initial jewelry barbell, curved barbell (banana); cannula 18G; Snaptile, gauze clamp.",
+   "Bridge data sheet: Academy standard (only for experienced piercers): 18G cannula, Snaptile, barbell 1.2 × 12 mm (not in the starter kit).",
    "S. 91"
   ],
   [
@@ -419,20 +419,20 @@ KURS.lektionsfragen = {
     "14G cannula",
     "12G cannula"
    ],
-   "Bridge data sheet: initial jewelry barbell, curved barbell (banana); cannula 18G; Snaptile, gauze clamp.",
+   "Bridge data sheet: Academy standard (only for experienced piercers): 18G cannula, Snaptile, barbell 1.2 × 12 mm (not in the starter kit).",
    "S. 91"
   ]
  ],
  "8-8": [
   [
-   "Which jewelry does the “Labret” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Labret” data sheet list as the standard initial jewelry?",
    [
+    "Labret 1.2 × 10 mm",
+    "Labret 1.2 × 6 mm",
     "Horseshoe (circular barbell)",
-    "Segment ring",
-    "Clicker ring",
-    "Curved barbell (banana)"
+    "Barbell 1.6 × 20 mm"
    ],
-   "Labret data sheet: initial jewelry labret, horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp.",
+   "Labret data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 10 mm.",
    "S. 86"
   ],
   [
@@ -443,18 +443,18 @@ KURS.lektionsfragen = {
     "12G cannula",
     "16G cannula"
    ],
-   "Labret data sheet: initial jewelry labret, horseshoe (circular barbell); cannula 18G; Snaptile, gauze clamp.",
+   "Labret data sheet: Academy standard: 18G cannula, Snaptile, labret 1.2 × 10 mm.",
    "S. 86"
   ],
   [
-   "Which jewelry does the “Vertical labret” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Vertical labret” data sheet list as the standard initial jewelry?",
    [
-    "Barbell",
+    "Curved barbell (banana)",
     "Horseshoe (circular barbell)",
     "BCR (ball closure ring)",
     "Segment ring"
    ],
-   "Vertical labret data sheet: initial jewelry barbell, curved barbell (banana); cannula 18G; Snaptile, gauze clamp, freehand.",
+   "Vertical labret data sheet: Academy standard (only for experienced piercers): 18G cannula, freehand, curved barbell (banana) 1.2 × 10 mm.",
    "S. 93"
   ],
   [
@@ -465,20 +465,20 @@ KURS.lektionsfragen = {
     "Biopsy punch",
     "20G cannula"
    ],
-   "Vertical labret data sheet: initial jewelry barbell, curved barbell (banana); cannula 18G; Snaptile, gauze clamp, freehand.",
+   "Vertical labret data sheet: Academy standard (only for experienced piercers): 18G cannula, freehand, curved barbell (banana) 1.2 × 10 mm.",
    "S. 93"
   ]
  ],
  "8-9": [
   [
-   "Which jewelry does the “Lip frenulum (Smiley)” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Lip frenulum (Smiley)” data sheet list as the standard initial jewelry?",
    [
     "Horseshoe (circular barbell)",
     "Segment ring",
     "Barbell",
     "Curved barbell (banana)"
    ],
-   "Lip frenulum (Smiley) data sheet: initial jewelry horseshoe (circular barbell), BCR; cannula 18G; septum forceps, freehand.",
+   "Lip frenulum (Smiley) data sheet: Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 6 mm (high frenulum: 8 mm).",
    "S. 87"
   ],
   [
@@ -489,7 +489,7 @@ KURS.lektionsfragen = {
     "16G cannula",
     "20G cannula"
    ],
-   "Lip frenulum (Smiley) data sheet: initial jewelry horseshoe (circular barbell), BCR; cannula 18G; septum forceps, freehand.",
+   "Lip frenulum (Smiley) data sheet: Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 6 mm (high frenulum: 8 mm).",
    "S. 87"
   ],
   [
@@ -500,18 +500,18 @@ KURS.lektionsfragen = {
     "Tongue forceps",
     "Tragus forceps"
    ],
-   "Lip frenulum (Smiley) data sheet: initial jewelry horseshoe (circular barbell), BCR; cannula 18G; septum forceps, freehand.",
+   "Lip frenulum (Smiley) data sheet: Academy standard: 18G cannula, septum forceps, horseshoe (circular barbell) 1.2 mm, inner diameter 6 mm (high frenulum: 8 mm).",
    "S. 87"
   ],
   [
-   "Which jewelry does the “Tongue” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Tongue” data sheet list as the standard initial jewelry?",
    [
     "Barbell",
     "Horseshoe (circular barbell)",
     "BCR (ball closure ring)",
     "Curved barbell (banana)"
    ],
-   "Tongue data sheet: initial jewelry Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
+   "Tongue data sheet: Academy standard: 16G cannula, gauze clamp, titanium barbell 1.6 × 20 mm, never PTFE (at least 19 mm; shorter after 10 to 14 days if needed).",
    "S. 90"
   ],
   [
@@ -522,31 +522,31 @@ KURS.lektionsfragen = {
     "12G cannula",
     "14G cannula"
    ],
-   "Tongue data sheet: initial jewelry Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
+   "Tongue data sheet: Academy standard: 16G cannula, gauze clamp, titanium barbell 1.6 × 20 mm, never PTFE (at least 19 mm; shorter after 10 to 14 days if needed).",
    "S. 90"
   ],
   [
-   "Which instrument does the “Tongue” data sheet list?",
+   "According to the “Tongue” data sheet, what do you hold the tongue with?",
    [
-    "Tongue forceps",
+    "Gauze clamp",
     "Receiving tube",
     "Tragus forceps",
     "Septum forceps"
    ],
-   "Tongue data sheet: initial jewelry Barbell, at least 19 mm, we use 20 mm (shorter after 10 days if needed); cannula 16G; Snaptile, gauze clamp, tongue forceps.",
+   "Tongue data sheet: Academy standard: 16G cannula, gauze clamp, titanium barbell 1.6 × 20 mm, never PTFE (at least 19 mm; shorter after 10 to 14 days if needed).",
    "S. 90"
   ]
  ],
  "8-10": [
   [
-   "Which jewelry does the “Cheek” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Cheek” data sheet list as the standard initial jewelry?",
    [
     "Labret",
     "Horseshoe (circular barbell)",
     "Curved barbell (banana)",
     "Segment ring"
    ],
-   "Cheek data sheet: initial jewelry barbell, labret; cannula 18G; Snaptile, gauze clamp.",
+   "Cheek data sheet: Academy standard (only for experienced piercers): 18G cannula, Snaptile, labret 1.2 × 12 mm.",
    "S. 92"
   ],
   [
@@ -557,20 +557,20 @@ KURS.lektionsfragen = {
     "16G cannula",
     "20G cannula"
    ],
-   "Cheek data sheet: initial jewelry barbell, labret; cannula 18G; Snaptile, gauze clamp.",
+   "Cheek data sheet: Academy standard (only for experienced piercers): 18G cannula, Snaptile, labret 1.2 × 12 mm.",
    "S. 92"
   ]
  ],
  "8-11": [
   [
-   "Which jewelry does the “Navel” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Navel” data sheet list as the standard initial jewelry?",
    [
-    "BCR (ball closure ring)",
+    "Curved barbell (banana)",
     "Horseshoe (circular barbell)",
     "Segment ring",
     "Barbell"
    ],
-   "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; gauze clamp or Snaptile, freehand.",
+   "Navel data sheet: Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm.",
    "S. 94"
   ],
   [
@@ -581,20 +581,20 @@ KURS.lektionsfragen = {
     "20G cannula",
     "Biopsy punch"
    ],
-   "Navel data sheet: initial jewelry curved barbell (banana), BCR; cannula 16G; gauze clamp or Snaptile, freehand.",
+   "Navel data sheet: Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm.",
    "S. 94"
   ]
  ],
  "8-12": [
   [
-   "Which jewelry does the “Nipple” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Nipple” data sheet list as the standard initial jewelry?",
    [
-    "BCR (ball closure ring)",
+    "Barbell",
     "Segment ring",
     "Horseshoe (circular barbell)",
     "Clicker ring"
    ],
-   "Nipple data sheet: initial jewelry barbell, BCR; cannula 16G; Snaptile, gauze clamp.",
+   "Nipple data sheet: Academy standard: 16G cannula, gauze clamp, barbell 1.6 × 16 mm (small nipple: 14 mm).",
    "S. 95"
   ],
   [
@@ -605,20 +605,20 @@ KURS.lektionsfragen = {
     "18G cannula",
     "12G cannula"
    ],
-   "Nipple data sheet: initial jewelry barbell, BCR; cannula 16G; Snaptile, gauze clamp.",
+   "Nipple data sheet: Academy standard: 16G cannula, gauze clamp, barbell 1.6 × 16 mm (small nipple: 14 mm).",
    "S. 95"
   ]
  ],
  "8-13": [
   [
-   "Which jewelry does the “Surface” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Surface” data sheet list as the standard initial jewelry?",
    [
-    "Curved barbell (banana)",
+    "Surface bar",
     "Labret",
     "BCR (ball closure ring)",
-    "Barbell"
+    "Horseshoe (circular barbell)"
    ],
-   "Surface data sheet: initial jewelry surface bar, curved barbell (banana), Dermal Anchor; cannula 16G, 18G, biopsy punch; freehand, Snaptile, gauze clamp.",
+   "Surface data sheet: Academy standard (only for experienced piercers): 16G cannula, freehand, surface bar 1.6 mm, length as measured (not in the starter kit).",
    "S. 96"
   ],
   [
@@ -629,53 +629,53 @@ KURS.lektionsfragen = {
     "14G cannula",
     "12G cannula"
    ],
-   "Surface data sheet: cannula 16G, 18G, biopsy punch. As a beginner, you pierce the surface with the cannula (module 7); the biopsy punch is mainly intended for dermal anchors, tunnels and conch.",
+   "Surface data sheet: Academy standard (only for experienced piercers): 16G cannula, freehand, surface bar 1.6 mm, length as measured (not in the starter kit).",
    "S. 96"
   ]
  ],
  "8-14": [
   [
-   "Which jewelry does the “Frenulum” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Frenulum” data sheet list as the standard initial jewelry?",
    [
     "Barbell",
     "Horseshoe (circular barbell)",
     "Labret",
     "Segment ring"
    ],
-   "Frenulum data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; receiving tube, freehand, gauze clamp.",
+   "Frenulum data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 14 mm.",
    "S. 97"
   ],
   [
    "What does the “Frenulum” data sheet say you pierce with?",
    [
-    "18G cannula",
+    "16G cannula",
     "20G cannula",
     "Biopsy punch",
     "14G cannula"
    ],
-   "Frenulum data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; receiving tube, freehand, gauze clamp.",
+   "Frenulum data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 14 mm.",
    "S. 97"
   ],
   [
-   "Which instrument does the “Frenulum” data sheet list?",
+   "How do you pierce the Frenulum?",
    [
-    "Receiving tube",
-    "Tragus forceps",
-    "Septum forceps",
-    "Tongue forceps"
+    "Freehand",
+    "With the tragus forceps",
+    "With the septum forceps",
+    "With the tongue forceps"
    ],
-   "Frenulum data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; receiving tube, freehand, gauze clamp.",
+   "Frenulum data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 14 mm.",
    "S. 97"
   ],
   [
-   "Which jewelry does the “Prince Albert” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Prince Albert” data sheet list as the standard initial jewelry?",
    [
     "BCR (ball closure ring)",
     "Segment ring",
     "Labret",
     "Barbell"
    ],
-   "Prince Albert data sheet: initial jewelry BCR; cannula 14G; freehand.",
+   "Prince Albert data sheet: Academy standard (only for experienced piercers): 14G cannula, freehand, ball closure ring (BCR) 2.0 mm, inner diameter about 12–14 mm (not in the starter kit).",
    "S. 98"
   ],
   [
@@ -686,18 +686,18 @@ KURS.lektionsfragen = {
     "18G cannula",
     "12G cannula"
    ],
-   "Prince Albert data sheet: initial jewelry BCR; cannula 14G; freehand.",
+   "Prince Albert data sheet: Academy standard (only for experienced piercers): 14G cannula, freehand, ball closure ring (BCR) 2.0 mm, inner diameter about 12–14 mm (not in the starter kit).",
    "S. 98"
   ],
   [
-   "Which jewelry does the “Dydoe” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Dydoe” data sheet list as the standard initial jewelry?",
    [
-    "Barbell",
+    "Curved barbell (banana)",
     "Horseshoe (circular barbell)",
     "BCR (ball closure ring)",
     "Segment ring"
    ],
-   "Dydoe data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; freehand.",
+   "Dydoe data sheet: Academy standard (only for experienced piercers): 16G cannula, freehand, curved barbell (banana) 1.6 × 12 mm (not in the starter kit).",
    "S. 99"
   ],
   [
@@ -708,40 +708,40 @@ KURS.lektionsfragen = {
     "14G cannula",
     "12G cannula"
    ],
-   "Dydoe data sheet: initial jewelry curved barbell (banana), barbell; cannula 16G, 18G; freehand.",
+   "Dydoe data sheet: Academy standard (only for experienced piercers): 16G cannula, freehand, curved barbell (banana) 1.6 × 12 mm (not in the starter kit).",
    "S. 99"
   ],
   [
-   "Which jewelry does the “Pubic” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Pubic” data sheet list as the standard initial jewelry?",
    [
-    "BCR (ball closure ring)",
+    "Surface bar",
     "Segment ring",
     "Labret",
     "Horseshoe (circular barbell)"
    ],
-   "Pubic data sheet: initial jewelry BCR, barbell, surface bar, curved barbell (banana); cannula 16G, 18G; freehand, gauze clamp.",
+   "Pubic data sheet: Academy standard (only for experienced piercers): 16G cannula, freehand, surface bar 1.6 × 16 mm (not in the starter kit).",
    "S. 100"
   ],
   [
    "What does the “Pubic” data sheet say you pierce with?",
    [
-    "18G cannula",
+    "16G cannula",
     "14G cannula",
     "20G cannula",
     "Biopsy punch"
    ],
-   "Pubic data sheet: initial jewelry BCR, barbell, surface bar, curved barbell (banana); cannula 16G, 18G; freehand, gauze clamp.",
+   "Pubic data sheet: Academy standard (only for experienced piercers): 16G cannula, freehand, surface bar 1.6 × 16 mm (not in the starter kit).",
    "S. 100"
   ],
   [
-   "Which jewelry does the “Hafada” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Hafada” data sheet list as the standard initial jewelry?",
    [
     "Curved barbell (banana)",
     "Segment ring",
     "Clicker ring",
     "Labret"
    ],
-   "Hafada data sheet: initial jewelry BCR, curved barbell (banana); cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
+   "Hafada data sheet: Academy standard: 16G cannula, Snaptile, PTFE curved barbell (banana) 1.6 × 14 mm.",
    "S. 101"
   ],
   [
@@ -752,18 +752,18 @@ KURS.lektionsfragen = {
     "20G cannula",
     "12G cannula"
    ],
-   "Hafada data sheet: initial jewelry BCR, curved barbell (banana); cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
+   "Hafada data sheet: Academy standard: 16G cannula, Snaptile, PTFE curved barbell (banana) 1.6 × 14 mm.",
    "S. 101"
   ],
   [
-   "Which jewelry does the “Guiche” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Guiche” data sheet list as the standard initial jewelry?",
    [
     "Barbell",
     "Horseshoe (circular barbell)",
     "Curved barbell (banana)",
     "Segment ring"
    ],
-   "Guiche data sheet: initial jewelry BCR, barbell; cannula 16G, 18G; freehand.",
+   "Guiche data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 16 mm.",
    "S. 102"
   ],
   [
@@ -774,75 +774,75 @@ KURS.lektionsfragen = {
     "Biopsy punch",
     "14G cannula"
    ],
-   "Guiche data sheet: initial jewelry BCR, barbell; cannula 16G, 18G; freehand.",
+   "Guiche data sheet: Academy standard: 16G cannula, freehand, barbell 1.6 × 16 mm.",
    "S. 102"
   ]
  ],
  "8-15": [
   [
-   "Which jewelry does the “Christina” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Christina” data sheet list as the standard initial jewelry?",
    [
-    "BCR (ball closure ring)",
+    "Curved barbell (banana)",
     "Horseshoe (circular barbell)",
     "Segment ring",
     "Labret"
    ],
-   "Christina data sheet: initial jewelry curved barbell (banana), barbell, BCR; cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
+   "Christina data sheet: Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm (long piercing channel: 16 mm).",
    "S. 105"
   ],
   [
    "What does the “Christina” data sheet say you pierce with?",
    [
-    "18G cannula",
+    "16G cannula",
     "14G cannula",
     "Biopsy punch",
     "20G cannula"
    ],
-   "Christina data sheet: initial jewelry curved barbell (banana), barbell, BCR; cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
+   "Christina data sheet: Academy standard: 16G cannula, gauze clamp, PTFE curved barbell (banana) 1.6 × 14 mm (long piercing channel: 16 mm).",
    "S. 105"
   ],
   [
-   "Which jewelry does the “Clitoral hood” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Clitoral hood” data sheet list as the standard initial jewelry?",
    [
     "Curved barbell (banana)",
     "Segment ring",
     "Horseshoe (circular barbell)",
     "Clicker ring"
    ],
-   "Clitoral hood data sheet: initial jewelry BCR, curved barbell (banana), barbell; cannula 16G, 18G; freehand.",
+   "Clitoral hood data sheet: Academy standard: 16G cannula, freehand, curved barbell (banana) 1.6 × 10 mm (not in the starter kit).",
    "S. 106"
   ],
   [
    "What does the “Clitoral hood” data sheet say you pierce with?",
    [
-    "18G cannula",
+    "16G cannula",
     "12G cannula",
     "14G cannula",
     "Biopsy punch"
    ],
-   "Clitoral hood data sheet: initial jewelry BCR, curved barbell (banana), barbell; cannula 16G, 18G; freehand.",
+   "Clitoral hood data sheet: Academy standard: 16G cannula, freehand, curved barbell (banana) 1.6 × 10 mm (not in the starter kit).",
    "S. 106"
   ],
   [
-   "Which jewelry does the “Labia” data sheet list as suitable initial jewelry?",
+   "Which jewelry does the “Labia” data sheet list as the standard initial jewelry?",
    [
     "BCR (ball closure ring)",
     "Labret",
     "Barbell",
     "Segment ring"
    ],
-   "Labia data sheet: initial jewelry BCR; cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
+   "Labia data sheet: Academy standard: 16G cannula, Snaptile, ball closure ring (BCR) 1.6 mm, inner diameter 10 mm (not in the starter kit).",
    "S. 107"
   ],
   [
    "What does the “Labia” data sheet say you pierce with?",
    [
-    "18G cannula",
+    "16G cannula",
     "12G cannula",
     "14G cannula",
     "Biopsy punch"
    ],
-   "Labia data sheet: initial jewelry BCR; cannula 16G, 18G; freehand, Snaptile, gauze clamp.",
+   "Labia data sheet: Academy standard: 16G cannula, Snaptile, ball closure ring (BCR) 1.6 mm, inner diameter 10 mm (not in the starter kit).",
    "S. 107"
   ]
  ],
@@ -1032,22 +1032,22 @@ KURS.lektionsfragen = {
  ],
  "9-2": [
   [
-   "Procedure, step 13: “Pull the steel needle out by its grip, then remove the clamp; the plastic sheath stays in the piercing channel”. What comes next?",
+   "Procedure, step 13: “Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel”. What comes next?",
    [
-    "Drop the steel needle straight into the sharps container",
+    "In the same movement, drop the steel needle straight into the sharps container",
     "Push it through the piercing channel",
     "Pierce, ideally always into the visible side – with a labret",
     "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel"
    ],
-   "Step 13a: Drop the steel needle straight into the sharps container.",
+   "Step 13a: In the same movement, drop the steel needle straight into the sharps container. Only then remove the clamp (Snaptile, gauze clamp, septum forceps) or the receiving tube.",
    "Ergänzung"
   ],
   [
-   "Procedure, step 13a: “Drop the steel needle straight into the sharps container”. What comes next?",
+   "Procedure, step 13a: “In the same movement, drop the steel needle straight into the sharps container; only then remove the clamp or receiving tube”. What comes next?",
    [
     "Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors so that only the transparent tube (the plastic sheath) stays in the piercing channel",
     "Mark the entry and exit points of the cannula with the single-use marker",
-    "Pull the steel needle out by its grip, then remove the clamp; the plastic sheath stays in the piercing channel",
+    "Pull the steel needle out by its grip; the plastic sheath stays in the piercing channel",
     "Pierce, ideally always into the visible side – with a labret"
    ],
    "Step 14: Cut off the hub of the cannula (green for 18G, grey for 16G) with scissors, because it adds weight; only the transparent tube (the plastic sheath) stays in the piercing channel. If the jewelry is hard to insert, shorten the tube slightly with the scissors if needed.",
