@@ -30,7 +30,7 @@ KURS.module.push({
       seite: "S. 111",
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
-          "Meanwhile, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it with ball grabber, marker, needle, clamp and scissors (from the left). The Snaptile goes above the tray, the initial jewelry to its left. Kodan, wipes and a pedal bin are within reach.",
+          "Meanwhile, prepare the workstation: disinfect the surface, lay down a disposable underpad and put the disposable instrument tray on it with ball grabber, marker, needle, clamp and scissors (from the left). The alcohol swab goes in the large compartment, the balls in the small ones. The Snaptile goes above the tray, the initial jewelry to its left. Kodan, wipes and a pedal bin are within reach.",
           "The client enters the piercing room: create a pleasant atmosphere and ease the client’s anxiety.",
           "Examine the area and choose suitable initial jewelry (extra length!).",
           { nr: "7a", text: "Disinfect your hands and put on fresh, sterile gloves for every client." },

@@ -30,7 +30,7 @@ KURS.module.push({
       seite: "S. 111",
       inhalt: [
         { typ: "schritte", start: 5, punkte: [
-          "Mientras tanto, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable con pinza de bolas, rotulador, aguja, pinza y tijeras (de izquierda a derecha). El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano.",
+          "Mientras tanto, prepara el puesto de trabajo: desinfecta la superficie, pon un empapador desechable y encima la bandeja de instrumentos desechable con pinza de bolas, rotulador, aguja, pinza y tijeras (de izquierda a derecha). La toallita con alcohol va en el compartimento grande y las bolas en los pequeños. El Snaptile va encima de la bandeja y la joya inicial a su izquierda. Kodan, toallitas y un cubo de pedal quedan a mano.",
           "El cliente entra a la sala de piercing: crear un ambiente agradable y quitarle el miedo.",
           "Examinar la zona y elegir la joya inicial adecuada (¡longitud extra!).",
           { nr: "7a", text: "Desinfectarse las manos y ponerse guantes estériles nuevos para cada cliente." },

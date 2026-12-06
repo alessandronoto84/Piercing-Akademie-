@@ -266,7 +266,7 @@ window.KURS = window.KURS || { module: [] };
     nadel: { de: "Nadel", en: "needle", es: "aguja" },
     klemme: { de: "Klemme", en: "clamp", es: "pinza" },
     schere: { de: "Schere", en: "scissors", es: "tijeras" },
-    kugelKodan: { de: "Kugel, mit Kodan desinfiziert", en: "ball, disinfected with Kodan", es: "bola, desinfectada con Kodan" },
+    kugelKodan: { de: "Kugeln mit Kodan", en: "balls with Kodan", es: "bolas con Kodan" },
     tuecher: { de: "Tücher", en: "wipes", es: "toallitas" },
     treteimer: { de: "Treteimer", en: "pedal bin", es: "cubo de pedal" },
     ohrInnen: { de: "Ohr / Gehörgang", en: "ear / ear canal", es: "oreja / conducto" },
@@ -668,33 +668,37 @@ window.KURS = window.KURS || { module: [] };
     // Snaptile oben über dem Tray, Ersteinsatz steril verpackt links daneben, rechts Kodan, Tücher und Treteimer
     var k = "#A3B1BB", T = function (x, y, wort, anker) { return '<text x="' + x + '" y="' + y + '" text-anchor="' + (anker || "middle") + '" class="a-klein" font-size="11" style="font-size:11px" fill="#5A4632">{' + wort + "}</text>"; };
     var g = '<g filter="url(#aSchatten)"><rect x="26" y="14" width="430" height="336" rx="6" fill="#DCEAF4" stroke="#B5CCDD"/></g>' +
-      '<path d="M26 60 H456 M26 120 H456 M26 180 H456 M26 240 H456 M26 300 H456" stroke="#CFE0EC" stroke-width="1"/>' + T(36, 340, "unterlage", "start");
+      '<path d="M26 60 H456 M26 120 H456 M26 180 H456 M26 240 H456 M26 300 H456" stroke="#CFE0EC" stroke-width="1"/>' + T(36, 32, "unterlage", "start");
     // Snaptile oben, waagerecht, Spitze mit Loch rechts
     g += '<g filter="url(#aSchatten)"><path d="M128 44 L392 47 Q404 50 392 53 L128 56 Z" fill="#F1F6F9" fill-opacity=".85" stroke="' + k + '" stroke-width="1.2"/>' +
       '<path d="M128 46 L390 48" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="388" cy="50" r="3" fill="#DDE6EC" stroke="' + k + '"/>';
     for (var r = 0; r < 8; r++) g += '<path d="M' + (190 + r * 8) + ' 45 L' + (191 + r * 8) + ' 55" stroke="' + k + '" stroke-width="1.2"/>';
     g += "</g>" + T(410, 54, "snaptile", "start");
-    // Tray
-    g += '<g filter="url(#aSchatten)"><rect x="118" y="72" width="304" height="246" rx="10" fill="#FBFCFD" stroke="#C2CBD3" stroke-width="1.5"/></g>';
-    var fx = [128, 186, 244, 302, 360];
-    fx.forEach(function (x) {
-      g += '<rect x="' + x + '" y="84" width="52" height="166" rx="7" fill="#F1F4F7" stroke="#D3DAE0"/><rect x="' + x + '" y="260" width="52" height="46" rx="7" fill="#F1F4F7" stroke="#D3DAE0"/>';
-    });
-    // Kugelgreifer
-    g += '<g transform="translate(154 0)"><path d="M-6 108 L-2 230 M6 108 L2 230" stroke="#7D8792" stroke-width="3" stroke-linecap="round"/><circle cx="-6" cy="104" r="4" fill="none" stroke="#7D8792" stroke-width="2"/><circle cx="6" cy="104" r="4" fill="none" stroke="#7D8792" stroke-width="2"/></g>';
-    // Stift
-    g += '<g transform="translate(212 0)"><rect x="-6" y="100" width="12" height="96" rx="3" fill="#6B4E9B"/><rect x="-6" y="196" width="12" height="30" rx="3" fill="#FFFFFF" stroke="#6B4E9B"/><path d="M-3 100 L0 92 L3 100 Z" fill="#3E2A5E"/></g>';
-    // Nadel (Kanüle mit Schutzkappe)
-    g += '<g transform="translate(270 0)"><rect x="-5" y="96" width="10" height="70" rx="4" fill="#E8EEF2" fill-opacity=".9" stroke="#A9B4BC"/><rect x="-8" y="166" width="16" height="24" rx="4" fill="#2E8B57"/><path d="M-12 172 l-6 -8 M12 172 l6 -8" stroke="#2E8B57" stroke-width="4"/><rect x="-6" y="190" width="12" height="40" rx="3" fill="#F2F4F6" stroke="#B8C1C8"/></g>';
-    // Klemme (Moskito)
-    g += '<g transform="translate(328 0)"><path d="M-2 100 L-6 196 M2 100 L6 196" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="210" r="10" fill="none" stroke="#5F666D" stroke-width="3.5"/><circle cx="11" cy="210" r="10" fill="none" stroke="#5F666D" stroke-width="3.5"/><circle cx="0" cy="160" r="3" fill="#5F666D"/></g>';
-    // Schere
-    g += '<g transform="translate(386 0)"><path d="M-2 100 L-5 186 M2 100 L5 186" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="204" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="11" cy="204" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="0" cy="176" r="3" fill="#3E4650"/></g>';
-    g += T(154, 244, "kugelgreifer") .replace('font-size="11" style="font-size:11px"', 'font-size="8.5" style="font-size:8.5px"') +
-      T(212, 244, "stift") + T(270, 244, "nadel") + T(328, 244, "klemme") + T(386, 244, "schere");
-    // Kugel im kleinen Fach, mit Kodan
-    g += '<circle cx="154" cy="283" r="9" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/><g fill="#9FC8E0" opacity=".85"><circle cx="166" cy="274" r="2"/><circle cx="170" cy="282" r="1.6"/><circle cx="163" cy="292" r="1.6"/></g>';
-    g += hinweis(250, 334, 160, 290, "kugelKodan", 230).replace(/stroke="#FFFFFF"/g, 'stroke="#FFFFFF"');
+    // Tray wie das Einweg-Instrumententablett: links oben kleine Mulden, Mitte großes Fach (Alkoholtupfer),
+    // unten zwei kleine Fächer (Kugeln); rechts drei lange Fächer mit geriffelten Stegen, die Instrumente liegen quer darüber
+    var f = '#F1F4F7" stroke="#D3DAE0';
+    g += '<g filter="url(#aSchatten)"><rect x="112" y="92" width="320" height="206" rx="12" fill="#FBFCFD" stroke="#C2CBD3" stroke-width="1.5"/></g>' +
+      '<rect x="122" y="102" width="28" height="36" rx="5" fill="' + f + '"/><rect x="154" y="102" width="44" height="36" rx="5" fill="' + f + '"/>' +
+      '<circle cx="131" cy="112" r="3" fill="#E1E6EB"/><circle cx="141" cy="128" r="3" fill="#E1E6EB"/>' +
+      [164, 176, 188].map(function (x) { return '<circle cx="' + x + '" cy="112" r="3" fill="#E1E6EB"/><circle cx="' + x + '" cy="128" r="3" fill="#E1E6EB"/>'; }).join("") +
+      '<rect x="122" y="144" width="76" height="102" rx="6" fill="' + f + '"/>' +
+      '<rect x="122" y="252" width="36" height="36" rx="5" fill="' + f + '"/><rect x="162" y="252" width="36" height="36" rx="5" fill="' + f + '"/>' +
+      '<rect x="206" y="102" width="216" height="56" rx="6" fill="' + f + '"/><rect x="206" y="168" width="216" height="56" rx="6" fill="' + f + '"/><rect x="206" y="234" width="216" height="54" rx="6" fill="' + f + '"/>';
+    for (var sx = 212; sx < 418; sx += 9) g += '<rect x="' + sx + '" y="160" width="5" height="6" rx="1" fill="#E1E6EB"/><rect x="' + sx + '" y="226" width="5" height="6" rx="1" fill="#E1E6EB"/>';
+    // Alkoholtupfer im großen Fach, Kugeln in den kleinen Fächern (mit Kodan)
+    g += tupfer(160, 190) + '<text x="160" y="238" text-anchor="middle" class="a-klein" font-size="9" style="font-size:9px" fill="#5A4632">{alkoholtupfer}</text>';
+    g += '<circle cx="140" cy="270" r="8" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/><circle cx="180" cy="270" r="8" fill="url(#aKugel)" stroke="#6F7984" stroke-width=".8"/>' +
+      '<g fill="#9FC8E0" opacity=".85"><circle cx="151" cy="261" r="2"/><circle cx="190" cy="262" r="1.6"/><circle cx="148" cy="280" r="1.6"/></g>';
+    // Instrumente quer über den Stegen, von links: Kugelgreifer, Stift, Nadel, Klemme, Schere
+    g += '<g filter="url(#aSchatten)">' +
+      '<g transform="translate(232 0)"><path d="M-5 116 L-2 282 M5 116 L2 282" stroke="#7D8792" stroke-width="3" stroke-linecap="round"/><circle cx="-5" cy="112" r="4" fill="none" stroke="#7D8792" stroke-width="2"/><circle cx="5" cy="112" r="4" fill="none" stroke="#7D8792" stroke-width="2"/></g>' +
+      '<g transform="translate(272 0)"><rect x="-6" y="118" width="12" height="118" rx="3" fill="#6B4E9B"/><rect x="-6" y="236" width="12" height="40" rx="3" fill="#FFFFFF" stroke="#6B4E9B"/><path d="M-3 118 L0 109 L3 118 Z" fill="#3E2A5E"/></g>' +
+      '<g transform="translate(312 0)"><rect x="-5" y="110" width="10" height="92" rx="4" fill="#E8EEF2" stroke="#A9B4BC"/><rect x="-8" y="202" width="16" height="26" rx="4" fill="#2E8B57"/><path d="M-12 208 l-6 -8 M12 208 l6 -8" stroke="#2E8B57" stroke-width="4"/><rect x="-6" y="228" width="12" height="50" rx="3" fill="#F2F4F6" stroke="#B8C1C8"/></g>' +
+      '<g transform="translate(354 0)"><path d="M-2 108 L-6 240 M2 108 L6 240" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="256" r="10" fill="none" stroke="#5F666D" stroke-width="3.5"/><circle cx="11" cy="256" r="10" fill="none" stroke="#5F666D" stroke-width="3.5"/><circle cx="0" cy="196" r="3" fill="#5F666D"/></g>' +
+      '<g transform="translate(398 0)"><path d="M-2 110 L-5 232 M2 110 L5 232" stroke="#7D8792" stroke-width="4" stroke-linecap="round"/><circle cx="-11" cy="252" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="11" cy="252" r="11" fill="none" stroke="#3E4650" stroke-width="4"/><circle cx="0" cy="214" r="3" fill="#3E4650"/></g></g>';
+    var kl = function (x, y, w) { return T(x, y, w).replace('font-size="11" style="font-size:11px"', 'font-size="10" style="font-size:10px"'); };
+    g += kl(232, 312, "kugelgreifer") + kl(272, 326, "stift") + kl(312, 312, "nadel") + kl(354, 326, "klemme") + kl(398, 312, "schere");
+    g += hinweis(100, 334, 150, 278, "kugelKodan", 160);
     // Ersteinsatz steril verpackt, links neben dem Tray
     g += '<g filter="url(#aSchatten)"><rect x="44" y="110" width="62" height="150" rx="4" fill="#FFFFFF" stroke="#7FA9CC" stroke-width="1.5"/><rect x="50" y="116" width="50" height="138" fill="#EEF5FB" stroke="#C9DCEB" stroke-dasharray="3 2"/></g>' +
       '<rect x="71" y="140" width="8" height="84" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/><rect x="57" y="222" width="36" height="8" rx="4" fill="url(#aTitan)" stroke="#7D8792" stroke-width=".8"/>' +
